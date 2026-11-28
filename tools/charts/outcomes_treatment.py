@@ -344,7 +344,7 @@ def paracetamol(theme):
     s.text(bx + 16, by + 24, "Comparing brothers and sisters, one exposed and one not:", 14, t["ink"])
     s.text(bx + 16, by + 45, "hazard ratio 0.98, no difference.", 14, t["ink"], 600)
     s.y = by + 58
-    s.footer("Source: Ahlqvist et al. [3]. Swedish national registry. Sibling comparisons account for "
+    s.footer("Source: Ahlqvist et al. [7]. Swedish national registry. Sibling comparisons account for "
              "family factors that siblings share.")
     return s
 

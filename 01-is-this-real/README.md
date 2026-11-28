@@ -10,7 +10,7 @@ How ADHD is defined and diagnosed, why diagnoses have risen, and what a diagnosi
 - [Just diagnosed with ADHD: why do I feel relieved, sad and doubtful?](after-the-diagnosis.md): reactions to diagnosis, two ways of framing ADHD, faith.
 
 <!-- corpus:folder-stats -->
-**In this folder:** 6 pages · 51 sources · 69% labelled Strong or Moderate · 20% Limited. [Compare the folders](../08-reading-this-well/the-evidence-at-a-glance.md#how-strong-is-the-evidence-folder-by-folder)
+**In this folder:** 6 pages · 57 sources · 72% labelled Strong or Moderate · 18% Limited. [Compare the folders](../08-reading-this-well/the-evidence-at-a-glance.md#how-strong-is-the-evidence-folder-by-folder)
 <!-- /corpus:folder-stats -->
 
 [Back to all worries](../README.md#find-your-worry) · Next: [02 What is different about my brain?](../02-whats-happening-in-my-brain/README.md)

@@ -10,15 +10,15 @@ The charts below are drawn from the numbered source lists at the bottom of every
 | What was counted | Number |
 | --- | ---: |
 | Content pages | 45 (43 with a source list) |
-| Source entries across all pages | 397 |
-| Different sources (each counted once) | 312 |
-| Different sources with a DOI or PubMed ID | 287 (92%) |
-| Entries labelled Strong | 108 (27%) |
-| Entries labelled Moderate | 165 (42%) |
-| Entries labelled Limited | 77 (19%) |
-| Entries labelled Contested | 10 (3%) |
-| Guidelines and consensus statements | 20 (5%) |
-| Commentary, reviews or entries with no grade | 17 (4%) |
+| Source entries across all pages | 467 |
+| Different sources (each counted once) | 368 |
+| Different sources with a DOI or PubMed ID | 347 (94%) |
+| Entries labelled Strong | 114 (24%) |
+| Entries labelled Moderate | 206 (44%) |
+| Entries labelled Limited | 90 (19%) |
+| Entries labelled Contested | 15 (3%) |
+| Guidelines and consensus statements | 20 (4%) |
+| Commentary, reviews or entries with no grade | 22 (5%) |
 | Median publication year | 2019 |
 <!-- /corpus:summary -->
 
@@ -29,7 +29,7 @@ The charts below are drawn from the numbered source lists at the bottom of every
 <!-- corpus:site-map -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/charts/corpus/site-map-dark.svg">
-  <img src="../assets/charts/corpus/site-map.svg" alt="Map of the site. 8 folders hold 45 pages with 397 source entries in total. 01 Is ADHD real?: 6 pages, 51 sources; 02 My brain: 4 pages, 70 sources; 03 How I think and feel: 5 pages, 41 sources; 04 Causes and outlook: 4 pages, 40 sources; 05 What comes with it: 5 pages, 31 sources; 06 Treatment: 9 pages, 78 sources; 07 Family, work, others: 6 pages, 50 sources; 08 Reading this well: 6 pages, 36 sources. The page with the most sources is Brain structure with 26." width="720">
+  <img src="../assets/charts/corpus/site-map.svg" alt="Map of the site. 8 folders hold 45 pages with 467 source entries in total. 01 Is ADHD real?: 6 pages, 57 sources; 02 My brain: 4 pages, 74 sources; 03 How I think and feel: 5 pages, 47 sources; 04 Causes and outlook: 4 pages, 62 sources; 05 What comes with it: 5 pages, 37 sources; 06 Treatment: 9 pages, 93 sources; 07 Other people: 6 pages, 55 sources; 08 Reading this well: 6 pages, 42 sources. The page with the most sources is Brain structure with 29." width="720">
 </picture>
 
 *The 8 folders and their pages. Longer bars mean more sources listed, not more reliable answers.*
@@ -42,10 +42,10 @@ Pages that cover contested or technical ground, such as brain scans and dopamine
 <!-- corpus:evidence-by-folder -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/charts/corpus/evidence-by-folder-dark.svg">
-  <img src="../assets/charts/corpus/evidence-by-folder.svg" alt="Stacked bar chart of 397 source entries by folder and evidence label. Overall: 108 strong, 165 moderate, 77 limited, 10 contested, 20 guideline or consensus, 17 commentary or not graded. By folder: 01 Is ADHD real?: 51 sources (14 strong, 21 moderate, 10 limited, 5 guideline or consensus, 1 commentary or not graded); 02 My brain: 70 sources (17 strong, 29 moderate, 12 limited, 5 contested, 4 guideline or consensus, 3 commentary or not graded); 03 How I think and feel: 41 sources (10 strong, 16 moderate, 11 limited, 1 contested, 1 guideline or consensus, 2 commentary or not graded); 04 Causes and outlook: 40 sources (8 strong, 19 moderate, 11 limited, 1 guideline or consensus, 1 commentary or not graded); 05 What comes with it: 31 sources (10 strong, 18 moderate, 2 limited, 1 guideline or consensus); 06 Treatment: 78 sources (20 strong, 37 moderate, 15 limited, 3 contested, 2 guideline or consensus, 1 commentary or not graded); 07 Family, work, others: 50 sources (12 strong, 24 moderate, 12 limited, 1 contested, 1 guideline or consensus); 08 Reading this well: 36 sources (17 strong, 1 moderate, 4 limited, 5 guideline or consensus, 9 commentary or not graded). Causes and outlook has the largest share labelled Limited (28%)." width="720">
+  <img src="../assets/charts/corpus/evidence-by-folder.svg" alt="Stacked bar chart of 467 source entries by folder and evidence label. Overall: 114 strong, 206 moderate, 90 limited, 15 contested, 20 guideline or consensus, 22 commentary or not graded. By folder: 01 Is ADHD real?: 57 sources (14 strong, 27 moderate, 10 limited, 5 guideline or consensus, 1 commentary or not graded); 02 My brain: 74 sources (16 strong, 29 moderate, 15 limited, 5 contested, 4 guideline or consensus, 5 commentary or not graded); 03 How I think and feel: 47 sources (10 strong, 19 moderate, 13 limited, 1 contested, 1 guideline or consensus, 3 commentary or not graded); 04 Causes and outlook: 62 sources (11 strong, 33 moderate, 11 limited, 4 contested, 1 guideline or consensus, 2 commentary or not graded); 05 What comes with it: 37 sources (11 strong, 22 moderate, 3 limited, 1 guideline or consensus); 06 Treatment: 93 sources (22 strong, 43 moderate, 21 limited, 3 contested, 2 guideline or consensus, 2 commentary or not graded); 07 Other people: 55 sources (12 strong, 28 moderate, 13 limited, 1 contested, 1 guideline or consensus); 08 Reading this well: 42 sources (18 strong, 5 moderate, 4 limited, 1 contested, 5 guideline or consensus, 9 commentary or not graded). How I think and feel has the largest share labelled Limited (28%)." width="720">
 </picture>
 
-*Evidence labels as written on each page. In-between grades such as "Limited to moderate" count toward the lower grade. Causes and outlook leans most on Limited evidence; What comes with it has the highest share of Strong or Moderate.*
+*Evidence labels as written on each page. In-between grades such as "Limited to moderate" count toward the lower grade. How I think and feel leans most on Limited evidence; What comes with it has the highest share of Strong or Moderate.*
 <!-- /corpus:evidence-by-folder -->
 
 Each source on a page carries a label written by the person who drafted or checked that page.
@@ -61,7 +61,7 @@ The labels describe the source, not the sentence that cites it. A page can cite 
 <!-- corpus:study-types -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/charts/corpus/study-types-dark.svg">
-  <img src="../assets/charts/corpus/study-types.svg" alt="Bar chart of 312 unique sources by study type: meta-analysis 92 (29%), registry, cohort or large dataset 83 (27%), other 76 (24%), systematic or umbrella review 31 (10%), guideline or consensus 16 (5%), trial 14 (4%). Study types were guessed from words in each citation." width="720">
+  <img src="../assets/charts/corpus/study-types.svg" alt="Bar chart of 368 unique sources by study type: meta-analysis 107 (29%), registry, cohort or large dataset 102 (28%), other 86 (23%), systematic or umbrella review 36 (10%), trial 21 (6%), guideline or consensus 16 (4%). Study types were guessed from words in each citation." width="720">
 </picture>
 
 *Kinds of study, guessed from each citation's title and notes, so some will be misfiled. "Other" includes narrative reviews, commentaries, single surveys and service pages.*
@@ -76,10 +76,10 @@ They show what happens in real life but cannot prove cause on their own. Randomi
 <!-- corpus:publication-years -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/charts/corpus/publication-years-dark.svg">
-  <img src="../assets/charts/corpus/publication-years.svg" alt="Column chart of publication years from 1978 to 2026. The median year is 2019. 135 of 304 sources (44%) are from 2020 or later, and 28 (9%) are from before 2010." width="720">
+  <img src="../assets/charts/corpus/publication-years.svg" alt="Column chart of publication years from 1978 to 2026. The median year is 2019. 180 of 360 sources (50%) are from 2020 or later, and 29 (8%) are from before 2010." width="720">
 </picture>
 
-*44% of sources are from 2020 or later. Older papers mostly appear where they are the original study behind an idea.*
+*50% of sources are from 2020 or later. Older papers mostly appear where they are the original study behind an idea.*
 <!-- /corpus:publication-years -->
 
 Treatment and genetics move fastest, so those pages favour recent reviews. Older papers usually appear because they are the original study behind an idea, such as early work on stimulants in children without ADHD.
@@ -89,10 +89,10 @@ Treatment and genetics move fastest, so those pages favour recent reviews. Older
 <!-- corpus:most-reused -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/charts/corpus/most-reused-dark.svg">
-  <img src="../assets/charts/corpus/most-reused.svg" alt="Bar chart of the ten sources cited on the most pages: Gosling CJ 2025 (BMJ), 6 pages; Demontis D 2023 (Nature Genetics), 4 pages; APA 2022 (no journal), 4 pages; NICE 2018 (no journal), 4 pages; Polanczyk GV 2014 (International Journal of Epidemiology), 4 pages; Sonuga-Barke EJS 2013 (Am J Psychiatry), 4 pages; Norman LJ 2023 (EClinicalMedicine), 3 pages; Hartman CA 2023 (Neurosci Biobehav Rev), 3 pages; Sibley MH 2022 (American Journal of Psychiatry), 3 pages; Sonuga-Barke E 2021 (Lancet Psychiatry), 3 pages. 57 sources in all appear on two or more pages." width="720">
+  <img src="../assets/charts/corpus/most-reused.svg" alt="Bar chart of the ten sources cited on the most pages: Gosling CJ 2025 (BMJ), 6 pages; Demontis D 2023 (Nature Genetics), 4 pages; APA 2022 (no journal), 4 pages; NICE 2018 (no journal), 4 pages; Polanczyk GV 2014 (International Journal of Epidemiology), 4 pages; Sonuga-Barke EJS 2013 (Am J Psychiatry), 4 pages; Zhang L 2025 (BMJ), 3 pages; Ahlqvist VH 2024 (JAMA), 3 pages; Norman LJ 2023 (EClinicalMedicine), 3 pages; Hartman CA 2023 (Neurosci Biobehav Rev), 3 pages. 68 sources in all appear on two or more pages." width="720">
 </picture>
 
-*57 sources appear on two or more pages. Being cited often makes a source central to these pages, not more likely to be right.*
+*68 sources appear on two or more pages. Being cited often makes a source central to these pages, not more likely to be right.*
 <!-- /corpus:most-reused -->
 
 A few sources hold the site together: the 2025 *BMJ* umbrella review of treatments, the diagnostic manual (DSM-5-TR), the NICE guideline and the largest genetic and prevalence studies. If one of these were wrong, several pages would be wrong together. That is a reason to check them first, not a sign that they are wrong.
@@ -102,11 +102,10 @@ A few sources hold the site together: the 2025 *BMJ* umbrella review of treatmen
 These pages have half or more of their sources labelled **Limited**. Their answers are honest about it, but they rest on smaller or newer research.
 
 <!-- corpus:thin-pages -->
-- [Do periods, pregnancy and menopause make ADHD worse?](../04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md): 7 of 8 sources labelled Limited
+- [ADHD stigma and shame: should I tell people?](../07-family-work-and-other-people/stigma-and-telling-people.md): 6 of 9 sources labelled Limited
 - [Just diagnosed with ADHD: why do I feel relieved, sad and doubtful?](../01-is-this-real/after-the-diagnosis.md): 7 of 11 sources labelled Limited
-- [ADHD stigma and shame: should I tell people?](../07-family-work-and-other-people/stigma-and-telling-people.md): 5 of 8 sources labelled Limited
-- [ADHD myths: which popular claims are wrong or half right?](myths-and-corrections.md): 4 of 7 sources labelled Limited
-- [Emotions and rejection in ADHD: why do they hit so hard?](../03-why-i-think-and-feel-this-way/emotions-and-rejection.md): 5 of 9 sources labelled Limited
+- [Do periods, pregnancy and menopause make ADHD worse?](../04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md): 7 of 11 sources labelled Limited
+- [Emotions and rejection in ADHD: why do they hit so hard?](../03-why-i-think-and-feel-this-way/emotions-and-rejection.md): 5 of 10 sources labelled Limited
 - [Will ADHD medication change my personality or make me a zombie?](../06-treatment-what-works/will-medication-change-me.md): 3 of 6 sources labelled Limited
 - [Partner with ADHD: what does research say about relationships?](../07-family-work-and-other-people/when-your-partner-has-adhd.md): 2 of 4 sources labelled Limited
 <!-- /corpus:thin-pages -->

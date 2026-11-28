@@ -10,7 +10,7 @@ What the numbers on these pages mean, where the evidence comes from, and what th
 - [ADHD terms explained: what do the technical words mean?](glossary.md): technical terms used across these pages, A to Z.
 
 <!-- corpus:folder-stats -->
-**In this folder:** 6 pages · 36 sources · 50% labelled Strong or Moderate · 11% Limited. [Compare the folders](../08-reading-this-well/the-evidence-at-a-glance.md#how-strong-is-the-evidence-folder-by-folder)
+**In this folder:** 6 pages · 42 sources · 55% labelled Strong or Moderate · 10% Limited. [Compare the folders](../08-reading-this-well/the-evidence-at-a-glance.md#how-strong-is-the-evidence-folder-by-folder)
 <!-- /corpus:folder-stats -->
 
 Previous: [07 ADHD and other people](../07-family-work-and-other-people/README.md) · [Back to all worries](../README.md#find-your-worry)

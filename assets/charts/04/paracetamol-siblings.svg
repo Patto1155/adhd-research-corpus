@@ -24,6 +24,6 @@
 <text x="40.0" y="234.0" font-size="14" font-weight="400" fill="#182026" text-anchor="start">Comparing brothers and sisters, one exposed and one not:</text>
 <text x="40.0" y="255.0" font-size="14" font-weight="600" fill="#182026" text-anchor="start">hazard ratio 0.98, no difference.</text>
 <line x1="24" x2="696" y1="284.0" y2="284.0" stroke="#e6eaee" stroke-width="1"/>
-<text x="24.0" y="308.0" font-size="13" font-weight="400" fill="#4f5b66" text-anchor="start">Source: Ahlqvist et al. [3]. Swedish national registry. Sibling comparisons account for family factors that</text>
+<text x="24.0" y="308.0" font-size="13" font-weight="400" fill="#4f5b66" text-anchor="start">Source: Ahlqvist et al. [7]. Swedish national registry. Sibling comparisons account for family factors that</text>
 <text x="24.0" y="326.0" font-size="13" font-weight="400" fill="#4f5b66" text-anchor="start">siblings share.</text>
 </svg>

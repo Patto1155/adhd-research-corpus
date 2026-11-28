@@ -44,7 +44,7 @@ FOLDER_SHORT = {
     "04": "Causes and outlook",
     "05": "What comes with it",
     "06": "Treatment",
-    "07": "Family, work, others",
+    "07": "Other people",
     "08": "Reading this well",
 }
 

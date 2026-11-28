@@ -12,9 +12,9 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 | Severity: major | 11 |
 | Severity: moderate | 44 |
 | Severity: minor | 23 |
-| Page reports both sides | 42 |
-| Page reports one side only | 19 |
-| Page does not mention it | 17 |
+| Page reports both sides | 75 |
+| Page reports one side only | 2 |
+| Page does not mention it | 1 |
 | Include research the page does not yet cite | 61 |
 
 ## Action list: major conflicts, or pages that show only one side
@@ -23,46 +23,18 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 |---|---|---|---|---|
 | [C01-003](#c01-003) | [Diagnosed as an adult: how was my ADHD missed, and is it the same?](../01-is-this-real/diagnosed-as-an-adult.md) | Late-onset (adult-onset) ADHD | major | Page reports both sides |
 | [C01-002](#c01-002) | [Why are ADHD diagnoses rising, and is it a fad?](../01-is-this-real/more-diagnoses-than-ever.md) | Is the rise filling a gap or overdiagnosis? | major | Page reports both sides |
-| [C02-001](#c02-001) | [Is ADHD genetic, and will my children have it?](../02-whats-happening-in-my-brain/genes-and-inheritance.md) | Twin heritability versus measured DNA and indirect genetic effects | major | Page reports one side only |
-| [C04-013](#c04-013) | [Do periods, pregnancy and menopause make ADHD worse?](../04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md) | After giving birth: is the evidence only two uncontrolled surveys? | major | Page does not mention it |
+| [C02-001](#c02-001) | [Is ADHD genetic, and will my children have it?](../02-whats-happening-in-my-brain/genes-and-inheritance.md) | Twin heritability versus measured DNA and indirect genetic effects | major | Page reports both sides |
+| [C04-013](#c04-013) | [Do periods, pregnancy and menopause make ADHD worse?](../04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md) | After giving birth: is the evidence only two uncontrolled surveys? | major | Page reports both sides |
 | [C04-019](#c04-019) | [Will ADHD shorten my life? The hard statistics in context](../04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md) | Dementia risk | major | Page reports both sides |
 | [C04-001](#c04-001) | [What causes ADHD, and is it my fault or my parents'?](../04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md) | Paracetamol (acetaminophen) in pregnancy | major | Page reports both sides |
 | [C06-001](#c06-001) | [How well does ADHD medication work?](../06-treatment-what-works/how-well-medication-works.md) | Certainty of methylphenidate evidence in children (Cochrane vs umbrella/network reviews) | major | Page reports both sides |
-| [C06-011](#c06-011) | [How well does ADHD medication work?](../06-treatment-what-works/how-well-medication-works.md) | Does medication improve quality of life in adults? | major | Page reports one side only |
-| [C06-002](#c06-002) | [Is ADHD medication safe? Heart, growth, psychosis and misuse](../06-treatment-what-works/medication-safety.md) | How often psychosis or mania follows stimulant treatment | major | Page reports one side only |
+| [C06-011](#c06-011) | [How well does ADHD medication work?](../06-treatment-what-works/how-well-medication-works.md) | Does medication improve quality of life in adults? | major | Page reports both sides |
+| [C06-002](#c06-002) | [Is ADHD medication safe? Heart, growth, psychosis and misuse](../06-treatment-what-works/medication-safety.md) | How often psychosis or mania follows stimulant treatment | major | Page reports both sides |
 | [C06-012](#c06-012) | [Stopping ADHD medication: do benefits fade, and is it for life?](../06-treatment-what-works/staying-on-or-stopping-medication.md) | Long-term benefit: withdrawal trials vs naturalistic MTA follow-up | major | Page reports both sides |
-| [C06-004](#c06-004) | [Real-life outcomes on ADHD medication: what do registries show?](../06-treatment-what-works/what-registries-show.md) | Size of registry benefits: within-person designs vs target-trial emulation | major | Page does not mention it |
-| [C01-009](#c01-009) | [What is ADHD, actually?](../01-is-this-real/what-adhd-is.md) | How common is ADHD in children: 5-8% or about 2.7%? | moderate | Page does not mention it |
-| [C01-006](#c01-006) | [Why are girls and women with ADHD so often missed?](../01-is-this-real/women-and-girls.md) | Sex differences in symptom presentation | moderate | Page reports one side only |
-| [C02-006](#c02-006) | [Does ADHD mean my brain is damaged or "three years behind"?](../02-whats-happening-in-my-brain/brain-structure-and-development.md) | White-matter (DTI) differences: robust or fragile? | moderate | Page reports one side only |
-| [C03-004](#c03-004) | [ADHD and hyperfocus: why can I focus for hours on some things?](../03-why-i-think-and-feel-this-way/attention-regulation-and-hyperfocus.md) | Is hyperfocus more common in diagnosed ADHD? | moderate | Page reports one side only |
-| [C03-005](#c03-005) | [Sleep and ADHD: why can't I fall asleep, and is sleep the cause?](../03-why-i-think-and-feel-this-way/sleep-and-the-body-clock.md) | Does poor sleep cause ADHD, or the reverse? | moderate | Page does not mention it |
-| [C04-014](#c04-014) | [Do periods, pregnancy and menopause make ADHD worse?](../04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md) | Hormonal contraception and mood in ADHD | moderate | Page does not mention it |
-| [C04-002](#c04-002) | [What causes ADHD, and is it my fault or my parents'?](../04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md) | Smoking in pregnancy | moderate | Page reports one side only |
-| [C04-003](#c04-003) | [What causes ADHD, and is it my fault or my parents'?](../04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md) | Alcohol in pregnancy | moderate | Page does not mention it |
-| [C04-004](#c04-004) | [What causes ADHD, and is it my fault or my parents'?](../04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md) | Very preterm birth: does the link survive sibling comparison? | moderate | Page does not mention it |
-| [C04-005](#c04-005) | [What causes ADHD, and is it my fault or my parents'?](../04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md) | Screens and ADHD symptoms | moderate | Page reports one side only |
-| [C05-002](#c05-002) | [Addiction and ADHD: is risk higher, and do medicines raise it?](../05-what-often-comes-with-it/alcohol-drugs-and-addiction.md) | Does ADHD itself lead to substance use, or is the link confounded? | moderate | Page does not mention it |
-| [C05-003](#c05-003) | [Physical health problems and ADHD: is there a link?](../05-what-often-comes-with-it/physical-health.md) | ADHD and obesity: shared genes, cause, or both directions? | moderate | Page does not mention it |
-| [C06-008](#c06-008) | [Neurofeedback, diet, supplements, exercise: do they help ADHD?](../06-treatment-what-works/lifestyle-and-other-approaches.md) | Neurofeedback: blinded null vs sustained effects at follow-up | moderate | Page reports one side only |
-| [C06-010](#c06-010) | [Neurofeedback, diet, supplements, exercise: do they help ADHD?](../06-treatment-what-works/lifestyle-and-other-approaches.md) | Exercise: moderate-to-large vs small effects on core symptoms | moderate | Page reports one side only |
-| [C06-003](#c06-003) | [Is ADHD medication safe? Heart, growth, psychosis and misuse](../06-treatment-what-works/medication-safety.md) | Long-term cardiovascular risk: registry signal vs pooled observational studies | moderate | Page reports one side only |
-| [C06-007](#c06-007) | [Pregnancy, breastfeeding and ADHD medication: is it safe?](../06-treatment-what-works/pregnancy-and-breastfeeding.md) | Modafinil in pregnancy and birth defects | moderate | Page reports one side only |
-| [C06-015](#c06-015) | [Real-life outcomes on ADHD medication: what do registries show?](../06-treatment-what-works/what-registries-show.md) | Suicidal thoughts: atomoxetine trial signal vs registry reassurance | moderate | Page does not mention it |
-| [C07-001](#c07-001) | [Parent training and school support for ADHD: do they help?](../07-family-work-and-other-people/parenting-and-what-helps.md) | Parent training and children's core ADHD symptoms | moderate | Page reports one side only |
-| [C07-003](#c07-003) | [ADHD, work and study: does treatment or support help?](../07-family-work-and-other-people/work-and-study.md) | Does structured support help university students with ADHD? | moderate | Page does not mention it |
-| [C08-004](#c08-004) | [ADHD myths: which popular claims are wrong or half right?](../08-reading-this-well/myths-and-corrections.md) | Life-expectancy gap: modelled 13 years vs life-table estimates | moderate | Page reports one side only |
-| [C08-005](#c08-005) | [ADHD myths: which popular claims are wrong or half right?](../08-reading-this-well/myths-and-corrections.md) | Paracetamol in pregnancy: sibling designs vs Navigation Guide review | moderate | Page reports one side only |
-| [C08-006](#c08-006) | [ADHD myths: which popular claims are wrong or half right?](../08-reading-this-well/myths-and-corrections.md) | Do childhood stimulants change later addiction risk? | moderate | Page reports one side only |
+| [C06-004](#c06-004) | [Real-life outcomes on ADHD medication: what do registries show?](../06-treatment-what-works/what-registries-show.md) | Size of registry benefits: within-person designs vs target-trial emulation | major | Page reports both sides |
 | [C08-001](#c08-001) | [Where does the information on these pages come from?](../08-reading-this-well/sources-and-guidelines.md) | First-line medicine: NICE vs AADPA vs CADDRA vs network meta-analysis | moderate | Page reports one side only |
 | [C01-007](#c01-007) | [Why are girls and women with ADHD so often missed?](../01-is-this-real/women-and-girls.md) | Sex ratio in adulthood and adult-onset cases | minor | Page reports one side only |
-| [C03-006](#c03-006) | [Sleep and ADHD: why can't I fall asleep, and is sleep the cause?](../03-why-i-think-and-feel-this-way/sleep-and-the-body-clock.md) | Does shifting the body clock improve ADHD symptoms? | minor | Page does not mention it |
-| [C03-007](#c03-007) | [Time and waiting in ADHD: why do I lose track and hate waiting?](../03-why-i-think-and-feel-this-way/time-waiting-and-rewards.md) | Why people with ADHD choose 'now' over 'later' | minor | Page reports one side only |
-| [C04-006](#c04-006) | [What causes ADHD, and is it my fault or my parents'?](../04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md) | Diet beyond sugar: food colours and elimination diets | minor | Page does not mention it |
-| [C04-007](#c04-007) | [What causes ADHD, and is it my fault or my parents'?](../04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md) | Can extreme early adversity cause ADHD? | minor | Page does not mention it |
 | [C05-008](#c05-008) | [Is it ADHD, or could it be something else?](../05-what-often-comes-with-it/is-it-adhd-or-something-else.md) | PTSD and ADHD: both directions, or mainly ADHD to PTSD? | minor | Page does not mention it |
-| [C06-005](#c06-005) | [Real-life outcomes on ADHD medication: what do registries show?](../06-treatment-what-works/what-registries-show.md) | Mortality and medication: absolute figures now available | minor | Page does not mention it |
-| [C07-002](#c07-002) | [ADHD stigma and shame: should I tell people?](../07-family-work-and-other-people/stigma-and-telling-people.md) | Trials of interventions to reduce ADHD stigma | minor | Page does not mention it |
 
 ## All conflicts, by page
 
@@ -161,7 +133,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C01-009
 
-**How common is ADHD in children: 5-8% or about 2.7%?** · moderate · method/measurement · Page does not mention it
+**How common is ADHD in children: 5-8% or about 2.7%?** · moderate · method/measurement · Page reports both sides
 
 **In dispute:** Pooled studies put ADHD in roughly 5-8% of children and adolescents (WFADHD 5.9%; Salari 7.6% for ages 3-12 and 5.6% for 12-18).
 
@@ -196,7 +168,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C01-006
 
-**Sex differences in symptom presentation** · moderate · method/measurement · Page reports one side only
+**Sex differences in symptom presentation** · moderate · method/measurement · Page reports both sides
 
 **In dispute:** On full clinical interviews, core symptom severity looks similar across sexes; separately, expert consensus says girls tend to present with more inattention and less disruptive behaviour.
 
@@ -266,7 +238,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C02-006
 
-**White-matter (DTI) differences: robust or fragile?** · moderate · direct contradiction · Page reports one side only
+**White-matter (DTI) differences: robust or fragile?** · moderate · direct contradiction · Page reports both sides
 
 **In dispute:** Lower FA in the corpus callosum in pooled studies is fragile: not in children analysed alone, null in high-quality studies, and possibly due to head motion.
 
@@ -369,7 +341,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C02-001
 
-**Twin heritability versus measured DNA and indirect genetic effects** · major · size of effect · Page reports one side only
+**Twin heritability versus measured DNA and indirect genetic effects** · major · size of effect · Page reports both sides
 
 **In dispute:** About 74% of variation in ADHD is genetic (twin studies); 'about a third' of heritability comes from common variants; ADHD runs in families 'mostly through genes'.
 
@@ -388,7 +360,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C03-004
 
-**Is hyperfocus more common in diagnosed ADHD?** · moderate · population/age · Page reports one side only
+**Is hyperfocus more common in diagnosed ADHD?** · moderate · population/age · Page reports both sides
 
 **In dispute:** People with more ADHD symptoms report hyperfocus more often; there are 'no studies of how common it is in diagnosed adults'.
 
@@ -459,7 +431,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C03-005
 
-**Does poor sleep cause ADHD, or the reverse?** · moderate · direct contradiction · Page does not mention it
+**Does poor sleep cause ADHD, or the reverse?** · moderate · direct contradiction · Page reports both sides
 
 **In dispute:** Which causes which is not settled; research is mostly cross-sectional and cannot tell the directions apart.
 
@@ -474,7 +446,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C03-006
 
-**Does shifting the body clock improve ADHD symptoms?** · minor · size of effect · Page does not mention it
+**Does shifting the body clock improve ADHD symptoms?** · minor · size of effect · Page reports both sides
 
 **In dispute:** Whether shifting the body clock also improves daytime ADHD symptoms 'has hardly been tested'.
 
@@ -493,7 +465,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C03-007
 
-**Why people with ADHD choose 'now' over 'later'** · minor · causal interpretation · Page reports one side only
+**Why people with ADHD choose 'now' over 'later'** · minor · causal interpretation · Page reports both sides
 
 **In dispute:** Steeper delay discounting is robust (d = 0.43) and the same in young people and adults; delay aversion is one route in the dual pathway model.
 
@@ -511,7 +483,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C04-013
 
-**After giving birth: is the evidence only two uncontrolled surveys?** · major · method/measurement · Page does not mention it
+**After giving birth: is the evidence only two uncontrolled surveys?** · major · method/measurement · Page reports both sides
 
 **In dispute:** After giving birth the evidence is two surveys of women with ADHD, neither with a comparison group.
 
@@ -544,7 +516,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C04-014
 
-**Hormonal contraception and mood in ADHD** · moderate · method/measurement · Page does not mention it
+**Hormonal contraception and mood in ADHD** · moderate · method/measurement · Page reports both sides
 
 **In dispute:** The effects of hormonal contraception and hormone therapy on ADHD have not been studied well enough to summarise.
 
@@ -732,7 +704,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C04-002
 
-**Smoking in pregnancy** · moderate · causal interpretation · Page reports one side only
+**Smoking in pregnancy** · moderate · causal interpretation · Page reports both sides
 
 **In dispute:** The smoking-in-pregnancy link with ADHD largely disappears when siblings are compared, so it is mostly about families.
 
@@ -750,7 +722,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C04-003
 
-**Alcohol in pregnancy** · moderate · population/age · Page does not mention it
+**Alcohol in pregnancy** · moderate · population/age · Page reports both sides
 
 **In dispute:** Not covered on the page: whether drinking alcohol in pregnancy causes ADHD.
 
@@ -766,7 +738,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C04-004
 
-**Very preterm birth: does the link survive sibling comparison?** · moderate · causal interpretation · Page does not mention it
+**Very preterm birth: does the link survive sibling comparison?** · moderate · causal interpretation · Page reports both sides
 
 **In dispute:** Very preterm birth is consistently linked to ADHD (odds ratio 3.04) but cause is not established; whether it holds in sibling comparisons was not checked for this page.
 
@@ -782,7 +754,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C04-005
 
-**Screens and ADHD symptoms** · moderate · causal interpretation · Page reports one side only
+**Screens and ADHD symptoms** · moderate · causal interpretation · Page reports both sides
 
 **In dispute:** Screens are linked with later ADHD symptoms, but cause is unproven (based on one US cohort of 2,587 teenagers).
 
@@ -801,7 +773,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C04-006
 
-**Diet beyond sugar: food colours and elimination diets** · minor · size of effect · Page does not mention it
+**Diet beyond sugar: food colours and elimination diets** · minor · size of effect · Page reports both sides
 
 **In dispute:** Sugar has no effect in blinded trials, and the evidence does not support that a parent caused ADHD through sugar; myths page groups 'sugar, screens' together as myths.
 
@@ -817,7 +789,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C04-007
 
-**Can extreme early adversity cause ADHD?** · minor · population/age · Page does not mention it
+**Can extreme early adversity cause ADHD?** · minor · population/age · Page reports both sides
 
 **In dispute:** Parenting style does not appear to cause ADHD; the arrow often runs from child to parent.
 
@@ -852,7 +824,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C05-002
 
-**Does ADHD itself lead to substance use, or is the link confounded?** · moderate · causal interpretation · Page does not mention it
+**Does ADHD itself lead to substance use, or is the link confounded?** · moderate · causal interpretation · Page reports both sides
 
 **In dispute:** Shared genetic influences, impulsivity, reward differences and social factors probably all contribute; the self-medication idea is a hypothesis with no good test found.
 
@@ -954,7 +926,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C05-003
 
-**ADHD and obesity: shared genes, cause, or both directions?** · moderate · causal interpretation · Page does not mention it
+**ADHD and obesity: shared genes, cause, or both directions?** · moderate · causal interpretation · Page reports both sides
 
 **In dispute:** Obesity is moderately more common (28.2% against 16.4% in adults); for metabolic conditions shared genetic factors explained 60-69% of the overlap; whether changing habits lowers the risk has barely been tested.
 
@@ -1009,7 +981,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C06-011
 
-**Does medication improve quality of life in adults?** · major · direct contradiction · Page reports one side only
+**Does medication improve quality of life in adults?** · major · direct contradiction · Page reports both sides
 
 **In dispute:** In adults, symptom relief did not bring measurable quality-of-life gains; medicines were not efficacious on quality of life.
 
@@ -1027,7 +999,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C06-008
 
-**Neurofeedback: blinded null vs sustained effects at follow-up** · moderate · method/measurement · Page reports one side only
+**Neurofeedback: blinded null vs sustained effects at follow-up** · moderate · method/measurement · Page reports both sides
 
 **In dispute:** Neurofeedback shows no meaningful effect when raters are blinded (SMD 0.04); trials do not support it as a stand-alone treatment.
 
@@ -1043,7 +1015,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C06-010
 
-**Exercise: moderate-to-large vs small effects on core symptoms** · moderate · size of effect · Page reports one side only
+**Exercise: moderate-to-large vs small effects on core symptoms** · moderate · size of effect · Page reports both sides
 
 **In dispute:** In children, a 2015 meta-analysis of a small number of small trials reported moderate to large effects of aerobic exercise on attention, hyperactivity and impulsivity.
 
@@ -1078,7 +1050,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C06-002
 
-**How often psychosis or mania follows stimulant treatment** · major · size of effect · Page reports one side only
+**How often psychosis or mania follows stimulant treatment** · major · size of effect · Page reports both sides
 
 **In dispute:** Psychosis is rare: about 1 in 660 young people starting a stimulant (0.10% methylphenidate, 0.21% amphetamine) developed new psychosis treated with an antipsychotic.
 
@@ -1097,7 +1069,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C06-003
 
-**Long-term cardiovascular risk: registry signal vs pooled observational studies** · moderate · size of effect · Page reports one side only
+**Long-term cardiovascular risk: registry signal vs pooled observational studies** · moderate · size of effect · Page reports both sides
 
 **In dispute:** Long-term use is linked to modestly higher odds of cardiovascular disease (about 4% per year of use; hypertension and arterial disease clearest).
 
@@ -1132,7 +1104,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C06-007
 
-**Modafinil in pregnancy and birth defects** · moderate · direct contradiction · Page reports one side only
+**Modafinil in pregnancy and birth defects** · moderate · direct contradiction · Page reports both sides
 
 **In dispute:** A 2025 systematic review singled out modafinil (sometimes used off-label for ADHD) as significantly increasing the risk of birth defects.
 
@@ -1204,7 +1176,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C06-004
 
-**Size of registry benefits: within-person designs vs target-trial emulation** · major · size of effect · Page does not mention it
+**Size of registry benefits: within-person designs vs target-trial emulation** · major · size of effect · Page reports both sides
 
 **In dispute:** During medicated periods the same people had roughly a third fewer criminal convictions, crash-related emergency visits and substance-related emergencies; injuries were also less common.
 
@@ -1221,7 +1193,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C06-015
 
-**Suicidal thoughts: atomoxetine trial signal vs registry reassurance** · moderate · population/age · Page does not mention it
+**Suicidal thoughts: atomoxetine trial signal vs registry reassurance** · moderate · population/age · Page reports both sides
 
 **In dispute:** Suicidal behaviour was not higher during treatment; within-person rates were slightly lower (HR 0.89 overall, 0.81 for stimulants).
 
@@ -1238,7 +1210,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C06-005
 
-**Mortality and medication: absolute figures now available** · minor · size of effect · Page does not mention it
+**Mortality and medication: absolute figures now available** · minor · size of effect · Page reports both sides
 
 **In dispute:** People taking medication had a lower death rate, but the evidence is thin; the medication estimate was seen only in press coverage and absolute numbers are on another page.
 
@@ -1255,7 +1227,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C07-001
 
-**Parent training and children's core ADHD symptoms** · moderate · method/measurement · Page reports one side only
+**Parent training and children's core ADHD symptoms** · moderate · method/measurement · Page reports both sides
 
 **In dispute:** On blinded ratings, parent training improves parenting and slightly reduces behaviour problems; effects on core ADHD symptoms shrink to little or nothing.
 
@@ -1275,7 +1247,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C07-002
 
-**Trials of interventions to reduce ADHD stigma** · minor · direct contradiction · Page does not mention it
+**Trials of interventions to reduce ADHD stigma** · minor · direct contradiction · Page reports both sides
 
 **In dispute:** No trial of an intervention to reduce public or self-stigma about ADHD was found.
 
@@ -1292,7 +1264,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C07-003
 
-**Does structured support help university students with ADHD?** · moderate · direct contradiction · Page does not mention it
+**Does structured support help university students with ADHD?** · moderate · direct contradiction · Page reports both sides
 
 **In dispute:** Support is barely tested: it is plausible that coaching, mentoring or flexible deadlines help, but plausible is not tested.
 
@@ -1340,7 +1312,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C08-004
 
-**Life-expectancy gap: modelled 13 years vs life-table estimates** · moderate · size of effect · Page reports one side only
+**Life-expectancy gap: modelled 13 years vs life-table estimates** · moderate · size of effect · Page reports both sides
 
 **In dispute:** 'People with ADHD die 13 years earlier' is a model-based estimate from one Milwaukee group; studies of actual deaths among diagnosed adults find a smaller and still uncertain gap.
 
@@ -1355,7 +1327,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C08-005
 
-**Paracetamol in pregnancy: sibling designs vs Navigation Guide review** · moderate · causal interpretation · Page reports one side only
+**Paracetamol in pregnancy: sibling designs vs Navigation Guide review** · moderate · causal interpretation · Page reports both sides
 
 **In dispute:** The links with paracetamol in pregnancy largely disappear when siblings are compared, pointing to shared family factors.
 
@@ -1370,7 +1342,7 @@ Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/confli
 
 #### C08-006
 
-**Do childhood stimulants change later addiction risk?** · moderate · causal interpretation · Page reports one side only
+**Do childhood stimulants change later addiction risk?** · moderate · causal interpretation · Page reports both sides
 
 **In dispute:** Correction to 'stimulants lead to addiction': within-person studies find fewer substance-related problems during medicated periods (about a third lower odds).
 
