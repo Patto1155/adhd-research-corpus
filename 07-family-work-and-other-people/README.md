@@ -1,4 +1,4 @@
-# ADHD and other people: children, parents, partners, work, stigma
+# ADHD and other people
 
 What research says about ADHD in children and teenagers, parenting and medication for children, adult relationships, work and study, and stigma and telling people.
 
@@ -10,7 +10,7 @@ What research says about ADHD in children and teenagers, parenting and medicatio
 - [ADHD stigma and shame: should I tell people?](stigma-and-telling-people.md): negative beliefs, self-stigma, and the small research on disclosure.
 
 <!-- corpus:folder-stats -->
-**In this folder:** 6 pages · 50 sources · 72% labelled Strong or Moderate · 24% Limited. [Compare the folders](../08-reading-this-well/the-evidence-at-a-glance.md#how-strong-is-the-evidence-folder-by-folder)
+**In this folder:** 6 pages · 55 sources · 73% labelled Strong or Moderate · 24% Limited. [Compare the folders](../08-reading-this-well/the-evidence-at-a-glance.md#how-strong-is-the-evidence-folder-by-folder)
 <!-- /corpus:folder-stats -->
 
 Previous: [06 Which ADHD treatments work, and are they safe?](../06-treatment-what-works/README.md) · [Back to all worries](../README.md#find-your-worry) · Next: [08 How should I read these pages?](../08-reading-this-well/README.md)

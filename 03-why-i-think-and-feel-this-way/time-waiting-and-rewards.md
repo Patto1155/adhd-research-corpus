@@ -10,7 +10,7 @@
 
 **Children and teenagers perceive time less accurately and less precisely.** A meta-analysis of 27 studies in young people found time perception was less accurate (*g* above 0.40) and less precise (*g* = 0.66), with a tendency to overestimate how much time has passed [2]. By this page's own calculation (not a figure from the paper), a *g* of 0.66 means the two groups' scores overlap by about 74%. These are findings in young people; fewer studies exist in adults.
 
-**Preferring "now" over "later" is reliably stronger.** Delay discounting is the tendency to value a reward less the longer you have to wait for it. A meta-analysis of 21 studies (3,913 participants) found people with ADHD discounted delayed money more steeply than controls, by a medium amount (*d* = 0.43), with no difference between young people and adults [3]. The authors described the evidence as robust [3].
+**Preferring "now" over "later" is reliably stronger.** Delay discounting is the tendency to value a reward less the longer you have to wait for it. A meta-analysis of 21 studies (3,913 participants) found people with ADHD discounted delayed money more steeply than people without ADHD, by a medium amount (*d* = 0.43), with no difference between young people and adults [3]. The authors described the evidence as robust [3].
 
 **A second meta-analysis in children agrees.** Across 26 studies of 4,320 children and teenagers, those with ADHD made more "now rather than later" choices, again by a medium amount (*g* = 0.47) [4]. Effects were larger in studies that diagnosed ADHD from a single informant and in studies that left out girls, which may mean some published figures are inflated [4].
 
@@ -33,6 +33,7 @@
 - **Timing or attention?** Poor timing may partly reflect lapses of attention during the task rather than a separate "clock" problem. The reproduction findings above suggest both play a part [1].
 - **Specificity.** Steep delay discounting is also found in addiction and some other conditions, so it is not unique to ADHD.
 - **Whether the effect is inflated.** The children's meta-analysis found larger effects in studies with weaker diagnostic methods or no girls [4]. This is one reason to treat the exact sizes as approximate.
+- **Discounting or dislike of waiting?** A 2021 meta-analysis of 37 comparisons (3,763 participants) found small-to-medium effects both on discounting tasks and on simpler choose-now-or-wait tasks, and offering real rather than imaginary rewards on the simpler tasks almost doubled the odds ratio for impulsive choice in ADHD [7]. Its authors read this as delay aversion combined with low motivation for imaginary rewards, rather than a fixed discounting trait [7].
 - **"Time blindness"** is a popular metaphor, not a research term. It describes the experience usefully, but the evidence supports "less accurate and more variable", not "blind".
 - **Individual differences.** These are group-level effects, and the groups overlap, so some people with ADHD time intervals as well as anyone.
 
@@ -46,8 +47,8 @@ External cues, such as visible clocks, timers and broken-down deadlines, are oft
 
 - [Executive function and ADHD: why can't I plan or get started?](executive-function-and-working-memory.md)
 - [ADHD and hyperfocus: why can I focus for hours on some things?](attention-regulation-and-hyperfocus.md)
-- [Dopamine, noradrenaline and the myths](../02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md)
-- [ADHD myths and corrections](../08-reading-this-well/myths-and-corrections.md)
+- [Is ADHD caused by low dopamine?](../02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md)
+- [ADHD myths: which popular claims are wrong or half right?](../08-reading-this-well/myths-and-corrections.md)
 - [Back to all worries](../README.md#find-your-worry)
 
 ## Sources
@@ -58,6 +59,7 @@ External cues, such as visible clocks, timers and broken-down deadlines, are oft
 4. Patros CH, et al. Choice-impulsivity in children and adolescents with attention-deficit/hyperactivity disorder (ADHD): a meta-analytic review. *Clinical Psychology Review*. 2016;43:162–74. DOI 10.1016/j.cpr.2015.11.001. PMID 26602954. — **Evidence: Moderate**: meta-analysis of 26 studies (4,320 children); effect varies with diagnostic method.
 5. Sonuga-Barke EJS. The dual pathway model of AD/HD: an elaboration of neuro-developmental characteristics. *Neuroscience and Biobehavioral Reviews*. 2003;27(7):593–604. DOI 10.1016/j.neubiorev.2003.08.005. PMID 14624804. — **Evidence: Expert review**: theoretical paper describing the model, not testing it.
 6. Volkow ND, et al. Evaluating dopamine reward pathway in ADHD: clinical implications. *JAMA*. 2009;302(10):1084–91. DOI 10.1001/jama.2009.1308. PMID 19738093. — **Evidence: Limited**: one PET study, 53 never-medicated adults with ADHD and 44 controls, single site.
+7. Marx I, et al. ADHD and the choice of small immediate over larger delayed rewards: a comparative meta-analysis of performance on simple choice-delay and temporal discounting paradigms. *Journal of Attention Disorders*. 2021;25(2):171–87. DOI 10.1177/1087054718772138. PMID 29806533. — **Evidence: Moderate**: meta-analysis of 37 group comparisons.
 
 ---
 Last reviewed: November 2026 · [How these pages are made](../08-reading-this-well/sources-and-guidelines.md) · [Not medical advice](../08-reading-this-well/not-medical-advice.md)

@@ -1,6 +1,6 @@
 # Executive function and ADHD: why can't I plan or get started?
 
-> **Short answer:** On average, people with ADHD score lower on executive function tests (holding information in mind, stopping an action, switching tasks, planning) by a small-to-medium amount. Many score in the normal range yet still struggle in daily life, partly because lab tests and everyday ratings measure different things. Executive difficulties are a common part of ADHD, not the whole of it, and they are not unique to it.
+> **Short answer:** On average, people with ADHD score moderately lower on executive function tests (holding information in mind, stopping an action, switching tasks, planning). Many still score in the normal range yet struggle in daily life, partly because tests and everyday ratings measure different things. Executive difficulties are common in ADHD, but not universal and not unique to it.
 
 ## What the evidence shows
 
@@ -50,10 +50,11 @@ If you struggle to start, organise and finish, that is consistent with what ADHD
 
 ## Related pages
 
-- [Why no two ADHD brains are alike](../02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md)
+- [Why is my ADHD so different from someone else's?](../02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md)
 - [ADHD and hyperfocus: why can I focus for hours on some things?](attention-regulation-and-hyperfocus.md)
 - [Time and waiting in ADHD: why do I lose track and hate waiting?](time-waiting-and-rewards.md)
-- [Therapy and skills](../06-treatment-what-works/therapy-and-skills.md)
+- [Therapy, coaching and skills training: do they work for ADHD?](../06-treatment-what-works/therapy-and-skills.md)
+- [Emotions and rejection in ADHD: why do they hit so hard?](emotions-and-rejection.md)
 - [Back to all worries](../README.md#find-your-worry)
 
 ## Sources

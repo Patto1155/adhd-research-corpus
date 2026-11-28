@@ -33,3 +33,5 @@ Each group file (`research/conflicts/<group>.json`) is a JSON array of records:
 ```
 
 Rules: never construct a DOI or PMID (take them from PubMed/Crossref records); `new_research` is true when at least one side's sources are not yet cited on the page.
+
+Optional fields added when a page is revised: `page_handling_before` (the value before the revision) and `updated` (date and what changed). After editing any group file, run `python3 tools/conflicts/build.py` to refresh `conflicts.json` and `research/conflicting-claims.md`.

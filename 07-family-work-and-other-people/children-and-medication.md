@@ -1,12 +1,12 @@
 # ADHD medication for children: is it safe and worthwhile?
 
-> **Short answer:** In short-term trials, ADHD medicines reduce children's symptoms with medium-to-large effects, and in one large trial more than behavioural treatment. In that trial, the advantage faded by three years once families chose their own treatment. One follow-up linked consistent childhood use with about 2.5 cm less adult height; another cohort found no difference. Effects are smaller in preschool children.
+> **Short answer:** In short-term trials, ADHD medicines reduce children's symptoms with medium-to-large effects, and in one large trial more than behavioural treatment. In that trial, the advantage faded by three years once families chose their own treatment. One follow-up linked longer childhood use with about 2.5 cm less adult height; another cohort found no difference. Effects are smaller in preschool children.
 
 ## What the evidence shows
 
 **Short-term effects in children are well established.** Network meta-analyses and an umbrella review covering 221 treatment–comparison–outcome combinations find medium-to-large short-term symptom reductions for ADHD medicines in children and adolescents, with methylphenidate preferred as a first choice in children [1, 2]. Reviews disagree about how certain this evidence is, not about its size. The general figures and the disagreement are on [how well medication works](../06-treatment-what-works/how-well-medication-works.md).
 
-**The MTA trial: medication beat behaviour therapy at 14 months.** The US Multimodal Treatment Study randomly assigned 579 children aged 7 to 9 to carefully managed medication, intensive behavioural treatment, both combined, or usual community care [3]. At 14 months, medication alone and combined treatment reduced core ADHD symptoms more than behavioural treatment or community care [3].
+**The MTA trial: medication beat behaviour therapy at 14 months.** The US Multimodal Treatment Study of ADHD (MTA) randomly assigned 579 children aged 7 to 9 to carefully managed medication, intensive behavioural treatment, both combined, or usual community care [3]. At 14 months, medication alone and combined treatment reduced core ADHD symptoms more than behavioural treatment or community care [3].
 
 <details>
 <summary>More on the MTA results at 14 months (1 min)</summary>
@@ -15,11 +15,13 @@ Combined treatment was not clearly better than medication alone on core symptoms
 
 </details>
 
-**After the trial, the groups converged.** Once the trial ended, families chose their own treatment. By three years the differences between the original groups were no longer significant, and at eight years the original treatment group did not predict how teenagers were doing; how their symptoms had changed early on did [4].
+**After the trial, the groups converged.** Once the trial ended, families chose their own treatment, and later follow-up papers report on slightly smaller numbers of the original children, depending on who was assessed. By three years the differences between the original groups were no longer significant, and at eight years the original treatment group did not predict how teenagers were doing; how their symptoms had changed early on did [4].
 
 Teenagers no longer taking medication at eight years were, as a group, doing about as well as those still on it [4]. Because treatment was no longer randomised, these follow-ups cannot show whether medication works long term; children who did worse may have been more likely to stay on it.
 
 **Growth: slower during treatment; the effect on adult height is unsettled.** At about age 25, MTA participants who had taken medication consistently or inconsistently through childhood were about 2.5 cm shorter than those who had taken little or none (2.55 cm, compared with the "negligible use" subgroup) [5]. Compared with classmates without ADHD, the ADHD group as a whole was about 1.3 cm shorter as adults; that compares ADHD with no ADHD, not medication with none [5]. The same comparison found no lower adult symptom severity in the consistently medicated group [5].
+
+Later analyses of the same cohort give larger or smaller gaps depending on the comparison group; they are set out on [medication safety](../06-treatment-what-works/medication-safety.md).
 
 Not every study finds a difference in adult height. A US birth-cohort study of 340 children with ADHD and 680 without found that neither ADHD nor stimulant treatment was associated with a difference in final adult height, though treated boys had their growth spurt slightly later [6].
 
@@ -41,7 +43,7 @@ NICE recommends an ADHD-focused group parent-training programme as the first-lin
 
 **Certainty grading.** The Cochrane review of methylphenidate in children rates all outcomes as very low certainty, while other groups rate similar data moderate or high [1, 11]. The disagreement concerns risk of bias and blinding, not whether the average effect exists.
 
-**Later substance use.** A common worry is that childhood stimulants lead to later drug problems. The evidence on this is on [alcohol, drugs and addiction](../05-what-often-comes-with-it/alcohol-drugs-and-addiction.md).
+**Later substance use.** A common worry is that childhood stimulants lead to later drug problems. Long-term follow-ups have found that childhood stimulant treatment neither raises nor lowers later substance problems on average; the evidence is on [Addiction and ADHD: is risk higher, and do medicines raise it?](../05-what-often-comes-with-it/alcohol-drugs-and-addiction.md)
 
 ## What this means for you
 
@@ -51,10 +53,11 @@ Whether to use medication, and starting, pausing or stopping it, is a decision f
 
 ## Related pages
 
-- [How well medication works](../06-treatment-what-works/how-well-medication-works.md)
-- [Medication safety](../06-treatment-what-works/medication-safety.md)
+- [How well does ADHD medication work?](../06-treatment-what-works/how-well-medication-works.md)
+- [Is ADHD medication safe? Heart, growth, psychosis and misuse](../06-treatment-what-works/medication-safety.md)
 - [Parent training and school support for ADHD: do they help?](parenting-and-what-helps.md)
-- [Staying on or stopping medication](../06-treatment-what-works/staying-on-or-stopping-medication.md)
+- [Stopping ADHD medication: do benefits fade, and is it for life?](../06-treatment-what-works/staying-on-or-stopping-medication.md)
+- [ADHD in children: how common, did we cause it, and what comes next?](adhd-in-children-and-teenagers.md)
 - [Back to all worries](../README.md#find-your-worry)
 
 ## Sources
