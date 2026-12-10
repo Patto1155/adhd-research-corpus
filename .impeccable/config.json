@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-10T08:12:22.740Z",
+        "reason": "assistant decided: Space Grotesk/Inter is this corpus's existing design system, used in its other published visuals"
+      }
+    ]
+  }
+}

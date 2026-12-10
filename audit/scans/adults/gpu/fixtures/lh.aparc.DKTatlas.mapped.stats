@@ -1,0 +1,5 @@
+# Table of FreeSurfer cortical parcellation anatomical statistics
+# ColHeaders StructName NumVert SurfArea GrayVol ThickAvg ThickStd MeanCurv GausCurv FoldInd CurvInd
+caudalanteriorcingulate 1520 1034 2810 2.614 0.512 0.120 0.020 12 1.1
+rostralmiddlefrontal 9810 6620 16400 2.401 0.480 0.110 0.019 90 8.2
+superiorfrontal 13400 8900 27100 2.780 0.530 0.115 0.021 120 10.4
