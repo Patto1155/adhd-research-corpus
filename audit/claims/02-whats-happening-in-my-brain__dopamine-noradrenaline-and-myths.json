@@ -1,0 +1,1214 @@
+{
+  "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+  "title": "Is ADHD caused by low dopamine?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Volkow ND, et al.",
+      "year": 2009,
+      "title": "Evaluating dopamine reward pathway in ADHD: clinical implications",
+      "journal": "JAMA",
+      "pmid": "19738093",
+      "doi": "10.1001/jama.2009.1308",
+      "evidence_label": "Limited",
+      "label_note": "one PET study, 53 never-medicated adults with ADHD and 44 controls, single site."
+    },
+    {
+      "n": 2,
+      "authors": "Volkow ND, et al.",
+      "year": 2007,
+      "title": "Depressed dopamine activity in caudate and preliminary evidence of limbic involvement in adults with attention-deficit/hyperactivity disorder",
+      "journal": "Archives of General Psychiatry",
+      "pmid": "17679638",
+      "doi": "10.1001/archpsyc.64.8.932",
+      "evidence_label": "Limited",
+      "label_note": "PET, 19 adults with ADHD and 24 controls."
+    },
+    {
+      "n": 3,
+      "authors": "Fusar-Poli P, et al.",
+      "year": 2012,
+      "title": "Striatal dopamine transporter alterations in ADHD: pathophysiology or adaptation to psychostimulants? A meta-analysis",
+      "journal": "American Journal of Psychiatry",
+      "pmid": "22294258",
+      "doi": "10.1176/appi.ajp.2011.11060940",
+      "evidence_label": "Contested",
+      "label_note": "9 small imaging studies, large heterogeneity, disputed coding."
+    },
+    {
+      "n": 4,
+      "authors": "Spencer TJ, et al.",
+      "year": 2012,
+      "title": "Striatal dopamine transporter binding in adults with ADHD [letter, with author reply]",
+      "journal": "American Journal of Psychiatry",
+      "pmid": "22684601",
+      "doi": "10.1176/appi.ajp.2012.12020232",
+      "evidence_label": "Contested",
+      "label_note": "critique of source 3, not new data."
+    },
+    {
+      "n": 5,
+      "authors": "Cortese S, et al.",
+      "year": 2012,
+      "title": "Toward systems neuroscience of ADHD: a meta-analysis of 55 fMRI studies",
+      "journal": "American Journal of Psychiatry",
+      "pmid": "22983386",
+      "doi": "10.1176/appi.ajp.2012.11101521",
+      "evidence_label": "Moderate",
+      "label_note": "coordinate meta-analysis of 55 task studies; locations, not effect sizes."
+    },
+    {
+      "n": 6,
+      "authors": "Hart H, et al.",
+      "year": 2013,
+      "title": "Meta-analysis of functional magnetic resonance imaging studies of inhibition and attention in attention-deficit/hyperactivity disorder: exploring task-specific, stimulant medication, and age effects",
+      "journal": "JAMA Psychiatry",
+      "pmid": "23247506",
+      "doi": "10.1001/jamapsychiatry.2013.277",
+      "evidence_label": "Moderate",
+      "label_note": "voxel-based meta-analysis, 34 datasets, mostly children."
+    },
+    {
+      "n": 7,
+      "authors": "Norman LJ, et al.",
+      "year": 2016,
+      "title": "Structural and functional brain abnormalities in attention-deficit/hyperactivity disorder and obsessive-compulsive disorder: a comparative meta-analysis",
+      "journal": "JAMA Psychiatry",
+      "pmid": "27276220",
+      "doi": "10.1001/jamapsychiatry.2016.0700",
+      "evidence_label": "Moderate",
+      "label_note": "comparative voxel-based meta-analysis."
+    },
+    {
+      "n": 8,
+      "authors": "Plichta MM, Scheres A",
+      "year": 2014,
+      "title": "Ventral-striatal responsiveness during reward anticipation in ADHD and its relation to trait impulsivity in the healthy population: a meta-analytic review of the fMRI literature",
+      "journal": "Neuroscience and Biobehavioral Reviews",
+      "pmid": "23928090",
+      "doi": "10.1016/j.neubiorev.2013.07.012",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis; effect size confirmed from the abstract, study count not checked."
+    },
+    {
+      "n": 9,
+      "authors": "Cortese S, et al.",
+      "year": 2021,
+      "title": "Systematic review and meta-analysis: resting-state functional magnetic resonance imaging studies of attention-deficit/hyperactivity disorder",
+      "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
+      "pmid": "32946973",
+      "doi": "10.1016/j.jaac.2020.08.014",
+      "evidence_label": "Strong",
+      "label_note": "preregistered meta-analysis, 30 studies; null result."
+    },
+    {
+      "n": 10,
+      "authors": "Sutcubasi B, et al.",
+      "year": 2020,
+      "title": "Resting-state network dysconnectivity in ADHD: a system-neuroscience-based meta-analysis",
+      "journal": "World Journal of Biological Psychiatry",
+      "pmid": "32468880",
+      "doi": "10.1080/15622975.2020.1775889",
+      "evidence_label": "Contested",
+      "label_note": "20 seed-based studies; differs from sources 9 and 11."
+    },
+    {
+      "n": 11,
+      "authors": "Gao Y, et al.",
+      "year": 2019,
+      "title": "Impairments of large-scale functional networks in attention-deficit/hyperactivity disorder: a meta-analysis of resting-state functional connectivity",
+      "journal": "Psychological Medicine",
+      "pmid": "31500674",
+      "doi": "10.1017/S003329171900237X",
+      "evidence_label": "Contested",
+      "label_note": "21 studies; differs from sources 9 and 10."
+    },
+    {
+      "n": 12,
+      "authors": "Norman LJ, et al.",
+      "year": 2024,
+      "title": "Subcortico-cortical dysconnectivity in ADHD: a voxel-wise mega-analysis across multiple cohorts",
+      "journal": "American Journal of Psychiatry",
+      "pmid": "38476041",
+      "doi": "10.1176/appi.ajp.20230026",
+      "evidence_label": "Strong",
+      "label_note": "8,433 young people in the group comparison; effects very small."
+    },
+    {
+      "n": 13,
+      "authors": "Arns M, Conners CK, Kraemer HC",
+      "year": 2013,
+      "title": "A decade of EEG theta/beta ratio research in ADHD: a meta-analysis",
+      "journal": "Journal of Attention Disorders",
+      "pmid": "23086616",
+      "doi": "10.1177/1087054712460087",
+      "evidence_label": "Contested",
+      "label_note": "9 studies, significant heterogeneity, effect declining over time."
+    },
+    {
+      "n": 14,
+      "authors": "Loo SK, et al.",
+      "year": 2013,
+      "title": "Characterization of the theta to beta ratio in ADHD: identifying potential sources of heterogeneity",
+      "journal": "Journal of Attention Disorders",
+      "pmid": "23264365",
+      "doi": "10.1177/1087054712468050",
+      "evidence_label": "Moderate",
+      "label_note": "one large sample of 871 youth and adults."
+    },
+    {
+      "n": 15,
+      "authors": "US Food and Drug Administration",
+      "year": 2013,
+      "title": "De novo classification of the Neuropsychiatric EEG-Based ADHD Assessment Aid (NEBA) System, DEN110019",
+      "journal": null,
+      "pmid": null,
+      "doi": null,
+      "evidence_label": "Regulatory decision",
+      "label_note": "not an evidence summary. Confirmed from search-result summaries of the FDA record; the FDA site could not be opened for this page."
+    },
+    {
+      "n": 16,
+      "authors": "Saad JF, et al.",
+      "year": 2018,
+      "title": "Is the theta/beta EEG marker for ADHD inherently flawed?",
+      "journal": "Journal of Attention Disorders",
+      "pmid": "25823742",
+      "doi": "10.1177/1087054715578270",
+      "evidence_label": "Moderate",
+      "label_note": "narrative review."
+    },
+    {
+      "n": 17,
+      "authors": "Volkow ND, et al.",
+      "year": 1998,
+      "title": "Dopamine transporter occupancies in the human brain induced by therapeutic doses of oral methylphenidate",
+      "journal": "American Journal of Psychiatry",
+      "pmid": "9766762",
+      "doi": "10.1176/ajp.155.10.1325",
+      "evidence_label": "Limited",
+      "label_note": "PET in 7 adults without ADHD; mechanism, not a comparison with ADHD."
+    },
+    {
+      "n": 18,
+      "authors": "Arnsten AFT",
+      "year": 2011,
+      "title": "Catecholamine influences on dorsolateral prefrontal cortical networks",
+      "journal": "Biological Psychiatry",
+      "pmid": "21489408",
+      "doi": "10.1016/j.biopsych.2011.01.027",
+      "evidence_label": "Moderate",
+      "label_note": "review, largely animal mechanism work."
+    },
+    {
+      "n": 19,
+      "authors": "Del Campo N, et al.",
+      "year": 2011,
+      "title": "The roles of dopamine and noradrenaline in the pathophysiology and treatment of attention-deficit/hyperactivity disorder",
+      "journal": "Biological Psychiatry",
+      "pmid": "21550021",
+      "doi": "10.1016/j.biopsych.2011.02.036",
+      "evidence_label": "Moderate",
+      "label_note": "narrative review."
+    },
+    {
+      "n": 20,
+      "authors": "Demontis D, et al.",
+      "year": 2023,
+      "title": "Genome-wide analyses of ADHD identify 27 risk loci, refine the genetic architecture and implicate several cognitive domains",
+      "journal": "Nature Genetics",
+      "pmid": "36702997",
+      "doi": "10.1038/s41588-022-01285-8",
+      "evidence_label": "Strong",
+      "label_note": "genome-wide study, 38,691 people with ADHD; cell-type finding is non-specific."
+    },
+    {
+      "n": 21,
+      "authors": "Rapoport JL, et al.",
+      "year": 1978,
+      "title": "Dextroamphetamine: cognitive and behavioral effects in normal prepubertal boys",
+      "journal": "Science",
+      "pmid": "341313",
+      "doi": "10.1126/science.341313",
+      "evidence_label": "Limited",
+      "label_note": "14 boys, single-dose crossover."
+    },
+    {
+      "n": 22,
+      "authors": "Rapoport JL, et al.",
+      "year": 1980,
+      "title": "Dextroamphetamine. Its cognitive and behavioral effects in normal and hyperactive boys and normal men",
+      "journal": "Archives of General Psychiatry",
+      "pmid": "7406657",
+      "doi": "10.1001/archpsyc.1980.01780210091010",
+      "evidence_label": "Limited",
+      "label_note": "small single-dose crossover experiment."
+    }
+  ],
+  "claims": [
+    {
+      "id": "dopamine-noradrenaline-and-myths-001",
+      "text": "One PET study compared 53 adults with ADHD who had never taken medication for it with 44 adults without ADHD.",
+      "section_heading": "### Dopamine scans: lower in some studies, higher in others",
+      "type": "number",
+      "numbers": [
+        "53",
+        "44"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "19738093"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-002",
+      "text": "The ADHD group had lower availability of the dopamine transporter and of dopamine D2/D3 receptors in parts of the reward pathway, mainly on the left side.",
+      "section_heading": "### Dopamine scans: lower in some studies, higher in others",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "19738093"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-003",
+      "text": "In the nucleus accumbens, the average transporter measure was 0.63 in the ADHD group and 0.71 in the comparison group, about 11% lower.",
+      "section_heading": "### Dopamine scans: lower in some studies, higher in others",
+      "type": "number",
+      "numbers": [
+        "0.63",
+        "0.71",
+        "11%"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "19738093"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-004",
+      "text": "Lower receptor values went with more inattention, with correlations of about 0.3 to 0.4.",
+      "section_heading": "### Dopamine scans: lower in some studies, higher in others",
+      "type": "number",
+      "numbers": [
+        "0.3",
+        "0.4"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "19738093"
+      ],
+      "evidence_label": "Limited",
+      "hedge": "modest"
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-005",
+      "text": "That PET study came from one research site and included adults only.",
+      "section_heading": "### Dopamine scans: lower in some studies, higher in others",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "19738093"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-006",
+      "text": "In 19 never-medicated adults with ADHD and 24 without, a stimulant produced a smaller rise in caudate dopamine in the ADHD group.",
+      "section_heading": "### Dopamine scans: lower in some studies, higher in others",
+      "type": "comparative",
+      "numbers": [
+        "19",
+        "24"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "17679638"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-007",
+      "text": "The smaller caudate dopamine rise went with more inattention.",
+      "section_heading": "### Dopamine scans: lower in some studies, higher in others",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "17679638"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-008",
+      "text": "A meta-analysis of 9 PET and SPECT studies, covering 169 people with ADHD and 173 without, found striatal DAT density 14% higher on average in ADHD.",
+      "section_heading": "### Dopamine scans: lower in some studies, higher in others",
+      "type": "number",
+      "numbers": [
+        "9",
+        "169",
+        "173",
+        "14%"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "22294258"
+      ],
+      "evidence_label": "Contested",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-009",
+      "text": "In that meta-analysis, DAT density tended to be higher in people previously taking stimulants and lower in those who never had.",
+      "section_heading": "### Dopamine scans: lower in some studies, higher in others",
+      "type": "comparative",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "22294258"
+      ],
+      "evidence_label": "Contested",
+      "hedge": "tended to"
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-010",
+      "text": "Higher DAT density in previously medicated people raised the possibility that the brain adapts to the medicine.",
+      "section_heading": "### Dopamine scans: lower in some studies, higher in others",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "22294258"
+      ],
+      "evidence_label": "Contested",
+      "hedge": "possibility"
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-011",
+      "text": "Spencer and colleagues argued that the meta-analysis classified studies inconsistently as medication-free or previously medicated.",
+      "section_heading": "### Dopamine scans: lower in some studies, higher in others",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "22684601"
+      ],
+      "evidence_label": "Contested",
+      "hedge": "argued"
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-012",
+      "text": "One study relied on by that meta-analysis showed lower transporter binding in previously medicated adults, according to the critique.",
+      "section_heading": "### Dopamine scans: lower in some studies, higher in others",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "22684601"
+      ],
+      "evidence_label": "Contested",
+      "hedge": "according to critics"
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-013",
+      "text": "A finding that can go in both directions cannot support the claim that ADHD is a dopamine deficiency.",
+      "section_heading": "### Dopamine scans: lower in some studies, higher in others",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        3,
+        4
+      ],
+      "pmids": [
+        "22294258",
+        "22684601"
+      ],
+      "evidence_label": "Contested",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-014",
+      "text": "Across 55 fMRI studies, the clearest pattern was under-activity in control and attention networks.",
+      "section_heading": "### Brain activity during tasks: less activity in attention and control networks",
+      "type": "number",
+      "numbers": [
+        "55"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "22983386"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-015",
+      "text": "In children (39 studies), people with ADHD showed less activity mainly in the frontoparietal and ventral attention networks.",
+      "section_heading": "### Brain activity during tasks: less activity in attention and control networks",
+      "type": "number",
+      "numbers": [
+        "39"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "22983386"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-016",
+      "text": "In adults (16 studies), under-activity was mainly frontoparietal.",
+      "section_heading": "### Brain activity during tasks: less activity in attention and control networks",
+      "type": "number",
+      "numbers": [
+        "16"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "22983386"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-017",
+      "text": "The default mode network showed more activity in ADHD, even in people with no other diagnosis and no history of stimulant treatment.",
+      "section_heading": "### Brain activity during tasks: less activity in attention and control networks",
+      "type": "comparative",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "22983386"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-018",
+      "text": "A second meta-analysis pooled 21 datasets on stopping an action (287 people with ADHD, 320 without).",
+      "section_heading": "### Brain activity during tasks: less activity in attention and control networks",
+      "type": "number",
+      "numbers": [
+        "21",
+        "287",
+        "320"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "23247506"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-019",
+      "text": "That meta-analysis pooled 13 datasets on sustained attention (171 with ADHD, 178 without).",
+      "section_heading": "### Brain activity during tasks: less activity in attention and control networks",
+      "type": "number",
+      "numbers": [
+        "13",
+        "171",
+        "178"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "23247506"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-020",
+      "text": "Long-term stimulant use was linked to more typical activity in the right caudate during attention tasks.",
+      "section_heading": "### Brain activity during tasks: less activity in attention and control networks",
+      "type": "comparative",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "23247506"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "preliminary"
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-021",
+      "text": "A comparative meta-analysis used 33 ADHD fMRI datasets (489 people with ADHD, 591 without) to compare ADHD with OCD.",
+      "section_heading": "### Brain activity during tasks: less activity in attention and control networks",
+      "type": "number",
+      "numbers": [
+        "33",
+        "489",
+        "591"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "27276220"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-022",
+      "text": "Under-activity in the right ventrolateral prefrontal cortex was specific to ADHD.",
+      "section_heading": "### Brain activity during tasks: less activity in attention and control networks",
+      "type": "comparative",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "27276220"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-023",
+      "text": "The basal ganglia and insula were under-active in ADHD but over-active in OCD.",
+      "section_heading": "### Brain activity during tasks: less activity in attention and control networks",
+      "type": "comparative",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "27276220"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-024",
+      "text": "A shared symptom does not mean a shared brain pattern.",
+      "section_heading": "### Brain activity during tasks: less activity in attention and control networks",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "27276220"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-025",
+      "text": "In reward-anticipation fMRI studies, ADHD showed a medium-sized reduction in ventral striatum response, d = 0.48 to 0.58.",
+      "section_heading": "### Brain activity during tasks: less activity in attention and control networks",
+      "type": "number",
+      "numbers": [
+        "0.48",
+        "0.58"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "23928090"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-026",
+      "text": "Those values mean the two groups' scores overlap by roughly 77-81% (this page's calculation).",
+      "section_heading": "### Brain activity during tasks: less activity in attention and control networks",
+      "type": "number",
+      "numbers": [
+        "77-81%"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "23928090"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-027",
+      "text": "A preregistered meta-analysis of 30 resting-state studies (1,094 people with ADHD, 884 without) found no brain location where connectivity differences converged.",
+      "section_heading": "### Brain activity at rest: no agreed pattern",
+      "type": "number",
+      "numbers": [
+        "30",
+        "1,094",
+        "884"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "32946973"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-028",
+      "text": "Another meta-analysis of 20 studies (944 with ADHD, 1,121 without) reported reduced connectivity within the core of the default mode network.",
+      "section_heading": "### Brain activity at rest: no agreed pattern",
+      "type": "number",
+      "numbers": [
+        "20",
+        "944",
+        "1,121"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "32468880"
+      ],
+      "evidence_label": "Contested",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-029",
+      "text": "A meta-analysis of 21 studies (700 with ADHD, 580 without) reported over-connection between the frontoparietal and default mode networks.",
+      "section_heading": "### Brain activity at rest: no agreed pattern",
+      "type": "number",
+      "numbers": [
+        "21",
+        "700",
+        "580"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [
+        "31500674"
+      ],
+      "evidence_label": "Contested",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-030",
+      "text": "A 2024 mega-analysis of 1,696 young people with ADHD and 6,737 without found stronger connectivity between the striatum and several cortical areas in ADHD.",
+      "section_heading": "### Brain activity at rest: no agreed pattern",
+      "type": "number",
+      "numbers": [
+        "2024",
+        "1,696",
+        "6,737"
+      ],
+      "population": "young people",
+      "ref_numbers": [
+        12
+      ],
+      "pmids": [
+        "38476041"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-031",
+      "text": "The largest effect in that mega-analysis was d = 0.15, about 94% overlap (this page's calculation).",
+      "section_heading": "### Brain activity at rest: no agreed pattern",
+      "type": "number",
+      "numbers": [
+        "0.15",
+        "94%"
+      ],
+      "population": "young people",
+      "ref_numbers": [
+        12
+      ],
+      "pmids": [
+        "38476041"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-032",
+      "text": "Resting-state connectivity 'can capture only a fraction' of ADHD's biology, the authors concluded.",
+      "section_heading": "### Brain activity at rest: no agreed pattern",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "young people",
+      "ref_numbers": [
+        12
+      ],
+      "pmids": [
+        "38476041"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-033",
+      "text": "A meta-analysis of 9 theta/beta studies (1,253 children and adolescents aged 6-18 with ADHD and 517 without) reported an average effect of 0.62.",
+      "section_heading": "### Brain waves (EEG): a shrinking difference",
+      "type": "number",
+      "numbers": [
+        "9",
+        "1,253",
+        "517",
+        "6-18",
+        "0.62"
+      ],
+      "population": "children and adolescents",
+      "ref_numbers": [
+        13
+      ],
+      "pmids": [
+        "23086616"
+      ],
+      "evidence_label": "Contested",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-034",
+      "text": "The authors called the 0.62 average misleading and an overestimate.",
+      "section_heading": "### Brain waves (EEG): a shrinking difference",
+      "type": "descriptive",
+      "numbers": [
+        "0.62"
+      ],
+      "population": "children and adolescents",
+      "ref_numbers": [
+        13
+      ],
+      "pmids": [
+        "23086616"
+      ],
+      "evidence_label": "Contested",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-035",
+      "text": "The theta/beta gap narrowed in more recent studies, because comparison groups' ratios rose.",
+      "section_heading": "### Brain waves (EEG): a shrinking difference",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children and adolescents",
+      "ref_numbers": [
+        13
+      ],
+      "pmids": [
+        "23086616"
+      ],
+      "evidence_label": "Contested",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-036",
+      "text": "The authors concluded that a high theta/beta ratio 'cannot be considered a reliable diagnostic measure' of ADHD.",
+      "section_heading": "### Brain waves (EEG): a shrinking difference",
+      "type": "recommendation",
+      "numbers": [],
+      "population": "children and adolescents",
+      "ref_numbers": [
+        13
+      ],
+      "pmids": [
+        "23086616"
+      ],
+      "evidence_label": "Contested",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-037",
+      "text": "In 871 participants (595 young people and 276 adults), the theta/beta ratio did not differ by ADHD status in young people.",
+      "section_heading": "### Brain waves (EEG): a shrinking difference",
+      "type": "comparative",
+      "numbers": [
+        "871",
+        "595",
+        "276"
+      ],
+      "population": "young people and adults",
+      "ref_numbers": [
+        14
+      ],
+      "pmids": [
+        "23264365"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-038",
+      "text": "The theta/beta ratio was lower, not higher, in adults with ADHD.",
+      "section_heading": "### Brain waves (EEG): a shrinking difference",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        14
+      ],
+      "pmids": [
+        "23264365"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-039",
+      "text": "In 2013 the US FDA cleared the NEBA system for use in 6- to 17-year-olds alongside a clinician's full evaluation, not as a stand-alone test.",
+      "section_heading": "### Brain waves (EEG): a shrinking difference",
+      "type": "descriptive",
+      "numbers": [
+        "2013",
+        "6 to 17"
+      ],
+      "population": "children and adolescents",
+      "ref_numbers": [
+        15
+      ],
+      "pmids": [],
+      "evidence_label": "Regulatory decision",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-040",
+      "text": "A later review argued that inconsistent findings and limited specificity threaten the theta/beta ratio's use as an ADHD marker.",
+      "section_heading": "### Brain waves (EEG): a shrinking difference",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        16
+      ],
+      "pmids": [
+        "25823742"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "argued; threaten"
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-041",
+      "text": "A PET study in 7 adults without ADHD found that oral methylphenidate blocked the dopamine transporter in proportion to the dose.",
+      "section_heading": "### Medicines, dopamine and noradrenaline",
+      "type": "causal",
+      "numbers": [
+        "7"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        17
+      ],
+      "pmids": [
+        "9766762"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-042",
+      "text": "At doses used in treatment, methylphenidate is likely to block more than half of the dopamine transporters.",
+      "section_heading": "### Medicines, dopamine and noradrenaline",
+      "type": "number",
+      "numbers": [
+        "more than half"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        17
+      ],
+      "pmids": [
+        "9766762"
+      ],
+      "evidence_label": "Limited",
+      "hedge": "likely"
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-043",
+      "text": "Stimulants and atomoxetine increase the action of dopamine and noradrenaline in the prefrontal cortex by blocking the transporters that clear them away.",
+      "section_heading": "### Medicines, dopamine and noradrenaline",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        18
+      ],
+      "pmids": [
+        "21489408"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-044",
+      "text": "Much of this mechanism comes from animal studies.",
+      "section_heading": "### Medicines, dopamine and noradrenaline",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        18
+      ],
+      "pmids": [
+        "21489408"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-045",
+      "text": "Guanfacine mimics the effect of noradrenaline at the alpha-2A adrenoceptor in the prefrontal cortex.",
+      "section_heading": "### Medicines, dopamine and noradrenaline",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        18
+      ],
+      "pmids": [
+        "21489408"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-046",
+      "text": "The largest genetic study of ADHD, with 38,691 people with ADHD, found risk linked to midbrain dopamine neurons and other brain-specific neuron types.",
+      "section_heading": "### Medicines, dopamine and noradrenaline",
+      "type": "number",
+      "numbers": [
+        "38,691"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        20
+      ],
+      "pmids": [
+        "36702997"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-047",
+      "text": "The older 'dopamine genes' have only small effects.",
+      "section_heading": "### Medicines, dopamine and noradrenaline",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-048",
+      "text": "In a 1978 study, a single dose of dextroamphetamine reduced motor activity and improved thinking-test performance in 14 boys without ADHD.",
+      "section_heading": "### Medicines, dopamine and noradrenaline",
+      "type": "causal",
+      "numbers": [
+        "1978",
+        "14"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        21
+      ],
+      "pmids": [
+        "341313"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-049",
+      "text": "A 1980 study compared boys with ADHD, boys without it and young men without it; all three groups showed less motor activity and better vigilance after the drug.",
+      "section_heading": "### Medicines, dopamine and noradrenaline",
+      "type": "comparative",
+      "numbers": [
+        "1980"
+      ],
+      "population": "children and adults",
+      "ref_numbers": [
+        22
+      ],
+      "pmids": [
+        "7406657"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-050",
+      "text": "A good response to a stimulant cannot confirm a diagnosis, because people without ADHD respond in similar ways.",
+      "section_heading": "### Medicines, dopamine and noradrenaline",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        22
+      ],
+      "pmids": [
+        "7406657"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-051",
+      "text": "Increasing catecholamine signalling can help prefrontal circuits work better whatever the original reason they work differently.",
+      "section_heading": "### Why \"the drug works on dopamine\" does not prove \"the cause is low dopamine\"",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        18
+      ],
+      "pmids": [
+        "21489408"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "can help"
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-052",
+      "text": "There is no validated blood, urine or scan test of a 'dopamine level' that can diagnose ADHD or guide treatment.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-053",
+      "text": "Many fMRI differences depend on which task was used; the 55-study meta-analysis found the differences 'largely reflected task features'.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [
+        "55"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "22983386"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-054",
+      "text": "Most activity and EEG data come from children, and most chemical scans from adults.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children and adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-055",
+      "text": "Effective noradrenaline-focused medicines suggest noradrenaline matters a lot, but the relative contributions of the two chemicals are unknown.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "suggest"
+    },
+    {
+      "id": "dopamine-noradrenaline-and-myths-056",
+      "text": "On average, brain circuits regulated by dopamine and noradrenaline tend to work somewhat differently in ADHD.",
+      "section_heading": "## What this means for you",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "tend to; somewhat"
+    }
+  ]
+}

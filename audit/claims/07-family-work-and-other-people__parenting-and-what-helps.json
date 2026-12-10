@@ -1,0 +1,806 @@
+{
+  "page": "07-family-work-and-other-people/parenting-and-what-helps.md",
+  "title": "Parent training and school support for ADHD: do they help?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Sonuga-Barke EJS, et al.",
+      "year": 2013,
+      "title": "Nonpharmacological interventions for ADHD: systematic review and meta-analyses of randomized controlled trials of dietary and psychological treatments",
+      "journal": "American Journal of Psychiatry",
+      "pmid": "23360949",
+      "doi": null,
+      "evidence_label": "Strong",
+      "label_note": "Methods benchmark for blinding."
+    },
+    {
+      "n": 2,
+      "authors": "Daley D, et al.",
+      "year": 2014,
+      "title": "Behavioral interventions in attention-deficit/hyperactivity disorder: a meta-analysis of randomized controlled trials across multiple outcome domains",
+      "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
+      "pmid": "25062591",
+      "doi": "10.1016/j.jaac.2014.05.013",
+      "evidence_label": "Strong",
+      "label_note": "European ADHD Guidelines Group meta-analysis with blinded and unblinded analyses; figures confirmed from abstract."
+    },
+    {
+      "n": 3,
+      "authors": "Rimestad ML, et al.",
+      "year": 2019,
+      "title": "Short- and long-term effects of parent training for preschool children with or at risk of ADHD: a systematic review and meta-analysis",
+      "journal": "Journal of Attention Disorders (online 2016)",
+      "pmid": null,
+      "doi": "10.1177/1087054716648775",
+      "evidence_label": "Moderate",
+      "label_note": "16 studies, 1,003 children."
+    },
+    {
+      "n": 4,
+      "authors": "Doffer DPA, et al.",
+      "year": 2023,
+      "title": "Sustained improvements by behavioural parent training for children with attention-deficit/hyperactivity disorder: a meta-analytic review of longer-term child and parental outcomes",
+      "journal": "JCPP Advances 3(3):e12196",
+      "pmid": "37720584",
+      "doi": "10.1002/jcv2.12196",
+      "evidence_label": "Moderate",
+      "label_note": "27 randomised trials, follow-up averaging 5.3 months, mostly parent-rated; confirmed against PubMed abstract."
+    },
+    {
+      "n": 5,
+      "authors": "Dekkers TJ, et al.",
+      "year": 2022,
+      "title": "Meta-analysis: which components of parent training work for children with attention-deficit/hyperactivity disorder?",
+      "journal": "Journal of the American Academy of Child and Adolescent Psychiatry 61(4):478-94",
+      "pmid": "34224837",
+      "doi": "10.1016/j.jaac.2021.06.015",
+      "evidence_label": "Moderate",
+      "label_note": "29 randomised trials (2,345 participants), parental outcomes only; confirmed against PubMed abstract."
+    },
+    {
+      "n": 6,
+      "authors": "Psyllou C, et al.",
+      "year": 2025,
+      "title": "Research Review: Mechanisms of change and between-family differences in parenting interventions for children with ADHD - an individual participant data meta-analysis",
+      "journal": "Journal of Child Psychology and Psychiatry 66(9):1304-19",
+      "pmid": "39910778",
+      "doi": "10.1111/jcpp.14120",
+      "evidence_label": "Moderate",
+      "label_note": "Individual participant data from 19 RCTs (1,720 children); child outcomes mostly parent-reported, immediate post-treatment."
+    },
+    {
+      "n": 7,
+      "authors": "Veenman B, et al.",
+      "year": 2018,
+      "title": "Efficacy of behavioral classroom programs in primary school. A meta-analysis focusing on randomized controlled trials",
+      "journal": "PLoS One 13(10)",
+      "pmid": null,
+      "doi": "10.1371/journal.pone.0201779",
+      "evidence_label": "Moderate",
+      "label_note": "19 RCTs; universal programmes, not only children with ADHD."
+    },
+    {
+      "n": 8,
+      "authors": "Moore DA, et al.",
+      "year": 2018,
+      "title": "School-based interventions for attention-deficit/hyperactivity disorder: a systematic review with multiple synthesis methods",
+      "journal": "Review of Education 6(3):209-63",
+      "pmid": null,
+      "doi": "10.1002/rev3.3149",
+      "evidence_label": "Moderate",
+      "label_note": "28 studies, 1,807 participants, heterogeneous."
+    },
+    {
+      "n": 9,
+      "authors": "Theule J, et al.",
+      "year": 2018,
+      "title": "Children's ADHD interventions and parenting stress: a meta-analysis",
+      "journal": "Journal of Child and Family Studies 27:2744-56",
+      "pmid": null,
+      "doi": "10.1007/s10826-018-1137-x",
+      "evidence_label": "Moderate",
+      "label_note": "43 published and unpublished studies; mostly before-after comparisons."
+    }
+  ],
+  "claims": [
+    {
+      "id": "parenting-and-what-helps-001",
+      "text": "Parent training improves parenting and slightly reduces children's behaviour problems, including on blinded ratings.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children and parents",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-002",
+      "text": "Effects on core ADHD symptoms shrink to little or nothing on blinded short-term ratings.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-003",
+      "text": "A review of longer follow-ups found small sustained gains.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-004",
+      "text": "Classroom programmes bring small benefits on disruptive behaviour.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-005",
+      "text": "A 2013 meta-analysis found that with unblinded ratings, behavioural interventions appeared to reduce ADHD symptoms.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "23360949"
+      ],
+      "evidence_label": "Strong",
+      "hedge": "appeared to"
+    },
+    {
+      "id": "parenting-and-what-helps-006",
+      "text": "With probably-blinded ratings, the effect of behavioural interventions on core ADHD symptoms was not significant.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "23360949"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-007",
+      "text": "On probably-blinded measures, effects of behavioural interventions held for positive parenting (SMD 0.63).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "SMD 0.63"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "25062591"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-008",
+      "text": "On probably-blinded measures, effects held for negative parenting (SMD 0.43).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "SMD 0.43"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "25062591"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-009",
+      "text": "On probably-blinded measures, effects held for child conduct problems (SMD 0.31).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "SMD 0.31"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "25062591"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-010",
+      "text": "An SMD of 0.3 is small: by our calculation from that figure, treated and untreated groups overlap by almost 90%.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "0.3",
+        "almost 90%"
+      ],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-011",
+      "text": "An SMD of 0.6 is moderate, with about 75% overlap by the same calculation.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "0.6",
+        "about 75%"
+      ],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-012",
+      "text": "On unblinded ratings, ADHD symptoms improved by SMD 0.35, along with parents' confidence, children's social skills and schoolwork.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "SMD 0.35"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "25062591"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-013",
+      "text": "Parents' own mental wellbeing did not clearly improve.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "parents",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "25062591"
+      ],
+      "evidence_label": "Strong",
+      "hedge": "not clearly"
+    },
+    {
+      "id": "parenting-and-what-helps-014",
+      "text": "A meta-analysis of 16 studies included 1,003 children aged 2.5 to 6.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "16 studies",
+        "1,003 children",
+        "aged 2.5 to 6"
+      ],
+      "population": "preschool children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-015",
+      "text": "In preschool children, parent training had moderate effects on parent-rated ADHD symptoms (Hedges' g about 0.51), conduct problems (0.40) and negative parenting (0.63).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "0.51",
+        "0.40",
+        "0.63"
+      ],
+      "population": "preschool children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-016",
+      "text": "These preschool effects lasted 3 to 12 months.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "3 to 12 months"
+      ],
+      "population": "preschool children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-017",
+      "text": "On independent assessment, only the effect on negative parenting remained significant in preschool children.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "preschool children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-018",
+      "text": "There was no significant effect on independently assessed ADHD symptoms in preschool children.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "preschool children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-019",
+      "text": "NICE recommends group parent training as the first-line treatment for children under 5.",
+      "section_heading": "## What the evidence shows",
+      "type": "recommendation",
+      "numbers": [
+        "under 5"
+      ],
+      "population": "children under 5",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": "Guideline",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-020",
+      "text": "A 2023 meta-analysis of 27 randomised trials found small-to-moderate benefits of parent training on children's ADHD symptoms, behaviour problems and parenting about five months after treatment.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2023",
+        "27 randomised trials",
+        "about five months"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "37720584"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-021",
+      "text": "Unlike some short-term analyses, that 2023 meta-analysis found no difference between blinded and unblinded ratings of ADHD symptoms at follow-up.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "37720584"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-022",
+      "text": "A 2022 meta-analysis of 29 trials (2,345 families) found small-to-medium gains in parenting and parents' confidence on both unblinded and probably blinded measures.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2022",
+        "29 trials",
+        "2,345 families"
+      ],
+      "population": "parents",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "34224837"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-023",
+      "text": "An analysis of individual data from 19 trials (1,720 children) found that improvements in parenting went together with improvements in children's parent-rated ADHD severity and behaviour, in both directions.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "19 trials",
+        "1,720 children"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "39910778"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-024",
+      "text": "Short-term blinded ratings show little change in core symptoms, while longer follow-ups suggest modest change that may hold.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        1,
+        2
+      ],
+      "pmids": [
+        "23360949",
+        "25062591"
+      ],
+      "evidence_label": "Strong",
+      "hedge": "suggest; may hold"
+    },
+    {
+      "id": "parenting-and-what-helps-025",
+      "text": "A review of 28 studies (1,807 participants) compared eight types of school-based intervention for ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "28 studies",
+        "1,807 participants",
+        "eight types"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-026",
+      "text": "A meta-analysis restricted to randomised trials (19 trials, 18,094 primary-school children) found small benefits of behavioural classroom programmes on disruptive and on-task behaviour.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "19 trials",
+        "18,094 primary-school children"
+      ],
+      "population": "primary-school children",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-027",
+      "text": "These classroom trials studied disruptive behaviour in general, many with whole-class programmes, so they are not specific to ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "primary-school children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-028",
+      "text": "Treating a child's ADHD tends to ease parental stress.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "parents",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "tends to"
+    },
+    {
+      "id": "parenting-and-what-helps-029",
+      "text": "A 2018 meta-analysis of 43 studies found that interventions for children's ADHD were followed by moderate reductions in parenting stress.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2018",
+        "43 studies"
+      ],
+      "population": "parents",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-030",
+      "text": "Before-and-after comparisons (33 studies) gave d = 0.50 for reduction in parenting stress.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "d = 0.50",
+        "33 studies"
+      ],
+      "population": "parents",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-031",
+      "text": "Treated compared with untreated groups (9 studies) gave d = 0.53 for reduction in parenting stress.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "d = 0.53",
+        "9 studies"
+      ],
+      "population": "parents",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-032",
+      "text": "By our calculation from those figures, treated and untreated parents' stress scores still overlap by about 79%.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "about 79%"
+      ],
+      "population": "parents",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-033",
+      "text": "Parents rated their own stress and knew whether their child had been treated.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "parents",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-034",
+      "text": "Blinded observers see a child for short periods and may miss changes that parents see daily.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "may miss"
+    },
+    {
+      "id": "parenting-and-what-helps-035",
+      "text": "A null blinded result does not prove there is no change at home.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-036",
+      "text": "Studies have tried to identify active ingredients of programmes, such as praise, consistent consequences and time-out, but no single component has been firmly established.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "parents",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-037",
+      "text": "One analysis linked techniques that change what happens before a behaviour, and rewards for wanted behaviour, with larger gains for parents.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [],
+      "population": "parents",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "34224837"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-038",
+      "text": "The longer follow-ups pooled so far averaged about five months.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "number",
+      "numbers": [
+        "about five months"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "37720584"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-039",
+      "text": "Most trials follow families for months, not years.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "parents",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-040",
+      "text": "Whether parent training changes the long-term course of ADHD is not known.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-041",
+      "text": "ADHD is highly heritable, so many parents in these programmes have ADHD traits too.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "parents",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-042",
+      "text": "Whether standard programmes work as well for parents who have ADHD themselves has been studied little.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "parents with ADHD",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-043",
+      "text": "Most school studies are in primary-age children.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "primary-age children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-044",
+      "text": "Evidence for teenagers is thinner.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "teenagers",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-045",
+      "text": "Parent training is offered because, on average, it improves parenting and reduces children's conflict and defiance.",
+      "section_heading": "## What this means for you",
+      "type": "causal",
+      "numbers": [],
+      "population": "children and parents",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "parenting-and-what-helps-046",
+      "text": "Parent training is less likely than medication to change core attention symptoms.",
+      "section_heading": "## What this means for you",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "less likely"
+    },
+    {
+      "id": "parenting-and-what-helps-047",
+      "text": "Parent training is not offered because parenting caused the ADHD, and the evidence on causes points elsewhere.",
+      "section_heading": "## What this means for you",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    }
+  ]
+}

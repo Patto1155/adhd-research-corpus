@@ -1,0 +1,1830 @@
+{
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "title": "Does ADHD mean my brain is damaged or \"three years behind\"?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Hoogman M, et al.",
+      "year": 2017,
+      "title": "Subcortical brain volume differences in participants with attention deficit hyperactivity disorder in children and adults: a cross-sectional mega-analysis",
+      "journal": "Lancet Psychiatry",
+      "pmid": "28219628",
+      "doi": "10.1016/S2215-0366(17)30049-4",
+      "evidence_label": "Strong",
+      "label_note": "mega-analysis of 3,242 individual scans from 23 sites; effects tiny; cross-sectional."
+    },
+    {
+      "n": 2,
+      "authors": "Castellanos FX, et al.",
+      "year": 2002,
+      "title": "Developmental trajectories of brain volume abnormalities in children and adolescents with attention-deficit/hyperactivity disorder",
+      "journal": "JAMA",
+      "pmid": "12365958",
+      "doi": "10.1001/jama.288.14.1740",
+      "evidence_label": "Moderate",
+      "label_note": "one longitudinal cohort of 291 young people; observational medication comparison."
+    },
+    {
+      "n": 3,
+      "authors": "Valera EM, et al.",
+      "year": 2007,
+      "title": "Meta-analysis of structural imaging findings in attention-deficit/hyperactivity disorder",
+      "journal": "Biological Psychiatry",
+      "pmid": "16950217",
+      "doi": "10.1016/j.biopsych.2006.06.011",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of small region-of-interest studies (search to January 2005)."
+    },
+    {
+      "n": 4,
+      "authors": "Ellison-Wright I, et al.",
+      "year": 2008,
+      "title": "Structural brain change in attention deficit hyperactivity disorder identified by meta-analysis",
+      "journal": "BMC Psychiatry",
+      "pmid": "18590567",
+      "doi": "10.1186/1471-244X-8-51",
+      "evidence_label": "Limited",
+      "label_note": "7 small VBM studies, 257 people in total."
+    },
+    {
+      "n": 5,
+      "authors": "Nakao T, et al.",
+      "year": 2011,
+      "title": "Gray matter volume abnormalities in ADHD: voxel-based meta-analysis exploring the effects of age and stimulant medication",
+      "journal": "American Journal of Psychiatry",
+      "pmid": "21865529",
+      "doi": "10.1176/appi.ajp.2011.11020281",
+      "evidence_label": "Moderate",
+      "label_note": "14 datasets, 722 people; medication and age effects are cross-study associations."
+    },
+    {
+      "n": 6,
+      "authors": "Frodl T, Skokauskas N",
+      "year": 2012,
+      "title": "Meta-analysis of structural MRI studies in children and adults with attention deficit hyperactivity disorder indicates treatment effects",
+      "journal": "Acta Psychiatrica Scandinavica",
+      "pmid": "22118249",
+      "doi": "10.1111/j.1600-0447.2011.01786.x",
+      "evidence_label": "Limited to moderate",
+      "label_note": "meta-analysis of small VBM and tracing studies; treatment link is observational."
+    },
+    {
+      "n": 7,
+      "authors": "Tebartz van Elst L, et al.",
+      "year": 2016,
+      "title": "The effect of methylphenidate intake on brain structure in adults with ADHD in a placebo-controlled randomized trial",
+      "journal": "Journal of Psychiatry & Neuroscience",
+      "pmid": "27575717",
+      "doi": "10.1503/jpn.150320",
+      "evidence_label": "Limited",
+      "label_note": "one double-blind randomised trial; 131 adults at baseline, 76 at one year."
+    },
+    {
+      "n": 8,
+      "authors": "Bouziane C, et al.",
+      "year": 2019,
+      "title": "White matter by diffusion MRI following methylphenidate treatment: a randomized control trial in males with attention-deficit/hyperactivity disorder",
+      "journal": "Radiology",
+      "pmid": "31407970",
+      "doi": "10.1148/radiol.2019182528",
+      "evidence_label": "Limited",
+      "label_note": "one small double-blind randomised trial (50 boys, 48 men, 16 weeks); the positive result came from a whole-brain interaction analysis, not the main region analysis."
+    },
+    {
+      "n": 9,
+      "authors": "Hoogman M, et al.",
+      "year": 2019,
+      "title": "Brain imaging of the cortex in ADHD: a coordinated analysis of large-scale clinical and population-based samples",
+      "journal": "American Journal of Psychiatry",
+      "pmid": "31014101",
+      "doi": "10.1176/appi.ajp.2019.18091033",
+      "evidence_label": "Strong",
+      "label_note": "4,180 scans from 36 centres plus a family study and a population cohort."
+    },
+    {
+      "n": 10,
+      "authors": "Shaw P, et al.",
+      "year": 2007,
+      "title": "Attention-deficit/hyperactivity disorder is characterized by a delay in cortical maturation",
+      "journal": "PNAS",
+      "pmid": "18024590",
+      "doi": "10.1073/pnas.0707741104",
+      "evidence_label": "Moderate",
+      "label_note": "one longitudinal cohort, 223 children per group, one cortical measure."
+    },
+    {
+      "n": 11,
+      "authors": "National Institute of Mental Health",
+      "year": 2007,
+      "title": "Brain matures a few years late in ADHD, but follows normal pattern",
+      "journal": null,
+      "pmid": null,
+      "doi": null,
+      "evidence_label": "Expert commentary",
+      "label_note": "institutional summary of source 10; the lead author's caution was confirmed from search excerpts, not the full release."
+    },
+    {
+      "n": 12,
+      "authors": "Bernanke J, et al.",
+      "year": 2022,
+      "title": "Structural brain measures among children with and without ADHD in the Adolescent Brain and Cognitive Development Study cohort: a cross-sectional US population-based study",
+      "journal": "Lancet Psychiatry",
+      "pmid": "35143759",
+      "doi": "10.1016/S2215-0366(21)00505-8",
+      "evidence_label": "Strong",
+      "label_note": "10,736 children; ADHD by parent report, ages 9–10 only."
+    },
+    {
+      "n": 13,
+      "authors": "van Ewijk H, et al.",
+      "year": 2012,
+      "title": "Diffusion tensor imaging in attention deficit/hyperactivity disorder: a systematic review and meta-analysis",
+      "journal": "Neuroscience and Biobehavioral Reviews",
+      "pmid": "22305957",
+      "doi": "10.1016/j.neubiorev.2012.01.003",
+      "evidence_label": "Limited",
+      "label_note": "15 small studies."
+    },
+    {
+      "n": 14,
+      "authors": "Chen L, et al.",
+      "year": 2016,
+      "title": "A systematic review and meta-analysis of tract-based spatial statistics studies regarding attention-deficit/hyperactivity disorder",
+      "journal": "Neuroscience and Biobehavioral Reviews",
+      "pmid": "27450582",
+      "doi": "10.1016/j.neubiorev.2016.07.022",
+      "evidence_label": "Limited to moderate",
+      "label_note": "coordinate meta-analysis of small DTI studies."
+    },
+    {
+      "n": 15,
+      "authors": "Parlatini V, et al.",
+      "year": 2023,
+      "title": "White matter alterations in attention-deficit/hyperactivity disorder (ADHD): a systematic review of 129 diffusion imaging studies with meta-analysis",
+      "journal": "Molecular Psychiatry",
+      "pmid": "37479785",
+      "doi": "10.1038/s41380-023-02173-1",
+      "evidence_label": "Moderate",
+      "label_note": "largest review, but most included studies low quality and the high-quality analysis was null."
+    },
+    {
+      "n": 16,
+      "authors": "Aoki Y, et al.",
+      "year": 2018,
+      "title": "Research Review: Diffusion tensor imaging studies of attention-deficit/hyperactivity disorder: meta-analyses and reflections on head motion",
+      "journal": "Journal of Child Psychology and Psychiatry",
+      "pmid": "28671333",
+      "doi": "10.1111/jcpp.12778",
+      "evidence_label": "Moderate",
+      "label_note": "27 datasets; shows head motion as a likely confounder."
+    },
+    {
+      "n": 17,
+      "authors": "Connaughton M, et al.",
+      "year": 2022,
+      "title": "White matter microstructure in children and adolescents with ADHD",
+      "journal": "NeuroImage: Clinical",
+      "pmid": "35149304",
+      "doi": "10.1016/j.nicl.2022.102957",
+      "evidence_label": "Limited to moderate",
+      "label_note": "systematic review of 46 studies without pooled statistics."
+    },
+    {
+      "n": 18,
+      "authors": "Sudre G, et al.",
+      "year": 2023,
+      "title": "A mega-analytic study of white matter microstructural differences across 5 cohorts of youths with attention-deficit/hyperactivity disorder",
+      "journal": "Biological Psychiatry",
+      "pmid": "36609028",
+      "doi": "10.1016/j.biopsych.2022.09.021",
+      "evidence_label": "Moderate",
+      "label_note": "raw-data analysis of 6,993 young people from five cohorts; small effects, matched on head motion."
+    },
+    {
+      "n": 19,
+      "authors": "Boedhoe PSW, et al.",
+      "year": 2020,
+      "title": "Subcortical brain volume, regional cortical thickness, and cortical surface area across disorders: findings from the ENIGMA ADHD, ASD, and OCD working groups",
+      "journal": "American Journal of Psychiatry",
+      "pmid": "32539527",
+      "doi": "10.1176/appi.ajp.2020.19030331",
+      "evidence_label": "Strong",
+      "label_note": "about 12,000 scans from 151 cohorts."
+    },
+    {
+      "n": 20,
+      "authors": "Postema MC, et al.",
+      "year": 2021,
+      "title": "Analysis of structural brain asymmetries in attention-deficit/hyperactivity disorder in 39 datasets",
+      "journal": "Journal of Child Psychology and Psychiatry",
+      "pmid": "33748971",
+      "doi": "10.1111/jcpp.13396",
+      "evidence_label": "Strong",
+      "label_note": "largest asymmetry analysis; null after correction."
+    },
+    {
+      "n": 21,
+      "authors": "Samea F, et al.",
+      "year": 2019,
+      "title": "Brain alterations in children/adolescents with ADHD revisited: a neuroimaging meta-analysis of 96 structural and functional studies",
+      "journal": "Neuroscience and Biobehavioral Reviews",
+      "pmid": "30790635",
+      "doi": "10.1016/j.neubiorev.2019.02.011",
+      "evidence_label": "Moderate",
+      "label_note": "coordinate meta-analysis; null main result (a sub-analysis of one task type found a left pallidum/putamen difference)."
+    },
+    {
+      "n": 22,
+      "authors": "Pulini AA, et al.",
+      "year": 2019,
+      "title": "Classification accuracy of neuroimaging biomarkers in attention-deficit/hyperactivity disorder: effects of sample size and circular analysis",
+      "journal": "Biological Psychiatry: Cognitive Neuroscience and Neuroimaging",
+      "pmid": "30064848",
+      "doi": "10.1016/j.bpsc.2018.06.003",
+      "evidence_label": "Moderate",
+      "label_note": "methodological review of 69 classification studies."
+    },
+    {
+      "n": 23,
+      "authors": "Olivetti E, et al.",
+      "year": 2012,
+      "title": "ADHD diagnosis from multiple data sources with batch effects",
+      "journal": "Frontiers in Systems Neuroscience",
+      "pmid": "23060755",
+      "doi": "10.3389/fnsys.2012.00070",
+      "evidence_label": "Limited",
+      "label_note": "one methods study on the ADHD-200 data."
+    },
+    {
+      "n": 24,
+      "authors": "Gaus R, et al.",
+      "year": 2023,
+      "title": "Can we diagnose mental disorders in children? A large-scale assessment of machine learning on structural neuroimaging of 6916 children in the adolescent brain cognitive development study",
+      "journal": "JCPP Advances",
+      "pmid": "38054056",
+      "doi": "10.1002/jcv2.12184",
+      "evidence_label": "Moderate",
+      "label_note": "large sample, one cohort of 9- and 10-year-olds."
+    },
+    {
+      "n": 25,
+      "authors": "Zhang-James Y, et al.",
+      "year": 2021,
+      "title": "Evidence for similar structural brain anomalies in youth and adult attention-deficit/hyperactivity disorder: a machine learning analysis",
+      "journal": "Translational Psychiatry",
+      "pmid": "33526765",
+      "doi": "10.1038/s41398-021-01201-4",
+      "evidence_label": "Moderate",
+      "label_note": "ENIGMA-ADHD scans from about 4,000 people; accuracy figures not given in the abstract."
+    },
+    {
+      "n": 26,
+      "authors": "National Institute for Health and Care Excellence",
+      "year": 2018,
+      "title": "Attention deficit hyperactivity disorder: diagnosis and management (NG87)",
+      "journal": null,
+      "pmid": null,
+      "doi": null,
+      "evidence_label": "Guideline",
+      "label_note": "UK national guideline."
+    },
+    {
+      "n": 27,
+      "authors": "American Psychiatric Association, Work Group on Neuroimaging Markers of Psychiatric Disorders (chair: First M)",
+      "year": 2012,
+      "title": "Consensus report of the APA Work Group on Neuroimaging Markers of Psychiatric Disorders",
+      "journal": null,
+      "pmid": null,
+      "doi": null,
+      "evidence_label": "Expert consensus",
+      "label_note": "professional-body work group report; the 80% criterion was confirmed from search excerpts of the document, not the full text."
+    },
+    {
+      "n": 28,
+      "authors": "Hoogman M, et al.",
+      "year": 2022,
+      "title": "Consortium neuroscience of attention deficit/hyperactivity disorder and autism spectrum disorder: the ENIGMA adventure",
+      "journal": "Human Brain Mapping",
+      "pmid": "32420680",
+      "doi": "10.1002/hbm.25029",
+      "evidence_label": "Expert commentary",
+      "label_note": "narrative review by the consortium's own investigators."
+    },
+    {
+      "n": 29,
+      "authors": "ADHD-200 Consortium",
+      "year": 2012,
+      "title": "The ADHD-200 Consortium: a model to advance the translational potential of neuroimaging in clinical neuroscience",
+      "journal": "Frontiers in Systems Neuroscience",
+      "pmid": "22973200",
+      "doi": "10.3389/fnsys.2012.00062",
+      "evidence_label": "Expert commentary",
+      "label_note": "opinion article describing the dataset."
+    }
+  ],
+  "claims": [
+    {
+      "id": "brain-structure-and-development-001",
+      "text": "Large scan studies comparing people with and without ADHD find small average differences, not damage, mostly in children.",
+      "section_heading": "Short answer (blockquote)",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-002",
+      "text": "In the largest studies the two groups overlap by more than 90%.",
+      "section_heading": "Short answer (blockquote)",
+      "type": "number",
+      "numbers": [
+        "more than 90%"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "28219628"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-003",
+      "text": "'Three years behind' describes one cortical measure, averaged over one group of children, and no brain scan can diagnose ADHD.",
+      "section_heading": "Short answer (blockquote)",
+      "type": "descriptive",
+      "numbers": [
+        "three years"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "18024590"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-004",
+      "text": "The ENIGMA-ADHD consortium pooled MRI scans from 1,713 people with ADHD and 1,529 without, across 23 sites, aged 4 to 63 (median 14).",
+      "section_heading": "### Deep brain structures: very slightly smaller, on average",
+      "type": "number",
+      "numbers": [
+        "1,713",
+        "1,529",
+        "23",
+        "4 to 63",
+        "14"
+      ],
+      "population": "children and adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "28219628"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-005",
+      "text": "Several deep brain structures were smaller on average in the ADHD group.",
+      "section_heading": "### Deep brain structures: very slightly smaller, on average",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children and adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "28219628"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-006",
+      "text": "The amygdala showed the largest of the deep-structure effects, d = -0.19.",
+      "section_heading": "### Deep brain structures: very slightly smaller, on average",
+      "type": "number",
+      "numbers": [
+        "-0.19"
+      ],
+      "population": "children and adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "28219628"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-007",
+      "text": "All six listed effect sizes sit inside the conventional 'small' range, below 0.2.",
+      "section_heading": "### Deep brain structures: very slightly smaller, on average",
+      "type": "descriptive",
+      "numbers": [
+        "0.2"
+      ],
+      "population": "children and adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "28219628"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-008",
+      "text": "For the deep-structure measures, the two groups overlap by about 92-96% (this page's calculation).",
+      "section_heading": "### Deep brain structures: very slightly smaller, on average",
+      "type": "number",
+      "numbers": [
+        "92-96%"
+      ],
+      "population": "children and adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "28219628"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-009",
+      "text": "The pallidum and thalamus showed no difference.",
+      "section_heading": "### Deep brain structures: very slightly smaller, on average",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children and adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "28219628"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-010",
+      "text": "Effect sizes were larger in children under 15 than in adults over 21.",
+      "section_heading": "### Deep brain structures: very slightly smaller, on average",
+      "type": "comparative",
+      "numbers": [
+        "15",
+        "21"
+      ],
+      "population": "children and adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "28219628"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-011",
+      "text": "For the nucleus accumbens, d was -0.19 in children and -0.10 in adults.",
+      "section_heading": "### Deep brain structures: very slightly smaller, on average",
+      "type": "number",
+      "numbers": [
+        "-0.19",
+        "-0.10"
+      ],
+      "population": "children and adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "28219628"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-012",
+      "text": "In adults, none of the differences was statistically significant.",
+      "section_heading": "### Deep brain structures: very slightly smaller, on average",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "28219628"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-013",
+      "text": "Results were the same whether or not people had taken stimulant medication.",
+      "section_heading": "### Deep brain structures: very slightly smaller, on average",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children and adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "28219628"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-014",
+      "text": "A US study scanned children repeatedly between 1991 and 2001, including 152 children and teenagers with ADHD and 139 without, aged about 5 to 18, with 544 scans in total.",
+      "section_heading": "### Overall brain size: a few per cent smaller in one long-running study",
+      "type": "number",
+      "numbers": [
+        "1991",
+        "2001",
+        "152",
+        "139",
+        "5 to 18",
+        "544"
+      ],
+      "population": "children and adolescents",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "12365958"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-015",
+      "text": "At the first scan, total brain volume was 3.2% smaller in the ADHD group.",
+      "section_heading": "### Overall brain size: a few per cent smaller in one long-running study",
+      "type": "number",
+      "numbers": [
+        "3.2%"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "12365958"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-016",
+      "text": "At the first scan, the cerebellum was 3.5% smaller in the ADHD group.",
+      "section_heading": "### Overall brain size: a few per cent smaller in one long-running study",
+      "type": "number",
+      "numbers": [
+        "3.5%"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "12365958"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-017",
+      "text": "Growth curves for the ADHD and comparison groups ran roughly parallel through childhood and adolescence.",
+      "section_heading": "### Overall brain size: a few per cent smaller in one long-running study",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children and adolescents",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "12365958"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-018",
+      "text": "The caudate difference disappeared during adolescence.",
+      "section_heading": "### Overall brain size: a few per cent smaller in one long-running study",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children and adolescents",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "12365958"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-019",
+      "text": "In the 49 never-medicated children, total white matter volume was 10.7% smaller than in controls.",
+      "section_heading": "### Overall brain size: a few per cent smaller in one long-running study",
+      "type": "number",
+      "numbers": [
+        "49",
+        "10.7%"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "12365958"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-020",
+      "text": "In the 49 never-medicated children, total white matter volume was 8.9% smaller than in medicated children with ADHD.",
+      "section_heading": "### Overall brain size: a few per cent smaller in one long-running study",
+      "type": "number",
+      "numbers": [
+        "49",
+        "8.9%"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "12365958"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-021",
+      "text": "The study was observational, so it cannot show whether medication caused the white matter difference.",
+      "section_heading": "### Overall brain size: a few per cent smaller in one long-running study",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "12365958"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-022",
+      "text": "A 2007 meta-analysis of MRI studies found smaller volumes overall in ADHD, with a pooled standardised difference of 0.41 across all regions.",
+      "section_heading": "### Overall brain size: a few per cent smaller in one long-running study",
+      "type": "number",
+      "numbers": [
+        "2007",
+        "0.41"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "16950217"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-023",
+      "text": "The pooled difference of 0.41 is still about 84% overlap (this page's calculation).",
+      "section_heading": "### Overall brain size: a few per cent smaller in one long-running study",
+      "type": "number",
+      "numbers": [
+        "84%"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "16950217"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-024",
+      "text": "The largest and most often measured differences were in the cerebellum, the splenium of the corpus callosum, total and right brain volume, and the right caudate.",
+      "section_heading": "### Overall brain size: a few per cent smaller in one long-running study",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "16950217"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-025",
+      "text": "A 2008 VBM meta-analysis of 7 studies (114 people with ADHD or related conditions, 143 without) found less grey matter in the right putamen and globus pallidus.",
+      "section_heading": "### Grey matter maps and the medication question",
+      "type": "number",
+      "numbers": [
+        "2008",
+        "7",
+        "114",
+        "143"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "18590567"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-026",
+      "text": "A 2011 meta-analysis of 14 datasets (378 with ADHD, 344 without) found the most consistent grey matter reduction in the right lentiform nucleus, extending to the caudate.",
+      "section_heading": "### Grey matter maps and the medication question",
+      "type": "number",
+      "numbers": [
+        "2011",
+        "14",
+        "378",
+        "344"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "21865529"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-027",
+      "text": "In the 2011 analysis, older samples and samples with more stimulant-treated people both had more normal values in that region.",
+      "section_heading": "### Grey matter maps and the medication question",
+      "type": "comparative",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "21865529"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "cross-study association"
+    },
+    {
+      "id": "brain-structure-and-development-028",
+      "text": "A 2012 meta-analysis reported smaller basal ganglia in children with ADHD, smaller anterior cingulate cortex in adults, and fewer differences in groups with more treated participants.",
+      "section_heading": "### Grey matter maps and the medication question",
+      "type": "comparative",
+      "numbers": [
+        "2012"
+      ],
+      "population": "children and adults",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "22118249"
+      ],
+      "evidence_label": "Limited to moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-029",
+      "text": "ENIGMA, with far more individual scans, found no effect of stimulant medication.",
+      "section_heading": "### Grey matter maps and the medication question",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children and adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "28219628"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-030",
+      "text": "None of these observational studies randomly assigned medication, so none can settle whether medication changes brain structure.",
+      "section_heading": "### Grey matter maps and the medication question",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        4,
+        5,
+        6
+      ],
+      "pmids": [
+        "18590567",
+        "21865529",
+        "22118249"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-031",
+      "text": "In a year-long trial in 131 adults with ADHD (76 still scanned at one year), methylphenidate compared with placebo caused no detectable loss of brain volume.",
+      "section_heading": "### Grey matter maps and the medication question",
+      "type": "causal",
+      "numbers": [
+        "131",
+        "76"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "27575717"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-032",
+      "text": "The methylphenidate trial in adults showed a trend towards more grey matter in the cerebellum.",
+      "section_heading": "### Grey matter maps and the medication question",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "27575717"
+      ],
+      "evidence_label": "Limited",
+      "hedge": "trend"
+    },
+    {
+      "id": "brain-structure-and-development-033",
+      "text": "In a 16-week trial in 50 boys aged 10-12 and 48 men, methylphenidate increased a white matter measure in several tracts in the boys but not in the men.",
+      "section_heading": "### Grey matter maps and the medication question",
+      "type": "causal",
+      "numbers": [
+        "16",
+        "50",
+        "10-12",
+        "48"
+      ],
+      "population": "children and adults",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "31407970"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-034",
+      "text": "In that trial, the main region-by-region analysis found no change.",
+      "section_heading": "### Grey matter maps and the medication question",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children and adults",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "31407970"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-035",
+      "text": "The two small randomised trials suggest adults show little change and children might, but they do not settle long-term effects.",
+      "section_heading": "### Grey matter maps and the medication question",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children and adults",
+      "ref_numbers": [
+        7,
+        8
+      ],
+      "pmids": [
+        "27575717",
+        "31407970"
+      ],
+      "evidence_label": "Limited",
+      "hedge": "suggest; might"
+    },
+    {
+      "id": "brain-structure-and-development-036",
+      "text": "In a second ENIGMA analysis of 2,246 people with ADHD and 1,934 without, from 36 centres, surface area of the cortex was slightly lower in children only.",
+      "section_heading": "### The cortex: surface area in children, and the \"three years\" finding",
+      "type": "number",
+      "numbers": [
+        "2,246",
+        "1,934",
+        "36"
+      ],
+      "population": "children and adults",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "31014101"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-037",
+      "text": "Children with ADHD had slightly lower total cortical surface area, d = -0.21, meaning the groups overlap by about 92%.",
+      "section_heading": "### The cortex: surface area in children, and the \"three years\" finding",
+      "type": "number",
+      "numbers": [
+        "-0.21",
+        "92%"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "31014101"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-038",
+      "text": "Cortical thickness was lower in two regions in children, the fusiform gyrus and temporal pole.",
+      "section_heading": "### The cortex: surface area in children, and the \"three years\" finding",
+      "type": "descriptive",
+      "numbers": [
+        "two"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "31014101"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-039",
+      "text": "Adolescents and adults showed no differences in cortical surface area or thickness.",
+      "section_heading": "### The cortex: surface area in children, and the \"three years\" finding",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adolescents and adults",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "31014101"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-040",
+      "text": "In 2,707 children from a Dutch population cohort, lower surface area in an overlapping set of regions went with more attention problems.",
+      "section_heading": "### The cortex: surface area in children, and the \"three years\" finding",
+      "type": "descriptive",
+      "numbers": [
+        "2,707"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "31014101"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-041",
+      "text": "The authors read this as support for ADHD behaving like a continuous trait across the population, rather than a separate category.",
+      "section_heading": "### The cortex: surface area in children, and the \"three years\" finding",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "31014101"
+      ],
+      "evidence_label": "Strong",
+      "hedge": "authors read this as support"
+    },
+    {
+      "id": "brain-structure-and-development-042",
+      "text": "A US study of 223 children with ADHD and 223 without measured cortical thickness at more than 40,000 points from 824 scans.",
+      "section_heading": "### The cortex: surface area in children, and the \"three years\" finding",
+      "type": "number",
+      "numbers": [
+        "223",
+        "40,000",
+        "824"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "18024590"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-043",
+      "text": "Half of the cortex had reached its peak thickness by 10.5 years in the ADHD group.",
+      "section_heading": "### The cortex: surface area in children, and the \"three years\" finding",
+      "type": "number",
+      "numbers": [
+        "10.5"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "18024590"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-044",
+      "text": "Half of the cortex had reached its peak thickness by 7.5 years in the comparison group.",
+      "section_heading": "### The cortex: surface area in children, and the \"three years\" finding",
+      "type": "number",
+      "numbers": [
+        "7.5"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "18024590"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-045",
+      "text": "The delay in peak cortical thickness was largest in prefrontal regions involved in attention and planning.",
+      "section_heading": "### The cortex: surface area in children, and the \"three years\" finding",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "18024590"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-046",
+      "text": "The order in which cortical regions matured was the same in both groups.",
+      "section_heading": "### The cortex: surface area in children, and the \"three years\" finding",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "18024590"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-047",
+      "text": "The NIMH announcement's lead author cautioned that brain imaging was not yet ready to be used to diagnose ADHD.",
+      "section_heading": "### The cortex: surface area in children, and the \"three years\" finding",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [],
+      "evidence_label": "Expert commentary",
+      "hedge": "cautioned"
+    },
+    {
+      "id": "brain-structure-and-development-048",
+      "text": "The ABCD analysis compared 949 children who met ADHD criteria with 9,787 who did not, on 79 measures.",
+      "section_heading": "### A large population-based sample: differences even smaller",
+      "type": "number",
+      "numbers": [
+        "949",
+        "9,787",
+        "79"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        12
+      ],
+      "pmids": [
+        "35143759"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-049",
+      "text": "Only 11 of the 79 measures differed after correcting for multiple comparisons, all slightly smaller in ADHD.",
+      "section_heading": "### A large population-based sample: differences even smaller",
+      "type": "number",
+      "numbers": [
+        "11",
+        "79"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        12
+      ],
+      "pmids": [
+        "35143759"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-050",
+      "text": "The d values for those 11 measures were between -0.06 and -0.11, about 96-98% overlap (this page's calculation).",
+      "section_heading": "### A large population-based sample: differences even smaller",
+      "type": "number",
+      "numbers": [
+        "-0.06",
+        "-0.11",
+        "96-98%"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        12
+      ],
+      "pmids": [
+        "35143759"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-051",
+      "text": "ADHD in the ABCD Study was identified from parent reports of symptoms, not clinical diagnosis.",
+      "section_heading": "### A large population-based sample: differences even smaller",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        12
+      ],
+      "pmids": [
+        "35143759"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-052",
+      "text": "The authors' simulations suggested the study could still detect differences despite some misclassification.",
+      "section_heading": "### A large population-based sample: differences even smaller",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        12
+      ],
+      "pmids": [
+        "35143759"
+      ],
+      "evidence_label": "Strong",
+      "hedge": "could"
+    },
+    {
+      "id": "brain-structure-and-development-053",
+      "text": "Early meta-analyses found differences in white matter tracts including the corona radiata, internal capsule and cerebellum.",
+      "section_heading": "### White matter: the brain's wiring",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        13
+      ],
+      "pmids": [
+        "22305957"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-054",
+      "text": "Early meta-analyses found lower FA in the splenium of the corpus callosum.",
+      "section_heading": "### White matter: the brain's wiring",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        14
+      ],
+      "pmids": [
+        "27450582"
+      ],
+      "evidence_label": "Limited to moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-055",
+      "text": "The largest review, of 129 studies (6,739 people with ADHD and 6,476 without), found the most consistent lower FA in the splenium and body of the corpus callosum.",
+      "section_heading": "### White matter: the brain's wiring",
+      "type": "number",
+      "numbers": [
+        "129",
+        "6,739",
+        "6,476"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        15
+      ],
+      "pmids": [
+        "37479785"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-056",
+      "text": "About 68% of the studies in that review were rated low quality.",
+      "section_heading": "### White matter: the brain's wiring",
+      "type": "number",
+      "numbers": [
+        "68%"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        15
+      ],
+      "pmids": [
+        "37479785"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-057",
+      "text": "In that review, the corpus callosum difference did not hold when children were analysed alone.",
+      "section_heading": "### White matter: the brain's wiring",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        15
+      ],
+      "pmids": [
+        "37479785"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-058",
+      "text": "In that review, the analysis restricted to high-quality datasets found no significant difference.",
+      "section_heading": "### White matter: the brain's wiring",
+      "type": "comparative",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        15
+      ],
+      "pmids": [
+        "37479785"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-059",
+      "text": "Among studies confirming the two groups moved equally in the scanner, four of six showed no FA difference.",
+      "section_heading": "### White matter: the brain's wiring",
+      "type": "number",
+      "numbers": [
+        "four of six"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        16
+      ],
+      "pmids": [
+        "28671333"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-060",
+      "text": "Head movement lowers FA on its own, so it matters for white matter comparisons.",
+      "section_heading": "### White matter: the brain's wiring",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        16
+      ],
+      "pmids": [
+        "28671333"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-061",
+      "text": "A systematic review of 46 child studies reported atypical white matter in many tracts but no clear link to symptoms.",
+      "section_heading": "### White matter: the brain's wiring",
+      "type": "descriptive",
+      "numbers": [
+        "46"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        17
+      ],
+      "pmids": [
+        "35149304"
+      ],
+      "evidence_label": "Limited to moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-062",
+      "text": "A 2023 study re-analysed the raw scans of 6,993 young people aged 6 to 18 from five cohorts.",
+      "section_heading": "### White matter: the brain's wiring",
+      "type": "number",
+      "numbers": [
+        "2023",
+        "6,993",
+        "6 to 18",
+        "five"
+      ],
+      "population": "children and adolescents",
+      "ref_numbers": [
+        18
+      ],
+      "pmids": [
+        "36609028"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-063",
+      "text": "ADHD diagnosis and symptoms went with slightly lower FA in two tracts linking the temporal lobe with the back and front of the brain.",
+      "section_heading": "### White matter: the brain's wiring",
+      "type": "descriptive",
+      "numbers": [
+        "two"
+      ],
+      "population": "children and adolescents",
+      "ref_numbers": [
+        18
+      ],
+      "pmids": [
+        "36609028"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-064",
+      "text": "The largest group difference in those tracts was d = -0.3, about 88% overlap (this page's calculation).",
+      "section_heading": "### White matter: the brain's wiring",
+      "type": "number",
+      "numbers": [
+        "-0.3",
+        "88%"
+      ],
+      "population": "children and adolescents",
+      "ref_numbers": [
+        18
+      ],
+      "pmids": [
+        "36609028"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-065",
+      "text": "The finding held when the groups were matched on head movement and was not seen for anxiety, mood or behaviour problems.",
+      "section_heading": "### White matter: the brain's wiring",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children and adolescents",
+      "ref_numbers": [
+        18
+      ],
+      "pmids": [
+        "36609028"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-066",
+      "text": "Using scans from 5,827 controls, 2,271 people with ADHD, 1,777 with autism and 2,323 with OCD, ENIGMA found no differences shared by all three conditions.",
+      "section_heading": "### Comparisons across conditions and brain halves",
+      "type": "comparative",
+      "numbers": [
+        "5,827",
+        "2,271",
+        "1,777",
+        "2,323"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        19
+      ],
+      "pmids": [
+        "32539527"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-067",
+      "text": "Children and adolescents with ADHD had slightly smaller whole-skull volume than controls and than both other groups.",
+      "section_heading": "### Comparisons across conditions and brain halves",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children and adolescents",
+      "ref_numbers": [
+        19
+      ],
+      "pmids": [
+        "32539527"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-068",
+      "text": "An ENIGMA study of brain asymmetry in up to 1,933 people with ADHD and 1,829 without found effects between d = -0.18 and 0.18.",
+      "section_heading": "### Comparisons across conditions and brain halves",
+      "type": "number",
+      "numbers": [
+        "1,933",
+        "1,829",
+        "-0.18",
+        "0.18"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        20
+      ],
+      "pmids": [
+        "33748971"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-069",
+      "text": "None of the left-right asymmetry effects survived correction for the number of tests.",
+      "section_heading": "### Comparisons across conditions and brain halves",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        20
+      ],
+      "pmids": [
+        "33748971"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-070",
+      "text": "A meta-analysis of 96 structural and functional imaging studies in young people (1,914 participants) found no brain region with consistent differences in its main analysis.",
+      "section_heading": "### No single region, and no diagnostic scan",
+      "type": "number",
+      "numbers": [
+        "96",
+        "1,914"
+      ],
+      "population": "young people",
+      "ref_numbers": [
+        21
+      ],
+      "pmids": [
+        "30790635"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-071",
+      "text": "The authors suggested ADHD may depend more on how brain networks interact than on any one region.",
+      "section_heading": "### No single region, and no diagnostic scan",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "young people",
+      "ref_numbers": [
+        21
+      ],
+      "pmids": [
+        "30790635"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "may"
+    },
+    {
+      "id": "brain-structure-and-development-072",
+      "text": "A review of 69 classification studies found that high reported accuracies were inflated by small samples and by testing programs on the data used to build them.",
+      "section_heading": "### No single region, and no diagnostic scan",
+      "type": "number",
+      "numbers": [
+        "69"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        22
+      ],
+      "pmids": [
+        "30064848"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-073",
+      "text": "Studies that kept training and test data separate mostly reported 60-80% accuracy.",
+      "section_heading": "### No single region, and no diagnostic scan",
+      "type": "number",
+      "numbers": [
+        "60-80%"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        22
+      ],
+      "pmids": [
+        "30064848"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-074",
+      "text": "In the public ADHD-200 dataset, correcting for differences between scanning sites caused a large drop in accuracy.",
+      "section_heading": "### No single region, and no diagnostic scan",
+      "type": "comparative",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        23
+      ],
+      "pmids": [
+        "23060755"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-075",
+      "text": "In 6,916 children from the ABCD Study, the best structural-scan model reached an AUROC of 0.567 for ADHD.",
+      "section_heading": "### No single region, and no diagnostic scan",
+      "type": "number",
+      "numbers": [
+        "6,916",
+        "0.567"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        24
+      ],
+      "pmids": [
+        "38054056"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-076",
+      "text": "The authors of the 6,916-children study said the 0.567 result does not warrant clinical use.",
+      "section_heading": "### No single region, and no diagnostic scan",
+      "type": "recommendation",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        24
+      ],
+      "pmids": [
+        "38054056"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-077",
+      "text": "A model trained on ENIGMA scans separated ADHD from controls better than chance in both children and adults, and better in children.",
+      "section_heading": "### No single region, and no diagnostic scan",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children and adults",
+      "ref_numbers": [
+        25
+      ],
+      "pmids": [
+        "33526765"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-078",
+      "text": "The AUROC runs from 0.5 (a coin toss) to 1.0 (perfect).",
+      "section_heading": "### No single region, and no diagnostic scan",
+      "type": "descriptive",
+      "numbers": [
+        "0.5",
+        "1.0"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-079",
+      "text": "Because the groups overlap so heavily, a scan cannot tell whether an individual has ADHD.",
+      "section_heading": "### No single region, and no diagnostic scan",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-080",
+      "text": "The UK NICE guideline says ADHD diagnosis should be made only by a specialist or other appropriately qualified professional, after a full clinical and psychosocial assessment, and not on rating scales or observation alone.",
+      "section_heading": "### No single region, and no diagnostic scan",
+      "type": "recommendation",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        26
+      ],
+      "pmids": [],
+      "evidence_label": "Guideline",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-081",
+      "text": "A 2012 American Psychiatric Association work group consensus report stated that neuroimaging is not recommended in US or European practice guidelines for positively diagnosing any primary psychiatric disorder.",
+      "section_heading": "### No single region, and no diagnostic scan",
+      "type": "descriptive",
+      "numbers": [
+        "2012"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        27
+      ],
+      "pmids": [],
+      "evidence_label": "Expert consensus",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-082",
+      "text": "The APA work group proposed that a diagnostic imaging test should reach at least 80% sensitivity and specificity.",
+      "section_heading": "### No single region, and no diagnostic scan",
+      "type": "recommendation",
+      "numbers": [
+        "80%"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        27
+      ],
+      "pmids": [],
+      "evidence_label": "Expert consensus",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-083",
+      "text": "Some clinics sell brain scans (often SPECT) to diagnose or 'type' ADHD, and that use is not supported by these guidelines.",
+      "section_heading": "### No single region, and no diagnostic scan",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        27
+      ],
+      "pmids": [],
+      "evidence_label": "Expert consensus",
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-084",
+      "text": "The popular claim that people with ADHD are about 30% behind in 'executive age' has been attributed to talks by the psychologist Russell Barkley.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "number",
+      "numbers": [
+        "30%"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "attributed; no peer-reviewed source found"
+    },
+    {
+      "id": "brain-structure-and-development-085",
+      "text": "At group level, ADHD is associated with small, mostly childhood differences in brain structure, not with damage or a missing part.",
+      "section_heading": "## What this means for you",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "associated"
+    },
+    {
+      "id": "brain-structure-and-development-086",
+      "text": "If you were diagnosed as an adult, the largest adult scan comparisons found no reliable differences in brain volume or cortex.",
+      "section_heading": "## What this means for you",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "brain-structure-and-development-087",
+      "text": "The white matter findings in adults are inconsistent.",
+      "section_heading": "## What this means for you",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    }
+  ]
+}

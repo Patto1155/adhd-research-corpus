@@ -1,0 +1,1036 @@
+{
+  "page": "04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md",
+  "title": "Do periods, pregnancy and menopause make ADHD worse?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Osianlis E, et al",
+      "year": 2025,
+      "title": "ADHD and sex hormones in females: a systematic review",
+      "journal": "Journal of Attention Disorders",
+      "pmid": "40251875",
+      "doi": "10.1177/10870547251332319",
+      "evidence_label": "Limited",
+      "label_note": "systematic review of 11 mostly small studies"
+    },
+    {
+      "n": 2,
+      "authors": "Dorani F, et al",
+      "year": 2021,
+      "title": "Prevalence of hormone-related mood disorder symptoms in women with ADHD",
+      "journal": "Journal of Psychiatric Research",
+      "pmid": "33302160",
+      "doi": "10.1016/j.jpsychires.2020.12.005",
+      "evidence_label": "Limited",
+      "label_note": "single survey of 209 consecutive clinic patients, no control group, retrospective. The 45% (95 of 209) and 57.6% (49 of 85 mothers) figures are from secondary summaries, not the abstract"
+    },
+    {
+      "n": 3,
+      "authors": "Osianlis E, et al",
+      "year": 2026,
+      "title": "ADHD in females: survey findings on symptoms across hormonal life stages",
+      "journal": "Journal of Psychiatric Research",
+      "pmid": "41330200",
+      "doi": "10.1016/j.jpsychires.2025.11.035",
+      "evidence_label": "Limited",
+      "label_note": "cross-sectional online survey of 600 self-reported diagnosed women, recalled change, no comparison group"
+    },
+    {
+      "n": 4,
+      "authors": "Vigod SN, et al",
+      "year": 2026,
+      "title": "Attention-deficit hyperactivity disorder and perinatal mental illness: a population-based study",
+      "journal": "Social Psychiatry and Psychiatric Epidemiology",
+      "pmid": "42663665",
+      "doi": "10.1007/s00127-026-03206-0",
+      "evidence_label": "Strong",
+      "label_note": "population health-records cohort, 22,995 pregnancies with ADHD and 1,028,038 without; diagnoses from records, not ADHD symptom change"
+    },
+    {
+      "n": 5,
+      "authors": "Johnson D, et al",
+      "year": 2025,
+      "title": "Associations between self-reported ADHD symptoms and depression and anxiety in mothers and fathers during the postpartum period: a Canadian nationwide longitudinal study",
+      "journal": "Journal of Affective Disorders",
+      "pmid": "40044079",
+      "doi": "10.1016/j.jad.2025.02.113",
+      "evidence_label": "Moderate",
+      "label_note": "national longitudinal cohort of 2,544 couples; ADHD and mood both self-reported"
+    },
+    {
+      "n": 6,
+      "authors": "Jakobsdóttir Smári U, et al",
+      "year": 2025,
+      "title": "Perimenopausal symptoms in women with and without ADHD: a population-based cohort study",
+      "journal": "European Psychiatry",
+      "pmid": "40903825",
+      "doi": "10.1192/j.eurpsy.2025.10101",
+      "evidence_label": "Limited",
+      "label_note": "large Icelandic population cohort (SAGA), but ADHD diagnosis and all symptoms self-reported, symptoms measured at one time point"
+    },
+    {
+      "n": 7,
+      "authors": "Chapman L, et al",
+      "year": 2025,
+      "title": "Examining the link between ADHD symptoms and menopausal experiences",
+      "journal": "Journal of Attention Disorders",
+      "pmid": "40738484",
+      "doi": "10.1177/10870547251355006",
+      "evidence_label": "Limited",
+      "label_note": "one cross-sectional UK survey, mostly White women, hormone therapy and pill users excluded"
+    },
+    {
+      "n": 8,
+      "authors": "Kooij JJS, et al",
+      "year": 2025,
+      "title": "Research advances and future directions in female ADHD: the lifelong interplay of hormonal fluctuations with mood, cognition, and disease",
+      "journal": "Frontiers in Global Women's Health",
+      "pmid": "40692967",
+      "doi": "10.3389/fgwh.2025.1613628",
+      "evidence_label": "Expert review",
+      "label_note": "by the Eunethydis special interest group, not systematic"
+    },
+    {
+      "n": 9,
+      "authors": "Wynchank D, et al",
+      "year": 2025,
+      "title": "Menstrual cycle-related hormonal fluctuations in ADHD: effect on cognitive functioning — a narrative review",
+      "journal": "Journal of Clinical Medicine",
+      "pmid": "41517370",
+      "doi": "10.3390/jcm15010121",
+      "evidence_label": "Limited",
+      "label_note": "narrative review of 29 studies, only four in women with ADHD"
+    },
+    {
+      "n": 10,
+      "authors": "Epperson CN, et al",
+      "year": 2015,
+      "title": "New onset executive function difficulties at menopause: a possible role for lisdexamfetamine",
+      "journal": "Psychopharmacology",
+      "pmid": "26063677",
+      "doi": "10.1007/s00213-015-3953-7",
+      "evidence_label": "Limited",
+      "label_note": "one small 4-week placebo-controlled crossover trial in women without ADHD"
+    },
+    {
+      "n": 11,
+      "authors": "Lundin C, et al",
+      "year": 2023,
+      "title": "Hormonal contraceptive use and risk of depression among young women with attention-deficit/hyperactivity disorder",
+      "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
+      "pmid": "36332846",
+      "doi": "10.1016/j.jaac.2022.07.847",
+      "evidence_label": "Moderate",
+      "label_note": "Swedish national register cohort; observational, relative risks only in the abstract"
+    }
+  ],
+  "claims": [
+    {
+      "id": "hormones-cycles-and-menopause-001",
+      "text": "The menstrual cycle and puberty evidence comes from 11 studies in the most thorough review to date, mostly small.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [
+        "11"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "40251875"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-002",
+      "text": "For ADHD symptoms after giving birth there are two surveys of women with ADHD, neither with a comparison group.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [
+        "two"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        2,
+        3
+      ],
+      "pmids": [
+        "33302160",
+        "41330200"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-003",
+      "text": "For mental health after giving birth, two larger studies with comparison groups now exist.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [
+        "two"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        4,
+        5
+      ],
+      "pmids": [
+        "42663665",
+        "40044079"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-004",
+      "text": "For perimenopause and menopause, the two largest studies, both published in 2025, compared women with and without ADHD and did not agree with each other.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "two"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        6,
+        7
+      ],
+      "pmids": [
+        "40903825",
+        "40738484"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-005",
+      "text": "No trials of ADHD medicines in women with ADHD at menopause were found for this page.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-006",
+      "text": "Much of what circulates online about hormones and ADHD comes from clinical experience and personal accounts.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-007",
+      "text": "Oestrogen and progesterone interact with the brain's dopamine pathways, which ADHD medicines also act on.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "40692967"
+      ],
+      "evidence_label": "Expert review",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-008",
+      "text": "The evidence for this mechanism comes mostly from animal and general-population studies, not from people with ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "40692967"
+      ],
+      "evidence_label": "Expert review",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-009",
+      "text": "A 2025 systematic review of 11 studies concluded that evidence was 'largely suggestive' of links between sex hormones and ADHD symptoms in females.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [
+        "11"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "40251875"
+      ],
+      "evidence_label": "Limited",
+      "hedge": "largely suggestive"
+    },
+    {
+      "id": "hormones-cycles-and-menopause-010",
+      "text": "The studies in that review were few and often small, and the authors called for research on other life stages, including menopause.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "40251875"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-011",
+      "text": "A narrative review of 29 studies found that four small studies in women with ADHD reported weaker attention, executive function and impulse control in the second half of the cycle, before a period.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "29",
+        "four"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "41517370"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-012",
+      "text": "In women without ADHD, attention tended to be better in that phase of the cycle.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "41517370"
+      ],
+      "evidence_label": "Limited",
+      "hedge": "tended to"
+    },
+    {
+      "id": "hormones-cycles-and-menopause-013",
+      "text": "The review's authors called these findings preliminary and sometimes contradictory.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "41517370"
+      ],
+      "evidence_label": "Limited",
+      "hedge": "preliminary"
+    },
+    {
+      "id": "hormones-cycles-and-menopause-014",
+      "text": "In a survey of 209 women with ADHD aged 18 to 71, recruited from a Dutch clinic, about 45% (95 women) reported symptoms suggestive of premenstrual dysphoric disorder.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "209",
+        "18",
+        "71",
+        "45%",
+        "95"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "33302160"
+      ],
+      "evidence_label": "Limited",
+      "hedge": "suggestive of"
+    },
+    {
+      "id": "hormones-cycles-and-menopause-015",
+      "text": "Among women with ADHD who had given birth in that survey, 57.6% scored above a common screening cut-off for postnatal depression.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "57.6%"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "33302160"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-016",
+      "text": "Women in the menopause transition reported more anxiety, low mood, sexual difficulties, hot flushes and physical complaints in that survey.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "33302160"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-017",
+      "text": "That survey had no comparison group of women without ADHD, and its PMDD symptoms were recalled rather than tracked day by day.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "33302160"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-018",
+      "text": "The 45% and 57.6% figures come from secondary summaries of the paper, since its abstract gives no percentages.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [
+        "45%",
+        "57.6%"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "33302160"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-019",
+      "text": "In an online survey of 600 women who reported an ADHD diagnosis, 70% said their symptoms had worsened after giving birth and 98% said so around menopause.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "600",
+        "70%",
+        "98%"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "41330200"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-020",
+      "text": "In that survey, 89% of women still having periods (and not on hormonal treatment) noticed changes across the cycle, mostly worse before a period.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "89%"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "41330200"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-021",
+      "text": "When current symptoms in that survey were scored with a standard ADHD questionnaire, severity was similar across life stages.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "41330200"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-022",
+      "text": "Self-selected online samples and recalled change can both inflate figures like these.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "41330200"
+      ],
+      "evidence_label": "Limited",
+      "hedge": "can"
+    },
+    {
+      "id": "hormones-cycles-and-menopause-023",
+      "text": "In Ontario health records covering about 1.05 million pregnancies, a mental illness was diagnosed during pregnancy or the following year in 50.2% of those with ADHD against 24.0% of those without.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "1.05 million",
+        "50.2%",
+        "24.0%"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "42663665"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-024",
+      "text": "Depression was diagnosed in 14.4% of pregnancies with ADHD against 5.0% without, and anxiety in 41.7% against 20.7%.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "14.4%",
+        "5.0%",
+        "41.7%",
+        "20.7%"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "42663665"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-025",
+      "text": "After adjusting for other factors, including earlier mental illness, the overall risk was about 1.35 times as high in women with ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "1.35"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "42663665"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-026",
+      "text": "A Canadian national study of 2,544 couples found mothers with possible ADHD, based on a self-report screen, had about 1.7 times the odds of new depression or anxiety in the two years after birth.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2,544",
+        "1.7"
+      ],
+      "population": "mothers",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "40044079"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "possible"
+    },
+    {
+      "id": "hormones-cycles-and-menopause-027",
+      "text": "Absolute rates for that Canadian study were not given in the abstract.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "mothers",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "40044079"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-028",
+      "text": "These studies measure diagnosed or screened depression and anxiety, not whether ADHD symptoms themselves worsen after birth.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [
+        4,
+        5
+      ],
+      "pmids": [
+        "42663665",
+        "40044079"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-029",
+      "text": "Health-record diagnoses miss untreated problems, and women already in contact with services may be diagnosed more often.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "may"
+    },
+    {
+      "id": "hormones-cycles-and-menopause-030",
+      "text": "In an Icelandic population study of 5,392 women aged 35 to 55, the 535 who reported an ADHD diagnosis had higher perimenopausal symptom scores than the rest (18 against 13).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "5,392",
+        "35",
+        "55",
+        "535",
+        "18",
+        "13"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "40903825"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-031",
+      "text": "The perimenopausal gap was largest at ages 35 to 39, suggesting symptoms may start earlier.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [
+        "35",
+        "39"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "40903825"
+      ],
+      "evidence_label": "Limited",
+      "hedge": "suggesting; may"
+    },
+    {
+      "id": "hormones-cycles-and-menopause-032",
+      "text": "Severe symptoms were reported by 54% of women with ADHD against 30% without, about 1.8 times as common, or 24 more women in every 100.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "54%",
+        "30%",
+        "1.8",
+        "24"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "40903825"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-033",
+      "text": "The Icelandic ADHD diagnosis and all symptoms were self-reported.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "40903825"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-034",
+      "text": "In a UK survey of 656 women aged 45 to 60, the 245 with an existing ADHD diagnosis did not report worse menopausal symptoms than women without one, at any menopausal stage.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "656",
+        "45",
+        "60",
+        "245"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "40738484"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-035",
+      "text": "Across the UK sample, women with more ADHD traits reported more menopausal complaints, and these links were weaker in women with a diagnosis.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "40738484"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-036",
+      "text": "The UK survey excluded women using menopausal hormone therapy or the contraceptive pill, and about nine in ten participants were White.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [
+        "nine in ten"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "40738484"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-037",
+      "text": "Neither menopause study followed women through the transition, so neither shows whether menopause makes ADHD itself worse.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [
+        6,
+        7
+      ],
+      "pmids": [
+        "40903825",
+        "40738484"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-038",
+      "text": "A 2025 review by a European special interest group concluded that hormonal transitions worsen ADHD symptoms and mood.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "40692967"
+      ],
+      "evidence_label": "Expert review",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-039",
+      "text": "That expert review says pharmacological research and tailored treatments are lacking.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "40692967"
+      ],
+      "evidence_label": "Expert review",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-040",
+      "text": "The expert review's confident wording goes further than the systematic review and the disagreeing menopause studies support.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [
+        1,
+        6,
+        7
+      ],
+      "pmids": [
+        "40251875",
+        "40903825",
+        "40738484"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-041",
+      "text": "A small 2015 crossover trial gave lisdexamfetamine and placebo to 32 healthy women around menopause without ADHD who had new problems with planning and memory.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "32"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "26063677"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-042",
+      "text": "Over four weeks in that trial, self-rated executive function and one memory test improved, other thinking tests did not, and blood pressure and heart rate rose.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "four weeks",
+        "one"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "26063677"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-043",
+      "text": "That menopause trial says nothing directly about women who already have ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "26063677"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-044",
+      "text": "A Swedish register study of 29,767 young women with ADHD aged 15 to 24, and 763,146 without, looked at depression in relation to hormonal contraception.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "number",
+      "numbers": [
+        "29,767",
+        "15",
+        "24",
+        "763,146"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [
+        "36332846"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-045",
+      "text": "Women with ADHD were about three to four times as likely to be diagnosed with depression whether or not they used hormonal contraception.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "number",
+      "numbers": [
+        "three to four"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [
+        "36332846"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-046",
+      "text": "Women with ADHD using the combined pill were about five times as likely as non-users without ADHD to be diagnosed with depression (hazard ratio 5.19).",
+      "section_heading": "## What is uncertain or debated",
+      "type": "number",
+      "numbers": [
+        "five",
+        "5.19"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [
+        "36332846"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-047",
+      "text": "The Swedish study cannot show that the pill caused the difference, as an observational study.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [
+        "36332846"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "cannot show"
+    },
+    {
+      "id": "hormones-cycles-and-menopause-048",
+      "text": "Concentration and memory complaints are common in menopause in women without ADHD.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-049",
+      "text": "Women in midlife have rarely been studied.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-050",
+      "text": "Trans and gender-diverse people are almost absent from this research.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "trans and gender-diverse people",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-051",
+      "text": "If symptoms shift with the cycle, after pregnancy or in midlife, that experience is widely reported and fits what little research exists.",
+      "section_heading": "## What this means for you",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "hormones-cycles-and-menopause-052",
+      "text": "The evidence cannot yet say how common these symptom changes are or what helps.",
+      "section_heading": "## What this means for you",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "cannot yet"
+    },
+    {
+      "id": "hormones-cycles-and-menopause-053",
+      "text": "Any change to treatment around these stages is a decision to make with a prescriber.",
+      "section_heading": "## What this means for you",
+      "type": "recommendation",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    }
+  ]
+}

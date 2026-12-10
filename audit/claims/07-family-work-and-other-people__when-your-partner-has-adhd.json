@@ -1,0 +1,627 @@
+{
+  "page": "07-family-work-and-other-people/when-your-partner-has-adhd.md",
+  "title": "Partner with ADHD: what does research say about relationships?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Wymbs BT, et al.",
+      "year": 2021,
+      "title": "Adult ADHD and romantic relationships: what we know and what we can do to help",
+      "journal": "Journal of Marital and Family Therapy 47(3):664-81",
+      "pmid": "33421168",
+      "doi": "10.1111/jmft.12475",
+      "evidence_label": "Limited",
+      "label_note": "Narrative review of a small literature; confirmed against PubMed abstract only."
+    },
+    {
+      "n": 2,
+      "authors": "French B, et al.",
+      "year": 2024,
+      "title": "The impacts associated with having ADHD: an umbrella review",
+      "journal": "Frontiers in Psychiatry 15:1343314",
+      "pmid": "38840946",
+      "doi": "10.3389/fpsyt.2024.1343314",
+      "evidence_label": "Moderate",
+      "label_note": "Umbrella review of 125 reviews, narrative synthesis; relationship findings from open-access full text."
+    },
+    {
+      "n": 3,
+      "authors": "Canu WH, et al.",
+      "year": 2014,
+      "title": "Young adult romantic couples' conflict resolution and satisfaction varies with partner's attention-deficit/hyperactivity disorder type",
+      "journal": "Journal of Marital and Family Therapy 40(4):509-24",
+      "pmid": "24749971",
+      "doi": "10.1111/jmft.12018",
+      "evidence_label": "Limited",
+      "label_note": "Single laboratory study of young couples."
+    },
+    {
+      "n": 4,
+      "authors": "Arrondo G, et al.",
+      "year": 2023,
+      "title": "Attention-deficit/hyperactivity disorder as a risk factor for being involved in intimate partner violence and sexual violence: a systematic review and meta-analysis",
+      "journal": "Psychological Medicine 53(16):7883-92",
+      "pmid": "37485948",
+      "doi": "10.1017/S0033291723001976",
+      "evidence_label": "Moderate",
+      "label_note": "14 studies, three to six per outcome; odds ratios confirmed against PubMed abstract."
+    }
+  ],
+  "claims": [
+    {
+      "id": "when-your-partner-has-adhd-001",
+      "text": "Research on adult couples where one partner has ADHD is thin, mostly small self-report studies and narrative reviews.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-002",
+      "text": "On average it suggests more conflict, lower satisfaction and less stable relationships.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "suggests"
+    },
+    {
+      "id": "when-your-partner-has-adhd-003",
+      "text": "Partners often see things differently.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "often"
+    },
+    {
+      "id": "when-your-partner-has-adhd-004",
+      "text": "None of this predicts how any particular relationship will go.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-005",
+      "text": "A 2021 narrative review concluded that much research points to adults with ADHD having shorter-lived and more discordant romantic relationships.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "2021"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "33421168"
+      ],
+      "evidence_label": "Limited",
+      "hedge": "points to"
+    },
+    {
+      "id": "when-your-partner-has-adhd-006",
+      "text": "The 2021 review drew on a small literature and was not a systematic review or meta-analysis, so it cannot give pooled effect sizes.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-007",
+      "text": "A 2024 umbrella review of 125 earlier reviews reached the same broad conclusion about adults with ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2024",
+        "125 earlier reviews"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "38840946"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-008",
+      "text": "Adults with ADHD were more likely to divorce and reported less relationship satisfaction and more conflict.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "38840946"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-009",
+      "text": "The umbrella review summarised earlier reviews rather than pooling numbers, so it adds breadth rather than precision.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-010",
+      "text": "In a laboratory study of young adult couples, couples in which one partner had the combined presentation of ADHD showed more negative and less positive behaviour during a conflict-resolution task.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "young adults",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "24749971"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-011",
+      "text": "That conflict behaviour went with lower relationship satisfaction.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "young adults",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "24749971"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-012",
+      "text": "Couples where the partner had the mainly inattentive presentation looked more like couples without ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "young adults",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "24749971"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-013",
+      "text": "The study was small and in college-age couples.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "young adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-014",
+      "text": "Adults with ADHD tend to rate their own social and relationship skills higher than their partners, friends or family rate them.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "33421168"
+      ],
+      "evidence_label": "Limited",
+      "hedge": "tend to"
+    },
+    {
+      "id": "when-your-partner-has-adhd-015",
+      "text": "This may explain some couples' sense that they are describing different relationships.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "may"
+    },
+    {
+      "id": "when-your-partner-has-adhd-016",
+      "text": "It is a group tendency; many adults with ADHD are accurate or self-critical.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-017",
+      "text": "Women with ADHD had more romantic relationship challenges than women without ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "33421168"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-018",
+      "text": "Differences between men and women with ADHD were few.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "33421168"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-019",
+      "text": "Some studies suggest male partners rate a female partner's ADHD-related behaviour as more disruptive than female partners rate a male partner's.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "33421168"
+      ],
+      "evidence_label": "Limited",
+      "hedge": "some studies suggest"
+    },
+    {
+      "id": "when-your-partner-has-adhd-020",
+      "text": "A 2023 meta-analysis of 14 studies (about 1.1 million people) concluded that people with ADHD are at higher risk of being involved in intimate partner violence and sexual violence, both as victims and as perpetrators.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2023",
+        "14 studies",
+        "about 1.1 million people"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "37485948"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-021",
+      "text": "For partner violence, the odds were about 1.8 times higher for people with ADHD being a victim (4 studies).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "about 1.8",
+        "4 studies"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "37485948"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-022",
+      "text": "For partner violence, the odds were about 2.5 times higher for people with ADHD being a perpetrator (6 studies).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "about 2.5",
+        "6 studies"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "37485948"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-023",
+      "text": "For sexual violence, the odds were about 1.8 times higher for people with ADHD being a victim (6 studies).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "about 1.8",
+        "6 studies"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "37485948"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-024",
+      "text": "For sexual violence, the odds were 2.7 times higher for people with ADHD being a perpetrator (3 studies).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2.7",
+        "3 studies"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "37485948"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-025",
+      "text": "Each violence estimate rests on only a few studies, and the review did not give an absolute rate.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-026",
+      "text": "The umbrella review notes that some studies did not account for conduct problems or antisocial personality disorder, which may explain part of the link.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "38840946"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "may explain part"
+    },
+    {
+      "id": "when-your-partner-has-adhd-027",
+      "text": "It is not clear how much relationship difficulty comes from ADHD symptoms themselves, from co-occurring anxiety, depression or substance use, or from frustration built up when symptoms are unrecognised.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "not clear"
+    },
+    {
+      "id": "when-your-partner-has-adhd-028",
+      "text": "Studies rarely separate these possible causes.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "rarely"
+    },
+    {
+      "id": "when-your-partner-has-adhd-029",
+      "text": "No randomised trial of couples therapy for ADHD was found for this page.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-030",
+      "text": "A systematic review of couples therapy where a partner has ADHD appears to rest on a handful of studies.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "appears to"
+    },
+    {
+      "id": "when-your-partner-has-adhd-031",
+      "text": "Trials find that medication reduces ADHD symptoms, while evidence on whether it improves quality of life is mixed.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-032",
+      "text": "Most research involves heterosexual couples, often students or clinic samples, in the US or Europe.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "couples",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-033",
+      "text": "Evidence for same-sex couples, older couples, and couples where both partners have ADHD is very limited.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "couples",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-034",
+      "text": "Books and online material describe patterns such as one partner becoming a 'parent' to the other.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "couples",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-035",
+      "text": "These descriptions may fit many couples, but they come from clinical observation rather than measured research.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "couples",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "may fit"
+    },
+    {
+      "id": "when-your-partner-has-adhd-036",
+      "text": "If your relationship feels harder than others seem to, the research suggests that is a recognised pattern, not a failing of either partner.",
+      "section_heading": "## What this means for you",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "suggests"
+    },
+    {
+      "id": "when-your-partner-has-adhd-037",
+      "text": "Partners often perceive the same events quite differently.",
+      "section_heading": "## What this means for you",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "often"
+    },
+    {
+      "id": "when-your-partner-has-adhd-038",
+      "text": "The 2021 review recommends that clinicians work with the couple rather than only the person with ADHD.",
+      "section_heading": "## What this means for you",
+      "type": "recommendation",
+      "numbers": [
+        "2021"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "33421168"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-039",
+      "text": "That recommendation has not yet been tested in trials.",
+      "section_heading": "## What this means for you",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "33421168"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "when-your-partner-has-adhd-040",
+      "text": "The research does not tell you whether your relationship will last, and it cannot.",
+      "section_heading": "## What this means for you",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    }
+  ]
+}

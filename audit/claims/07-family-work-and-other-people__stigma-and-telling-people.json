@@ -1,0 +1,723 @@
+{
+  "page": "07-family-work-and-other-people/stigma-and-telling-people.md",
+  "title": "ADHD stigma and shame: should I tell people?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Mueller AK, et al.",
+      "year": 2012,
+      "title": "Stigma in attention deficit hyperactivity disorder",
+      "journal": "ADHD Attention Deficit and Hyperactivity Disorders 4(3):101-14",
+      "pmid": null,
+      "doi": "10.1007/s12402-012-0085-3",
+      "evidence_label": "Moderate",
+      "label_note": "Comprehensive review across age groups; PMC3430836."
+    },
+    {
+      "n": 2,
+      "authors": "Bisset M, et al.",
+      "year": 2022,
+      "title": "Recent attitudes toward ADHD in the broader community: a systematic review",
+      "journal": "Journal of Attention Disorders 26(4):537-48",
+      "pmid": null,
+      "doi": "10.1177/10870547211003671",
+      "evidence_label": "Moderate",
+      "label_note": "Systematic review of 10 studies."
+    },
+    {
+      "n": 3,
+      "authors": "McLeod JD, et al.",
+      "year": 2007,
+      "title": "Public knowledge, beliefs, and treatment preferences concerning attention-deficit hyperactivity disorder",
+      "journal": "Psychiatric Services 58(5):626-31",
+      "pmid": null,
+      "doi": "10.1176/ps.2007.58.5.626",
+      "evidence_label": "Moderate",
+      "label_note": "US national face-to-face interview survey (National Stigma Study-Children)."
+    },
+    {
+      "n": 4,
+      "authors": "Godfrey E, et al.",
+      "year": 2021,
+      "title": "Public perceptions of adult ADHD: indications of stigma?",
+      "journal": "Journal of Neural Transmission 128(7):993-1008",
+      "pmid": null,
+      "doi": "10.1007/s00702-020-02279-8",
+      "evidence_label": "Limited",
+      "label_note": "Simulation design, 105 people without ADHD and 98 adults with ADHD, in one country."
+    },
+    {
+      "n": 5,
+      "authors": "Masuch TV, et al.",
+      "year": 2019,
+      "title": "Internalized stigma, anticipated discrimination and perceived public stigma in adults with ADHD",
+      "journal": "ADHD Attention Deficit and Hyperactivity Disorders 11:211-20",
+      "pmid": "30341693",
+      "doi": "10.1007/s12402-018-0274-9",
+      "evidence_label": "Limited",
+      "label_note": "Cross-sectional, 104 adults from clinics and self-help groups."
+    },
+    {
+      "n": 6,
+      "authors": "McIntosh CK, et al.",
+      "year": 2023,
+      "title": "Thriving at work with ADHD: antecedents and outcomes of proactive disclosure",
+      "journal": "Equality, Diversity and Inclusion 42(2):228-47",
+      "pmid": null,
+      "doi": "10.1108/EDI-02-2022-0033",
+      "evidence_label": "Limited",
+      "label_note": "Online survey of 166 working adults."
+    },
+    {
+      "n": 7,
+      "authors": "Mazur E",
+      "year": 2026,
+      "title": "Emerging adults' identity and disclosure of ADHD in social relationships",
+      "journal": "New Ideas in Psychology 80:101213",
+      "pmid": null,
+      "doi": "10.1016/j.newideapsych.2025.101213",
+      "evidence_label": "Limited",
+      "label_note": "Small exploratory online survey of people aged 18-29; abstract not reached."
+    },
+    {
+      "n": 8,
+      "authors": "Jastrowski, et al.",
+      "year": 2007,
+      "title": "Disclosure of attention-deficit/hyperactivity disorder may minimize risk of social rejection",
+      "journal": "Psychiatry 70(3):274-82",
+      "pmid": null,
+      "doi": "10.1521/psyc.2007.70.3.274",
+      "evidence_label": "Limited",
+      "label_note": "Single vignette experiment, 306 young adults."
+    },
+    {
+      "n": 9,
+      "authors": "Yilmaz R, Kavak Budak F",
+      "year": 2026,
+      "title": "The effect of cognitive behavioural therapy-based psychoeducation provided to children with attention deficit/hyperactivity disorder on internalized stigma and hope: a randomized controlled study",
+      "journal": "Psychology, Health & Medicine (online ahead of print)",
+      "pmid": "42554334",
+      "doi": "10.1080/13548506.2026.2714468",
+      "evidence_label": "Limited",
+      "label_note": "Single randomised trial of 145 children against a waiting list, self-reported outcomes; confirmed against PubMed abstract."
+    }
+  ],
+  "claims": [
+    {
+      "id": "stigma-and-telling-people-001",
+      "text": "Research cannot tell you whether to tell people, or how it will go.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-002",
+      "text": "Negative attitudes towards ADHD are common.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-003",
+      "text": "The stigma adults with ADHD notice most is doubt that ADHD is real.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-004",
+      "text": "Many adults with ADHD expect to be treated worse if others know.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-005",
+      "text": "In one written-scenario experiment, disclosing in advance softened readers' reactions.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "comparative",
+      "numbers": [
+        "one"
+      ],
+      "population": "young adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-006",
+      "text": "A 2012 review of research on children, teenagers and adults set out three kinds of stigma: public, self-stigma and courtesy stigma.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2012",
+        "three"
+      ],
+      "population": "children, teenagers and adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-007",
+      "text": "Stigma was linked to delayed treatment and support, narrower social lives, and lower self-esteem.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "children, teenagers and adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-008",
+      "text": "A 2022 systematic review of 10 recent studies from several countries concluded that community attitudes towards people with ADHD are mostly unfavourable.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2022",
+        "10 recent studies"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-009",
+      "text": "Better public knowledge of mental health might help, but the reviewers found no trials showing that it does.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": "might"
+    },
+    {
+      "id": "stigma-and-telling-people-010",
+      "text": "In a US national interview survey published in 2007, about two-thirds of adults said they had heard of ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2007",
+        "about two-thirds"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-011",
+      "text": "In that survey, fewer than half of adults could say anything specific about ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "fewer than half"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-012",
+      "text": "In a German study, 105 people without ADHD filled in standard ADHD questionnaires as if they had it.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "105 people"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-013",
+      "text": "Compared with 98 adults who had ADHD, these people overestimated problems, most strongly with hyperactivity, impulsivity, risky behaviour and functioning at work and school.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "98 adults"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-014",
+      "text": "The authors read this overestimation as a sign of stigmatising beliefs.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [],
+      "evidence_label": "Limited",
+      "hedge": "read this as"
+    },
+    {
+      "id": "stigma-and-telling-people-015",
+      "text": "People with ADHD symptoms of their own gave more accurate pictures.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-016",
+      "text": "In a German study of 104 adults with ADHD, 23% had high self-stigma.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "104 adults",
+        "23%"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "30341693"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-017",
+      "text": "In that study, 89% expected to be discriminated against in daily life and 69% perceived public stigma.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "89%",
+        "69%"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "30341693"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-018",
+      "text": "The stereotype perceived most often was doubt that ADHD is a genuine disorder.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "30341693"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-019",
+      "text": "Self-stigma and expected discrimination were linked with more severe symptoms, more distress, lower self-esteem, more impairment and lower quality of life.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "30341693"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-020",
+      "text": "Stigma could worsen wellbeing, and people who are struggling more could feel more stigmatised, or both.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "could"
+    },
+    {
+      "id": "stigma-and-telling-people-021",
+      "text": "In a survey of 166 working adults with ADHD, those more conscious of stigma were less likely to disclose before problems arose.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "166 working adults"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-022",
+      "text": "Those who felt psychologically safe at work were more likely to disclose before problems arose.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "working adults",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-023",
+      "text": "Early disclosure was linked to feeling they were thriving.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "working adults",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-024",
+      "text": "A small 2026 survey of young adults aged 18 to 29 looked at how they decide whom to tell.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2026",
+        "18 to 29"
+      ],
+      "population": "young adults",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-025",
+      "text": "Both the 2026 survey and the 166-person survey were snapshots of self-selected volunteers.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [
+        "166"
+      ],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-026",
+      "text": "In a vignette study of 306 young adults, disclosing ADHD in advance was linked to much less socially rejecting attitudes (d = -0.95, a large difference).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "306 young adults",
+        "d = -0.95"
+      ],
+      "population": "young adults",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-027",
+      "text": "That vignette study was published in 2007, so attitudes may have changed since.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [
+        "2007"
+      ],
+      "population": "young adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "may have"
+    },
+    {
+      "id": "stigma-and-telling-people-028",
+      "text": "Reactions to a written description are not the same as reactions from a real manager or friend.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-029",
+      "text": "It is plausible that years of criticism for forgetting, lateness or restlessness, before anyone named ADHD, feed self-stigma.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "plausible"
+    },
+    {
+      "id": "stigma-and-telling-people-030",
+      "text": "Interview studies of late-diagnosed adults describe this pattern.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "late-diagnosed adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-031",
+      "text": "No study found measured how much this contributes to self-stigma.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-032",
+      "text": "No study followed people who did and did not disclose at work to compare what happened next.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-033",
+      "text": "The outcome of disclosure probably depends heavily on the workplace, the person told and the country's legal protections.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "probably"
+    },
+    {
+      "id": "stigma-and-telling-people-034",
+      "text": "In Turkiye, 145 children with ADHD were randomly assigned to an 8-session, nurse-led CBT-based psychoeducation programme or to a waiting list.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "number",
+      "numbers": [
+        "145 children",
+        "8-session"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "42554334"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-035",
+      "text": "In that trial, internalised stigma fell and hope rose more in the programme group.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "42554334"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-036",
+      "text": "That was a single, unblinded trial with self-reported outcomes.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [
+        "single"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "42554334"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-037",
+      "text": "No trial of an intervention to reduce public stigma, or self-stigma in adults, was found.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-038",
+      "text": "Most studies on this page come from Germany and the US.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-039",
+      "text": "How stigma differs by culture, ethnicity or gender is barely studied.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-040",
+      "text": "Much of the shame many adults with ADHD feel has roots outside them, in common public beliefs that ADHD is not real or is worse than it is.",
+      "section_heading": "## What this means for you",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "suggests"
+    },
+    {
+      "id": "stigma-and-telling-people-041",
+      "text": "Adults with ADHD in one study shared an expectation of being judged.",
+      "section_heading": "## What this means for you",
+      "type": "descriptive",
+      "numbers": [
+        "one"
+      ],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "stigma-and-telling-people-042",
+      "text": "Research suggests people disclose more where they feel safe to speak up.",
+      "section_heading": "## What this means for you",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "suggests"
+    },
+    {
+      "id": "stigma-and-telling-people-043",
+      "text": "One survey linked early disclosure with feeling they were thriving, but it cannot predict any one conversation.",
+      "section_heading": "## What this means for you",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "cannot predict"
+    }
+  ]
+}

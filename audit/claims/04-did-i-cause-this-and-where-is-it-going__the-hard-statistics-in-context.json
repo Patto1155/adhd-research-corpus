@@ -1,0 +1,1334 @@
+{
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "title": "Will ADHD shorten my life? The hard statistics in context",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Dalsgaard S, et al",
+      "year": 2015,
+      "title": "Mortality in children, adolescents, and adults with attention deficit hyperactivity disorder: a nationwide cohort study",
+      "journal": "Lancet",
+      "pmid": "25726514",
+      "doi": "10.1016/S0140-6736(14)61684-6",
+      "evidence_label": "Strong",
+      "label_note": "national registry cohort, but young cohort and diagnosed cases only"
+    },
+    {
+      "n": 2,
+      "authors": "Corrigan L, et al",
+      "year": 2026,
+      "title": "Mortality among people with attention-deficit/hyperactivity disorder: a systematic review and meta-analysis",
+      "journal": "JAMA Netw Open",
+      "pmid": "42895743",
+      "doi": "10.1001/jamanetworkopen.2026.39448",
+      "evidence_label": "Moderate",
+      "label_note": "19 observational studies with substantial heterogeneity; the medication figure rests on 3 studies"
+    },
+    {
+      "n": 3,
+      "authors": "Catalá-López F, et al",
+      "year": 2022,
+      "title": "Mortality in persons with autism spectrum disorder or attention-deficit/hyperactivity disorder: a systematic review and meta-analysis",
+      "journal": "JAMA Pediatr",
+      "pmid": "35157020",
+      "doi": "10.1001/jamapediatrics.2021.6401",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis; ADHD estimate from 8 studies with a wide confidence interval (1.13 to 4.02)"
+    },
+    {
+      "n": 4,
+      "authors": "O'Nions E, et al",
+      "year": 2025,
+      "title": "Life expectancy and years of life lost for adults with diagnosed ADHD in the UK: matched cohort study",
+      "journal": "Br J Psychiatry",
+      "pmid": "39844532",
+      "doi": "10.1192/bjp.2024.199",
+      "evidence_label": "Moderate",
+      "label_note": "large primary-care cohort, diagnosed adults only, no cause-of-death data"
+    },
+    {
+      "n": 5,
+      "authors": "Barkley RA, et al",
+      "year": 2019,
+      "title": "Hyperactive child syndrome and estimated life expectancy at young adult follow-up: the role of ADHD persistence and other potential predictors",
+      "journal": "J Atten Disord",
+      "pmid": "30526189",
+      "doi": "10.1177/1087054718816164",
+      "evidence_label": "Limited",
+      "label_note": "actuarial calculator estimate in one clinical cohort (131 followed-up cases, 71 controls); no deaths observed"
+    },
+    {
+      "n": 6,
+      "authors": "Vaa T",
+      "year": 2014,
+      "title": "ADHD and relative risk of accidents in road traffic: a meta-analysis",
+      "journal": "Accid Anal Prev",
+      "pmid": "24238842",
+      "doi": "10.1016/j.aap.2013.10.003",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 16 studies with exposure and publication-bias adjustment"
+    },
+    {
+      "n": 7,
+      "authors": "Chang Z, et al",
+      "year": 2017,
+      "title": "Association between medication use for attention-deficit/hyperactivity disorder and risk of motor vehicle crashes",
+      "journal": "JAMA Psychiatry",
+      "pmid": "28492937",
+      "doi": "10.1001/jamapsychiatry.2017.0659",
+      "evidence_label": "Strong",
+      "label_note": "2.3 million people, within-person design for the medication comparison"
+    },
+    {
+      "n": 8,
+      "authors": "Ruiz-Goikoetxea M, et al",
+      "year": 2018,
+      "title": "Risk of unintentional injuries in children and adolescents with ADHD and the impact of ADHD medications: a systematic review and meta-analysis",
+      "journal": "Neurosci Biobehav Rev",
+      "pmid": "29162520",
+      "doi": "10.1016/j.neubiorev.2017.11.007",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 28 studies (pooled odds ratio 1.53), children and adolescents"
+    },
+    {
+      "n": 9,
+      "authors": "Septier M, et al",
+      "year": 2019,
+      "title": "Association between suicidal spectrum behaviors and attention-deficit/hyperactivity disorder: a systematic review and meta-analysis",
+      "journal": "Neurosci Biobehav Rev",
+      "pmid": "31129238",
+      "doi": "10.1016/j.neubiorev.2019.05.022",
+      "evidence_label": "Moderate",
+      "label_note": "for attempts (44 datasets), **Limited** for deaths (4 datasets, very wide interval)"
+    },
+    {
+      "n": 10,
+      "authors": "Levine SZ, et al",
+      "year": 2023,
+      "title": "Adult attention-deficit/hyperactivity disorder and the risk of dementia",
+      "journal": "JAMA Netw Open",
+      "pmid": "37847497",
+      "doi": "10.1001/jamanetworkopen.2023.38088",
+      "evidence_label": "Limited",
+      "label_note": "single observational cohort with 730 exposed people"
+    },
+    {
+      "n": 11,
+      "authors": "Dobrosavljevic M, et al",
+      "year": 2022,
+      "title": "Attention-deficit/hyperactivity disorder as a risk factor for dementia and mild cognitive impairment: a population-based register study",
+      "journal": "Eur Psychiatry",
+      "pmid": "34924079",
+      "doi": null,
+      "evidence_label": "Moderate",
+      "label_note": "national registry, association largely explained by psychiatric conditions"
+    },
+    {
+      "n": 12,
+      "authors": "Becker S, et al",
+      "year": 2023,
+      "title": "Risk of neurodegenerative disease or dementia in adults with attention-deficit/hyperactivity disorder: a systematic review",
+      "journal": "Front Psychiatry",
+      "pmid": "37663597",
+      "doi": "10.3389/fpsyt.2023.1158546",
+      "evidence_label": "Limited",
+      "label_note": "narrative synthesis of 7 studies, no pooling possible"
+    },
+    {
+      "n": 13,
+      "authors": "Baiamonte L, et al",
+      "year": 2026,
+      "title": "Attention deficit/hyperactivity disorder and risk of dementia: a systematic review and meta-analysis",
+      "journal": "Brain Sci",
+      "pmid": "42352655",
+      "doi": "10.3390/brainsci16060646",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of only five studies, likely overlapping with those cited above"
+    },
+    {
+      "n": 14,
+      "authors": "Bauer-Negrini G, et al",
+      "year": 2026,
+      "title": "Attention-deficit/hyperactivity disorder and late-life cognitive impairment",
+      "journal": "JAMA Psychiatry",
+      "pmid": "42842281",
+      "doi": "10.1001/jamapsychiatry.2026.3165",
+      "evidence_label": "Moderate",
+      "label_note": "US cohort of 187,341 adults aged 50 and over (3,026 with ADHD) with health records and genetic scores; outcome includes mild cognitive impairment"
+    },
+    {
+      "n": 15,
+      "authors": "Li L, et al",
+      "year": 2024,
+      "title": "ADHD pharmacotherapy and mortality in individuals with ADHD",
+      "journal": "JAMA",
+      "pmid": "38470385",
+      "doi": "10.1001/jama.2024.0851",
+      "evidence_label": "Moderate",
+      "label_note": "target-trial emulation in 148,578 people, observational"
+    },
+    {
+      "n": 16,
+      "authors": "Zhang L, et al",
+      "year": 2025,
+      "title": "ADHD drug treatment and risk of suicidal behaviours, substance misuse, accidental injuries, transport accidents, and criminality: emulation of target trials",
+      "journal": "BMJ",
+      "pmid": "40803836",
+      "doi": "10.1136/bmj-2024-083658",
+      "evidence_label": "Moderate",
+      "label_note": "national registry, observational; a published correction relabels figure 2"
+    },
+    {
+      "n": 17,
+      "authors": "Zhang L, et al",
+      "year": 2022,
+      "title": "Attention-deficit/hyperactivity disorder and Alzheimer's disease and any dementia: a multi-generation cohort study in Sweden",
+      "journal": "Alzheimers Dement",
+      "pmid": "34498801",
+      "doi": "10.1002/alz.12462",
+      "evidence_label": "Moderate",
+      "label_note": "multi-generation registry; published online 2021"
+    }
+  ],
+  "claims": [
+    {
+      "id": "the-hard-statistics-in-context-001",
+      "text": "A Danish study of about 1.92 million people, including 32,061 with ADHD, found people with ADHD died at a rate of 5.85 per 10,000 person-years, against 2.21 for people without ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "1.92 million",
+        "32,061",
+        "5.85",
+        "2.21"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "25726514"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-002",
+      "text": "That is about 6 deaths against about 2 among 10,000 people in a year, a rate ratio of 2.07 after adjustment.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "6",
+        "2",
+        "10,000",
+        "2.07"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "25726514"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-003",
+      "text": "Accidents were the most common cause of death: of 79 deaths with a known cause, 54 were from unnatural causes and 42 of them were accidents.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "79",
+        "54",
+        "42"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "25726514"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-004",
+      "text": "The Danish cohort was young (the oldest were 32 at the end of follow-up), so it mostly describes deaths in childhood and early adulthood.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [
+        "32"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "25726514"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-005",
+      "text": "When people with co-occurring oppositional defiant, conduct or substance use disorders were removed, the rate ratio fell from 2.07 to 1.50.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "2.07",
+        "1.50"
+      ],
+      "population": "people with ADHD",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "25726514"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-006",
+      "text": "The excess mortality was larger in people diagnosed as adults, and larger in girls and women than in boys and men.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "25726514"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-007",
+      "text": "After those exclusions the rate ratio was 2.85 for girls and women and 1.27 for boys and men, and the range of uncertainty for boys and men included no difference.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "2.85",
+        "1.27"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "25726514"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-008",
+      "text": "A 2026 meta-analysis of 19 studies covering about 16 million people found a hazard ratio of 1.71 for death from any cause, a rate about 70% higher.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "19",
+        "16 million",
+        "1.71",
+        "70%"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "42895743"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-009",
+      "text": "Death from suicide was about 90% higher, death from injury about 55% higher, and death from natural causes about 27% higher, though the natural-cause figure rests on only three studies.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "90%",
+        "55%",
+        "27%",
+        "three"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "42895743"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-010",
+      "text": "A 2022 meta-analysis found a similar result (relative risk 2.13, 8 studies) with a wide margin of uncertainty.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2.13",
+        "8"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "35157020"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-011",
+      "text": "Neither the 2026 nor the 2022 meta-analysis abstract gave a pooled absolute risk.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [
+        2,
+        3
+      ],
+      "pmids": [
+        "42895743",
+        "35157020"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-012",
+      "text": "A UK study of 30,039 adults with an ADHD diagnosis estimated life expectancy at 73.3 years for men with ADHD against 80.0 for comparison men, 6.8 years less.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "30,039",
+        "73.3",
+        "80.0",
+        "6.8"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "39844532"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-013",
+      "text": "For women, the same UK study estimated life expectancy at 75.2 years against 83.8, 8.6 years less.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "75.2",
+        "83.8",
+        "8.6"
+      ],
+      "population": "women",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "39844532"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-014",
+      "text": "The UK authors say the gap probably overstates the gap for everyone with ADHD, because most adults with ADHD in the UK are undiagnosed.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "39844532"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "probably"
+    },
+    {
+      "id": "the-hard-statistics-in-context-015",
+      "text": "The UK authors say the gap is unlikely to be caused by ADHD itself.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "39844532"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "unlikely"
+    },
+    {
+      "id": "the-hard-statistics-in-context-016",
+      "text": "The '13 years' figure is a calculator estimate from a Milwaukee cohort of children diagnosed with hyperactivity in 1978-80, of whom 131 were reassessed at an average age of 27, with 71 comparison people; no deaths were counted.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "131",
+        "71",
+        "27"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "30526189"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-017",
+      "text": "The Milwaukee abstract gives an estimated 9.5 fewer years of healthy life and 8.4 fewer years of total life for the childhood group, and a 12.7-year reduction for those whose ADHD persisted into adulthood.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "9.5",
+        "8.4",
+        "12.7"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "30526189"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-018",
+      "text": "The lead author's summaries describe the persistent group's figures as 12.7 healthy and 11.1 total years; the 11.1 figure is not in the abstract.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "12.7",
+        "11.1"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "30526189"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-019",
+      "text": "The Milwaukee clinical sample is mostly boys and more severe than ADHD in the community.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "30526189"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-020",
+      "text": "A meta-analysis of 16 studies found drivers with ADHD had about 1.36 times the crash risk, or 1.23 after accounting for how much people drive.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "16",
+        "1.36",
+        "1.23"
+      ],
+      "population": "drivers",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "24238842"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-021",
+      "text": "There is some evidence that the excess crash risk was larger in drivers who also had conduct problems.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "drivers",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "24238842"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "some evidence"
+    },
+    {
+      "id": "the-hard-statistics-in-context-022",
+      "text": "In US insurance data on 2.3 million people with ADHD, crash-related emergency visits were about 1.5 times as common as in matched people without ADHD (odds ratios 1.49 for men and 1.44 for women).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2.3 million",
+        "1.5",
+        "1.49",
+        "1.44"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "28492937"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-023",
+      "text": "About 0.5% of people with ADHD had at least one crash-related emergency visit during follow-up.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "0.5%"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "28492937"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-024",
+      "text": "Children and teenagers with ADHD had about 1.5 times the odds of unintentional injury.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "1.5"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "29162520"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-025",
+      "text": "No absolute injury rate was given in the abstracts checked for that meta-analysis.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "29162520"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-026",
+      "text": "Death by suicide was about 90% more common in people with ADHD in the 2026 meta-analysis of 19 studies.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "90%",
+        "19"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "42895743"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-027",
+      "text": "A 2019 meta-analysis gave a much higher odds ratio of 6.7 for suicide deaths, from only four datasets, with a range of 3.24 to 17.39.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "6.7",
+        "four",
+        "3.24",
+        "17.39"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "31129238"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-028",
+      "text": "The older 2019 figure probably reflects few, smaller studies of mixed design, so the newer, larger estimate is the more reliable guide.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "probably"
+    },
+    {
+      "id": "the-hard-statistics-in-context-029",
+      "text": "The 2019 review found suicide attempts were about 2.4 times as likely in people with ADHD, across 44 datasets.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2.4",
+        "44"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "31129238"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-030",
+      "text": "Absolute figures for suicide attempts or suicide deaths in people with ADHD were not found in the sources checked.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "31129238"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-031",
+      "text": "In an Israeli health-insurance cohort of 109,218 people born 1933-52, dementia was diagnosed in 13.2% of the 730 people with adult ADHD and 7.0% of those without, over up to 17 years (adjusted hazard ratio 2.77).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "109,218",
+        "13.2%",
+        "730",
+        "7.0%",
+        "17",
+        "2.77"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "37847497"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-032",
+      "text": "No clear increase in dementia was seen in people with ADHD prescribed stimulants in the Israeli cohort.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "37847497"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-033",
+      "text": "In a Swedish study of 3.6 million people born 1932-63, the dementia hazard ratio was 2.92 when adjusted only for sex and birth year.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "3.6 million",
+        "2.92"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [
+        "34924079"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-034",
+      "text": "The Swedish dementia risk weakened to a hazard ratio of 1.62 once depression, anxiety, substance use disorder and bipolar disorder were taken into account.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "1.62"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [
+        "34924079"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-035",
+      "text": "No absolute dementia rates were given in the Swedish study's abstract.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [
+        "34924079"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-036",
+      "text": "A 2023 systematic review judged the dementia evidence too varied to combine.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [
+        12
+      ],
+      "pmids": [
+        "37663597"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-037",
+      "text": "A 2026 meta-analysis of four cohort studies and one case-control study pooled a hazard ratio of 2.52 for dementia from any cause.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "four",
+        "one",
+        "2.52"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        13
+      ],
+      "pmids": [
+        "42352655"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-038",
+      "text": "The cohorts in that 2026 meta-analysis total about 3.7 million people.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "3.7 million"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        13
+      ],
+      "pmids": [
+        "42352655"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-039",
+      "text": "In 187,341 US adults aged 50 and over, followed for about 10 years on average, cognitive impairment was diagnosed in 6.7% of those with ADHD against 3.4% of those without (hazard ratio 4.60).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "187,341",
+        "50",
+        "10",
+        "6.7%",
+        "3.4%",
+        "4.60"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        14
+      ],
+      "pmids": [
+        "42842281"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-040",
+      "text": "Further adjustment for other health conditions, education and health care use weakened the cognitive-impairment link but did not remove it.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        14
+      ],
+      "pmids": [
+        "42842281"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-041",
+      "text": "A higher genetic risk score for ADHD went with more cognitive impairment (hazard ratio 1.35, highest against lowest fifth).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "1.35",
+        "fifth"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        14
+      ],
+      "pmids": [
+        "42842281"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-042",
+      "text": "Early dementia can be mislabelled as late-appearing ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "can"
+    },
+    {
+      "id": "the-hard-statistics-in-context-043",
+      "text": "The Israeli study found some evidence of this reverse direction, described as mild.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "37847497"
+      ],
+      "evidence_label": "Limited",
+      "hedge": "some evidence"
+    },
+    {
+      "id": "the-hard-statistics-in-context-044",
+      "text": "Estimates of the dementia link range from a hazard ratio of 1.62 once other psychiatric conditions are accounted for to 4.60 for any cognitive impairment.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "number",
+      "numbers": [
+        "1.62",
+        "4.60"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        11,
+        14
+      ],
+      "pmids": [
+        "34924079",
+        "42842281"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-045",
+      "text": "Parents of people with ADHD had a higher dementia risk in the Swedish multi-generation study, though only 0.17% of the parents were diagnosed with dementia.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "number",
+      "numbers": [
+        "0.17%"
+      ],
+      "population": "parents",
+      "ref_numbers": [
+        17
+      ],
+      "pmids": [
+        "34498801"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-046",
+      "text": "Some of the Swedish dementia link also runs in families.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "parents",
+      "ref_numbers": [
+        17
+      ],
+      "pmids": [
+        "34498801"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "some"
+    },
+    {
+      "id": "the-hard-statistics-in-context-047",
+      "text": "Several findings point to modifiable risks rather than fixed fate.",
+      "section_heading": "### Which risks can change",
+      "type": "causal",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-048",
+      "text": "The Danish excess shrank by about half once co-occurring conduct and substance use disorders were removed.",
+      "section_heading": "### Which risks can change",
+      "type": "number",
+      "numbers": [
+        "half"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "25726514"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-049",
+      "text": "The UK authors attribute the gap to unmet support and treatment needs and to modifiable risk factors, and call for action on them.",
+      "section_heading": "### Which risks can change",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "39844532"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-050",
+      "text": "In Sweden, people who started ADHD medication had a two-year death risk of 39.1 per 10,000, against 48.1 per 10,000 for those who did not.",
+      "section_heading": "### Which risks can change",
+      "type": "number",
+      "numbers": [
+        "39.1 per 10,000",
+        "48.1 per 10,000"
+      ],
+      "population": "people with ADHD",
+      "ref_numbers": [
+        15
+      ],
+      "pmids": [
+        "38470385"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-051",
+      "text": "Starting ADHD medication was associated with about 9 fewer deaths per 10,000 people.",
+      "section_heading": "### Which risks can change",
+      "type": "comparative",
+      "numbers": [
+        "9"
+      ],
+      "population": "people with ADHD",
+      "ref_numbers": [
+        15
+      ],
+      "pmids": [
+        "38470385"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-052",
+      "text": "The drop in deaths was in unnatural causes such as injuries and poisoning, not natural causes, and was weaker at five years.",
+      "section_heading": "### Which risks can change",
+      "type": "comparative",
+      "numbers": [
+        "five years"
+      ],
+      "population": "people with ADHD",
+      "ref_numbers": [
+        15
+      ],
+      "pmids": [
+        "38470385"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-053",
+      "text": "Suicidal behaviour was less frequent after starting medication (14.5 against 16.9 events per 1,000 person-years).",
+      "section_heading": "### Which risks can change",
+      "type": "comparative",
+      "numbers": [
+        "14.5",
+        "16.9",
+        "1,000"
+      ],
+      "population": "people with ADHD",
+      "ref_numbers": [
+        16
+      ],
+      "pmids": [
+        "40803836"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-054",
+      "text": "These medication studies are observational, so they show association, not proof.",
+      "section_heading": "### Which risks can change",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "people with ADHD",
+      "ref_numbers": [
+        15,
+        16
+      ],
+      "pmids": [
+        "38470385",
+        "40803836"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-055",
+      "text": "The 2026 meta-analysis found a lower death rate in people taking medication, but this rested on only 3 of its 19 studies.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [
+        "3",
+        "19"
+      ],
+      "population": "people with ADHD",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "42895743"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-056",
+      "text": "Observational findings like these cannot show that medication itself reduces deaths.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "people with ADHD",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "cannot show"
+    },
+    {
+      "id": "the-hard-statistics-in-context-057",
+      "text": "Diagnosed people tend to have more severe ADHD and more co-occurring conditions, so the gap for everyone with ADHD is probably smaller.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "people with ADHD",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "tend to; probably"
+    },
+    {
+      "id": "the-hard-statistics-in-context-058",
+      "text": "Nearly every study counts diagnosed people.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "people with ADHD",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-059",
+      "text": "No study can separate ADHD itself from the things that travel with it, such as other diagnoses, smoking, poverty and exclusion from school or work.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-060",
+      "text": "Causes of death were not available in the UK study.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "39844532"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-061",
+      "text": "Estimates of the dementia link differ partly because studies disagree on whether psychiatric conditions are confounders or steps on the path from ADHD.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        11,
+        14
+      ],
+      "pmids": [
+        "34924079",
+        "42842281"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-062",
+      "text": "The data come from Denmark, Sweden, the UK, the US and Israel, mostly from particular decades.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "the-hard-statistics-in-context-063",
+      "text": "The 6.8 and 8.6 year figures are the best measured estimates for diagnosed adults in the UK, with the authors' own warning that they probably overstate the gap.",
+      "section_heading": "## What this means for you",
+      "type": "number",
+      "numbers": [
+        "6.8",
+        "8.6"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "39844532"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "probably"
+    },
+    {
+      "id": "the-hard-statistics-in-context-064",
+      "text": "The extra risk is concentrated in accidents, injury, suicide, substance use and untreated co-occurring conditions, and several of these can change.",
+      "section_heading": "## What this means for you",
+      "type": "causal",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "can"
+    },
+    {
+      "id": "the-hard-statistics-in-context-065",
+      "text": "These are averages across thousands of people and cannot predict any one person's life.",
+      "section_heading": "## What this means for you",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    }
+  ]
+}

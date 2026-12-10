@@ -1,0 +1,833 @@
+{
+  "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+  "title": "Why is my ADHD so different from someone else's?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "American Psychiatric Association",
+      "year": 2022,
+      "title": null,
+      "journal": "Diagnostic and Statistical Manual of Mental Disorders",
+      "pmid": null,
+      "doi": null,
+      "evidence_label": "Consensus definition",
+      "label_note": "not an evidence summary. The presentation names follow DSM-5-TR as cited elsewhere in these pages; the reason for the \"presentation\" wording was confirmed from published summaries of the DSM-5 changes, not the manual itself."
+    },
+    {
+      "n": 2,
+      "authors": "Willcutt EG, et al.",
+      "year": 2005,
+      "title": "Validity of the executive function theory of attention-deficit/hyperactivity disorder: a meta-analytic review",
+      "journal": "Biological Psychiatry",
+      "pmid": "15950006",
+      "doi": "10.1016/j.biopsych.2005.02.006",
+      "evidence_label": "Strong",
+      "label_note": "meta-analysis of 83 studies."
+    },
+    {
+      "n": 3,
+      "authors": "Nigg JT, et al.",
+      "year": 2005,
+      "title": "Causal heterogeneity in attention-deficit/hyperactivity disorder: do we need neuropsychologically impaired subtypes?",
+      "journal": "Biological Psychiatry",
+      "pmid": "15949992",
+      "doi": "10.1016/j.biopsych.2004.08.025",
+      "evidence_label": "Expert review",
+      "label_note": "influential argument from overlap in group data, not a new study."
+    },
+    {
+      "n": 4,
+      "authors": "Sonuga-Barke EJS",
+      "year": 2003,
+      "title": "The dual pathway model of AD/HD: an elaboration of neuro-developmental characteristics",
+      "journal": "Neuroscience and Biobehavioral Reviews",
+      "pmid": "14624804",
+      "doi": "10.1016/j.neubiorev.2003.08.005",
+      "evidence_label": "Expert review",
+      "label_note": "theoretical paper describing the model, not testing it."
+    },
+    {
+      "n": 5,
+      "authors": "Sonuga-Barke E, et al.",
+      "year": 2010,
+      "title": "Beyond the dual pathway model: evidence for the dissociation of timing, inhibitory, and delay-related impairments in attention-deficit/hyperactivity disorder",
+      "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
+      "pmid": "20410727",
+      "doi": "10.1016/j.jaac.2009.12.018",
+      "evidence_label": "Limited",
+      "label_note": "one study, 71 children with ADHD, 71 siblings and 50 controls."
+    },
+    {
+      "n": 6,
+      "authors": "Fair DA, et al.",
+      "year": 2012,
+      "title": "Distinct neuropsychological subgroups in typically developing youth inform heterogeneity in children with ADHD",
+      "journal": "PNAS",
+      "pmid": "22474392",
+      "doi": "10.1073/pnas.1115365109",
+      "evidence_label": "Moderate",
+      "label_note": "single dataset."
+    },
+    {
+      "n": 7,
+      "authors": "Demontis D, et al.",
+      "year": 2023,
+      "title": "Genome-wide analyses of ADHD identify 27 risk loci, refine the genetic architecture and implicate several cognitive domains",
+      "journal": "Nature Genetics",
+      "pmid": "36702997",
+      "doi": "10.1038/s41588-022-01285-8",
+      "evidence_label": "Strong",
+      "label_note": "genome-wide meta-analysis, 38,691 people with ADHD."
+    },
+    {
+      "n": 8,
+      "authors": "Kofler MJ, et al.",
+      "year": 2013,
+      "title": "Reaction time variability in ADHD: a meta-analytic review of 319 studies",
+      "journal": "Clinical Psychology Review",
+      "pmid": "23872284",
+      "doi": "10.1016/j.cpr.2013.06.001",
+      "evidence_label": "Strong",
+      "label_note": "large meta-analysis, mostly children."
+    },
+    {
+      "n": 9,
+      "authors": "Samea F, et al.",
+      "year": 2019,
+      "title": "Brain alterations in children/adolescents with ADHD revisited: a neuroimaging meta-analysis of 96 structural and functional studies",
+      "journal": "Neuroscience and Biobehavioral Reviews",
+      "pmid": "30790635",
+      "doi": "10.1016/j.neubiorev.2019.02.011",
+      "evidence_label": "Moderate",
+      "label_note": "coordinate meta-analysis; null main result."
+    },
+    {
+      "n": 10,
+      "authors": "Wolfers T, et al.",
+      "year": 2020,
+      "title": "Individual differences v. the average patient: mapping the heterogeneity in ADHD using normative models",
+      "journal": "Psychological Medicine",
+      "pmid": "30782224",
+      "doi": "10.1017/S0033291719000084",
+      "evidence_label": "Moderate",
+      "label_note": "153 adults with persistent ADHD and 146 controls."
+    },
+    {
+      "n": 11,
+      "authors": "Segal A, et al.",
+      "year": 2023,
+      "title": "Regional, circuit and network heterogeneity of brain abnormalities in psychiatric disorders",
+      "journal": "Nature Neuroscience",
+      "pmid": "37580620",
+      "doi": "10.1038/s41593-023-01404-6",
+      "evidence_label": "Moderate",
+      "label_note": "normative modelling across six conditions; the 7% figure is across all six, not ADHD alone."
+    },
+    {
+      "n": 12,
+      "authors": "Pulini AA, et al.",
+      "year": 2019,
+      "title": "Classification accuracy of neuroimaging biomarkers in attention-deficit/hyperactivity disorder: effects of sample size and circular analysis",
+      "journal": "Biological Psychiatry: Cognitive Neuroscience and Neuroimaging",
+      "pmid": "30064848",
+      "doi": "10.1016/j.bpsc.2018.06.003",
+      "evidence_label": "Moderate",
+      "label_note": "methodological review of 69 classification studies."
+    },
+    {
+      "n": 13,
+      "authors": "Brown MR, et al.",
+      "year": 2012,
+      "title": "ADHD-200 Global Competition: diagnosing ADHD using personal characteristic data can outperform resting state fMRI measurements",
+      "journal": "Frontiers in Systems Neuroscience",
+      "pmid": "23060754",
+      "doi": "10.3389/fnsys.2012.00069",
+      "evidence_label": "Moderate",
+      "label_note": "one team's competition entry, 973 participants."
+    },
+    {
+      "n": 14,
+      "authors": "Pan N, et al.",
+      "year": 2026,
+      "title": "Mapping ADHD heterogeneity and biotypes by topological deviations in morphometric similarity networks",
+      "journal": "JAMA Psychiatry",
+      "pmid": "41739459",
+      "doi": "10.1001/jamapsychiatry.2026.0001",
+      "evidence_label": "Limited",
+      "label_note": "one new study with internal validation; not yet independently replicated."
+    },
+    {
+      "n": 15,
+      "authors": "Nigg JT, et al.",
+      "year": 2020,
+      "title": "Toward a revised nosology for attention-deficit/hyperactivity disorder heterogeneity",
+      "journal": "Biological Psychiatry: Cognitive Neuroscience and Neuroimaging",
+      "pmid": "32305325",
+      "doi": "10.1016/j.bpsc.2020.02.005",
+      "evidence_label": "Moderate",
+      "label_note": "narrative review."
+    }
+  ],
+  "claims": [
+    {
+      "id": "why-no-two-adhd-brains-are-alike-001",
+      "text": "ADHD is diagnosed from lists of inattentive and hyperactive-impulsive symptoms, and the DSM describes presentations as predominantly inattentive, predominantly hyperactive-impulsive, or combined, which can change over time.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [],
+      "evidence_label": "Consensus definition",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-002",
+      "text": "A meta-analysis of 83 studies, covering 3,734 people with ADHD and 2,969 without, found average weaknesses in executive functions.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "83",
+        "3,734",
+        "2,969"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "15950006"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-003",
+      "text": "The executive-function differences were medium-sized (d = 0.46 to 0.69).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "0.46",
+        "0.69"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "15950006"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-004",
+      "text": "By this page's own calculation, the two groups' scores overlap by roughly 73-82%.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "73-82%"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "15950006"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-005",
+      "text": "The authors concluded that executive weaknesses are 'neither necessary nor sufficient' to cause all ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "15950006"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-006",
+      "text": "Not everyone with ADHD shows executive weaknesses on tests.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "15950006"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-007",
+      "text": "A companion review argued that executive weaknesses may mark only a subgroup and proposed defining an 'executive deficit' subtype for research.",
+      "section_heading": "## What the evidence shows",
+      "type": "recommendation",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "15949992"
+      ],
+      "evidence_label": "Expert review",
+      "hedge": "may"
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-008",
+      "text": "The 'dual pathway' model proposes at least two partly separate routes to ADHD: executive difficulties, and motivation with a dislike of waiting.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "14624804"
+      ],
+      "evidence_label": "Expert review",
+      "hedge": "proposes"
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-009",
+      "text": "A later study of 71 children with ADHD found that difficulties with timing formed a third, separate component.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "71",
+        "third"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "20410727"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-010",
+      "text": "Having one difficulty did not make having another more likely than chance.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "20410727"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-011",
+      "text": "Children without ADHD also fell into distinct subgroups, and the subgroups found in ADHD largely mirrored them.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "22474392"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-012",
+      "text": "The ways people with ADHD differ from each other are much like the ways everyone differs.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "22474392"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-013",
+      "text": "An estimated 84-98% of the genetic variants that influence ADHD also influence other psychiatric conditions.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "84-98%"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "36702997"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-014",
+      "text": "The same genetic background can show up as different mixtures of traits.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "36702997"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-015",
+      "text": "People with ADHD respond with more variable reaction times: a meta-analysis of 319 studies found this in children and adolescents (g = 0.76) and adults (g = 0.46).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "319",
+        "0.76",
+        "0.46"
+      ],
+      "population": "children and adults",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "23872284"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-016",
+      "text": "Children with ADHD were only slightly more variable than children with other clinical conditions (g = 0.25, about 90% overlap by this page's calculation).",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "0.25",
+        "90%"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "23872284"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-017",
+      "text": "Adolescents and adults with ADHD could not be told apart from other clinical groups on reaction-time variability.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adolescents and adults",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "23872284"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-018",
+      "text": "A meta-analysis of 96 structural and functional imaging studies in young people (1,914 participants) found no brain region with consistent differences in its main analysis.",
+      "section_heading": "### Why a brain scan cannot sort individuals",
+      "type": "number",
+      "numbers": [
+        "96",
+        "1,914"
+      ],
+      "population": "young people",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "30790635"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-019",
+      "text": "The authors suggested this may reflect differences between patient groups and methods, or that ADHD depends more on brain networks than on single regions.",
+      "section_heading": "### Why a brain scan cannot sort individuals",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "young people",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "30790635"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "may"
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-020",
+      "text": "In 153 adults with ADHD and 146 without, individual deviations from normative brain charts were frequent in ADHD but rarely lined up.",
+      "section_heading": "### Why a brain scan cannot sort individuals",
+      "type": "number",
+      "numbers": [
+        "153",
+        "146"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "30782224"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-021",
+      "text": "Only in a few brain locations did more than 2% of the ADHD group share the same deviation.",
+      "section_heading": "### Why a brain scan cannot sort individuals",
+      "type": "number",
+      "numbers": [
+        "2%"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "30782224"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-022",
+      "text": "The ADHD group showed smaller average grey matter in the cerebellum and hippocampus, yet individuals only marginally reflected these group differences.",
+      "section_heading": "### Why a brain scan cannot sort individuals",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "30782224"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-023",
+      "text": "In a normative-modelling study of 1,294 people with one of six conditions and 1,465 without, a person's brain-volume deviations hit the same region in fewer than 7% of people with the same diagnosis.",
+      "section_heading": "### Why a brain scan cannot sort individuals",
+      "type": "number",
+      "numbers": [
+        "1,294",
+        "six",
+        "1,465",
+        "7%"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [
+        "37580620"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-024",
+      "text": "Deviations were more consistent at the level of whole networks than of single regions.",
+      "section_heading": "### Why a brain scan cannot sort individuals",
+      "type": "comparative",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [
+        "37580620"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-025",
+      "text": "A review of 69 brain-imaging classification studies found that some reported accuracies were inflated by circular analysis.",
+      "section_heading": "### Why a brain scan cannot sort individuals",
+      "type": "number",
+      "numbers": [
+        "69"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        12
+      ],
+      "pmids": [
+        "30064848"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-026",
+      "text": "In studies that kept test data separate, accuracy ranged from 60% to 80%.",
+      "section_heading": "### Why a brain scan cannot sort individuals",
+      "type": "number",
+      "numbers": [
+        "60%",
+        "80%"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        12
+      ],
+      "pmids": [
+        "30064848"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-027",
+      "text": "Smaller studies tended to report higher accuracy, a sign of bias.",
+      "section_heading": "### Why a brain scan cannot sort individuals",
+      "type": "comparative",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        12
+      ],
+      "pmids": [
+        "30064848"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "tended to"
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-028",
+      "text": "For comparison, 50% is what a coin toss would achieve when the two groups are the same size.",
+      "section_heading": "### Why a brain scan cannot sort individuals",
+      "type": "descriptive",
+      "numbers": [
+        "50%"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-029",
+      "text": "In the 2011 ADHD-200 competition, teams used resting-state scans from 973 young people to sort them into ADHD types or no ADHD.",
+      "section_heading": "### Why a brain scan cannot sort individuals",
+      "type": "number",
+      "numbers": [
+        "2011",
+        "973"
+      ],
+      "population": "young people",
+      "ref_numbers": [
+        13
+      ],
+      "pmids": [
+        "23060754"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-030",
+      "text": "The most accurate entry, at 62.5%, ignored the scans and used only age, sex, handedness, IQ and scanning site.",
+      "section_heading": "### Why a brain scan cannot sort individuals",
+      "type": "comparative",
+      "numbers": [
+        "62.5%"
+      ],
+      "population": "young people",
+      "ref_numbers": [
+        13
+      ],
+      "pmids": [
+        "23060754"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-031",
+      "text": "None of the same team's scan-based methods did as well.",
+      "section_heading": "### Why a brain scan cannot sort individuals",
+      "type": "comparative",
+      "numbers": [],
+      "population": "young people",
+      "ref_numbers": [
+        13
+      ],
+      "pmids": [
+        "23060754"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-032",
+      "text": "A 2026 study of 446 children with ADHD and 708 without described three biotypes, which it reported replicating in a second group of 554 children with ADHD.",
+      "section_heading": "### Why a brain scan cannot sort individuals",
+      "type": "number",
+      "numbers": [
+        "2026",
+        "446",
+        "708",
+        "three",
+        "554"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        14
+      ],
+      "pmids": [
+        "41739459"
+      ],
+      "evidence_label": "Limited",
+      "hedge": "reported"
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-033",
+      "text": "A review of subtyping research judged that an emotionally dysregulated profile is closest to being useful clinically.",
+      "section_heading": "### Why a brain scan cannot sort individuals",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        15
+      ],
+      "pmids": [
+        "32305325"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-034",
+      "text": "None of the proposed ADHD subtypes has been shown, in independent groups, to predict course or treatment response well enough for clinical use.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        14,
+        15
+      ],
+      "pmids": [
+        "41739459",
+        "32305325"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-035",
+      "text": "The larger and more careful the study, the smaller the differences tend to look.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        12
+      ],
+      "pmids": [
+        "30064848"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "tend to"
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-036",
+      "text": "Adult subgroup research is thinner, and the normative-modelling study in ADHD adults was modest in size.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "30782224"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-037",
+      "text": "Most of this evidence comes from children.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-038",
+      "text": "A normal result on one test or scan does not rule ADHD out, and an unusual result does not rule it in.",
+      "section_heading": "## What this means for you",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "why-no-two-adhd-brains-are-alike-039",
+      "text": "No single explanation is likely to describe a given person completely.",
+      "section_heading": "## What this means for you",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "likely"
+    }
+  ]
+}

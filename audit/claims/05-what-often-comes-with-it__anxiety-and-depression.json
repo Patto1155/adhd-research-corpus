@@ -1,0 +1,428 @@
+{
+  "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+  "title": "Anxiety and depression with ADHD: why are they so common?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Hartman CA, et al.",
+      "year": 2023,
+      "title": "Anxiety, mood, and substance use disorders in adult men and women with and without attention-deficit/hyperactivity disorder: a substantive and methodological overview",
+      "journal": "Neurosci Biobehav Rev",
+      "pmid": "37149075",
+      "doi": "10.1016/j.neubiorev.2023.105209",
+      "evidence_label": "Strong",
+      "label_note": "meta-analysis of studies with more than 10,000 participants each (550,748 with ADHD); confirmed against the PubMed abstract."
+    },
+    {
+      "n": 2,
+      "authors": "Chen Q, et al.",
+      "year": 2018,
+      "title": "Common psychiatric and metabolic comorbidity of adult attention-deficit/hyperactivity disorder: a population-based cross-sectional study",
+      "journal": "PLoS One",
+      "pmid": "30256837",
+      "doi": "10.1371/journal.pone.0204516",
+      "evidence_label": "Strong",
+      "label_note": "national registers, diagnosed cases only, one point in time; percentages from the open-access full text (Table 2)."
+    },
+    {
+      "n": 3,
+      "authors": "Riglin L, et al.",
+      "year": 2021,
+      "title": "ADHD and depression: investigating a causal explanation",
+      "journal": "Psychol Med",
+      "pmid": "32249726",
+      "doi": "10.1017/S0033291720000665",
+      "evidence_label": "Moderate",
+      "label_note": "one birth cohort plus Mendelian randomisation."
+    },
+    {
+      "n": 4,
+      "authors": "Garcia-Argibay M, et al.",
+      "year": 2024,
+      "title": "Attention-deficit/hyperactivity disorder and major depressive disorder: evidence from multiple genetically informed designs",
+      "journal": "Biol Psychiatry",
+      "pmid": "37562520",
+      "doi": "10.1016/j.biopsych.2023.07.017",
+      "evidence_label": "Moderate",
+      "label_note": "sibling comparison, twin cohort and Mendelian randomisation agree in direction; observational."
+    },
+    {
+      "n": 5,
+      "authors": "Meisinger C, et al.",
+      "year": 2023,
+      "title": "Understanding the causal relationships of attention-deficit/hyperactivity disorder with mental disorders and suicide attempt: a network Mendelian randomisation study",
+      "journal": "BMJ Ment Health",
+      "pmid": "37669871",
+      "doi": "10.1136/bmjment-2022-300642",
+      "evidence_label": "Moderate",
+      "label_note": "genetic (Mendelian randomisation) study using published genome-wide data; relies on untestable assumptions."
+    }
+  ],
+  "claims": [
+    {
+      "id": "anxiety-and-depression-001",
+      "text": "Adults with ADHD have four to five times the odds of an anxiety disorder or major depression.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "four to five times the odds"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "37149075"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "anxiety-and-depression-002",
+      "text": "A 2023 review pooled large studies, covering about 551,000 adults with ADHD and 14.5 million without, and found 5.0 times the odds of an anxiety disorder and 4.5 times the odds of major depressive disorder.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "551,000",
+        "14.5 million",
+        "5.0 times the odds",
+        "4.5 times the odds"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "37149075"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "anxiety-and-depression-003",
+      "text": "The pattern held in men and women and, as in the general population, both were more common in women.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "37149075"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "anxiety-and-depression-004",
+      "text": "In Swedish registers of 5.55 million adults aged 18 to 64, 42% of the 61,129 with diagnosed ADHD had a depression diagnosis recorded in adulthood, against 4.7% of adults without ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "5.55 million",
+        "61,129",
+        "42%",
+        "4.7%",
+        "18 to 64"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "30256837"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "anxiety-and-depression-005",
+      "text": "For anxiety, the Swedish register figures were 45% against 4.9%.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "45%",
+        "4.9%"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "30256837"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "anxiety-and-depression-006",
+      "text": "The Swedish register figures were adjusted for age and sex, and the links held at ages 50 to 64.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [
+        "50 to 64"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "30256837"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "anxiety-and-depression-007",
+      "text": "People with diagnosed ADHD are often more severely affected and more often assessed for other conditions, which is one reason these ratios are higher than the pooled estimate.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "often"
+    },
+    {
+      "id": "anxiety-and-depression-008",
+      "text": "In a UK birth cohort, ADHD in childhood was linked with recurrent depression at 18 to 25 (odds ratio 1.35).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "odds ratio 1.35",
+        "18 to 25"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "32249726"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "anxiety-and-depression-009",
+      "text": "Genetic liability to ADHD was associated with major depression (odds ratio 1.21).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "odds ratio 1.21"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "32249726"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "anxiety-and-depression-010",
+      "text": "The authors read this as consistent with a causal effect, though results differed for more broadly defined depression.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "32249726"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "consistent with"
+    },
+    {
+      "id": "anxiety-and-depression-011",
+      "text": "People with ADHD had about four times the rate of later major depression compared with their own siblings without ADHD (hazard ratio 4.12).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "four times",
+        "4.12"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "37562520"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "anxiety-and-depression-012",
+      "text": "Genetic liability to ADHD was linked to depression (odds ratio 1.15).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "odds ratio 1.15"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "37562520"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "anxiety-and-depression-013",
+      "text": "ADHD is probably one cause of later depression, though siblings can still differ in ways the design cannot remove.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "37562520"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "probably"
+    },
+    {
+      "id": "anxiety-and-depression-014",
+      "text": "A 2023 Mendelian randomisation study found a smaller effect of ADHD liability on major depression (odds ratio 1.09) and a larger effect in the reverse direction, from depression liability to ADHD (odds ratio 1.76).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "1.09",
+        "1.76"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "37669871"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "anxiety-and-depression-015",
+      "text": "The 2023 Mendelian randomisation study found no evidence of a causal link between ADHD and anxiety disorders.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "37669871"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "anxiety-and-depression-016",
+      "text": "Most of the common genetic variants linked to ADHD are also linked to other psychiatric conditions.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "anxiety-and-depression-017",
+      "text": "Poor concentration, restlessness, poor sleep and irritability can come from ADHD, anxiety or depression.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "can"
+    },
+    {
+      "id": "anxiety-and-depression-018",
+      "text": "Genetic and sibling studies suggest a path from ADHD to depression, and one genetic study suggests a larger path the other way.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        3,
+        4,
+        5
+      ],
+      "pmids": [
+        "32249726",
+        "37562520",
+        "37669871"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "suggest"
+    },
+    {
+      "id": "anxiety-and-depression-019",
+      "text": "Questionnaires for anxiety and depression include concentration and restlessness items, which people with ADHD may endorse because of ADHD alone.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "people with ADHD",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "may"
+    },
+    {
+      "id": "anxiety-and-depression-020",
+      "text": "Registry studies link ADHD medication with fewer episodes of depression and suicidal behaviour, but they are observational.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "anxiety-and-depression-021",
+      "text": "There are few data on how the overlap changes after age 65.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [
+        "65"
+      ],
+      "population": "older adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "37149075"
+      ],
+      "evidence_label": "Strong",
+      "hedge": "few data"
+    },
+    {
+      "id": "anxiety-and-depression-022",
+      "text": "Having ADHD and anxiety or depression together is common, not a sign that one diagnosis is wrong.",
+      "section_heading": "## What this means for you",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "people with ADHD",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    }
+  ]
+}

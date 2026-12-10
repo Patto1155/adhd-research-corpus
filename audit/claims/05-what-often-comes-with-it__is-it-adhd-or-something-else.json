@@ -1,0 +1,418 @@
+{
+  "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+  "title": "Is it ADHD, or could it be something else?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "American Psychiatric Association",
+      "year": 2022,
+      "title": "Diagnostic and Statistical Manual of Mental Disorders, 5th edition, text revision (DSM-5-TR)",
+      "journal": "DSM-5-TR",
+      "pmid": null,
+      "doi": null,
+      "evidence_label": "Consensus definition",
+      "label_note": "the diagnostic standard (consensus criteria, not an evidence review)."
+    },
+    {
+      "n": 2,
+      "authors": "Hartman CA, et al.",
+      "year": 2023,
+      "title": "Anxiety, mood, and substance use disorders in adult men and women with and without attention-deficit/hyperactivity disorder: a substantive and methodological overview",
+      "journal": "Neurosci Biobehav Rev",
+      "pmid": null,
+      "doi": "10.1016/j.neubiorev.2023.105209",
+      "evidence_label": "Strong",
+      "label_note": "meta-analysis of large studies."
+    },
+    {
+      "n": 3,
+      "authors": "Marcus CL, et al.",
+      "year": 2013,
+      "title": "A randomized trial of adenotonsillectomy for childhood sleep apnea",
+      "journal": "N Engl J Med",
+      "pmid": "23692173",
+      "doi": null,
+      "evidence_label": "Strong",
+      "label_note": "one large randomised trial (CHAT) in children with sleep apnoea; not a study of ADHD."
+    },
+    {
+      "n": 4,
+      "authors": "Spencer AE, et al.",
+      "year": 2016,
+      "title": "Examining the association between posttraumatic stress disorder and attention-deficit/hyperactivity disorder: a systematic review and meta-analysis",
+      "journal": "J Clin Psychiatry",
+      "pmid": "26114394",
+      "doi": null,
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 22 studies."
+    },
+    {
+      "n": 5,
+      "authors": "Schiweck C, et al.",
+      "year": 2021,
+      "title": "Comorbidity of ADHD and adult bipolar disorder: a systematic review and meta-analysis",
+      "journal": "Neurosci Biobehav Rev",
+      "pmid": "33515607",
+      "doi": null,
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 71 studies, high heterogeneity."
+    },
+    {
+      "n": 6,
+      "authors": "Asherson P, et al.",
+      "year": 2014,
+      "title": "Differential diagnosis, comorbidity, and treatment of attention-deficit/hyperactivity disorder in relation to bipolar disorder or borderline personality disorder in adults",
+      "journal": "Curr Med Res Opin",
+      "pmid": "24804976",
+      "doi": "10.1185/03007995.2014.915800",
+      "evidence_label": "Moderate",
+      "label_note": "expert review."
+    },
+    {
+      "n": 7,
+      "authors": "Sibley MH, et al.",
+      "year": 2018,
+      "title": "Late-onset ADHD reconsidered with comprehensive repeated assessments between ages 10 and 25",
+      "journal": "Am J Psychiatry",
+      "pmid": "29050505",
+      "doi": "10.1176/appi.ajp.2017.17030298",
+      "evidence_label": "Moderate",
+      "label_note": "single cohort with repeated assessment."
+    },
+    {
+      "n": 8,
+      "authors": "Sadek J.",
+      "year": 2023,
+      "title": "Attention deficit hyperactivity disorder misdiagnosis: why medical evaluation should be a part of ADHD assessment",
+      "journal": "Brain Sci",
+      "pmid": null,
+      "doi": "10.3390/brainsci13111522",
+      "evidence_label": "Limited",
+      "label_note": "single-author selective (not systematic) review."
+    }
+  ],
+  "claims": [
+    {
+      "id": "is-it-adhd-or-something-else-001",
+      "text": "ADHD is diagnosed from a pattern: symptoms that started in childhood, appear across different settings, cause real problems, and are not better explained by something else.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [],
+      "evidence_label": "Consensus definition",
+      "hedge": null
+    },
+    {
+      "id": "is-it-adhd-or-something-else-002",
+      "text": "Adults with ADHD have about five times the odds of an anxiety disorder and four and a half times the odds of major depression.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "five times the odds",
+        "four and a half times the odds"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "is-it-adhd-or-something-else-003",
+      "text": "In a randomised trial of 464 children aged 5 to 9 with obstructive sleep apnoea, surgery to remove the tonsils and adenoids improved behaviour as rated by caregivers and teachers, and improved quality of life.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "464",
+        "5 to 9"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "23692173"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "is-it-adhd-or-something-else-004",
+      "text": "In that trial, scores on formal tests of attention and executive function did not improve.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "23692173"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "is-it-adhd-or-something-else-005",
+      "text": "A sleep disorder can produce ADHD-like behaviour that improves when sleep is treated.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "23692173"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "is-it-adhd-or-something-else-006",
+      "text": "A meta-analysis of 22 studies found PTSD about 2.9 times as common in people with ADHD (a relative risk), and ADHD about 1.7 times as common in people with PTSD.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "22 studies",
+        "2.9",
+        "1.7"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "26114394"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "is-it-adhd-or-something-else-007",
+      "text": "In studies whose comparison group had also been through trauma, the PTSD link was smaller (1.6).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "1.6"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "26114394"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "is-it-adhd-or-something-else-008",
+      "text": "Hypervigilance, poor sleep and difficulty concentrating occur in PTSD and can resemble ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "can"
+    },
+    {
+      "id": "is-it-adhd-or-something-else-009",
+      "text": "A meta-analysis of 71 studies estimated that about 1 in 13 adults with ADHD (7.95%) also has bipolar disorder, and about 1 in 6 adults with bipolar disorder (17%) has ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "71 studies",
+        "1 in 13",
+        "7.95%",
+        "1 in 6",
+        "17%"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "33515607"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "is-it-adhd-or-something-else-010",
+      "text": "The authors of the bipolar meta-analysis stressed awareness of the overlap to avoid misdiagnosis.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "33515607"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "is-it-adhd-or-something-else-011",
+      "text": "Bipolar disorder usually comes in distinct episodes of mood change, with periods of normal mood in between, while ADHD is more constant.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "24804976"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "usually"
+    },
+    {
+      "id": "is-it-adhd-or-something-else-012",
+      "text": "When both bipolar disorder and ADHD are present, ADHD symptoms are still apparent between mood episodes.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "24804976"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "is-it-adhd-or-something-else-013",
+      "text": "Borderline personality disorder also shares impulsivity and emotional swings with ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "24804976"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "is-it-adhd-or-something-else-014",
+      "text": "About one in five children with ADHD meet criteria for autism, and both can be diagnosed together.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "one in five"
+      ],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "is-it-adhd-or-something-else-015",
+      "text": "Heavy use of alcohol, cannabis or stimulants, and withdrawal from them, affect attention and impulsivity.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "is-it-adhd-or-something-else-016",
+      "text": "In a long-term study that reassessed apparent late-onset ADHD, most cases were excluded on careful assessment, most often because symptoms occurred only during heavy substance use.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "29050505"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "is-it-adhd-or-something-else-017",
+      "text": "Some medical conditions can produce symptoms resembling ADHD, and one review recommends a medical evaluation before ADHD is diagnosed.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "is-it-adhd-or-something-else-018",
+      "text": "An overactive thyroid can cause restlessness, anxiety and poor concentration, and an underactive one can cause slowed thinking and tiredness.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "is-it-adhd-or-something-else-019",
+      "text": "How often each lookalike is misdiagnosed as ADHD is not well measured in adults.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "is-it-adhd-or-something-else-020",
+      "text": "Establishing childhood onset decades later depends on recall and old records, which can be patchy.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "can be patchy"
+    },
+    {
+      "id": "is-it-adhd-or-something-else-021",
+      "text": "High co-occurrence partly reflects real shared risk and partly symptom lists that overlap.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "partly"
+    }
+  ]
+}

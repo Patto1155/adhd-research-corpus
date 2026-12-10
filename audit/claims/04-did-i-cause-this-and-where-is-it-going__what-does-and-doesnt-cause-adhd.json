@@ -1,0 +1,1301 @@
+{
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "title": "What causes ADHD, and is it my fault or my parents'?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Faraone SV, Larsson H",
+      "year": 2019,
+      "title": "Genetics of attention deficit hyperactivity disorder",
+      "journal": "Mol Psychiatry",
+      "pmid": "29892054",
+      "doi": "10.1038/s41380-018-0070-0",
+      "evidence_label": "Strong",
+      "label_note": "review of 37 twin studies"
+    },
+    {
+      "n": 2,
+      "authors": "Skoglund C, et al",
+      "year": 2014,
+      "title": "Familial confounding of the association between maternal smoking during pregnancy and ADHD in offspring",
+      "journal": "J Child Psychol Psychiatry",
+      "pmid": "25359172",
+      "doi": "10.1111/jcpp.12124",
+      "evidence_label": "Strong",
+      "label_note": "national registry with sibling and cousin comparisons"
+    },
+    {
+      "n": 3,
+      "authors": "Tsegay L, et al",
+      "year": 2026,
+      "title": "Maternal and paternal smoking during pregnancy and the risk of ADHD in offspring: an umbrella review of systematic reviews and meta-analyses",
+      "journal": "J Psychiatr Res",
+      "pmid": "41385914",
+      "doi": "10.1016/j.jpsychires.2025.12.010",
+      "evidence_label": "Moderate",
+      "label_note": "umbrella review of six meta-analyses of observational studies (about 2.2 million people for maternal smoking)"
+    },
+    {
+      "n": 4,
+      "authors": "Haan E, et al",
+      "year": 2022,
+      "title": "Prenatal smoking, alcohol and caffeine exposure and maternal-reported attention deficit hyperactivity disorder symptoms in childhood: triangulation of evidence using negative control and polygenic risk score analyses",
+      "journal": "Addiction",
+      "pmid": "34791750",
+      "doi": "10.1111/add.15746",
+      "evidence_label": "Moderate",
+      "label_note": "three pregnancy cohorts (ALSPAC, Generation R, MoBa) with fathers as a comparison; symptoms rated by mothers"
+    },
+    {
+      "n": 5,
+      "authors": "Xie T, et al",
+      "year": 2024,
+      "title": "The causal impact of maternal smoking around birth on offspring ADHD: a two-sample Mendelian randomization study",
+      "journal": "J Affect Disord",
+      "pmid": "38266926",
+      "doi": "10.1016/j.jad.2024.01.196",
+      "evidence_label": "Contested",
+      "label_note": "genetic analysis of summary data (odds ratio 2.54); its genetic markers may also reflect the child's own inherited risk"
+    },
+    {
+      "n": 6,
+      "authors": "Sorjonen K, et al",
+      "year": 2024,
+      "title": "Inconclusive evidence for a causal impact of maternal smoking on offspring ADHD in a Mendelian randomization study by Xie and Mao (2024)",
+      "journal": "J Affect Disord",
+      "pmid": "38554877",
+      "doi": "10.1016/j.jad.2024.03.140",
+      "evidence_label": "Commentary",
+      "label_note": "published critique; no abstract, so its arguments were not checked"
+    },
+    {
+      "n": 7,
+      "authors": "Ahlqvist VH, et al",
+      "year": 2024,
+      "title": "Acetaminophen use during pregnancy and children's risk of autism, ADHD, and intellectual disability",
+      "journal": "JAMA",
+      "pmid": "38592388",
+      "doi": "10.1001/jama.2024.3172",
+      "evidence_label": "Strong",
+      "label_note": "2.48 million children with full-sibling comparison"
+    },
+    {
+      "n": 8,
+      "authors": "Sheikh J, et al",
+      "year": 2025,
+      "title": "Maternal paracetamol (acetaminophen) use during pregnancy and risk of autism spectrum disorder and attention deficit/hyperactivity disorder in offspring: umbrella review of systematic reviews",
+      "journal": "BMJ",
+      "pmid": "41207796",
+      "doi": "10.1136/bmj-2025-088141",
+      "evidence_label": "Moderate",
+      "label_note": "umbrella review of 9 reviews (40 studies); confidence in the reviews' findings rated low (2) or critically low (7)"
+    },
+    {
+      "n": 9,
+      "authors": "D'Antonio F, et al",
+      "year": 2026,
+      "title": "Prenatal paracetamol exposure and child neurodevelopment: a systematic review and meta-analysis",
+      "journal": "Lancet Obstetrics, Gynaecology, & Women's Health",
+      "pmid": null,
+      "doi": "10.1016/S3050-5038(25)00211-0",
+      "evidence_label": "Strong",
+      "label_note": "meta-analysis restricted to sibling-comparison studies (17 of 43 studies pooled); published online January 2026"
+    },
+    {
+      "n": 10,
+      "authors": "Prada D, et al",
+      "year": 2025,
+      "title": "Evaluation of the evidence on acetaminophen use and neurodevelopmental disorders using the Navigation Guide methodology",
+      "journal": "Environ Health",
+      "pmid": "40804730",
+      "doi": "10.1186/s12940-025-01208-0",
+      "evidence_label": "Contested",
+      "label_note": "qualitative systematic review of 46 studies without pooling or special weight for sibling designs; an author declared expert-witness work for plaintiffs"
+    },
+    {
+      "n": 11,
+      "authors": "US Food and Drug Administration",
+      "year": 2025,
+      "title": "FDA responds to evidence of possible association between autism and acetaminophen use during pregnancy. FDA notice and letter to physicians, 22 September 2025",
+      "journal": null,
+      "pmid": null,
+      "doi": null,
+      "evidence_label": "Regulatory notice",
+      "label_note": "not a study; states that a causal relationship has not been established"
+    },
+    {
+      "n": 12,
+      "authors": "Harold GT, et al",
+      "year": 2013,
+      "title": "Biological and rearing mother influences on child ADHD symptoms: revisiting the developmental interface between nature and nurture",
+      "journal": "J Child Psychol Psychiatry",
+      "pmid": "24007415",
+      "doi": "10.1111/jcpp.12100",
+      "evidence_label": "Moderate",
+      "label_note": "two adoption samples, path models"
+    },
+    {
+      "n": 13,
+      "authors": "Wolraich ML, et al",
+      "year": 1995,
+      "title": "The effect of sugar on behavior or cognition in children: a meta-analysis",
+      "journal": "JAMA",
+      "pmid": "7474248",
+      "doi": "10.1001/jama.1995.03530200053037",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 23 blinded, placebo-controlled within-person studies (16 reports), older and small"
+    },
+    {
+      "n": 14,
+      "authors": "Ra CK, et al",
+      "year": 2018,
+      "title": "Association of digital media use with subsequent symptoms of attention-deficit/hyperactivity disorder among adolescents",
+      "journal": "JAMA",
+      "pmid": "30027248",
+      "doi": "10.1001/jama.2018.8931",
+      "evidence_label": "Limited",
+      "label_note": "single observational cohort, self-reported symptoms"
+    },
+    {
+      "n": 15,
+      "authors": "Eirich R, et al",
+      "year": 2022,
+      "title": "Association of screen time with internalizing and externalizing behavior problems in children 12 years or younger: a systematic review and meta-analysis",
+      "journal": "JAMA Psychiatry",
+      "pmid": "35293954",
+      "doi": "10.1001/jamapsychiatry.2022.0155",
+      "evidence_label": "Strong",
+      "label_note": "meta-analysis of 87 studies, 159,425 children; high heterogeneity, mostly observational"
+    },
+    {
+      "n": 16,
+      "authors": "Thorell LB, et al",
+      "year": 2024,
+      "title": "Longitudinal associations between digital media use and ADHD symptoms in children and adolescents: a systematic literature review",
+      "journal": "Eur Child Adolesc Psychiatry",
+      "pmid": "36562860",
+      "doi": "10.1007/s00787-022-02130-3",
+      "evidence_label": "Moderate",
+      "label_note": "systematic review of 28 longitudinal studies, not pooled"
+    },
+    {
+      "n": 17,
+      "authors": "Zhang Y, et al",
+      "year": 2023,
+      "title": "Shared genetic risk in the association of screen time with psychiatric problems in children",
+      "journal": "JAMA Netw Open",
+      "pmid": "37930702",
+      "doi": "10.1001/jamanetworkopen.2023.41502",
+      "evidence_label": "Moderate",
+      "label_note": "4,262 children of European ancestry in the ABCD Study; genetic sensitivity analysis"
+    },
+    {
+      "n": 18,
+      "authors": "Clark CA, et al",
+      "year": 2024,
+      "title": "Prevalence of co-occurring diagnoses in people exposed to alcohol prenatally: findings from a meta-analysis",
+      "journal": "J Affect Disord",
+      "pmid": "38718944",
+      "doi": "10.1016/j.jad.2024.05.035",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 57 studies (29,644 people) with prenatal alcohol exposure; no unexposed comparison within studies"
+    },
+    {
+      "n": 19,
+      "authors": "Eilertsen EM, et al",
+      "year": 2017,
+      "title": "Maternal alcohol use during pregnancy and offspring attention-deficit hyperactivity disorder (ADHD): a prospective sibling control study",
+      "journal": "Int J Epidemiol",
+      "pmid": "28449133",
+      "doi": "10.1093/ije/dyx067",
+      "evidence_label": "Moderate",
+      "label_note": "Norwegian cohort of 114,247 children (34,283 siblings); self-reported drinking"
+    },
+    {
+      "n": 20,
+      "authors": "Franz AP, et al",
+      "year": 2018,
+      "title": "Attention-deficit/hyperactivity disorder and very preterm/very low birth weight: a meta-analysis",
+      "journal": "Pediatrics",
+      "pmid": "29255083",
+      "doi": "10.1542/peds.2017-1645",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 12 studies (1,787 people) for diagnosis, high heterogeneity"
+    },
+    {
+      "n": 21,
+      "authors": "Ask H, et al",
+      "year": 2018,
+      "title": "Association of gestational age at birth with symptoms of attention-deficit/hyperactivity disorder in children",
+      "journal": "JAMA Pediatr",
+      "pmid": "29946656",
+      "doi": "10.1001/jamapediatrics.2018.1315",
+      "evidence_label": "Strong",
+      "label_note": "113,227 children with sibling comparison; mother-rated symptoms"
+    },
+    {
+      "n": 22,
+      "authors": "Carlsson T, et al",
+      "year": 2021,
+      "title": "Early environmental risk factors for neurodevelopmental disorders – a systematic review of twin and sibling studies",
+      "journal": "Dev Psychopathol",
+      "pmid": "32703331",
+      "doi": "10.1017/S0954579420000620",
+      "evidence_label": "Moderate",
+      "label_note": "systematic review of 140 twin and sibling studies, not pooled"
+    },
+    {
+      "n": 23,
+      "authors": "Meng Z, et al",
+      "year": 2024,
+      "title": "Relationships between screen time and childhood attention deficit hyperactivity disorder: a Mendelian randomization study",
+      "journal": "Front Psychiatry",
+      "pmid": "39376970",
+      "doi": "10.3389/fpsyt.2024.1441191",
+      "evidence_label": "Contested",
+      "label_note": "genetic analysis of summary data; found more screen time raised risk; contradicted by the other Mendelian randomisation study cited here"
+    },
+    {
+      "n": 24,
+      "authors": "Cai C, et al",
+      "year": 2025,
+      "title": "Leisure screen time and the risk of six neurodevelopmental disorders: a two-sample Mendelian randomization study",
+      "journal": "Brain Behav",
+      "pmid": "40977001",
+      "doi": "10.1002/brb3.70884",
+      "evidence_label": "Contested",
+      "label_note": "genetic analysis of summary data; found more screen time lowered risk; contradicted by the other Mendelian randomisation study cited here"
+    },
+    {
+      "n": 25,
+      "authors": "Kennedy M, et al",
+      "year": 2016,
+      "title": "Early severe institutional deprivation is associated with a persistent variant of adult attention-deficit/hyperactivity disorder: clinical presentation, developmental continuities and life circumstances in the English and Romanian Adoptees study",
+      "journal": "J Child Psychol Psychiatry",
+      "pmid": "27264475",
+      "doi": "10.1111/jcpp.12576",
+      "evidence_label": "Moderate",
+      "label_note": "natural-experiment adoption cohort; 60 high-deprivation and 83 low-deprivation young adults assessed, parent-reported"
+    }
+  ],
+  "claims": [
+    {
+      "id": "what-does-and-doesnt-cause-adhd-001",
+      "text": "Twin studies put heritability at about 74% on average.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "74%"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "29892054"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-002",
+      "text": "In Swedish registry data, children whose mothers smoked in pregnancy were more likely to be diagnosed with ADHD (hazard ratios 1.89 for moderate and 2.50 for heavy smoking).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "1.89",
+        "2.50"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "25359172"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-003",
+      "text": "Among siblings the smoking-ADHD link disappeared (hazard ratios 0.88 and 0.84).",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "0.88",
+        "0.84"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "25359172"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-004",
+      "text": "Comparing cousins, who share fewer genes, gave in-between results (hazard ratios 1.45 and 1.69).",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "1.45",
+        "1.69"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "25359172"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-005",
+      "text": "That pattern is what shared family factors would produce, rather than a direct effect of smoking.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "would produce"
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-006",
+      "text": "Smoking in pregnancy harms pregnancies in other ways, so it is not made safe by the sibling result.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-007",
+      "text": "An umbrella review of six meta-analyses found raised odds of ADHD in children when mothers smoked in pregnancy (odds ratio 1.71).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "six",
+        "1.71"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "41385914"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-008",
+      "text": "The same umbrella review found raised odds when fathers smoked (odds ratio 1.36).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "1.36"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "41385914"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-009",
+      "text": "A paternal smoking link is hard to explain by a direct effect in the womb.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "41385914"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "hard to explain"
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-010",
+      "text": "Absolute risks were not given in that umbrella review.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "41385914"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-011",
+      "text": "In three European pregnancy cohorts, mothers' smoking was weakly linked with children's ADHD symptoms and fathers' smoking was not.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "three"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "34791750"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-012",
+      "text": "The mothers' smoking link did not survive checks such as allowing for the mothers' own ADHD symptoms.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "34791750"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-013",
+      "text": "The authors concluded there appears to be no causal effect of smoking in the womb on ADHD symptoms.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "34791750"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "appears"
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-014",
+      "text": "One genetic (Mendelian randomisation) study reported a causal effect of maternal smoking on ADHD, but a published comment judged its evidence inconclusive.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [
+        "One"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        5,
+        6
+      ],
+      "pmids": [
+        "38266926",
+        "38554877"
+      ],
+      "evidence_label": "Contested",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-015",
+      "text": "Among 2.48 million Swedish children, 2.87% of those exposed to paracetamol before birth had an ADHD diagnosis by age 10, against 2.46% of those not exposed.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2.48 million",
+        "2.87%",
+        "2.46%"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "38592388"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-016",
+      "text": "In sibling comparisons the hazard ratio for prenatal paracetamol and ADHD was 0.98, meaning no difference.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "0.98"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "38592388"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-017",
+      "text": "Earlier reviews reporting a paracetamol-ADHD link were of low to critically low quality.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "41207796"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-018",
+      "text": "In the two sibling-controlled studies in the 2025 BMJ umbrella review, the small raised risk seen in whole groups disappeared.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "two"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "41207796"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-019",
+      "text": "A 2026 meta-analysis using only sibling-comparison studies found no association between prenatal paracetamol and ADHD (odds ratio 0.95).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "0.95"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-020",
+      "text": "A 2025 review of 46 studies using the Navigation Guide method found that 27 reported links between paracetamol and ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "46",
+        "27"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "40804730"
+      ],
+      "evidence_label": "Contested",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-021",
+      "text": "That 2025 review judged higher-quality studies more likely to find links and called for advising pregnant women to limit use.",
+      "section_heading": "## What the evidence shows",
+      "type": "recommendation",
+      "numbers": [],
+      "population": "pregnant women",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "40804730"
+      ],
+      "evidence_label": "Contested",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-022",
+      "text": "One author of that 2025 review declared work as an expert witness for plaintiffs in legal cases on this question.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "40804730"
+      ],
+      "evidence_label": "Contested",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-023",
+      "text": "In September 2025 the FDA said it had started the process of changing paracetamol's label to mention a possible association with autism and ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "pregnant women",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [],
+      "evidence_label": "Regulatory notice",
+      "hedge": "possible"
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-024",
+      "text": "The FDA notice said a causal relationship had not been established.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "pregnant women",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [],
+      "evidence_label": "Regulatory notice",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-025",
+      "text": "As of late 2026, news reports said the paracetamol label had not yet changed.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "news reports said"
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-026",
+      "text": "The BMJ umbrella review and the sibling-comparison meta-analysis were published after the FDA announcement.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [
+        8,
+        9
+      ],
+      "pmids": [
+        "41207796"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-027",
+      "text": "In one adoption study, the birth mother's ADHD symptoms predicted the child's early impulsivity, which predicted harsher parenting by the adoptive mother, which then predicted the child's later ADHD symptoms.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        12
+      ],
+      "pmids": [
+        "24007415"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-028",
+      "text": "A child's ADHD traits can draw out harsher parenting.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "can"
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-029",
+      "text": "A 1995 meta-analysis of double-blind sugar trials found no effect of sugar on children's behaviour or thinking.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        13
+      ],
+      "pmids": [
+        "7474248"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-030",
+      "text": "The authors said a small effect, or an effect in a small subgroup, could not be ruled out.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        13
+      ],
+      "pmids": [
+        "7474248"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "could not be ruled out"
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-031",
+      "text": "Parents' expectations seem to shape what they see of sugar's effects.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "parents",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "seem"
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-032",
+      "text": "Food colours and elimination diets have small effects in some children who already have ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-033",
+      "text": "In a US study of 2,587 teenagers without significant ADHD symptoms at the start, 9.5% of those using seven kinds of digital media at high frequency had ADHD symptoms over about two years of follow-up, against 4.6% of those without high-frequency use.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2,587",
+        "9.5%",
+        "seven",
+        "4.6%"
+      ],
+      "population": "adolescents",
+      "ref_numbers": [
+        14
+      ],
+      "pmids": [
+        "30027248"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-034",
+      "text": "Each extra high-frequency digital media activity raised the odds of ADHD symptoms by about 11%.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "11%"
+      ],
+      "population": "adolescents",
+      "ref_numbers": [
+        14
+      ],
+      "pmids": [
+        "30027248"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-035",
+      "text": "The authors called the screen-ADHD link modest and said it does not show cause.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "adolescents",
+      "ref_numbers": [
+        14
+      ],
+      "pmids": [
+        "30027248"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-036",
+      "text": "Teenagers developing attention problems may also be drawn to more screen use.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "adolescents",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "may"
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-037",
+      "text": "A meta-analysis of 87 studies (159,425 children aged 12 or under) found only a small correlation between screen time and behaviour problems that include ADHD symptoms (r = 0.11).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "87",
+        "159,425",
+        "0.11"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        15
+      ],
+      "pmids": [
+        "35293954"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-038",
+      "text": "A review of 28 longitudinal studies found links between digital media use and ADHD symptoms in both directions, clearer for problematic use than for screen time itself.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "28"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        16
+      ],
+      "pmids": [
+        "36562860"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-039",
+      "text": "Children with ADHD symptoms seem more drawn to heavy or problematic use.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        16
+      ],
+      "pmids": [
+        "36562860"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "seem"
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-040",
+      "text": "Media use may also affect later ADHD symptoms, perhaps partly through sleep.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        16
+      ],
+      "pmids": [
+        "36562860"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "may; perhaps"
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-041",
+      "text": "In 4,262 US children, shared genetic risk accounted for most of the link between screen time and attention problems.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [
+        "4,262",
+        "most"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        17
+      ],
+      "pmids": [
+        "37930702"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-042",
+      "text": "Heavy drinking in pregnancy can cause fetal alcohol spectrum disorder (FASD).",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "pregnant women",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "can"
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-043",
+      "text": "In a meta-analysis of 57 studies of people exposed to alcohol before birth, ADHD was among the most common co-occurring diagnoses.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "57"
+      ],
+      "population": "people prenatally exposed to alcohol",
+      "ref_numbers": [
+        18
+      ],
+      "pmids": [
+        "38718944"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-044",
+      "text": "For the lighter drinking most pregnant drinkers report, a Norwegian study of 114,247 children found a very weak link with mothers' ratings of ADHD symptoms after sibling and other comparisons.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "114,247"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        19
+      ],
+      "pmids": [
+        "28449133"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-045",
+      "text": "That Norwegian study found no link with an ADHD diagnosis.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        19
+      ],
+      "pmids": [
+        "28449133"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-046",
+      "text": "The three-cohort study found no causal effect of prenatal alcohol on ADHD symptoms.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [
+        "three"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "34791750"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-047",
+      "text": "Drinking in pregnancy tends to be under-reported, which pushes such estimates towards no effect.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "pregnant women",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "tends to"
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-048",
+      "text": "Across 12 studies, children born very or extremely preterm, or at very or extremely low birth weight, had about three times the odds of an ADHD diagnosis (odds ratio 3.04).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "12",
+        "three",
+        "3.04"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        20
+      ],
+      "pmids": [
+        "29255083"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-049",
+      "text": "The authors report that the preterm link was stronger for those born extremely early or extremely small.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        20
+      ],
+      "pmids": [
+        "29255083"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-050",
+      "text": "Absolute rates were not reported in the abstract of that meta-analysis.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        20
+      ],
+      "pmids": [
+        "29255083"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-051",
+      "text": "In a Norwegian study of 113,227 children, including 33,081 siblings, children born early preterm (before 34 weeks) scored about a quarter of a standard deviation higher on ADHD symptoms than siblings born at 40 weeks (0.24).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "113,227",
+        "33,081",
+        "34 weeks",
+        "40 weeks",
+        "a quarter of a standard deviation",
+        "0.24"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        21
+      ],
+      "pmids": [
+        "29946656"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-052",
+      "text": "The inattention gap for early preterm children was larger (0.33).",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "0.33"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        21
+      ],
+      "pmids": [
+        "29946656"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-053",
+      "text": "A systematic review of 140 twin and sibling studies listed low birth weight and gestational age among the few early factors still linked to ADHD after family factors were accounted for.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "140"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        22
+      ],
+      "pmids": [
+        "32703331"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-054",
+      "text": "The preterm effects are modest and were measured as symptom scores, not diagnoses, so the absolute difference in diagnosis is not known from these studies.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        21,
+        22
+      ],
+      "pmids": [
+        "29946656",
+        "32703331"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-055",
+      "text": "The non-genetic part of ADHD variation is largely unexplained.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-056",
+      "text": "For screens, two Mendelian randomisation studies reached opposite conclusions about childhood ADHD risk.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [
+        "two"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        23,
+        24
+      ],
+      "pmids": [
+        "39376970",
+        "40977001"
+      ],
+      "evidence_label": "Contested",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-057",
+      "text": "Romanian children adopted into UK families after more than six months in severely depriving orphanages were over seven times as likely to meet ADHD criteria as young adults (29.3% against 3.8%).",
+      "section_heading": "## What is uncertain or debated",
+      "type": "number",
+      "numbers": [
+        "six months",
+        "seven",
+        "29.3%",
+        "3.8%"
+      ],
+      "population": "children adopted from Romanian orphanages",
+      "ref_numbers": [
+        25
+      ],
+      "pmids": [
+        "27264475"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-058",
+      "text": "The ADHD that followed severe institutional deprivation was unusual, mostly inattentive and often with autistic features.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children adopted from Romanian orphanages",
+      "ref_numbers": [
+        25
+      ],
+      "pmids": [
+        "27264475"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-059",
+      "text": "Severe global neglect far outside normal family life is an exception, and says nothing about ordinary parenting.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [
+        25
+      ],
+      "pmids": [
+        "27264475"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-060",
+      "text": "The evidence does not support the idea that a parent caused ADHD through how they raised a child, through sugar, or through taking paracetamol in pregnancy.",
+      "section_heading": "## What this means for you",
+      "type": "causal",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-061",
+      "text": "The family link that does exist is mostly inheritance, which nobody chooses.",
+      "section_heading": "## What this means for you",
+      "type": "causal",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "what-does-and-doesnt-cause-adhd-062",
+      "text": "How a family responds to ADHD can make a real difference to how life goes.",
+      "section_heading": "## What this means for you",
+      "type": "causal",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "can"
+    }
+  ]
+}

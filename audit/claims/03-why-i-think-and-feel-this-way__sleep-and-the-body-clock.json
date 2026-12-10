@@ -1,0 +1,548 @@
+{
+  "page": "03-why-i-think-and-feel-this-way/sleep-and-the-body-clock.md",
+  "title": "Sleep and ADHD: why can't I fall asleep, and is sleep the cause?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Cortese S, Faraone SV, Konofal E, Lecendreux M.",
+      "year": 2009,
+      "title": "Sleep in children with attention-deficit/hyperactivity disorder: meta-analysis of subjective and objective studies",
+      "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
+      "pmid": "19625983",
+      "doi": "10.1097/CHI.0b013e3181ac09c9",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 16 studies."
+    },
+    {
+      "n": 2,
+      "authors": "Díaz-Román A, Mitchell R, Cortese S.",
+      "year": 2018,
+      "title": "Sleep in adults with ADHD: systematic review and meta-analysis of subjective and objective studies",
+      "journal": "Neuroscience and Biobehavioral Reviews",
+      "pmid": "29477617",
+      "doi": "10.1016/j.neubiorev.2018.02.014",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 13 studies."
+    },
+    {
+      "n": 3,
+      "authors": "Coogan AN, et al.",
+      "year": 2017,
+      "title": "A systematic review of circadian function, chronotype and chronotherapy in attention deficit hyperactivity disorder",
+      "journal": "ADHD Attention Deficit and Hyperactivity Disorders",
+      "pmid": "28064405",
+      "doi": "10.1007/s12402-016-0214-5",
+      "evidence_label": "Moderate",
+      "label_note": "systematic review of 62 studies, few treatment trials."
+    },
+    {
+      "n": 4,
+      "authors": "Van Veen MM, et al.",
+      "year": 2010,
+      "title": "Delayed circadian rhythm in adults with attention-deficit/hyperactivity disorder and chronic sleep-onset insomnia",
+      "journal": "Biological Psychiatry",
+      "pmid": "20163790",
+      "doi": "10.1016/j.biopsych.2009.12.032",
+      "evidence_label": "Limited",
+      "label_note": "single small study."
+    },
+    {
+      "n": 5,
+      "authors": "Storebø OJ, et al.",
+      "year": 2015,
+      "title": "Methylphenidate for children and adolescents with attention deficit hyperactivity disorder (ADHD)",
+      "journal": "Cochrane Database of Systematic Reviews",
+      "pmid": "26599576",
+      "doi": null,
+      "evidence_label": "Contested",
+      "label_note": "the effect size is consistent across reviews while its certainty rating is disputed; cited here for common side effects, from randomised trials."
+    },
+    {
+      "n": 6,
+      "authors": "Sun X, et al.",
+      "year": 2022,
+      "title": "Sleep disturbance and psychiatric disorders: a bidirectional Mendelian randomisation study",
+      "journal": "Epidemiology and Psychiatric Sciences",
+      "pmid": "35465862",
+      "doi": "10.1017/S2045796021000810",
+      "evidence_label": "Moderate",
+      "label_note": "genetic (Mendelian randomisation) analysis of published genome-wide summary data; estimates lifelong genetic tendency."
+    },
+    {
+      "n": 7,
+      "authors": "Gao X, et al.",
+      "year": 2019,
+      "title": "The bidirectional causal relationships of insomnia with five major psychiatric disorders: a Mendelian randomization study",
+      "journal": "European Psychiatry",
+      "pmid": "31234011",
+      "doi": "10.1016/j.eurpsy.2019.05.004",
+      "evidence_label": "Moderate",
+      "label_note": "genetic (Mendelian randomisation) analysis using older genome-wide data; no significant result for ADHD."
+    },
+    {
+      "n": 8,
+      "authors": "National Institute for Health and Care Excellence.",
+      "year": 2021,
+      "title": "2021 exceptional surveillance of attention deficit hyperactivity disorder: diagnosis and management (NICE guideline NG87)",
+      "journal": null,
+      "pmid": null,
+      "doi": null,
+      "evidence_label": "Guideline surveillance",
+      "label_note": "; decided not to update the guideline on melatonin."
+    },
+    {
+      "n": 9,
+      "authors": "van Andel E, et al.",
+      "year": 2021,
+      "title": "Effects of chronotherapy on circadian rhythm and ADHD symptoms in adults with attention-deficit/hyperactivity disorder and delayed sleep phase syndrome: a randomized clinical trial",
+      "journal": "Chronobiology International",
+      "pmid": "33121289",
+      "doi": "10.1080/07420528.2020.1835943",
+      "evidence_label": "Limited",
+      "label_note": "one three-arm randomised trial of 51 adults over three weeks; self-rated symptoms; the bright-light arm was not blinded."
+    }
+  ],
+  "claims": [
+    {
+      "id": "sleep-and-the-body-clock-001",
+      "text": "A meta-analysis of 16 studies (722 children with ADHD and 638 without) found children with ADHD had more bedtime resistance, more trouble falling asleep and more night waking, as reported by parents.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "16 studies",
+        "722",
+        "638"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "19625983"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-002",
+      "text": "On actigraphy, children with ADHD took longer to fall asleep and had more breathing pauses during sleep (a higher apnoea-hypopnoea index).",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "19625983"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-003",
+      "text": "The first meta-analysis of sleep in adults pooled 13 studies.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [
+        "13 studies"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "29477617"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-004",
+      "text": "Adults with ADHD differed on 7 of 9 self-reported sleep measures, including daytime sleepiness.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "7 of 9"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "29477617"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-005",
+      "text": "On actigraphy, adults with ADHD took longer to fall asleep and slept less efficiently, but total sleep time did not differ.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "29477617"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-006",
+      "text": "A systematic review of 62 studies (4,462 patients with ADHD) found ADHD was consistently associated with a later chronotype.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "62 studies",
+        "4,462 patients"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "28064405"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-007",
+      "text": "A systematic review of 62 studies found ADHD was consistently associated with a later dim-light melatonin onset.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "62 studies"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "28064405"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-008",
+      "text": "In one study of 40 adults with ADHD, 31 reported chronic difficulty falling asleep.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "40 adults",
+        "31"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "20163790"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-009",
+      "text": "The 31 adults with chronic sleep-onset difficulty had a later start and end to sleep and later melatonin onset than other adults with ADHD and a comparison group without ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "20163790"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-010",
+      "text": "The size of the delay in the 40-adult study is not given in the abstract.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "20163790"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-011",
+      "text": "A handful of genetic association studies link variants in circadian clock genes with ADHD symptoms.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [
+        "a handful"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "28064405"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-012",
+      "text": "In children, methylphenidate was associated with a higher risk of sleep problems than placebo.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "26599576"
+      ],
+      "evidence_label": "Contested",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-013",
+      "text": "A genetic tendency to insomnia raised the odds of ADHD by about a third (odds ratio 1.33).",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [
+        "odds ratio 1.33",
+        "about a third"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "35465862"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-014",
+      "text": "A weaker hint suggests ADHD shortens sleep in the bidirectional Mendelian randomisation study.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "35465862"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "weaker hint"
+    },
+    {
+      "id": "sleep-and-the-body-clock-015",
+      "text": "An earlier Mendelian randomisation study found no clear effect of insomnia on ADHD in either direction.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "31234011"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-016",
+      "text": "Short or disrupted sleep impairs attention and mood in anyone.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-017",
+      "text": "Sleep apnoea and delayed sleep phase disorder can resemble ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "can"
+    },
+    {
+      "id": "sleep-and-the-body-clock-018",
+      "text": "A 2021 NICE surveillance review noted that body-clock (circadian rhythm) disorders cause delayed sleep onset and that their symptoms can overlap with ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [],
+      "evidence_label": "Guideline surveillance",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-019",
+      "text": "A checked guideline recommendation on screening for sleep problems during ADHD assessment was not found for this page.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-020",
+      "text": "Melatonin may help sleep onset in ADHD, but the systematic review found few trials.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "28064405"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "may help"
+    },
+    {
+      "id": "sleep-and-the-body-clock-021",
+      "text": "In 51 adults with ADHD and a delayed body clock, three weeks of low-dose melatonin moved the clock earlier and reduced self-rated ADHD symptoms by 14%.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [
+        "51 adults",
+        "three weeks",
+        "14%"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "33121289"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-022",
+      "text": "Melatonin plus morning bright light moved the clock further without changing ADHD symptoms.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "33121289"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-023",
+      "text": "Two weeks after melatonin treatment stopped, both the clock and symptoms were back where they started.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [
+        "Two weeks"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "33121289"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-024",
+      "text": "The child sleep evidence is larger than the adult sleep evidence.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        1,
+        2
+      ],
+      "pmids": [
+        "19625983",
+        "29477617"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-025",
+      "text": "The research on sleep and ADHD is mostly cross-sectional, which cannot tell apart whether a later body clock causes ADHD symptoms, ADHD pushes sleep later, or a shared biology drives both.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-026",
+      "text": "Two Mendelian randomisation studies used different genetic data and methods, and both describe lifelong genetic tendencies rather than the effect of a bad night or of treating sleep.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        6,
+        7
+      ],
+      "pmids": [
+        "35465862",
+        "31234011"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "sleep-and-the-body-clock-027",
+      "text": "Many studies of sleep in ADHD include people taking stimulants, which can affect sleep.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    }
+  ]
+}

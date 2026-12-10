@@ -1,0 +1,651 @@
+{
+  "page": "03-why-i-think-and-feel-this-way/executive-function-and-working-memory.md",
+  "title": "Executive function and ADHD: why can't I plan or get started?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Willcutt EG, et al.",
+      "year": 2005,
+      "title": "Validity of the executive function theory of attention-deficit/hyperactivity disorder: a meta-analytic review",
+      "journal": "Biological Psychiatry",
+      "pmid": "15950006",
+      "doi": "10.1016/j.biopsych.2005.02.006",
+      "evidence_label": "Strong",
+      "label_note": "meta-analysis of 83 studies, mostly children."
+    },
+    {
+      "n": 2,
+      "authors": "Pievsky MA, McGrath RE.",
+      "year": 2018,
+      "title": "The neurocognitive profile of attention-deficit/hyperactivity disorder: a review of meta-analyses",
+      "journal": "Archives of Clinical Neuropsychology",
+      "pmid": "29106438",
+      "doi": "10.1093/arclin/acx055",
+      "evidence_label": "Strong",
+      "label_note": "quantitative review of 34 meta-analyses; drug funding linked to larger effects."
+    },
+    {
+      "n": 3,
+      "authors": "Martinussen R, et al.",
+      "year": 2005,
+      "title": "A meta-analysis of working memory impairments in children with attention-deficit/hyperactivity disorder",
+      "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
+      "pmid": "15782085",
+      "doi": "10.1097/01.chi.0000153228.72591.73",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 26 studies, children and adolescents, now older."
+    },
+    {
+      "n": 4,
+      "authors": "Boonstra AM, et al.",
+      "year": 2005,
+      "title": "Executive functioning in adult ADHD: a meta-analytic review",
+      "journal": "Psychological Medicine",
+      "pmid": "16116936",
+      "doi": "10.1017/S003329170500499X",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 13 adult studies."
+    },
+    {
+      "n": 5,
+      "authors": "Alderson RM, et al.",
+      "year": 2013,
+      "title": "Attention-deficit/hyperactivity disorder (ADHD) and working memory in adults: a meta-analytic review",
+      "journal": "Neuropsychology",
+      "pmid": "23688211",
+      "doi": "10.1037/a0032371",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 38 adult studies; pooled effect sizes not given in the abstract."
+    },
+    {
+      "n": 6,
+      "authors": "Nigg JT, et al.",
+      "year": 2005,
+      "title": "Causal heterogeneity in attention-deficit/hyperactivity disorder: do we need neuropsychologically impaired subtypes?",
+      "journal": "Biological Psychiatry",
+      "pmid": "15949992",
+      "doi": "10.1016/j.biopsych.2004.08.025",
+      "evidence_label": "Expert review",
+      "label_note": "argument from overlap in group data, not a new study."
+    },
+    {
+      "n": 7,
+      "authors": "Kofler MJ, et al.",
+      "year": 2019,
+      "title": "Executive functioning heterogeneity in pediatric ADHD",
+      "journal": "Journal of Abnormal Child Psychology",
+      "pmid": "29705926",
+      "doi": "10.1007/s10802-018-0438-2",
+      "evidence_label": "Limited",
+      "label_note": "single study of 136 children aged 8–13; the earlier \"a third to a half\" estimate is as summarised in its abstract."
+    },
+    {
+      "n": 8,
+      "authors": "Toplak ME, et al.",
+      "year": 2013,
+      "title": "Practitioner review: do performance-based measures and ratings of executive function assess the same construct?",
+      "journal": "Journal of Child Psychology and Psychiatry",
+      "pmid": "23057693",
+      "doi": "10.1111/jcpp.12001",
+      "evidence_label": "Moderate",
+      "label_note": "review of 20 studies (13 child, 7 adult samples)."
+    },
+    {
+      "n": 9,
+      "authors": "Demontis D, et al.",
+      "year": 2023,
+      "title": "Genome-wide analyses of ADHD identify 27 risk loci, refine the genetic architecture and implicate several cognitive domains",
+      "journal": "Nature Genetics",
+      "pmid": "36702997",
+      "doi": "10.1038/s41588-022-01285-8",
+      "evidence_label": "Strong",
+      "label_note": "GWAS meta-analysis."
+    },
+    {
+      "n": 10,
+      "authors": "Luman M, et al.",
+      "year": 2005,
+      "title": "The impact of reinforcement contingencies on AD/HD: a review and theoretical appraisal",
+      "journal": "Clinical Psychology Review",
+      "pmid": "15642646",
+      "doi": "10.1016/j.cpr.2004.11.001",
+      "evidence_label": "Moderate",
+      "label_note": "review of 22 studies in children, not pooled."
+    },
+    {
+      "n": 11,
+      "authors": "Snyder HR.",
+      "year": 2013,
+      "title": "Major depressive disorder is associated with broad impairments on neuropsychological measures of executive function: a meta-analysis and review",
+      "journal": "Psychological Bulletin",
+      "pmid": "22642228",
+      "doi": "10.1037/a0028727",
+      "evidence_label": "Strong",
+      "label_note": "meta-analysis of 113 studies in depression."
+    },
+    {
+      "n": 12,
+      "authors": "Sadozai AK, et al.",
+      "year": 2024,
+      "title": "Executive function in children with neurodevelopmental conditions: a systematic review and meta-analysis",
+      "journal": "Nature Human Behaviour",
+      "pmid": "39424962",
+      "doi": "10.1038/s41562-024-02000-9",
+      "evidence_label": "Strong",
+      "label_note": "meta-analysis of 180 studies comparing conditions, under-18s only."
+    }
+  ],
+  "claims": [
+    {
+      "id": "executive-function-and-working-memory-001",
+      "text": "A meta-analysis of 83 studies (3,734 people with ADHD and 2,969 without, mostly children) found weaker average performance on every executive task in ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "83 studies",
+        "3,734",
+        "2,969"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "15950006"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-002",
+      "text": "Executive task effect sizes in the 83-study meta-analysis ranged from d = 0.46 to 0.69.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "d = 0.46 to 0.69"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "15950006"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-003",
+      "text": "The two groups' executive test scores overlap by roughly 73–82% (page's own calculation).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "73–82%"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-004",
+      "text": "The clearest executive differences in ADHD were in response inhibition, vigilance, working memory, and planning.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-005",
+      "text": "The ADHD differences on executive tests were not explained by IQ, school achievement or other conditions.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "15950006"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-006",
+      "text": "A review pooling 253 comparisons from 34 meta-analyses found 96% favoured the group without ADHD, with an average effect size of 0.45.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "253 comparisons",
+        "34 meta-analyses",
+        "96%",
+        "0.45"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "29106438"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-007",
+      "text": "The largest average gaps in the 34-meta-analysis review were about 0.5 to 0.66, in reaction-time variability, working memory, response inhibition, vigilance, and planning.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "0.5 to 0.66"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "29106438"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-008",
+      "text": "Meta-analyses funded by drug companies reported larger effects than others.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "29106438"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-009",
+      "text": "A meta-analysis of 26 studies in children found larger working memory gaps for visual and spatial information (effect sizes 0.85 and 1.06) than for words and numbers (0.47 and 0.43).",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "26 studies",
+        "0.85",
+        "1.06",
+        "0.47",
+        "0.43"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "15782085"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-010",
+      "text": "Working memory differences in children were not explained by language learning problems or lower IQ.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "15782085"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-011",
+      "text": "A meta-analysis of 13 adult studies found medium effects for verbal fluency (d = 0.62), inhibition (d = 0.64 and 0.89) and set shifting (d = 0.65).",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "13 studies",
+        "d = 0.62",
+        "d = 0.64",
+        "d = 0.89",
+        "d = 0.65"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "16116936"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-012",
+      "text": "Adults with ADHD also differed by similar amounts on non-executive measures, such as consistency of responding (d = 0.57) and speed of naming colours (d = 0.62).",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "d = 0.57",
+        "d = 0.62"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "16116936"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-013",
+      "text": "A later meta-analysis of 38 adult studies found moderate working memory differences in ADHD that persist into adulthood.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "38 adult studies"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "23688211"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-014",
+      "text": "Executive weaknesses do not cause all ADHD, because the effects are medium rather than large and not everyone with ADHD performs poorly on these tests.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "15950006"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-015",
+      "text": "Only a subgroup of people with ADHD may have a true executive deficit, because the two groups' scores overlap so much.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "15949992"
+      ],
+      "evidence_label": "Expert review",
+      "hedge": "may have"
+    },
+    {
+      "id": "executive-function-and-working-memory-016",
+      "text": "Older estimates put executive weakness at about a third to a half of children with ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "a third to a half"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "29705926"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-017",
+      "text": "In a study of 136 children, 89% of children with ADHD were impaired on at least one of working memory (62%), inhibition (27%) or task-switching (38%).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "136 children",
+        "89%",
+        "62%",
+        "27%",
+        "38%"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "29705926"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-018",
+      "text": "A review of 20 studies compared lab tests of executive function with everyday questionnaires about executive problems.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [
+        "20 studies"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "23057693"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-019",
+      "text": "Only 68 (24%) of 286 correlations between lab tests and everyday ratings were statistically significant, and the median correlation was 0.19.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "68 (24%)",
+        "286",
+        "0.19"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "23057693"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-020",
+      "text": "Lab tests and everyday ratings of executive function capture different things: efficiency in structured settings versus success in pursuing goals in real life.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "23057693"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-021",
+      "text": "People with ADHD can test fine on executive tests yet struggle with bills, deadlines and housework.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "can"
+    },
+    {
+      "id": "executive-function-and-working-memory-022",
+      "text": "In a genome-wide study of 38,691 people with ADHD and 186,843 without, common-variant ADHD risk was associated with weaker verbal reasoning and with a range of executive functions including attention.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "38,691",
+        "186,843"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "36702997"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-023",
+      "text": "It is unclear whether executive difficulties cause other ADHD symptoms, are one route among several, or are a shared consequence of variable attention or motivation.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "15949992"
+      ],
+      "evidence_label": "Expert review",
+      "hedge": "unclear"
+    },
+    {
+      "id": "executive-function-and-working-memory-024",
+      "text": "In a review of 22 studies (1,181 children), rewards improved task performance in children with and without ADHD, somewhat more so in ADHD.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [
+        "22 studies",
+        "1,181 children"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [
+        "15642646"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-025",
+      "text": "Executive weaknesses are found in depression (effect sizes 0.32 to 0.97) in a meta-analysis of 113 studies.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [
+        "113 studies",
+        "0.32 to 0.97"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [
+        "22642228"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-026",
+      "text": "A meta-analysis of 180 studies found executive delays across childhood neurodevelopmental conditions, including autism, with ADHD standing out mainly on attention, inhibition, planning and working memory.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [
+        "180 studies"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        12
+      ],
+      "pmids": [
+        "39424962"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-027",
+      "text": "Executive function tests do not identify ADHD specifically.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        11,
+        12
+      ],
+      "pmids": [
+        "22642228",
+        "39424962"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-028",
+      "text": "Most executive function studies are in children; the adult meta-analyses included 13 and 38 studies.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [
+        "13 and 38 studies"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        4,
+        5
+      ],
+      "pmids": [
+        "16116936",
+        "23688211"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "executive-function-and-working-memory-029",
+      "text": "Executive dysfunction in popular use often describes a feeling of being unable to start a task.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "often"
+    }
+  ]
+}

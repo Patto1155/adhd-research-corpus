@@ -1,0 +1,850 @@
+{
+  "page": "07-family-work-and-other-people/children-and-medication.md",
+  "title": "ADHD medication for children: is it safe and worthwhile?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Cortese S, et al.",
+      "year": 2018,
+      "title": "Comparative efficacy and tolerability of medications for attention-deficit hyperactivity disorder in children, adolescents, and adults: a systematic review and network meta-analysis",
+      "journal": "Lancet Psychiatry 5(9):727-38",
+      "pmid": "30097390",
+      "doi": "10.1016/S2215-0366(18)30269-4",
+      "evidence_label": "Strong",
+      "label_note": "Short-term, 133 double-blind RCTs."
+    },
+    {
+      "n": 2,
+      "authors": "Gosling CJ, et al.",
+      "year": 2025,
+      "title": "Benefits and harms of ADHD interventions: umbrella review and platform for shared decision making",
+      "journal": "BMJ 391:e085875",
+      "pmid": "41297970",
+      "doi": "10.1136/bmj-2025-085875",
+      "evidence_label": "Strong",
+      "label_note": "Re-analysis of the best available meta-analysis for each of 221 treatment-comparison-outcome combinations."
+    },
+    {
+      "n": 3,
+      "authors": "The MTA Cooperative Group",
+      "year": 1999,
+      "title": "A 14-month randomized clinical trial of treatment strategies for attention-deficit/hyperactivity disorder",
+      "journal": "Archives of General Psychiatry",
+      "pmid": "10591283",
+      "doi": null,
+      "evidence_label": "Strong",
+      "label_note": "RCT of 579 children; core-symptom ratings not fully blinded."
+    },
+    {
+      "n": 4,
+      "authors": "Molina BSG, et al.",
+      "year": 2009,
+      "title": "The MTA at 8 years: prospective follow-up of children treated for combined-type ADHD in a multisite study",
+      "journal": "Journal of the American Academy of Child and Adolescent Psychiatry 48(5):484-500",
+      "pmid": null,
+      "doi": "10.1097/CHI.0b013e31819c23d0",
+      "evidence_label": "Moderate",
+      "label_note": "Non-randomised follow-up of about three-quarters of the cohort."
+    },
+    {
+      "n": 5,
+      "authors": "Swanson JM, et al.",
+      "year": 2017,
+      "title": "Young adult outcomes in the follow-up of the Multimodal Treatment Study of Attention-Deficit/Hyperactivity Disorder: symptom persistence, source discrepancy, and height suppression",
+      "journal": "Journal of Child Psychology and Psychiatry",
+      "pmid": "28295312",
+      "doi": "10.1111/jcpp.12684",
+      "evidence_label": "Moderate",
+      "label_note": "Observational follow-up of an RCT; figures confirmed from abstract."
+    },
+    {
+      "n": 6,
+      "authors": "Harstad EB, et al.",
+      "year": 2014,
+      "title": "ADHD, stimulant treatment, and growth: a longitudinal study",
+      "journal": "Pediatrics",
+      "pmid": "25180281",
+      "doi": null,
+      "evidence_label": "Moderate",
+      "label_note": "Population birth cohort (Rochester, Minnesota); adult height for a subset."
+    },
+    {
+      "n": 7,
+      "authors": "Carucci S, et al.",
+      "year": 2021,
+      "title": "Long term methylphenidate exposure and growth in children and adolescents with ADHD: a systematic review and meta-analysis",
+      "journal": "Neuroscience & Biobehavioral Reviews",
+      "pmid": null,
+      "doi": "10.1016/j.neubiorev.2020.09.031",
+      "evidence_label": "Moderate",
+      "label_note": "18 studies (4,868 children), mostly observational."
+    },
+    {
+      "n": 8,
+      "authors": "Greenhill L, et al.",
+      "year": 2006,
+      "title": "Efficacy and safety of immediate-release methylphenidate treatment for preschoolers with ADHD",
+      "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
+      "pmid": null,
+      "doi": "10.1097/01.chi.0000235077.32661.61",
+      "evidence_label": "Moderate",
+      "label_note": "Single RCT (PATS) in children aged 3 to 5.5."
+    },
+    {
+      "n": 9,
+      "authors": "Swanson J, et al.",
+      "year": 2006,
+      "title": "Stimulant-related reductions of growth rates in the PATS",
+      "journal": "Journal of the American Academy of Child and Adolescent Psychiatry 45(11):1304-13",
+      "pmid": "17023868",
+      "doi": "10.1097/01.chi.0000235075.25038.5a",
+      "evidence_label": "Limited",
+      "label_note": "Growth measured in 140 children in one trial, compared with expected growth; no untreated comparison group."
+    },
+    {
+      "n": 10,
+      "authors": "National Institute for Health and Care Excellence",
+      "year": 2018,
+      "title": "Attention deficit hyperactivity disorder: diagnosis and management (NG87, recommendations and rationale)",
+      "journal": "NICE guideline NG87 (nice.org.uk/guidance/ng87)",
+      "pmid": null,
+      "doi": null,
+      "evidence_label": "Guideline",
+      "label_note": "National guideline; second-opinion wording confirmed from clinical reference sites, nice.org.uk not fetched."
+    },
+    {
+      "n": 11,
+      "authors": "Storebo OJ, et al.",
+      "year": 2023,
+      "title": "Methylphenidate for children and adolescents with attention deficit hyperactivity disorder (ADHD)",
+      "journal": "Cochrane Database of Systematic Reviews CD009885.pub3; updated December 2025 (pub4)",
+      "pmid": "41342306",
+      "doi": null,
+      "evidence_label": "Contested",
+      "label_note": "Effect size consistent across reviews; certainty rating disputed; review authors rate certainty very low. PMID given is for the pub4 update."
+    }
+  ],
+  "claims": [
+    {
+      "id": "children-and-medication-001",
+      "text": "In short-term trials, ADHD medicines reduce children's symptoms with medium-to-large effects.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "number",
+      "numbers": [
+        "medium-to-large effects"
+      ],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-002",
+      "text": "In one large trial, ADHD medicine reduced symptoms more than behavioural treatment.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "comparative",
+      "numbers": [
+        "one large trial"
+      ],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-003",
+      "text": "In that trial, the advantage faded by three years once families chose their own treatment.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "number",
+      "numbers": [
+        "three years"
+      ],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-004",
+      "text": "One follow-up linked longer childhood use with about 2.5 cm less adult height.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "number",
+      "numbers": [
+        "about 2.5 cm"
+      ],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-005",
+      "text": "Another cohort found no difference in adult height.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-006",
+      "text": "Effects are smaller in preschool children.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "comparative",
+      "numbers": [],
+      "population": "preschool children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-007",
+      "text": "Network meta-analyses and an umbrella review covering 221 treatment-comparison-outcome combinations find medium-to-large short-term symptom reductions for ADHD medicines in children and adolescents.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "221 treatment-comparison-outcome combinations",
+        "medium-to-large"
+      ],
+      "population": "children and adolescents",
+      "ref_numbers": [
+        1,
+        2
+      ],
+      "pmids": [
+        "30097390",
+        "41297970"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-008",
+      "text": "Methylphenidate is preferred as a first choice in children.",
+      "section_heading": "## What the evidence shows",
+      "type": "recommendation",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        1,
+        2
+      ],
+      "pmids": [
+        "30097390",
+        "41297970"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-009",
+      "text": "Reviews disagree about how certain this evidence is, not about its size.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children and adolescents",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-010",
+      "text": "In the MTA trial, 579 children aged 7 to 9 were randomly assigned to managed medication, intensive behavioural treatment, both combined, or usual community care.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "579 children",
+        "aged 7 to 9"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "10591283"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-011",
+      "text": "At 14 months, medication alone and combined treatment reduced core ADHD symptoms more than behavioural treatment or community care.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "14 months"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "10591283"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-012",
+      "text": "Combined treatment was not clearly better than medication alone on core symptoms.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "10591283"
+      ],
+      "evidence_label": "Strong",
+      "hedge": "not clearly"
+    },
+    {
+      "id": "children-and-medication-013",
+      "text": "Combined treatment had modest advantages on some other outcomes.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "10591283"
+      ],
+      "evidence_label": "Strong",
+      "hedge": "some other outcomes"
+    },
+    {
+      "id": "children-and-medication-014",
+      "text": "Community care did worse than the managed-medication arm even though two-thirds of community children also took medication.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "two-thirds"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "10591283"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-015",
+      "text": "The community-care result points to the importance of careful dose adjustment and follow-up.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "10591283"
+      ],
+      "evidence_label": "Strong",
+      "hedge": "points to"
+    },
+    {
+      "id": "children-and-medication-016",
+      "text": "By three years the differences between the original MTA groups were no longer significant.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "three years"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-017",
+      "text": "At eight years, the original treatment group did not predict how teenagers were doing; how their symptoms had changed early on did.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "eight years"
+      ],
+      "population": "teenagers",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-018",
+      "text": "Teenagers no longer taking medication at eight years were, as a group, doing about as well as those still on it.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "eight years"
+      ],
+      "population": "teenagers",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-019",
+      "text": "Because treatment was no longer randomised, these follow-ups cannot show whether medication works long term.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "teenagers",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-020",
+      "text": "Children who did worse may have been more likely to stay on medication.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "may"
+    },
+    {
+      "id": "children-and-medication-021",
+      "text": "At about age 25, MTA participants who took medication consistently or inconsistently through childhood were about 2.5 cm shorter than those who took little or none.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "about age 25",
+        "about 2.5 cm"
+      ],
+      "population": "young adults",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "28295312"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-022",
+      "text": "The ADHD group as a whole was about 1.3 cm shorter as adults than classmates without ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "about 1.3 cm"
+      ],
+      "population": "young adults",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "28295312"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-023",
+      "text": "The consistently medicated group showed no lower adult symptom severity.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "young adults",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "28295312"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-024",
+      "text": "Later analyses of the same cohort give larger or smaller height gaps depending on the comparison group.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "young adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-025",
+      "text": "Neither ADHD nor stimulant treatment was associated with a difference in final adult height in a US birth cohort of 340 children with ADHD and 680 without.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "340 children with ADHD",
+        "680 without"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "25180281"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-026",
+      "text": "Treated boys had their growth spurt slightly later.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "boys",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "25180281"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-027",
+      "text": "A meta-analysis of 18 studies (4,868 children) found small reductions in height and weight scores with methylphenidate taken for more than six months.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "18 studies",
+        "4,868 children",
+        "more than six months"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-028",
+      "text": "The standardised effect sizes were 0.27 and 0.33, about a quarter to a third of the normal spread of heights and weights among children.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "0.27",
+        "0.33",
+        "a quarter to a third"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-029",
+      "text": "The authors judged these height and weight changes of possibly minimal clinical impact.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": "possibly"
+    },
+    {
+      "id": "children-and-medication-030",
+      "text": "Guidelines recommend measuring height and weight before and during treatment.",
+      "section_heading": "## What the evidence shows",
+      "type": "recommendation",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-031",
+      "text": "In a placebo-controlled trial of methylphenidate in children aged 3 to 5, symptom reductions were smaller than in school-age children (effect sizes 0.4-0.8).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "aged 3 to 5",
+        "0.4-0.8"
+      ],
+      "population": "preschool children",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-032",
+      "text": "Only 21% of preschoolers on their best dose reached remission, against 13% on placebo.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "21%",
+        "13%"
+      ],
+      "population": "preschool children",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-033",
+      "text": "A companion report measured growth in 140 children who started out taller and heavier than average.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "140 children"
+      ],
+      "population": "preschool children",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "17023868"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-034",
+      "text": "In the 95 who stayed on medication for about a year, growth was about 1.4 cm a year less in height and 1.3 kg a year less in weight than expected for their age (about 20% and 55% below expected growth rates).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "95",
+        "about a year",
+        "1.4 cm a year",
+        "1.3 kg a year",
+        "about 20%",
+        "55%"
+      ],
+      "population": "preschool children",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "17023868"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-035",
+      "text": "That growth comparison was against expected growth, not untreated children, and does not show what happened to adult height.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "preschool children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-036",
+      "text": "NICE recommends an ADHD-focused group parent-training programme as the first-line treatment for children under 5.",
+      "section_heading": "## What the evidence shows",
+      "type": "recommendation",
+      "numbers": [
+        "under 5"
+      ],
+      "population": "children under 5",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [],
+      "evidence_label": "Guideline",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-037",
+      "text": "NICE advises that medication should not be offered to any child under 5 without a second opinion from a specialist ADHD service with expertise in young children, ideally a tertiary service.",
+      "section_heading": "## What the evidence shows",
+      "type": "recommendation",
+      "numbers": [
+        "under 5"
+      ],
+      "population": "children under 5",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [],
+      "evidence_label": "Guideline",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-038",
+      "text": "An umbrella review found no high-certainty evidence of long-term benefit for any ADHD treatment in children or adults.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children and adults",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "41297970"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-039",
+      "text": "Registry studies comparing the same person on and off medication suggest lower rates of injuries and other harms during medicated periods.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children and adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "suggest"
+    },
+    {
+      "id": "children-and-medication-040",
+      "text": "The MTA height data come from a naturalistic follow-up, not randomisation, and dose and pattern varied.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-041",
+      "text": "Whether height is caught up after stopping, and whether drug holidays help, is not settled.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-042",
+      "text": "The Cochrane review of methylphenidate in children rates all outcomes as very low certainty.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [
+        "41342306"
+      ],
+      "evidence_label": "Contested",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-043",
+      "text": "Other groups rate similar data as moderate or high certainty.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        1,
+        11
+      ],
+      "pmids": [
+        "30097390",
+        "41342306"
+      ],
+      "evidence_label": "Contested",
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-044",
+      "text": "The disagreement concerns risk of bias and blinding, not whether the average effect exists.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-045",
+      "text": "Childhood stimulant treatment neither raises nor lowers later substance problems on average.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-046",
+      "text": "The research supports medication as an effective short-term treatment for many children, with side effects that need monitoring, including height.",
+      "section_heading": "## What this means for you",
+      "type": "recommendation",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "children-and-medication-047",
+      "text": "Benefits measured over weeks or months cannot promise better adult outcomes, because the long-term trials that would show that have not been done.",
+      "section_heading": "## What this means for you",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    }
+  ]
+}

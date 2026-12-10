@@ -1,0 +1,527 @@
+{
+  "page": "03-why-i-think-and-feel-this-way/time-waiting-and-rewards.md",
+  "title": "Time and waiting in ADHD: why do I lose track and hate waiting?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Marx I, et al.",
+      "year": 2022,
+      "title": "Meta-analysis: altered perceptual timing abilities in attention-deficit/hyperactivity disorder",
+      "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
+      "pmid": "34923055",
+      "doi": "10.1016/j.jaac.2021.12.004",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 55 studies; abstract gives no pooled effect sizes."
+    },
+    {
+      "n": 2,
+      "authors": "Zheng Q, et al.",
+      "year": 2022,
+      "title": "Time perception deficits in children and adolescents with ADHD: a meta-analysis",
+      "journal": "Journal of Attention Disorders",
+      "pmid": "33302769",
+      "doi": "10.1177/1087054720978557",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 27 studies (1,620 with ADHD, 1,249 controls), young people only."
+    },
+    {
+      "n": 3,
+      "authors": "Jackson JN, MacKillop J.",
+      "year": 2016,
+      "title": "Attention-deficit/hyperactivity disorder and monetary delay discounting: a meta-analysis of case-control studies",
+      "journal": "Biological Psychiatry: Cognitive Neuroscience and Neuroimaging",
+      "pmid": "27722208",
+      "doi": "10.1016/j.bpsc.2016.01.007",
+      "evidence_label": "Strong",
+      "label_note": "meta-analysis of 21 studies (25 comparisons, 3,913 participants), minimal heterogeneity."
+    },
+    {
+      "n": 4,
+      "authors": "Patros CH, et al.",
+      "year": 2016,
+      "title": "Choice-impulsivity in children and adolescents with attention-deficit/hyperactivity disorder (ADHD): a meta-analytic review",
+      "journal": "Clinical Psychology Review",
+      "pmid": "26602954",
+      "doi": "10.1016/j.cpr.2015.11.001",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 26 studies (4,320 children); effect varies with diagnostic method."
+    },
+    {
+      "n": 5,
+      "authors": "Sonuga-Barke EJS.",
+      "year": 2003,
+      "title": "The dual pathway model of AD/HD: an elaboration of neuro-developmental characteristics",
+      "journal": "Neuroscience and Biobehavioral Reviews",
+      "pmid": "14624804",
+      "doi": "10.1016/j.neubiorev.2003.08.005",
+      "evidence_label": "Expert review",
+      "label_note": "theoretical paper describing the model, not testing it."
+    },
+    {
+      "n": 6,
+      "authors": "Volkow ND, et al.",
+      "year": 2009,
+      "title": "Evaluating dopamine reward pathway in ADHD: clinical implications",
+      "journal": "JAMA",
+      "pmid": "19738093",
+      "doi": "10.1001/jama.2009.1308",
+      "evidence_label": "Limited",
+      "label_note": "one PET study, 53 never-medicated adults with ADHD and 44 controls, single site."
+    },
+    {
+      "n": 7,
+      "authors": "Marx I, et al.",
+      "year": 2021,
+      "title": "ADHD and the choice of small immediate over larger delayed rewards: a comparative meta-analysis of performance on simple choice-delay and temporal discounting paradigms",
+      "journal": "Journal of Attention Disorders",
+      "pmid": "29806533",
+      "doi": "10.1177/1087054718772138",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 37 group comparisons."
+    }
+  ],
+  "claims": [
+    {
+      "id": "time-waiting-and-rewards-001",
+      "text": "A meta-analysis of 55 studies found people with ADHD judge time less accurately across intervals from milliseconds to several seconds.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "55 studies",
+        "milliseconds to several seconds"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "34923055"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-002",
+      "text": "People with ADHD performed less well on all four types of timing task: discrimination, estimation, production and reproduction.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "four types"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "34923055"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-003",
+      "text": "On reproduction tasks, errors were linked both to distraction during short intervals and to impatience during long ones.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "34923055"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-004",
+      "text": "Estimation and production errors in ADHD pointed to an internal clock that runs fast.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "34923055"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-005",
+      "text": "A meta-analysis of 27 studies in young people found time perception less accurate (g above 0.40) and less precise (g = 0.66) in ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "27 studies",
+        "g above 0.40",
+        "g = 0.66"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "33302769"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-006",
+      "text": "Young people with ADHD tend to overestimate how much time has passed.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "33302769"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "tend to"
+    },
+    {
+      "id": "time-waiting-and-rewards-007",
+      "text": "A g of 0.66 means the two groups' time-perception scores overlap by about 74% (page's own calculation).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "g of 0.66",
+        "74%"
+      ],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-008",
+      "text": "Fewer studies of time perception exist in adults than in young people.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-009",
+      "text": "A meta-analysis of 21 studies (3,913 participants) found people with ADHD discounted delayed money more steeply than people without ADHD, by a medium amount (d = 0.43).",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "21 studies",
+        "3,913 participants",
+        "d = 0.43"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "27722208"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-010",
+      "text": "The delay-discounting difference in ADHD shows no difference between young people and adults.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "27722208"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-011",
+      "text": "The authors described the delay-discounting evidence as robust.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "27722208"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-012",
+      "text": "In a meta-analysis of 26 studies of 4,320 children and teenagers, those with ADHD made more now-rather-than-later choices (g = 0.47).",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "26 studies",
+        "4,320 children",
+        "g = 0.47"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "26602954"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-013",
+      "text": "Choice-impulsivity effects were larger in studies using a single informant to diagnose ADHD and in studies that left out girls.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "26602954"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-014",
+      "text": "The studies cited for delay discounting used money choices in the lab, not real deadlines.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        3,
+        4
+      ],
+      "pmids": [
+        "27722208",
+        "26602954"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-015",
+      "text": "The delay aversion theory proposes that some people with ADHD find waiting unpleasant and act to escape it.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "14624804"
+      ],
+      "evidence_label": "Expert review",
+      "hedge": "proposes"
+    },
+    {
+      "id": "time-waiting-and-rewards-016",
+      "text": "The dual pathway model describes two separate routes into ADHD with different brain circuits: delay aversion and executive difficulties.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "14624804"
+      ],
+      "evidence_label": "Expert review",
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-017",
+      "text": "An imaging study of 53 never-medicated adults with ADHD and 44 controls found lower dopamine markers in the brain's reward pathway, linked to inattention.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "53",
+        "44"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "19738093"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-018",
+      "text": "Most timing studies measure intervals of seconds; whether the same differences explain losing an afternoon has not been directly shown.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [
+        "seconds"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-019",
+      "text": "Poor timing may partly reflect lapses of attention rather than a separate clock problem.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "34923055"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "may partly"
+    },
+    {
+      "id": "time-waiting-and-rewards-020",
+      "text": "Steep delay discounting is also found in addiction and some other conditions, so it is not unique to ADHD.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-021",
+      "text": "Dopamine findings are inconsistent overall.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-022",
+      "text": "The children's meta-analysis found larger effects in studies with weaker diagnostic methods or no girls.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "26602954"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-023",
+      "text": "A 2021 meta-analysis of 37 comparisons (3,763 participants) found small-to-medium effects on both discounting tasks and simpler choose-now-or-wait tasks.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [
+        "37 comparisons",
+        "3,763 participants"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "29806533"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-024",
+      "text": "Offering real rather than imaginary rewards on simpler choice tasks almost doubled the odds ratio for impulsive choice in ADHD.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [
+        "almost doubled the odds ratio"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "29806533"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-025",
+      "text": "The 2021 meta-analysis authors read these findings as delay aversion combined with low motivation for imaginary rewards.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "29806533"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "read this as"
+    },
+    {
+      "id": "time-waiting-and-rewards-026",
+      "text": "Time blindness is a popular metaphor, not a research term.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "time-waiting-and-rewards-027",
+      "text": "The timing evidence supports 'less accurate and more variable' in ADHD, not 'blind'.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        1,
+        2
+      ],
+      "pmids": [
+        "34923055",
+        "33302769"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    }
+  ]
+}

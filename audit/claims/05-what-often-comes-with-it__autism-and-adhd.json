@@ -1,0 +1,436 @@
+{
+  "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+  "title": "Autism and ADHD: can you have both?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Antshel KM, et al.",
+      "year": 2019,
+      "title": "Autism spectrum disorders and ADHD: overlapping phenomenology, diagnostic issues, and treatment considerations",
+      "journal": "Curr Psychiatry Rep",
+      "pmid": "30903299",
+      "doi": "10.1007/s11920-019-1020-5",
+      "evidence_label": "Moderate",
+      "label_note": "narrative review."
+    },
+    {
+      "n": 2,
+      "authors": "Zigic N, et al.",
+      "year": 2023,
+      "title": "Neurodevelopmental disorders in ICD-11 classification",
+      "journal": "Eur Psychiatry",
+      "pmid": null,
+      "doi": null,
+      "evidence_label": "Limited",
+      "label_note": "conference abstract describing the classification; cited only for the ICD-11 co-diagnosis point (PMC10411432)."
+    },
+    {
+      "n": 3,
+      "authors": "Hollingdale J, et al.",
+      "year": 2020,
+      "title": "Autistic spectrum disorder symptoms in children and adolescents with attention-deficit/hyperactivity disorder: a meta-analytical review",
+      "journal": "Psychol Med",
+      "pmid": "31530292",
+      "doi": "10.1017/S0033291719002368",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 22 publications, children and adolescents only."
+    },
+    {
+      "n": 4,
+      "authors": "Rong Y, et al.",
+      "year": 2021,
+      "title": "Prevalence of attention-deficit/hyperactivity disorder in individuals with autism spectrum disorder: a meta-analysis",
+      "journal": "Res Autism Spectr Disord",
+      "pmid": null,
+      "doi": "10.1016/j.rasd.2021.101759",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 63 articles with high heterogeneity; not indexed in PubMed; figures from index-record abstracts."
+    },
+    {
+      "n": 5,
+      "authors": "Lai MC, et al.",
+      "year": 2019,
+      "title": "Prevalence of co-occurring mental health diagnoses in the autism population: a systematic review and meta-analysis",
+      "journal": "Lancet Psychiatry",
+      "pmid": "31447415",
+      "doi": "10.1016/S2215-0366(19)30289-5",
+      "evidence_label": "Strong",
+      "label_note": "meta-analysis of 96 studies using confirmed clinical diagnoses."
+    },
+    {
+      "n": 6,
+      "authors": "Ghirardi L, et al.",
+      "year": 2018,
+      "title": "The familial co-aggregation of ASD and ADHD: a register-based cohort study",
+      "journal": "Mol Psychiatry",
+      "pmid": "28242872",
+      "doi": "10.1038/mp.2017.17",
+      "evidence_label": "Strong",
+      "label_note": "national family registry."
+    }
+  ],
+  "claims": [
+    {
+      "id": "autism-and-adhd-001",
+      "text": "Current diagnostic manuals allow autism and ADHD to be diagnosed together: DSM-5, published in 2013, removed the earlier rule that autism ruled out ADHD, and DSM-5-TR (2022) allows both.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [
+        "2013",
+        "2022"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "30903299"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "autism-and-adhd-002",
+      "text": "Studies from before these changes may undercount people with both.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "may"
+    },
+    {
+      "id": "autism-and-adhd-003",
+      "text": "The World Health Organization's ICD-11 also allows autism and ADHD to be diagnosed together.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "autism-and-adhd-004",
+      "text": "About one in five children with ADHD meet the threshold for autism.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "one in five"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "31530292"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "autism-and-adhd-005",
+      "text": "A meta-analysis of 22 studies (61,985 children and adolescents) found that 21% of those with ADHD met the threshold for autism.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "22 studies",
+        "61,985",
+        "21%"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "31530292"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "autism-and-adhd-006",
+      "text": "The figure was similar in community samples (19%) and clinic samples (24%).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "19%",
+        "24%"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "31530292"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "autism-and-adhd-007",
+      "text": "Children with ADHD have many more autistic traits on average, a large difference (d = 1.23) in the same meta-analysis.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "d = 1.23"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "31530292"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "autism-and-adhd-008",
+      "text": "Children with ADHD and children without ADHD have autistic-trait scores that overlap by only about half (about 54%), by the page's own calculation from the published figure.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "54%"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "31530292"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "autism-and-adhd-009",
+      "text": "Between about one in four and two in five autistic people have ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "one in four",
+        "two in five"
+      ],
+      "population": "autistic people",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "autism-and-adhd-010",
+      "text": "A 2021 meta-analysis of 63 articles estimated that 38.5% of autistic people currently have ADHD, and 40.2% have had it at some point.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "63 articles",
+        "38.5%",
+        "40.2%"
+      ],
+      "population": "autistic people",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "autism-and-adhd-011",
+      "text": "A 2019 meta-analysis that counted only confirmed clinical diagnoses found a pooled figure of 28% for ADHD among autistic people.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2019",
+        "28%"
+      ],
+      "population": "autistic people",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "31447415"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "autism-and-adhd-012",
+      "text": "ADHD is the most common, or among the most common, co-occurring diagnoses in autism.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "autistic people",
+      "ref_numbers": [
+        4,
+        5
+      ],
+      "pmids": [
+        "31447415"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "autism-and-adhd-013",
+      "text": "In Swedish national registers covering about 1.9 million people born 1987 to 2006, autistic people had about 22 times the odds of also having an ADHD diagnosis.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "1.9 million",
+        "1987 to 2006",
+        "22 times"
+      ],
+      "population": "autistic people",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "28242872"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "autism-and-adhd-014",
+      "text": "Relatives of autistic people had raised odds of ADHD, more so the more genes they shared: about 18 times for identical twins, 4.3 for non-identical twins and 4.6 for full siblings.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "18 times",
+        "4.3",
+        "4.6"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "28242872"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "autism-and-adhd-015",
+      "text": "The authors read the pattern as pointing to shared genetic influences.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "28242872"
+      ],
+      "evidence_label": "Strong",
+      "hedge": "read the pattern as pointing"
+    },
+    {
+      "id": "autism-and-adhd-016",
+      "text": "Most ADHD-linked genetic variants are shared with other conditions, including autism.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "autism-and-adhd-017",
+      "text": "In autism, inattention may come from sensory overload or from a topic not engaging the person, while in ADHD it may come from difficulty holding attention at all.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "may"
+    },
+    {
+      "id": "autism-and-adhd-018",
+      "text": "A review of the overlap concluded that autism and ADHD share features but are distinct enough to warrant separate diagnoses.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "30903299"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "autism-and-adhd-019",
+      "text": "The two main meta-analyses of ADHD in autism differ by about ten percentage points (28% and 38.5%).",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [
+        "ten percentage points",
+        "28%",
+        "38.5%"
+      ],
+      "population": "autistic people",
+      "ref_numbers": [
+        4,
+        5
+      ],
+      "pmids": [
+        "31447415"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "autism-and-adhd-020",
+      "text": "Adults, especially women, are under-studied, and most data on autism and ADHD come from children.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "autism-and-adhd-021",
+      "text": "Medication response in people with both diagnoses may differ, and these decisions are for a prescriber.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "people with both diagnoses",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "may"
+    },
+    {
+      "id": "autism-and-adhd-022",
+      "text": "Treatment in people with both autism and ADHD has fewer trials than treatment of ADHD alone.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [],
+      "population": "people with both diagnoses",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    }
+  ]
+}

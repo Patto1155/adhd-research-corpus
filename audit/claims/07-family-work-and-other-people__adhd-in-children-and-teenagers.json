@@ -1,0 +1,630 @@
+{
+  "page": "07-family-work-and-other-people/adhd-in-children-and-teenagers.md",
+  "title": "ADHD in children: how common, did we cause it, and what comes next?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Salari N, et al.",
+      "year": 2023,
+      "title": "The global prevalence of ADHD in children and adolescents: a systematic review and meta-analysis",
+      "journal": "Italian Journal of Pediatrics 49:48",
+      "pmid": null,
+      "doi": "10.1186/s13052-023-01456-1",
+      "evidence_label": "Moderate",
+      "label_note": "61 cross-sectional studies, mixed methods."
+    },
+    {
+      "n": 2,
+      "authors": "Willcutt EG",
+      "year": 2012,
+      "title": "The prevalence of DSM-IV attention-deficit/hyperactivity disorder: a meta-analytic review",
+      "journal": "Neurotherapeutics",
+      "pmid": "22976615",
+      "doi": "10.1007/s13311-012-0135-8",
+      "evidence_label": "Strong",
+      "label_note": "86 child and adolescent studies, 163,688 people."
+    },
+    {
+      "n": 3,
+      "authors": "Polanczyk GV, et al.",
+      "year": 2014,
+      "title": "ADHD prevalence estimates across three decades: an updated systematic review and meta-regression analysis",
+      "journal": "International Journal of Epidemiology",
+      "pmid": null,
+      "doi": "10.1093/ije/dyt261",
+      "evidence_label": "Strong",
+      "label_note": "Worldwide meta-regression."
+    },
+    {
+      "n": 4,
+      "authors": "Faraone SV, et al.",
+      "year": 2019,
+      "title": "Genetics of attention deficit hyperactivity disorder",
+      "journal": "Molecular Psychiatry",
+      "pmid": "29892054",
+      "doi": null,
+      "evidence_label": "Strong",
+      "label_note": "Review of 37 twin studies (mean heritability about 74%)."
+    },
+    {
+      "n": 5,
+      "authors": "Theule J, et al.",
+      "year": 2013,
+      "title": "Parenting stress in families of children with ADHD: a meta-analysis",
+      "journal": "Journal of Emotional and Behavioral Disorders 21(1):3-17",
+      "pmid": null,
+      "doi": "10.1177/1063426610387433",
+      "evidence_label": "Moderate",
+      "label_note": "44 published and unpublished studies; effect sizes not captured."
+    },
+    {
+      "n": 6,
+      "authors": "Faraone SV, et al.",
+      "year": 2006,
+      "title": "The age-dependent decline of attention deficit hyperactivity disorder: a meta-analysis of follow-up studies",
+      "journal": "Psychological Medicine 36(2):159-65",
+      "pmid": "16420712",
+      "doi": "10.1017/S003329170500471X",
+      "evidence_label": "Strong",
+      "label_note": "Meta-analysis of older studies; 15% and 65% confirmed against the PubMed abstract."
+    },
+    {
+      "n": 7,
+      "authors": "Sibley MH, et al.",
+      "year": 2022,
+      "title": "Variable patterns of remission from ADHD in the Multimodal Treatment Study of ADHD",
+      "journal": "American Journal of Psychiatry",
+      "pmid": "34384227",
+      "doi": "10.1176/appi.ajp.2021.21010032",
+      "evidence_label": "Strong",
+      "label_note": "558 participants, eight assessments."
+    },
+    {
+      "n": 8,
+      "authors": "Dalsgaard S, et al.",
+      "year": 2020,
+      "title": "Incidence rates and cumulative incidences of the full spectrum of diagnosed mental disorders in childhood and adolescence",
+      "journal": "JAMA Psychiatry",
+      "pmid": "31746968",
+      "doi": null,
+      "evidence_label": "Strong",
+      "label_note": "Nationwide birth cohort."
+    },
+    {
+      "n": 9,
+      "authors": "Skoglund C, et al.",
+      "year": 2024,
+      "title": "Time after time: failure to identify and support females with ADHD - a Swedish population register study",
+      "journal": "Journal of Child Psychology and Psychiatry",
+      "pmid": null,
+      "doi": "10.1111/jcpp.13920",
+      "evidence_label": "Strong",
+      "label_note": "For the diagnostic delay; regional register of 85,330 people; misses people never seen by services."
+    },
+    {
+      "n": 10,
+      "authors": "Molina BSG, et al.",
+      "year": 2009,
+      "title": "The MTA at 8 years: prospective follow-up of children treated for combined-type ADHD in a multisite study",
+      "journal": "Journal of the American Academy of Child and Adolescent Psychiatry 48(5):484-500",
+      "pmid": null,
+      "doi": "10.1097/CHI.0b013e31819c23d0",
+      "evidence_label": "Moderate",
+      "label_note": "Follow-up of an RCT after randomisation ended."
+    },
+    {
+      "n": 11,
+      "authors": "Norman LJ, et al.",
+      "year": 2023,
+      "title": "Longitudinal trajectories of childhood and adolescent attention deficit hyperactivity disorder diagnoses in three cohorts",
+      "journal": "EClinicalMedicine 60:102021",
+      "pmid": "37333663",
+      "doi": null,
+      "evidence_label": "Moderate",
+      "label_note": "Three US cohorts, more than 10,000 young people; fluctuating defined as two or more switches in and out of diagnosis."
+    }
+  ],
+  "claims": [
+    {
+      "id": "adhd-in-children-and-teenagers-001",
+      "text": "ADHD affects roughly 5-8% of children worldwide, one or two in a typical class.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "number",
+      "numbers": [
+        "5-8%",
+        "one or two in a typical class"
+      ],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "roughly"
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-002",
+      "text": "The evidence does not support parenting as the cause of ADHD.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-003",
+      "text": "Twin studies link most of the variation between people to genes.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "causal",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-004",
+      "text": "Most children still have some symptoms in adulthood, but about 15% meet full criteria at 25.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "number",
+      "numbers": [
+        "about 15%",
+        "25"
+      ],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-005",
+      "text": "Some children move in and out of the diagnosis.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "some"
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-006",
+      "text": "A 2023 meta-analysis of 61 studies estimated ADHD in 7.6% of children aged 3 to 12 and 5.6% of teenagers aged 12 to 18.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "61 studies",
+        "7.6%",
+        "5.6%",
+        "aged 3 to 12",
+        "aged 12 to 18"
+      ],
+      "population": "children and teenagers",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-007",
+      "text": "An earlier, widely cited meta-analysis of 86 studies found similar pooled rates whether ADHD was judged from parent ratings, teacher ratings or a full diagnostic assessment.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "86 studies"
+      ],
+      "population": "children and adolescents",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "22976615"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-008",
+      "text": "Estimates vary mostly because studies measure ADHD differently, not because rates differ between countries.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [],
+      "evidence_label": "Strong",
+      "hedge": "mostly"
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-009",
+      "text": "Twin studies find that genetic differences explain roughly three-quarters of the variation in ADHD between people.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "roughly three-quarters"
+      ],
+      "population": "general",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "29892054"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-010",
+      "text": "Parenting style and sugar do not appear to cause ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "do not appear to"
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-011",
+      "text": "Several pregnancy exposures once blamed for ADHD, such as smoking and paracetamol, largely lose their link to it when studies compare siblings within the same family.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "largely"
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-012",
+      "text": "Parent training improves parenting and reduces children's oppositional and conduct problems on independent ratings, even though it has little effect on core ADHD symptoms when raters do not know who was treated.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-013",
+      "text": "Parents of children with ADHD report more parenting stress than other parents, and stress rises with the severity of the child's symptoms.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "parents",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-014",
+      "text": "Parents of children referred for other conditions report similar levels of stress.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "parents",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-015",
+      "text": "In a meta-analysis of follow-up studies, about 15% of children with ADHD still met full criteria at 25.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "about 15%",
+        "25"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "16420712"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-016",
+      "text": "About 65% met the threshold if people with continuing impairing symptoms below the full threshold were counted.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "about 65%"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "16420712"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-017",
+      "text": "Hyperactivity is often described as fading first and inattention as lasting longer.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "is often described as"
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-018",
+      "text": "The US Multimodal Treatment Study of ADHD (MTA) remission analysis followed 558 children into their mid-20s.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "558 children",
+        "mid-20s"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "34384227"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-019",
+      "text": "In the MTA, most children did not follow a straight line: symptoms waxed and waned, and many who reached full remission later had symptoms return.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "34384227"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-020",
+      "text": "In Denmark, new diagnoses peaked at age 8 in boys and 17 in girls.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "age 8",
+        "17"
+      ],
+      "population": "boys and girls",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "31746968"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-021",
+      "text": "In Stockholm County, Sweden, females were diagnosed about four years later than males on average.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "about four years"
+      ],
+      "population": "females and males",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-022",
+      "text": "On average, adolescents and young adults with ADHD have higher rates of injuries, road crashes and substance use than their peers.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adolescents and young adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-023",
+      "text": "These group averages have absolute risks that are smaller than headlines suggest.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adolescents and young adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-024",
+      "text": "Several of these risks are lower during periods on medication in registry studies.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adolescents and young adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-025",
+      "text": "No test or score predicts whether a particular child's ADHD will persist.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-026",
+      "text": "In the MTA, how symptoms changed in the first few years was a better guide to later functioning than which treatment a child had received.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-027",
+      "text": "Children who are young for their school year are diagnosed more often, which suggests some normal immaturity is labelled ADHD.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "suggests; some"
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-028",
+      "text": "Diagnosis before school age is harder still, and guidelines are more cautious with treatment at that age.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [],
+      "population": "preschool children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-029",
+      "text": "A study of three other US cohorts found a fluctuating course in 17-29% of young people with ADHD, counting a course as fluctuating after two or more switches in and out of diagnosis.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "number",
+      "numbers": [
+        "17-29%",
+        "three",
+        "two or more switches"
+      ],
+      "population": "young people",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [
+        "37333663"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-030",
+      "text": "The fluctuating pattern was found less often than in the MTA and was never the largest group.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [],
+      "population": "young people",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [
+        "37333663"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-031",
+      "text": "How common the in-and-out pattern is remains debated.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-032",
+      "text": "Because ADHD is highly heritable, a parent may recognise their own traits in their child.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "parents",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "may"
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-033",
+      "text": "There is no genetic test for ADHD.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-034",
+      "text": "The research does not support the idea that you caused your child's ADHD.",
+      "section_heading": "## What this means for you",
+      "type": "causal",
+      "numbers": [],
+      "population": "parents",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "adhd-in-children-and-teenagers-035",
+      "text": "What happens next can be influenced by support at home and school, and by treatment where appropriate.",
+      "section_heading": "## What this means for you",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    }
+  ]
+}

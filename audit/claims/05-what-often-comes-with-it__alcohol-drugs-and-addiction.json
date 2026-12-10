@@ -1,0 +1,608 @@
+{
+  "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+  "title": "Addiction and ADHD: is risk higher, and do medicines raise it?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Charach A, et al.",
+      "year": 2011,
+      "title": "Childhood attention-deficit/hyperactivity disorder and future substance use disorders: comparative meta-analyses",
+      "journal": "J Am Acad Child Adolesc Psychiatry",
+      "pmid": "21156266",
+      "doi": "10.1016/j.jaac.2010.09.019",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 13 prospective cohorts; some results rest on few studies; odds ratios confirmed against the PubMed abstract."
+    },
+    {
+      "n": 2,
+      "authors": "Hartman CA, et al.",
+      "year": 2023,
+      "title": "Anxiety, mood, and substance use disorders in adult men and women with and without attention-deficit/hyperactivity disorder: a substantive and methodological overview",
+      "journal": "Neurosci Biobehav Rev",
+      "pmid": null,
+      "doi": "10.1016/j.neubiorev.2023.105209",
+      "evidence_label": "Strong",
+      "label_note": "meta-analysis restricted to studies of more than 10,000 people."
+    },
+    {
+      "n": 3,
+      "authors": "van Emmerik-van Oortmerssen K, et al.",
+      "year": 2012,
+      "title": "Prevalence of attention-deficit hyperactivity disorder in substance use disorder patients: a meta-analysis and meta-regression analysis",
+      "journal": "Drug Alcohol Depend",
+      "pmid": "22209385",
+      "doi": null,
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of treatment-seeking samples."
+    },
+    {
+      "n": 4,
+      "authors": "Humphreys KL, et al.",
+      "year": 2013,
+      "title": "Stimulant medication and substance use outcomes: a meta-analysis",
+      "journal": "JAMA Psychiatry",
+      "pmid": null,
+      "doi": "10.1001/jamapsychiatry.2013.1273",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 15 observational studies; could not control for baseline severity."
+    },
+    {
+      "n": 5,
+      "authors": "Molina BSG, et al.",
+      "year": 2023,
+      "title": "Association between stimulant treatment and substance use through adolescence into early adulthood",
+      "journal": "JAMA Psychiatry",
+      "pmid": "37405756",
+      "doi": "10.1001/jamapsychiatry.2023.2157",
+      "evidence_label": "Moderate",
+      "label_note": "16-year prospective follow-up of one trial cohort (579 children); observational for treatment after the trial."
+    },
+    {
+      "n": 6,
+      "authors": "Chang Z, et al.",
+      "year": 2014,
+      "title": "Stimulant ADHD medication and risk for substance abuse",
+      "journal": "J Child Psychol Psychiatry",
+      "pmid": "25158998",
+      "doi": null,
+      "evidence_label": "Moderate",
+      "label_note": "national registry, observational."
+    },
+    {
+      "n": 7,
+      "authors": "Quinn PD, et al.",
+      "year": 2017,
+      "title": "ADHD medication and substance-related problems",
+      "journal": "Am J Psychiatry",
+      "pmid": "28659039",
+      "doi": null,
+      "evidence_label": "Strong",
+      "label_note": "within-person design in about 3 million people; observational."
+    },
+    {
+      "n": 8,
+      "authors": "Zhang L, et al.",
+      "year": 2025,
+      "title": "ADHD drug treatment and risk of suicidal behaviours, substance misuse, accidental injuries, transport accidents, and criminality: emulation of target trials",
+      "journal": "BMJ",
+      "pmid": null,
+      "doi": "10.1136/bmj-2024-083658",
+      "evidence_label": "Moderate",
+      "label_note": "target-trial emulation in 148,581 people."
+    },
+    {
+      "n": 9,
+      "authors": "Faraone SV, et al.",
+      "year": 2020,
+      "title": "Systematic review: nonmedical use of prescription stimulants: risk factors, outcomes, and risk reduction strategies",
+      "journal": "J Am Acad Child Adolesc Psychiatry",
+      "pmid": "31326580",
+      "doi": "10.1016/j.jaac.2019.06.012",
+      "evidence_label": "Moderate",
+      "label_note": "systematic review of 111 studies, mostly student samples and self-report."
+    },
+    {
+      "n": 10,
+      "authors": "Treur JL, et al.",
+      "year": 2021,
+      "title": "Investigating causality between liability to ADHD and substance use, and liability to substance use and ADHD risk, using Mendelian randomization",
+      "journal": "Addict Biol",
+      "pmid": "31733098",
+      "doi": "10.1111/adb.12849",
+      "evidence_label": "Moderate",
+      "label_note": "two-sample Mendelian randomisation with sensitivity analyses; assumes no pleiotropy."
+    },
+    {
+      "n": 11,
+      "authors": "Vilar-Ribó L, et al.",
+      "year": 2021,
+      "title": "Genetic overlap and causality between substance use disorder and attention-deficit and hyperactivity disorder",
+      "journal": "Am J Med Genet B Neuropsychiatr Genet",
+      "pmid": "33244849",
+      "doi": "10.1002/ajmg.b.32827",
+      "evidence_label": "Limited",
+      "label_note": "genetic correlation and Mendelian randomisation, one clinical sample of 989 plus published genetic data."
+    }
+  ],
+  "claims": [
+    {
+      "id": "alcohol-drugs-and-addiction-001",
+      "text": "Children with ADHD are more likely to go on to smoke and drink heavily.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "21156266"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-002",
+      "text": "Children with ADHD had about 2.4 times the odds of later nicotine use (odds ratio 2.36) by middle adolescence, and about 1.35 times the odds of an alcohol use disorder by young adulthood.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2.4 times the odds",
+        "odds ratio 2.36",
+        "1.35 times the odds"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "21156266"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-003",
+      "text": "The two main results held up best in checks; the result for other drugs depended heavily on a single study.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "21156266"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-004",
+      "text": "In adults, substance use disorders are more common: adults with ADHD had about 4.6 times the odds of a substance use disorder compared with adults without ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "4.6 times the odds"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-005",
+      "text": "Substance use disorders were more common in men, as they are in the general population.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "men",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-006",
+      "text": "About one in four people in addiction treatment has ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "one in four"
+      ],
+      "population": "people in substance use treatment",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "22209385"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-007",
+      "text": "Across studies of people being treated for a substance use disorder, about 23% had ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "23%"
+      ],
+      "population": "people in substance use treatment",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "22209385"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-008",
+      "text": "ADHD can be hard to assess during heavy substance use or withdrawal, so specialist assessment is usually needed.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "people in substance use treatment",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "usually"
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-009",
+      "text": "Prescribed medication has not been found to raise later addiction risk.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-010",
+      "text": "A 2013 meta-analysis of 15 long-term studies found that children treated with stimulants were no more and no less likely to develop substance problems later than those who were not.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "15 long-term studies"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-011",
+      "text": "The longest single follow-up, of 579 children in the MTA study followed to an average age of 25, found no link in either direction between stimulant treatment and adult heavy drinking, cannabis, daily smoking or other drug use, after adjusting for factors that change over time.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "579 children",
+        "average age of 25"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "37405756"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-012",
+      "text": "A Swedish registry study found that people prescribed stimulants in 2006 had a 31% lower rate of substance-related hospital visits, crime or death in 2009.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "31%",
+        "2006",
+        "2009"
+      ],
+      "population": "people prescribed stimulants",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "25158998"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-013",
+      "text": "In US insurance data on nearly 3 million adolescents and adults with ADHD, the odds of a substance-related event were 35% lower for men and 31% lower for women in months on medication than in months off it.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "nearly 3 million",
+        "35%",
+        "31%"
+      ],
+      "population": "adolescents and adults with ADHD",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "28659039"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-014",
+      "text": "Two years later, the reduction was 19% for men and 14% for women.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "19%",
+        "14%"
+      ],
+      "population": "adolescents and adults with ADHD",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "28659039"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-015",
+      "text": "A 2025 Swedish study comparing people who did and did not start medication found a 15% lower rate of substance misuse over two years.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2025",
+        "15%",
+        "two years"
+      ],
+      "population": "people with ADHD",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-016",
+      "text": "Comparing a person with themselves removes fixed differences between people, such as genes and upbringing, though not things that change over time.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "people with ADHD",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-017",
+      "text": "The authors of the registry within-person study warned that this does not show ADHD medication treats substance problems.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "adolescents and adults with ADHD",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "28659039"
+      ],
+      "evidence_label": "Strong",
+      "hedge": "does not show"
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-018",
+      "text": "A systematic review of 111 studies, mostly of college students, found that between 2% and 59% of people in different samples reported using prescription stimulants not as prescribed.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "111 studies",
+        "2%",
+        "59%"
+      ],
+      "population": "college students",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "31326580"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-019",
+      "text": "Reported rates of diversion (giving or selling prescribed stimulants to someone else) ranged from under 1% to 80%.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "under 1%",
+        "80%"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "31326580"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-020",
+      "text": "Most non-medical use was linked to no or minor medical effects, but serious harm, including death, has occurred, especially when tablets were crushed and snorted or injected.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "31326580"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-021",
+      "text": "There was little evidence that stimulants improve grades in people without ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "people without ADHD",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "31326580"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "little evidence"
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-022",
+      "text": "Genetic liability to ADHD raises the chance of starting smoking and cannabis use, with weaker evidence for alcohol dependence.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        10,
+        11
+      ],
+      "pmids": [
+        "31733098",
+        "33244849"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "suggest"
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-023",
+      "text": "These Mendelian randomisation studies assume the genetic variants act only through ADHD, which may not hold.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "may not hold"
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-024",
+      "text": "Fewer substance problems occurred during medicated months, a finding about the same period rather than evidence that medication protects against addiction later.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adolescents and adults with ADHD",
+      "ref_numbers": [
+        7,
+        8
+      ],
+      "pmids": [
+        "28659039"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-025",
+      "text": "Long-term follow-ups find no effect of stimulant treatment on substance problems either way.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        4,
+        5
+      ],
+      "pmids": [
+        "37405756"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-026",
+      "text": "Within-person comparisons are strong designs, but something else changing at the same time as starting medication could explain part of the difference.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adolescents and adults with ADHD",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "could"
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-027",
+      "text": "People with a current substance use disorder are often excluded from medication trials, so evidence on treating ADHD in this group is thinner.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "people with a current substance use disorder",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "often"
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-028",
+      "text": "Cannabis is widely used by adults with ADHD, but a cannabis-specific pooled figure was not found in the sources checked.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-029",
+      "text": "Having ADHD raises the average risk of problems with nicotine, alcohol and other drugs.",
+      "section_heading": "## What this means for you",
+      "type": "causal",
+      "numbers": [],
+      "population": "people with ADHD",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "alcohol-drugs-and-addiction-030",
+      "text": "The large studies do not support the fear that prescribed ADHD medication starts people down a path to addiction: long-term follow-ups find no effect either way.",
+      "section_heading": "## What this means for you",
+      "type": "causal",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "do not support"
+    }
+  ]
+}

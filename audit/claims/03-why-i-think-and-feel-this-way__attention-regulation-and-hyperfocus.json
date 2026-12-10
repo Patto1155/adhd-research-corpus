@@ -1,0 +1,760 @@
+{
+  "page": "03-why-i-think-and-feel-this-way/attention-regulation-and-hyperfocus.md",
+  "title": "ADHD and hyperfocus: why can I focus for hours on some things?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Kofler MJ, et al.",
+      "year": 2013,
+      "title": "Reaction time variability in ADHD: a meta-analytic review of 319 studies",
+      "journal": "Clinical Psychology Review",
+      "pmid": "23872284",
+      "doi": "10.1016/j.cpr.2013.06.001",
+      "evidence_label": "Strong",
+      "label_note": "large meta-analysis corrected for unreliability and publication bias, mostly children."
+    },
+    {
+      "n": 2,
+      "authors": "Pievsky MA, McGrath RE.",
+      "year": 2018,
+      "title": "The neurocognitive profile of attention-deficit/hyperactivity disorder: a review of meta-analyses",
+      "journal": "Archives of Clinical Neuropsychology",
+      "pmid": "29106438",
+      "doi": "10.1093/arclin/acx055",
+      "evidence_label": "Strong",
+      "label_note": "quantitative review of 34 meta-analyses."
+    },
+    {
+      "n": 3,
+      "authors": "Willcutt EG, et al.",
+      "year": 2005,
+      "title": "Validity of the executive function theory of attention-deficit/hyperactivity disorder: a meta-analytic review",
+      "journal": "Biological Psychiatry",
+      "pmid": "15950006",
+      "doi": "10.1016/j.biopsych.2005.02.006",
+      "evidence_label": "Strong",
+      "label_note": "meta-analysis of 83 studies."
+    },
+    {
+      "n": 4,
+      "authors": "Huang-Pollock CL, et al.",
+      "year": 2012,
+      "title": "Evaluating vigilance deficits in ADHD: a meta-analysis of CPT performance",
+      "journal": "Journal of Abnormal Psychology",
+      "pmid": "22428793",
+      "doi": "10.1037/a0027205",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 47 studies in children; few studies of decline over time."
+    },
+    {
+      "n": 5,
+      "authors": "Luman M, et al.",
+      "year": 2005,
+      "title": "The impact of reinforcement contingencies on AD/HD: a review and theoretical appraisal",
+      "journal": "Clinical Psychology Review",
+      "pmid": "15642646",
+      "doi": "10.1016/j.cpr.2004.11.001",
+      "evidence_label": "Moderate",
+      "label_note": "review of 22 studies (1,181 children), not pooled."
+    },
+    {
+      "n": 6,
+      "authors": "Hupfeld KE, et al.",
+      "year": 2019,
+      "title": "Living \"in the zone\": hyperfocus in adult ADHD",
+      "journal": "ADHD Attention Deficit and Hyperactivity Disorders",
+      "pmid": "30267329",
+      "doi": "10.1007/s12402-018-0272-y",
+      "evidence_label": "Limited",
+      "label_note": "new self-report questionnaire, online samples."
+    },
+    {
+      "n": 7,
+      "authors": "Hupfeld KE, et al.",
+      "year": 2024,
+      "title": "Validation of the dispositional adult hyperfocus questionnaire (AHQ-D)",
+      "journal": "Scientific Reports",
+      "pmid": "39169147",
+      "doi": "10.1038/s41598-024-70028-y",
+      "evidence_label": "Limited",
+      "label_note": "psychometric validation in 347 adults, not recruited for ADHD."
+    },
+    {
+      "n": 8,
+      "authors": "Groen Y, et al.",
+      "year": 2020,
+      "title": "Testing the relation between ADHD and hyperfocus experiences",
+      "journal": "Research in Developmental Disabilities",
+      "pmid": "33126147",
+      "doi": "10.1016/j.ridd.2020.103789",
+      "evidence_label": "Limited",
+      "label_note": "one clinical group of 78 adults with matched comparisons, plus a survey of 1,124 adults; self-report."
+    },
+    {
+      "n": 9,
+      "authors": "Ashinoff BK, Abu-Akel A.",
+      "year": 2021,
+      "title": "Hyperfocus: the forgotten frontier of attention",
+      "journal": "Psychological Research",
+      "pmid": "31541305",
+      "doi": "10.1007/s00426-019-01245-8",
+      "evidence_label": "Limited",
+      "label_note": "narrative review of a small field."
+    }
+  ],
+  "claims": [
+    {
+      "id": "attention-regulation-and-hyperfocus-001",
+      "text": "ADHD involves moment-to-moment variability in attention; reaction times vary more from trial to trial.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-002",
+      "text": "A meta-analysis of 319 studies found reaction-time variability was greater in children and teenagers with ADHD than in peers without ADHD (g = 0.76).",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "319 studies",
+        "g = 0.76"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "23872284"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-003",
+      "text": "The same difference was smaller in adults with ADHD (g = 0.46).",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "g = 0.46"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "23872284"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-004",
+      "text": "Reaction-time variability was reduced by stimulant treatment, but not by non-stimulant medicines or psychological treatments.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "23872284"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-005",
+      "text": "People with ADHD were not slower on average once this variability was taken into account.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "23872284"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-006",
+      "text": "A review of 34 meta-analyses ranked reaction-time variability among the largest and most consistent test differences in ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [
+        "34 meta-analyses"
+      ],
+      "population": "unspecified",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "29106438"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-007",
+      "text": "Children with ADHD were only slightly more variable than children with other clinical conditions (g = 0.25).",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "g = 0.25"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "23872284"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-008",
+      "text": "Teenagers and adults with ADHD could not be told apart from other clinical groups on reaction-time variability.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "23872284"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-009",
+      "text": "Reaction-time variability is a feature of many conditions, not a test for ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "23872284"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-010",
+      "text": "In the large executive-function meta-analysis, vigilance was among the most consistent differences in ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "15950006"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-011",
+      "text": "A meta-analysis of 47 studies of children on continuous performance tests found large differences in overall performance.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "47 studies"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "22428793"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-012",
+      "text": "Studies that tracked performance over time found only small-to-moderate declines in vigilance.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "22428793"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-013",
+      "text": "People with ADHD tend to discount delayed rewards more steeply.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "15642646"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "tend to"
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-014",
+      "text": "Rewards improve task performance in children with ADHD, somewhat more than in other children.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "15642646"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-015",
+      "text": "The page's reading is that what changes is the task, not the willingness to focus; no study here tested this directly.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "page's reading, not tested directly"
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-016",
+      "text": "Hyperfocus research relies on questionnaires.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        6,
+        7
+      ],
+      "pmids": [
+        "30267329",
+        "39169147"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-017",
+      "text": "A 2019 study developed an Adult Hyperfocus Questionnaire and tested a preregistered prediction in a pilot sample (n = 251) and a replication sample (n = 372) of adults with and without ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [
+        "n = 251",
+        "n = 372"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "30267329"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-018",
+      "text": "People with more ADHD symptoms reported hyperfocus more often in each of three settings asked about (school, hobbies and screen time).",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "three settings"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "30267329"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-019",
+      "text": "A 12-item version of the questionnaire (AHQ-D) was tested in a preregistered study of 347 adults.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "12-item",
+        "347 adults"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "39169147"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-020",
+      "text": "The AHQ-D items measured a single underlying trait well, and scores correlated with an adult ADHD rating scale (r = 0.53).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "r = 0.53"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "39169147"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-021",
+      "text": "The AHQ-D authors did not specifically recruit people with ADHD, so the ADHD link is suggestive rather than tested in a diagnosed group.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "39169147"
+      ],
+      "evidence_label": "Limited",
+      "hedge": "suggestive rather than tested"
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-022",
+      "text": "A Dutch study compared 78 adults diagnosed with ADHD with matched adults without ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "78 adults"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "33126147"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-023",
+      "text": "The Dutch study also surveyed 1,124 adults without a diagnosis.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "1,124 adults"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "33126147"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-024",
+      "text": "In the general sample, people with more ADHD traits reported hyperfocus more often.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "33126147"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-025",
+      "text": "The diagnosed ADHD group did not differ from the comparison group in how often, how long or in how many situations hyperfocus happened.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "33126147"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-026",
+      "text": "The diagnosed ADHD group reported hyperfocus less often in study and social settings.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "33126147"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-027",
+      "text": "The authors concluded hyperfocus is not specific to ADHD and suggested different questionnaires may be measuring different things.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "33126147"
+      ],
+      "evidence_label": "Limited",
+      "hedge": "may be measuring"
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-028",
+      "text": "A review concluded that hyperfocus has no consensus definition and that related ideas such as flow and absorption are studied under other names.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "31541305"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-029",
+      "text": "Hyperfocus is discussed in autism and schizophrenia as well as ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "31541305"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-030",
+      "text": "Research on how hyperfocus affects thinking and the brain is limited.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "31541305"
+      ],
+      "evidence_label": "Limited",
+      "hedge": "is limited"
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-031",
+      "text": "Online trait studies link more ADHD symptoms with more hyperfocus.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        6,
+        7
+      ],
+      "pmids": [
+        "30267329",
+        "39169147"
+      ],
+      "evidence_label": "Limited",
+      "hedge": "online trait studies"
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-032",
+      "text": "The one comparison of diagnosed adults with matched adults without ADHD found no overall difference in hyperfocus.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "33126147"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-033",
+      "text": "All hyperfocus evidence is self-report; there are no lab measures of hyperfocus.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-034",
+      "text": "There is no evidence on whether hyperfocus helps or harms on balance.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-035",
+      "text": "Trait links in online samples can partly reflect people who endorse many experiences in general.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "can partly"
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-036",
+      "text": "Absorption and flow are common in the general population and are also reported in autism.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "31541305"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-037",
+      "text": "Hyperfocus is not among the listed ADHD symptoms in the diagnostic criteria, as read by the page writers; the manual text was not rechecked.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "manual text not rechecked"
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-038",
+      "text": "There is no evidence that hyperfocus is harmful in itself.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-039",
+      "text": "The variability gap is smaller in adults than in children.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "23872284"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-040",
+      "text": "The vigilance meta-analysis included children only.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "22428793"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "attention-regulation-and-hyperfocus-041",
+      "text": "Most attention findings come from children.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    }
+  ]
+}

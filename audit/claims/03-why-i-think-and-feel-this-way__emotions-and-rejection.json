@@ -1,0 +1,641 @@
+{
+  "page": "03-why-i-think-and-feel-this-way/emotions-and-rejection.md",
+  "title": "Emotions and rejection in ADHD: why do they hit so hard?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Shaw P, et al.",
+      "year": 2014,
+      "title": "Emotion dysregulation in attention deficit hyperactivity disorder",
+      "journal": "American Journal of Psychiatry",
+      "pmid": "24480998",
+      "doi": "10.1176/appi.ajp.2013.13070966",
+      "evidence_label": "Strong",
+      "label_note": "authoritative review, mostly child and adolescent data."
+    },
+    {
+      "n": 2,
+      "authors": "Beheshti A, et al.",
+      "year": 2020,
+      "title": "Emotion dysregulation in adults with attention deficit hyperactivity disorder: a meta-analysis",
+      "journal": "BMC Psychiatry",
+      "pmid": "32164655",
+      "doi": "10.1186/s12888-020-2442-7",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 13 studies (2,535 participants), mostly self-report."
+    },
+    {
+      "n": 3,
+      "authors": "Soler-Gutiérrez AM, et al.",
+      "year": 2023,
+      "title": "Evidence of emotion dysregulation as a core symptom of adult ADHD: a systematic review",
+      "journal": "PLOS ONE",
+      "pmid": "36608036",
+      "doi": "10.1371/journal.pone.0280131",
+      "evidence_label": "Moderate",
+      "label_note": "systematic review of 22 heterogeneous studies."
+    },
+    {
+      "n": 4,
+      "authors": "Moukhtarian TR, et al.",
+      "year": 2017,
+      "title": "Effects of stimulants and atomoxetine on emotional lability in adults: a systematic review and meta-analysis",
+      "journal": "European Psychiatry",
+      "pmid": "28646732",
+      "doi": "10.1016/j.eurpsy.2017.05.021",
+      "evidence_label": "Moderate",
+      "label_note": "9 randomised placebo-controlled trials, lability a secondary outcome."
+    },
+    {
+      "n": 5,
+      "authors": "Babinski DE, et al.",
+      "year": 2019,
+      "title": "Sensitivity to peer feedback in young adolescents with symptoms of ADHD: examination of neurophysiological and self-report measures",
+      "journal": "Journal of Abnormal Child Psychology",
+      "pmid": "30155685",
+      "doi": "10.1007/s10802-018-0470-2",
+      "evidence_label": "Limited",
+      "label_note": "single correlational study."
+    },
+    {
+      "n": 6,
+      "authors": "Müller V, Pikó B.",
+      "year": 2024,
+      "title": "From ADHD to well-being: the role of rejection sensitivity in college life",
+      "journal": "European Psychiatry",
+      "pmid": null,
+      "doi": "10.1192/j.eurpsy.2024.594",
+      "evidence_label": "Limited",
+      "label_note": "single cross-sectional study."
+    },
+    {
+      "n": 7,
+      "authors": "van Asselt A.",
+      "year": 2026,
+      "title": "[Rejection sensitivity dysphoria: a critical reflection]",
+      "journal": "Tijdschrift voor Psychiatrie",
+      "pmid": "41944472",
+      "doi": null,
+      "evidence_label": "Expert commentary",
+      "label_note": "critical reflection in Dutch; the attribution of the term to Dodson was confirmed from the English abstract, not the full text."
+    },
+    {
+      "n": 8,
+      "authors": "Rowney-Smith A, et al.",
+      "year": 2026,
+      "title": "The lived experience of rejection sensitivity in ADHD: a qualitative exploration",
+      "journal": "PLOS ONE",
+      "pmid": "41564005",
+      "doi": "10.1371/journal.pone.0314669",
+      "evidence_label": "Limited",
+      "label_note": "qualitative focus group, five undergraduates."
+    },
+    {
+      "n": 9,
+      "authors": "van Asselt A, et al.",
+      "year": 2026,
+      "title": "Rejection sensitivity dysphoria in autistic adults: a scoping review",
+      "journal": null,
+      "pmid": null,
+      "doi": "10.1177/27546330261441753",
+      "evidence_label": "Limited",
+      "label_note": "scoping review of a small, recent literature, autism not ADHD."
+    },
+    {
+      "n": 10,
+      "authors": "Sandland B.",
+      "year": 2025,
+      "title": "Neurodivergent experiences of rejection sensitive dysphoria expose the environmental factors too often overlooked",
+      "journal": "Neurodiversity",
+      "pmid": null,
+      "doi": "10.1177/27546330251394516",
+      "evidence_label": "Limited",
+      "label_note": "qualitative thematic analysis."
+    }
+  ],
+  "claims": [
+    {
+      "id": "emotions-and-rejection-001",
+      "text": "Emotion dysregulation is common in children with ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "24480998"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-002",
+      "text": "Clinic-based studies estimate emotion dysregulation affects 24–50% of children and teenagers with ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "24–50%"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "24480998"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-003",
+      "text": "The authors of the Shaw 2014 review argued emotion dysregulation is best treated as a dimension, from mild to severe.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "24480998"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-004",
+      "text": "The Shaw 2014 review set out three competing explanations for emotion dysregulation in ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [
+        "three"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "24480998"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-005",
+      "text": "Adults with ADHD differ from adults without ADHD in emotion dysregulation overall (Hedges' g = 1.17).",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "g = 1.17"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "32164655"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-006",
+      "text": "Adults with ADHD differ from adults without ADHD in emotional lability, meaning rapid shifts in mood (g = 1.20).",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "g = 1.20"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "32164655"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-007",
+      "text": "The 13 studies in the adult emotion dysregulation meta-analysis were few and mostly used self-report questionnaires, so the size of the effect is uncertain.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [
+        "13 studies"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [
+        "32164655"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "size of the effect is uncertain"
+    },
+    {
+      "id": "emotions-and-rejection-008",
+      "text": "At g = 1.17 the ADHD and non-ADHD adult groups overlap by about 56% (page's own calculation).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "g = 1.17",
+        "56%"
+      ],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-009",
+      "text": "Many adults without ADHD score as high as many adults with ADHD on emotion dysregulation.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-010",
+      "text": "A 2023 systematic review of 22 studies found adults with clinical ADHD used unhelpful emotion-regulation strategies more often than people without ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "22 studies"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "36608036"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-011",
+      "text": "Emotion dysregulation was linked to symptom severity, executive difficulties and other psychiatric conditions in adults with ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "36608036"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-012",
+      "text": "The authors described the adult emotion-dysregulation evidence as scarce and heterogeneous.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [
+        "36608036"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-013",
+      "text": "Stimulants and atomoxetine reduced emotional lability in adults by a moderate amount (SMD 0.41) across 9 placebo-controlled trials.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [
+        "9 placebo-controlled trials",
+        "SMD 0.41"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "28646732"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-014",
+      "text": "The reduction in emotional lability was about half the effect on core ADHD symptoms (SMD 0.8).",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "SMD 0.8"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "28646732"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-015",
+      "text": "The trials in the medication meta-analysis were not designed around emotional problems.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "28646732"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-016",
+      "text": "In young adolescents, more ADHD symptoms were linked to stronger brain responses to peer rejection in a computer game.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "young adolescents",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "30155685"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-017",
+      "text": "In young adolescents, more ADHD symptoms were linked to higher self-reported rejection sensitivity and weaker brain responses to acceptance.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "young adolescents",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "30155685"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-018",
+      "text": "A 2024 study of college students found ADHD symptom scores were associated with scores on an adult rejection sensitivity questionnaire.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "college students",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-019",
+      "text": "The studies cited for rejection sensitivity were single, correlational studies and measured rejection sensitivity rather than RSD.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        5,
+        6
+      ],
+      "pmids": [
+        "30155685"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-020",
+      "text": "Rejection sensitivity dysphoria (RSD) is not in the DSM-5-TR or ICD-11.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-021",
+      "text": "The term RSD was introduced by the US psychiatrist William Dodson based on clinical experience with people with ADHD, and spread widely through social media.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "41944472"
+      ],
+      "evidence_label": "Expert commentary",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-022",
+      "text": "No validated questionnaire for RSD and no systematic review of RSD in ADHD were found in the search for this page.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-023",
+      "text": "A 2026 qualitative study of five university students with ADHD described masking, withdrawal and physical sensations as common responses to rejection.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [
+        "five university students"
+      ],
+      "population": "university students",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "41564005"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-024",
+      "text": "A 2026 scoping review noted the term rejection sensitivity dysphoria is rarely used in scientific research on autistic adults.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "autistic adults",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-025",
+      "text": "A 2025 qualitative study of neurodivergent adults pointed to environmental factors such as other people's judgement and learned responses to past rejection.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "neurodivergent adults",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-026",
+      "text": "None of the studies cited for RSD tests RSD as a distinct condition.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        8,
+        9,
+        10
+      ],
+      "pmids": [
+        "41564005"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-027",
+      "text": "Emotion dysregulation is not one of the listed ADHD symptoms in the diagnostic criteria, as read by the page writers.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "not rechecked against manual"
+    },
+    {
+      "id": "emotions-and-rejection-028",
+      "text": "Experts disagree about whether emotion dysregulation should be a listed ADHD symptom.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "24480998"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-029",
+      "text": "People with ADHD often face more criticism and social rejection from childhood.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "often"
+    },
+    {
+      "id": "emotions-and-rejection-030",
+      "text": "Intense emotions and rejection sensitivity are also features of anxiety, depression, trauma and borderline personality disorder.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-031",
+      "text": "A 2026 critical reflection argued RSD can offer validation and connection, but that using it between professionals risks more stigma.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "41944472"
+      ],
+      "evidence_label": "Expert commentary",
+      "hedge": null
+    },
+    {
+      "id": "emotions-and-rejection-032",
+      "text": "People who use the term RSD and researchers largely agree on the experience; the disagreement is whether the label adds anything.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "largely agree"
+    },
+    {
+      "id": "emotions-and-rejection-033",
+      "text": "Popular sources sometimes recommend specific medicines for RSD.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "sometimes"
+    },
+    {
+      "id": "emotions-and-rejection-034",
+      "text": "No trials of treatments for RSD as defined were found.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "unspecified",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    }
+  ]
+}

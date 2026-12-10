@@ -1,0 +1,688 @@
+{
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "title": "ADHD over a lifetime: will it get better or worse as I age?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Faraone SV, et al",
+      "year": 2006,
+      "title": "The age-dependent decline of attention deficit hyperactivity disorder: a meta-analysis of follow-up studies",
+      "journal": "Psychol Med",
+      "pmid": "16420712",
+      "doi": "10.1017/S003329170500471X",
+      "evidence_label": "Strong",
+      "label_note": "meta-analysis of follow-up studies, now older"
+    },
+    {
+      "n": 2,
+      "authors": "Agnew-Blais JC, et al",
+      "year": 2016,
+      "title": "Evaluation of the persistence, remission, and emergence of attention-deficit/hyperactivity disorder in young adulthood",
+      "journal": "JAMA Psychiatry",
+      "pmid": "27192174",
+      "doi": "10.1001/jamapsychiatry.2016.0465",
+      "evidence_label": "Moderate",
+      "label_note": "nationally representative twin birth cohort (E-Risk), 2,040 people; four childhood assessments"
+    },
+    {
+      "n": 3,
+      "authors": "Caye A, et al",
+      "year": 2016,
+      "title": "Attention-deficit/hyperactivity disorder trajectories from childhood to young adulthood: evidence from a birth cohort supporting a late-onset syndrome",
+      "journal": "JAMA Psychiatry",
+      "pmid": "27192050",
+      "doi": "10.1001/jamapsychiatry.2016.0383",
+      "evidence_label": "Moderate",
+      "label_note": "population birth cohort of 5,249 (81.3% retained); childhood ADHD from a screening questionnaire"
+    },
+    {
+      "n": 4,
+      "authors": "Sibley MH, et al",
+      "year": 2022,
+      "title": "Variable patterns of remission from ADHD in the Multimodal Treatment Study of ADHD",
+      "journal": "Am J Psychiatry",
+      "pmid": "34384227",
+      "doi": "10.1176/appi.ajp.2021.21010032",
+      "evidence_label": "Strong",
+      "label_note": "single large cohort with eight assessments over 16 years"
+    },
+    {
+      "n": 5,
+      "authors": "Norman LJ, et al",
+      "year": 2023,
+      "title": "Longitudinal trajectories of childhood and adolescent attention deficit hyperactivity disorder diagnoses in three cohorts",
+      "journal": "EClinicalMedicine",
+      "pmid": "37333663",
+      "doi": null,
+      "evidence_label": "Moderate",
+      "label_note": "three US cohorts (ABCD, NCR, NKI-Rockland), more than 10,000 young people; fluctuating defined as two or more switches in and out of diagnosis"
+    },
+    {
+      "n": 6,
+      "authors": "Song P, et al",
+      "year": 2021,
+      "title": "The prevalence of adult attention-deficit hyperactivity disorder: a global systematic review and meta-analysis",
+      "journal": "J Glob Health",
+      "pmid": "33692893",
+      "doi": "10.7189/jogh.11.04009",
+      "evidence_label": "Moderate",
+      "label_note": "global meta-analysis with heterogeneous methods"
+    },
+    {
+      "n": 7,
+      "authors": "Dobrosavljevic M, et al",
+      "year": 2020,
+      "title": "Prevalence of attention-deficit/hyperactivity disorder in older adults: a systematic review and meta-analysis",
+      "journal": "Neurosci Biobehav Rev",
+      "pmid": "32798966",
+      "doi": "10.1016/j.neubiorev.2020.07.042",
+      "evidence_label": "Moderate",
+      "label_note": "meta-analysis of 20 studies with varied methods"
+    },
+    {
+      "n": 8,
+      "authors": "Moffitt TE, et al",
+      "year": 2015,
+      "title": "Is adult ADHD a childhood-onset neurodevelopmental disorder? Evidence from a four-decade longitudinal cohort study",
+      "journal": "Am J Psychiatry",
+      "pmid": "25998281",
+      "doi": "10.1176/appi.ajp.2015.14101266",
+      "evidence_label": "Moderate",
+      "label_note": "one birth cohort, small adult-ADHD group"
+    },
+    {
+      "n": 9,
+      "authors": "Sibley MH, et al",
+      "year": 2018,
+      "title": "Late-onset ADHD reconsidered with comprehensive repeated assessments between ages 10 and 25",
+      "journal": "Am J Psychiatry",
+      "pmid": "29050505",
+      "doi": "10.1176/appi.ajp.2017.17030298",
+      "evidence_label": "Moderate",
+      "label_note": "single cohort with repeated assessment"
+    }
+  ],
+  "claims": [
+    {
+      "id": "how-adhd-changes-over-life-001",
+      "text": "About 15% of children with ADHD still met the full diagnostic criteria at age 25.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "15%",
+        "25"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "16420712"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-002",
+      "text": "When people in partial remission were also counted as persistent, the figure rose to about 65%.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "65%"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "16420712"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-003",
+      "text": "Both figures come from the same studies and answer different questions.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [
+        "16420712"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-004",
+      "text": "Two population birth cohorts found that 21.9% of children with ADHD in England and Wales (E-Risk) and 17.2% in Brazil (Pelotas) still met criteria at 18-19.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "two",
+        "21.9%",
+        "17.2%",
+        "18",
+        "19"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        2,
+        3
+      ],
+      "pmids": [
+        "27192174",
+        "27192050"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-005",
+      "text": "Those cohorts began with children, so their figures describe adults who had ADHD young.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        2,
+        3
+      ],
+      "pmids": [
+        "27192174",
+        "27192050"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-006",
+      "text": "The MTA study followed 558 children with ADHD from about age 10 to about age 25, assessing them eight times.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "558",
+        "10",
+        "25",
+        "eight"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "34384227"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-007",
+      "text": "In the MTA study only 9.1% recovered and stayed recovered, and 10.8% had steady, persistent ADHD throughout.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "9.1%",
+        "10.8%"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "34384227"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-008",
+      "text": "In the MTA study 63.8% moved between periods of remission and recurrence.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "63.8%"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "34384227"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-009",
+      "text": "About 30% of MTA participants reached full remission at some point, but 60% of those saw symptoms return later.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "30%",
+        "60%"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "34384227"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-010",
+      "text": "About 90% of the MTA cohort still had some symptoms into young adulthood.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "90%"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "34384227"
+      ],
+      "evidence_label": "Strong",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-011",
+      "text": "The idea that half of children simply outgrow ADHD does not fit these data.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [
+        "half"
+      ],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-012",
+      "text": "A study of three other US cohorts (more than 10,000 young people) found fluctuating courses, after two or more switches in and out of diagnosis, in 17-29% of young people with ADHD, never the largest group.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "three",
+        "10,000",
+        "two",
+        "17-29%"
+      ],
+      "population": "young people",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "37333663"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-013",
+      "text": "A global analysis estimated that 2.58% of adults have ADHD that began in childhood, and 6.76% have adult ADHD symptoms whatever their history.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2.58%",
+        "6.76%"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "33692893"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-014",
+      "text": "For childhood-onset ADHD, the estimated prevalence fell from 5.1% at ages 18-24 to 0.8% at 60 and over.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "5.1%",
+        "18",
+        "24",
+        "0.8%",
+        "60"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [
+        "33692893"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-015",
+      "text": "Lower rates in older people may partly reflect how rarely older adults are assessed, not only real decline.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "older adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "may partly"
+    },
+    {
+      "id": "how-adhd-changes-over-life-016",
+      "text": "A meta-analysis of adults aged 50 and over found 2.18% prevalence using symptom rating scales but only 0.23% with a clinical diagnosis.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "50",
+        "2.18%",
+        "0.23%"
+      ],
+      "population": "older adults",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "32798966"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-017",
+      "text": "Treated ADHD in older adults was less than half the rate of diagnosed ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "half"
+      ],
+      "population": "older adults",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "32798966"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-018",
+      "text": "The authors read this as a sign of under-recognition rather than of ADHD disappearing.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "older adults",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "32798966"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-019",
+      "text": "In the Dunedin cohort of 1,037 people followed to age 38, 90% of adults who met ADHD criteria had no childhood history of it.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "1,037",
+        "38",
+        "90%"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "25998281"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-020",
+      "text": "Of 61 childhood cases in Dunedin, only 3 still met full criteria at 38.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "61",
+        "3",
+        "38"
+      ],
+      "population": "children",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "25998281"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-021",
+      "text": "The Dunedin authors raised the possibility that adult-onset ADHD is a different condition.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [
+        "25998281"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "possibility"
+    },
+    {
+      "id": "how-adhd-changes-over-life-022",
+      "text": "In E-Risk, 67.5% of young adults with ADHD had not met criteria at any childhood assessment, and in Pelotas only 12.6% had had ADHD at age 11.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "67.5%",
+        "12.6%",
+        "11"
+      ],
+      "population": "young adults",
+      "ref_numbers": [
+        2,
+        3
+      ],
+      "pmids": [
+        "27192174",
+        "27192050"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-023",
+      "text": "When the MTA team reassessed people who screened positive for late-onset ADHD, about 95% were excluded on careful assessment, most often because symptoms occurred only during heavy substance use.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "95%"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "29050505"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-024",
+      "text": "Most remaining late-onset cases had begun in adolescence, and the team found no evidence of adult-onset ADHD without a complex psychiatric history.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "29050505"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-025",
+      "text": "The leading interpretation is that most 'late' ADHD began in adolescence or was missed, but true adult onset is unresolved.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "leading interpretation"
+    },
+    {
+      "id": "how-adhd-changes-over-life-026",
+      "text": "How much a study finds of late-onset ADHD depends heavily on how often and how carefully it assessed people.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-027",
+      "text": "The registry links between ADHD and dementia or life expectancy shrink once other mental health conditions are accounted for, and early dementia can be mistaken for late-appearing ADHD.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "can be"
+    },
+    {
+      "id": "how-adhd-changes-over-life-028",
+      "text": "Adults tend to rate their own symptoms differently from how parents or partners rate them, which changes persistence figures.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "tend to"
+    },
+    {
+      "id": "how-adhd-changes-over-life-029",
+      "text": "Many women report symptoms getting worse in their 40s and 50s.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [
+        "40s",
+        "50s"
+      ],
+      "population": "women",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-030",
+      "text": "Almost no long-term studies show how ADHD changes after 65.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [
+        "65"
+      ],
+      "population": "older adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-031",
+      "text": "Changes in demands, support, sleep, stress and treatment probably all play a part in fluctuation.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "probably"
+    },
+    {
+      "id": "how-adhd-changes-over-life-032",
+      "text": "Counting symptoms and measuring how much they get in the way of life can give different answers.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "can"
+    },
+    {
+      "id": "how-adhd-changes-over-life-033",
+      "text": "The first studies comparing women with and without ADHD at midlife appeared in 2025 and disagree.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "comparative",
+      "numbers": [],
+      "population": "women",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "how-adhd-changes-over-life-034",
+      "text": "At group level, ADHD tends to ease with age, and a stretch of good months or years is common.",
+      "section_heading": "## What this means for you",
+      "type": "causal",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "tends to"
+    },
+    {
+      "id": "how-adhd-changes-over-life-035",
+      "text": "These are averages from studies mostly begun in childhood, and they cannot say what any individual's course will be.",
+      "section_heading": "## What this means for you",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "general",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    }
+  ]
+}

@@ -1,0 +1,849 @@
+{
+  "page": "07-family-work-and-other-people/work-and-study.md",
+  "title": "ADHD, work and study: does treatment or support help?",
+  "references": [
+    {
+      "n": 1,
+      "authors": "Jangmo A, et al.",
+      "year": 2021,
+      "title": "Attention-deficit/hyperactivity disorder and occupational outcomes: the role of educational attainment, comorbid developmental disorders, and intellectual disability",
+      "journal": "PLoS ONE 16(3):e0247724",
+      "pmid": null,
+      "doi": "10.1371/journal.pone.0247724",
+      "evidence_label": "Moderate",
+      "label_note": "National registry cohort of about 1.2 million, observational; funded by an ADHD medication manufacturer."
+    },
+    {
+      "n": 2,
+      "authors": "Kuriyan AB, et al.",
+      "year": 2013,
+      "title": "Young adult educational and vocational outcomes of children diagnosed with ADHD",
+      "journal": "Journal of Abnormal Child Psychology 41(1):27-41",
+      "pmid": null,
+      "doi": "10.1007/s10802-012-9658-z",
+      "evidence_label": "Moderate",
+      "label_note": "Prospective cohort of children referred to one clinic."
+    },
+    {
+      "n": 3,
+      "authors": "DuPaul GJ, et al.",
+      "year": 2021,
+      "title": "Academic trajectories of college students with and without ADHD: predictors of four-year outcomes",
+      "journal": "Journal of Clinical Child and Adolescent Psychology",
+      "pmid": null,
+      "doi": "10.1080/15374416.2020.1867990",
+      "evidence_label": "Moderate",
+      "label_note": "Four-year cohort, 201 students with ADHD and 205 without."
+    },
+    {
+      "n": 4,
+      "authors": "Li L, et al.",
+      "year": 2022,
+      "title": "Association between pharmacological treatment of attention-deficit/hyperactivity disorder and long-term unemployment among working-age individuals in Sweden",
+      "journal": "JAMA Network Open 5(4):e226815",
+      "pmid": "35476068",
+      "doi": "10.1001/jamanetworkopen.2022.6815",
+      "evidence_label": "Moderate",
+      "label_note": "Registry study with within-person comparison; small effect."
+    },
+    {
+      "n": 5,
+      "authors": "Taipale H, et al.",
+      "year": 2024,
+      "title": "Attention-deficit/hyperactivity disorder medications and work disability and mental health outcomes",
+      "journal": "JAMA Network Open",
+      "pmid": "38506810",
+      "doi": null,
+      "evidence_label": "Moderate",
+      "label_note": "National registry, 221,714 people, within-person design; work disability was a secondary outcome."
+    },
+    {
+      "n": 6,
+      "authors": "Lu Y, et al.",
+      "year": 2017,
+      "title": "Association between medication use and performance on higher education entrance tests in individuals with attention-deficit/hyperactivity disorder",
+      "journal": "JAMA Psychiatry 74(8):815-22",
+      "pmid": null,
+      "doi": "10.1001/jamapsychiatry.2017.1472",
+      "evidence_label": "Limited",
+      "label_note": "Within-person registry study of 930 test-takers; small effect."
+    },
+    {
+      "n": 7,
+      "authors": "Lovett BJ, et al.",
+      "year": 2021,
+      "title": "Systematic review: educational accommodations for children and adolescents with attention-deficit/hyperactivity disorder",
+      "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
+      "pmid": "32745597",
+      "doi": null,
+      "evidence_label": "Limited",
+      "label_note": "Systematic review of a small, mostly school-age literature."
+    },
+    {
+      "n": 8,
+      "authors": "Harrison JR, et al.",
+      "year": 2013,
+      "title": "Educational accommodations for students with behavioral challenges: a systematic review of the literature",
+      "journal": "Review of Educational Research 83(4):551-97",
+      "pmid": null,
+      "doi": "10.3102/0034654313497517",
+      "evidence_label": "Limited",
+      "label_note": "The extra-time finding is described by its authors as preliminary."
+    },
+    {
+      "n": 9,
+      "authors": "Anastopoulos AD, et al.",
+      "year": 2021,
+      "title": "A randomized controlled trial examining CBT for college students with ADHD",
+      "journal": "Journal of Consulting and Clinical Psychology 89(1):21-33",
+      "pmid": "33507774",
+      "doi": "10.1037/ccp0000553",
+      "evidence_label": "Moderate",
+      "label_note": "Randomised trial of 250 students at two US universities against delayed treatment; self-reported outcomes, unblinded; confirmed against PubMed abstract."
+    },
+    {
+      "n": 10,
+      "authors": "Lauder, et al.",
+      "year": 2022,
+      "title": "A systematic review of interventions to support adults with ADHD at work-implications from the paucity of context-specific research for theory and practice",
+      "journal": "Frontiers in Psychology",
+      "pmid": null,
+      "doi": "10.3389/fpsyg.2022.893469",
+      "evidence_label": "Limited",
+      "label_note": "Realist systematic review finding little primary evidence."
+    },
+    {
+      "n": 11,
+      "authors": "Hotte-Meunier, et al.",
+      "year": 2024,
+      "title": "Strengths and challenges to embrace attention-deficit/hyperactivity disorder in employment: a systematic review",
+      "journal": "Neurodiversity",
+      "pmid": null,
+      "doi": "10.1177/27546330241287655",
+      "evidence_label": "Moderate",
+      "label_note": "Moderate for outcomes, none for interventions. First author and the exclusion of intervention studies are from a charity summary, not the abstract."
+    }
+  ],
+  "claims": [
+    {
+      "id": "work-and-study-001",
+      "text": "Possibly a little, but it is barely tested.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "possibly"
+    },
+    {
+      "id": "work-and-study-002",
+      "text": "Registry studies find slightly less long-term unemployment during medicated periods.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-003",
+      "text": "One university trial found that a therapy-and-mentoring programme helped students.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "comparative",
+      "numbers": [
+        "one"
+      ],
+      "population": "university students",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-004",
+      "text": "Workplace and exam adjustments are almost untested or show little ADHD-specific benefit.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults and students",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-005",
+      "text": "On average, adults with ADHD earn less and are less likely to finish university, though many do well.",
+      "section_heading": "Short answer (blockquote, before first ##)",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-006",
+      "text": "A Swedish registry study followed about 1.2 million people, roughly 28,900 of them with ADHD, for 6 to 16 years after they left compulsory school.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "about 1.2 million",
+        "28,900",
+        "6 to 16 years"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-007",
+      "text": "On average, adults with ADHD had about 17% lower annual income.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "about 17%"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-008",
+      "text": "On average, adults with ADHD had about 12 more days of unemployment per year.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "about 12 more days"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-009",
+      "text": "Education explained part of the income gap, but income was still lower than in people with the same level of education.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-010",
+      "text": "People with ADHD were much more likely to receive a disability pension (odds ratio 19).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "odds ratio 19"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-011",
+      "text": "The disability pension finding is mostly explained by co-occurring intellectual disability or other developmental conditions.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        1
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": "mostly"
+    },
+    {
+      "id": "work-and-study-012",
+      "text": "The Pittsburgh ADHD Longitudinal Study followed children diagnosed with ADHD into young adulthood.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "children and young adults",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-013",
+      "text": "Educational and job attainment was lower than in a comparison group, but varied widely.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "young adults",
+      "ref_numbers": [
+        2
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-014",
+      "text": "The children in that study were referred to a clinic in the 1980s and 1990s.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "1980s",
+        "1990s"
+      ],
+      "population": "children",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-015",
+      "text": "These findings may not apply to adults diagnosed later.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "may not apply"
+    },
+    {
+      "id": "work-and-study-016",
+      "text": "A US study followed 201 college students with ADHD and 205 without for four years.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "201 college students",
+        "205",
+        "four years"
+      ],
+      "population": "college students",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-017",
+      "text": "Students with ADHD had lower grade averages, a moderate-sized difference (Hedges' g of -0.46 and -0.63 in the two comparisons).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "-0.46",
+        "-0.63"
+      ],
+      "population": "college students",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-018",
+      "text": "Among students with ADHD not taking medication, 49% were still enrolled after eight semesters, against 59% of the comparison group.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "49%",
+        "59%",
+        "eight semesters"
+      ],
+      "population": "college students",
+      "ref_numbers": [
+        3
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-019",
+      "text": "Adults with ADHD are often described as changing jobs more often.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "often described as"
+    },
+    {
+      "id": "work-and-study-020",
+      "text": "In a Swedish study of 12,875 working-age adults with ADHD, long-term unemployment (90 or more days a year) was about 11% less common during medicated periods (relative risk 0.89).",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "12,875",
+        "90 or more days",
+        "about 11%",
+        "0.89"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        4
+      ],
+      "pmids": [
+        "35476068"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-021",
+      "text": "In the Swedish analysis of medication use over the previous two years, the association was clear in women (0.82) but not in men (0.96, not statistically clear).",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "two years",
+        "0.82",
+        "0.96"
+      ],
+      "population": "women and men",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "not statistically clear"
+    },
+    {
+      "id": "work-and-study-022",
+      "text": "A second Swedish study of 221,714 people found lower sickness absence or disability pension only during atomoxetine use (hazard ratio 0.89), not with stimulants.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "221,714",
+        "hazard ratio 0.89"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        5
+      ],
+      "pmids": [
+        "38506810"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-023",
+      "text": "Both Swedish medication-and-work studies compared each person with themselves, which removes fixed differences between people but not changes over time.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-024",
+      "text": "In Sweden, 930 people with ADHD scored on average 4.8 points higher on the university entrance test (scale 1 to 200) when taking it during a medicated period than during an unmedicated one.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "930",
+        "4.8 points",
+        "1 to 200"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-025",
+      "text": "An accompanying editorial questioned whether that difference is practically meaningful.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        6
+      ],
+      "pmids": [],
+      "evidence_label": "Limited",
+      "hedge": "questioned whether"
+    },
+    {
+      "id": "work-and-study-026",
+      "text": "A 2021 systematic review found that most educational accommodations for children and teenagers with ADHD showed no benefit specific to students with ADHD, with reading aloud the exception.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "2021"
+      ],
+      "population": "children and teenagers",
+      "ref_numbers": [
+        7
+      ],
+      "pmids": [
+        "32745597"
+      ],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-027",
+      "text": "Its authors describe as preliminary evidence that extra time, the most common adjustment, gives students with ADHD no boost beyond what it gives other students and may do more harm than good.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "students",
+      "ref_numbers": [
+        8
+      ],
+      "pmids": [],
+      "evidence_label": "Limited",
+      "hedge": "preliminary; may do more harm than good"
+    },
+    {
+      "id": "work-and-study-028",
+      "text": "Both reviews are of school-age students, so applying them to university is an extrapolation.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "school-age students",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-029",
+      "text": "A US trial at two public universities randomly assigned 250 students with ADHD to ACCESS, a two-semester programme of group CBT with individual mentoring, either straight away or a year later.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "two",
+        "250 students",
+        "two-semester",
+        "a year later"
+      ],
+      "population": "college students",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "33507774"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-030",
+      "text": "Students who started ACCESS at once improved more in ADHD symptoms, executive functioning and use of disability support services, with medium to large effects (Cohen's d of 0.39 to 1.21).",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "0.39",
+        "1.21",
+        "medium to large"
+      ],
+      "population": "college students",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "33507774"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-031",
+      "text": "Depression and anxiety did not clearly change in the ACCESS trial.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [],
+      "population": "college students",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "33507774"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": "not clearly"
+    },
+    {
+      "id": "work-and-study-032",
+      "text": "Outcomes in that trial were self-reported by students who knew they were in the programme, against a waiting list.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "college students",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "33507774"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-033",
+      "text": "Grades and graduation were not among the main outcomes in the abstract.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "college students",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-034",
+      "text": "A 2022 systematic review of interventions to support adults with ADHD at work found very little research on workplace interventions.",
+      "section_heading": "## What the evidence shows",
+      "type": "comparative",
+      "numbers": [
+        "2022"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-035",
+      "text": "Most studies in that review tested medication, which is hard to translate into workplace practice.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        10
+      ],
+      "pmids": [],
+      "evidence_label": "Limited",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-036",
+      "text": "A 2024 review of 79 studies concluded that people with ADHD can do well with good job fit and support.",
+      "section_heading": "## What the evidence shows",
+      "type": "number",
+      "numbers": [
+        "2024",
+        "79 studies"
+      ],
+      "population": "adults",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-037",
+      "text": "The 2024 review reportedly excluded intervention trials, according to a charity summary.",
+      "section_heading": "## What the evidence shows",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": "reportedly"
+    },
+    {
+      "id": "work-and-study-038",
+      "text": "If the review excluded intervention trials, it cannot show which adjustments work.",
+      "section_heading": "## What the evidence shows",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [
+        11
+      ],
+      "pmids": [],
+      "evidence_label": "Moderate",
+      "hedge": "if so"
+    },
+    {
+      "id": "work-and-study-039",
+      "text": "ADHD travels with other conditions, lower school attainment and social disadvantage.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-040",
+      "text": "Registry studies adjust for some of these factors but cannot fully separate ADHD itself from what comes with it.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-041",
+      "text": "Most large studies are Swedish or American.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-042",
+      "text": "Welfare systems, labour markets and university support differ a great deal between countries, and findings may not carry over.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "may not carry over"
+    },
+    {
+      "id": "work-and-study-043",
+      "text": "No controlled trial of a workplace adjustment for ADHD was found for this page.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-044",
+      "text": "The one sizeable university trial tested a whole programme, not a single adjustment.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [
+        "one"
+      ],
+      "population": "college students",
+      "ref_numbers": [
+        9
+      ],
+      "pmids": [
+        "33507774"
+      ],
+      "evidence_label": "Moderate",
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-045",
+      "text": "Whether you must, should or can safely tell an employer or university, and what adjustments the law requires, depends on your country and sometimes your job.",
+      "section_heading": "## What is uncertain or debated",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "sometimes"
+    },
+    {
+      "id": "work-and-study-046",
+      "text": "The figures describe averages over thousands of people, many of whom are doing well.",
+      "section_heading": "## What this means for you",
+      "type": "descriptive",
+      "numbers": [
+        "thousands"
+      ],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-047",
+      "text": "The figures do not predict your income or whether you will finish a course.",
+      "section_heading": "## What this means for you",
+      "type": "descriptive",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": null
+    },
+    {
+      "id": "work-and-study-048",
+      "text": "Difficulties at work or study are common, recognised, and partly shaped by things outside you, such as support and job fit.",
+      "section_heading": "## What this means for you",
+      "type": "causal",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "partly"
+    },
+    {
+      "id": "work-and-study-049",
+      "text": "The registry evidence suggests a small average association between medication and work outcomes, not a guarantee.",
+      "section_heading": "## What this means for you",
+      "type": "comparative",
+      "numbers": [],
+      "population": "adults",
+      "ref_numbers": [],
+      "pmids": [],
+      "evidence_label": null,
+      "hedge": "suggests"
+    }
+  ]
+}
