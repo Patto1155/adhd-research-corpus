@@ -1,0 +1,709 @@
+{
+ "strands": [
+  {
+   "strand": "1. Intra-individual variability in reaction time (RTV) as a candidate core marker",
+   "question": "Is RTV a robust, specific, malleable feature of ADHD, and what does it index (state regulation, DMN lapses, slow drift)?",
+   "findings": [
+    {
+     "pmid": "23872284",
+     "first_author": "Kofler",
+     "year": 2013,
+     "title": "Reaction time variability in ADHD: a meta-analytic review of 319 studies.",
+     "journal": "Clin Psychol Rev",
+     "design": "meta-analysis of 319 studies",
+     "finding": "RTV greater in ADHD vs typically developing (children g=0.76, adults g=0.46); reduced by stimulants (g=-0.74); adolescents/adults indistinguishable from clinical controls and children only g=0.25 above clinical controls.",
+     "supports": "RTV is robust but not specific: a transdiagnostic marker rather than an ADHD-defining one.",
+     "already_cited": true
+    },
+    {
+     "pmid": "24628425",
+     "first_author": "Karalunas",
+     "year": 2014,
+     "title": "Annual research review: Reaction time variability in ADHD and autism spectrum disorders: measurement and mechanisms of a proposed trans-diagnostic phenotype.",
+     "journal": "J Child Psychol Psychiatry",
+     "design": "review plus two meta-analyses",
+     "finding": "RTV in ASD was increased only when comorbid ADHD was included; ADHD RTV was explained by moderate-large increases in ex-Gaussian tau and diffusion drift rate (d=0.63-0.99) and smaller non-decision time differences (d=0.32).",
+     "supports": "RTV decomposes into several processes (state regulation, signal detection, motor output): it is itself a composite label.",
+     "already_cited": false
+    },
+    {
+     "pmid": "36877328",
+     "first_author": "Bella-Fernandez",
+     "year": 2024,
+     "title": "Differences in Ex-Gaussian Parameters from Response Time Distributions Between Individuals with and Without Attention Deficit/Hyperactivity Disorder: A Meta-analysis.",
+     "journal": "Neuropsychol Rev",
+     "design": "meta-analysis of ex-Gaussian studies",
+     "finding": "Tau and sigma generally greater in ADHD; mu larger in controls only at younger ages; tau differed by ADHD subtype and showed quadratic relation to inter-stimulus interval.",
+     "supports": "Supports RTV as consistent group feature that varies with task timing and subtype.",
+     "already_cited": false
+    },
+    {
+     "pmid": "30027330",
+     "first_author": "Adamo",
+     "year": 2019,
+     "title": "Ex-Gaussian, Frequency and Reward Analyses Reveal Specificity of Reaction Time Fluctuations to ADHD and Not Autism Traits.",
+     "journal": "J Abnorm Child Psychol",
+     "design": "population sample N=1110 children aged 7-10, three go/no-go conditions",
+     "finding": "All refined RTV components linked to ADHD traits only, not ASD traits; reward-induced improvement in RTV appeared with ADHD traits but not ASD traits.",
+     "supports": "Partial counter to Kofler on specificity (ADHD vs ASD traits); RTV is malleable by reward.",
+     "already_cited": false
+    },
+    {
+     "pmid": "23062355",
+     "first_author": "Metin",
+     "year": 2012,
+     "title": "A meta-analytic study of event rate effects on Go/No-Go performance in attention-deficit/hyperactivity disorder.",
+     "journal": "Biol Psychiatry",
+     "design": "meta-analysis, Go/No-Go studies 2000-2011",
+     "finding": "Disproportionate RT slowing in ADHD at slow event rates and larger commission errors at fast rates, but no event-rate effect on RT variability; general ADHD effects persisted after accounting for event rate.",
+     "supports": "Event rate affects some performance indices but RTV may not be a marker of energetic state; undercuts a single state-regulation account of RTV.",
+     "already_cited": false
+    },
+    {
+     "pmid": "26835532",
+     "first_author": "Metin",
+     "year": 2016,
+     "title": "Event rate and reaction time performance in ADHD: Testing predictions from the state regulation deficit hypothesis using an ex-Gaussian model.",
+     "journal": "Child Neuropsychol",
+     "design": "25 ADHD, 29 controls, four event-rate conditions",
+     "finding": "Accentuated quadratic relation between event rate and Gaussian variability in ADHD: greater variability at very fast and very slow, not moderate, rates; some group differences independent of event rate.",
+     "supports": "Supports state regulation as one contributor, not whole story.",
+     "already_cited": false
+    },
+    {
+     "pmid": "19929943",
+     "first_author": "Uebel",
+     "year": 2010,
+     "title": "Performance variability, impulsivity errors and the impact of incentives as gender-independent endophenotypes for ADHD.",
+     "journal": "J Child Psychol Psychiatry",
+     "design": "205 ADHD-C, 173 siblings, 53 controls",
+     "finding": "ADHD slower and more variable; unaffected siblings intermediate; slower event rate did not produce ADHD-specific decline; incentives sped and stabilised RT only in ADHD and siblings.",
+     "supports": "RTV is familial (endophenotype-like) and malleable by reward; event-rate effect not replicated here.",
+     "already_cited": false
+    },
+    {
+     "pmid": "22975296",
+     "first_author": "Kuntsi",
+     "year": 2013,
+     "title": "Genetic analysis of reaction time variability: room for improvement?",
+     "journal": "Psychol Med",
+     "design": "twin sample n=1314 and ADHD/control sibling pairs n=1265",
+     "finding": "Phenotypic and genetic correlations 0.72-0.98 between baseline RTV and RTV improvement scores.",
+     "supports": "RTV baseline and its malleability share etiology; high RTV is a malleable, not fixed, impairment.",
+     "already_cited": false
+    }
+   ],
+   "verdict": "well_supported",
+   "summary": "RTV is one of the most replicated lab differences in ADHD (g=0.76 children, 0.46 adults) and is familial, but it is not specific: adolescents and adults with ADHD cannot be told from other clinical groups and children differ only slightly. Ex-Gaussian and diffusion decomposition show RTV is itself several processes (slow tail/lapses, drift rate, non-decision time). Event-rate and reward manipulations change it in many studies, so it is malleable, but the event-rate meta-analysis found no event-rate effect on RTV. A specific ADHD-vs-ASD result exists in one large population sample. Whether RTV is one mechanism or several is untested at the individual level.",
+   "open_questions": [
+    "Do different RTV components (tau, drift, non-decision) cluster in different individuals?",
+    "Is RTV specific once comorbid ADHD is controlled in other clinical groups?",
+    "Why does reward normalise RTV in some people and not others?"
+   ]
+  },
+  {
+   "strand": "2. Arousal / state regulation and energetics",
+   "question": "Does low or unstable arousal, or poor energetic regulation, explain part of ADHD performance, and do stimulation and movement help?",
+   "findings": [
+    {
+     "pmid": "23062355",
+     "first_author": "Metin",
+     "year": 2012,
+     "title": "A meta-analytic study of event rate effects on Go/No-Go performance in attention-deficit/hyperactivity disorder.",
+     "journal": "Biol Psychiatry",
+     "design": "meta-analysis, Go/No-Go studies",
+     "finding": "Slow event rates disproportionately slowed RT in ADHD; fast rates raised commission errors; no event-rate effect on RT variability; general effects persisted.",
+     "supports": "Supports state regulation deficit for some indices; limits it as sole account.",
+     "already_cited": false
+    },
+    {
+     "pmid": "35636262",
+     "first_author": "Zhou",
+     "year": 2022,
+     "title": "Event rate effects on children with attention-deficit/hyperactive disorder: Test predictions from the moderate brain arousal model and the neuro-energetics theory using the diffusion decision model.",
+     "journal": "Res Dev Disabil",
+     "design": "24 ADHD, 29 controls, stop-signal task at four event rates",
+     "finding": "ADHD had smaller drift rate and longer non-decision time; event rate had little influence in ADHD whereas drift rate in controls changed roughly linearly with event rate.",
+     "supports": "Fails to show the predicted ADHD-specific event-rate effect; small sample.",
+     "already_cited": false
+    },
+    {
+     "pmid": "31722229",
+     "first_author": "Bellato",
+     "year": 2020,
+     "title": "Is autonomic nervous system function atypical in attention deficit hyperactivity disorder (ADHD)? A systematic review of the evidence.",
+     "journal": "Neurosci Biobehav Rev",
+     "design": "systematic review of 55 studies",
+     "finding": "ANS dysfunction found, more often hypo- than hyper-arousal, especially at rest and in sustained-attention tasks; almost half of findings null; stimulants and sometimes rewards raised ANS activity.",
+     "supports": "Partial support for hypo-arousal, with heavy inconsistency.",
+     "already_cited": false
+    },
+    {
+     "pmid": "30928724",
+     "first_author": "Du Rietz",
+     "year": 2019,
+     "title": "Autonomic arousal profiles in adolescents and young adults with ADHD as a function of recording context.",
+     "journal": "Psychiatry Res",
+     "design": "71 ADHD, 140 controls",
+     "finding": "Lower arousal in ADHD only in a slow, low-demand task; more fluctuating arousal late in the session; independent of ODD/CD symptoms.",
+     "supports": "Under-arousal is context-specific, not a stable trait.",
+     "already_cited": false
+    },
+    {
+     "pmid": "23086616",
+     "first_author": "Arns",
+     "year": 2013,
+     "title": "A decade of EEG Theta/Beta Ratio Research in ADHD: a meta-analysis.",
+     "journal": "J Atten Disord",
+     "design": "meta-analysis, 9 studies, 1253 ADHD and 517 controls",
+     "finding": "Pooled effect size 0.62-0.75 but heterogeneous and declining over years; TBR not a reliable diagnostic measure, though a substantial subgroup deviates.",
+     "supports": "EEG under-arousal marker fails as general ADHD test; fits subgroup view.",
+     "already_cited": true
+    },
+    {
+     "pmid": "32436141",
+     "first_author": "van Dijk",
+     "year": 2020,
+     "title": "Different Spectral Analysis Methods for the Theta/Beta Ratio Calculate Different Ratios But Do Not Distinguish ADHD from Controls.",
+     "journal": "Appl Psychophysiol Biofeedback",
+     "design": "two multicentre datasets, five processing methods",
+     "finding": "Methods gave different TBRs but none distinguished ADHD from controls; effect-size decline possibly due to sleep and control-selection differences.",
+     "supports": "Failed replication of TBR.",
+     "already_cited": false
+    },
+    {
+     "pmid": "38858282",
+     "first_author": "Boxum",
+     "year": 2025,
+     "title": "Challenging the Diagnostic Value of Theta/Beta Ratio: Insights From an EEG Subtyping Meta-Analytical Approach in ADHD.",
+     "journal": "Appl Psychophysiol Biofeedback",
+     "design": "three cohorts pooled, N=417",
+     "finding": "EEG subgroups (high TBR vs slow alpha peak) showed non-significant, small differences in behavioural scores (-0.212<d<0.218).",
+     "supports": "TBR has no diagnostic value; EEG subtypes do not map onto symptom profile.",
+     "already_cited": false
+    },
+    {
+     "pmid": "38428577",
+     "first_author": "Nigg",
+     "year": 2024,
+     "title": "Systematic Review and Meta-Analysis: Do White Noise or Pink Noise Help With Task Performance in Youth With Attention-Deficit/Hyperactivity Disorder or With Elevated Attention Problems?",
+     "journal": "J Am Acad Child Adolesc Psychiatry",
+     "design": "meta-analysis, k=13, N=335",
+     "finding": "Small benefit of white/pink noise on lab task performance in ADHD or elevated symptoms (g=0.249); negative effect in non-ADHD comparison groups (g=-0.212).",
+     "supports": "Consistent with moderate-arousal model, but lab-task only and small.",
+     "already_cited": false
+    },
+    {
+     "pmid": "19083090",
+     "first_author": "Rapport",
+     "year": 2009,
+     "title": "Hyperactivity in boys with attention-deficit/hyperactivity disorder (ADHD): a ubiquitous core symptom or manifestation of working memory deficits?",
+     "journal": "J Abnorm Child Psychol",
+     "design": "12 boys with ADHD, 11 controls, actigraphy",
+     "finding": "All children moved more under working-memory demands; ADHD boys moved more in all conditions; the extra movement under control conditions was fully attenuated after removing variance tied to central executive processes.",
+     "supports": "Movement tied to cognitive demand; links hyperactivity and executive function.",
+     "already_cited": false
+    },
+    {
+     "pmid": "25863472",
+     "first_author": "Sarver",
+     "year": 2015,
+     "title": "Hyperactivity in Attention-Deficit/Hyperactivity Disorder (ADHD): Impairing Deficit or Compensatory Behavior?",
+     "journal": "J Abnorm Child Psychol",
+     "design": "29 boys with ADHD, 23 controls",
+     "finding": "Higher activity predicted better (but not normal) working-memory performance in ADHD and slightly worse performance in controls; movement did not predict attention.",
+     "supports": "Supports compensatory movement; small sample.",
+     "already_cited": false
+    },
+    {
+     "pmid": "29704970",
+     "first_author": "Lea",
+     "year": 2018,
+     "title": "Working Memory and Motor Activity: A Comparison Across Attention-Deficit/Hyperactivity Disorder, Generalized Anxiety Disorder, and Healthy Control Groups.",
+     "journal": "Behav Ther",
+     "design": "adults: 21 ADHD, 21 GAD, 20 controls",
+     "finding": "ADHD group showed a disproportionate rise in activity under working-memory demand; GAD and controls did not differ.",
+     "supports": "Activity-cognition link may be ADHD-specific; small sample.",
+     "already_cited": false
+    }
+   ],
+   "verdict": "mixed",
+   "summary": "Event-rate and context effects on performance are real but modest, and under-arousal (autonomic) appears in a subset of studies and mainly in slow, low-demand contexts; almost half of autonomic findings are null. The EEG theta/beta marker, once promoted as an arousal index, lost effect size over time and fails in recent large datasets and across processing methods. White and pink noise gives a small laboratory benefit in ADHD and a small harm in controls, consistent with arousal-optimisation but not clinically established. Movement appears to rise with cognitive load and may help working-memory performance, based on small samples. Overall, state regulation likely explains part of performance variability in some people rather than a universal core.",
+   "open_questions": [
+    "Which individuals show hypo-arousal, and does it predict response to stimulation or medication?",
+    "Do noise and movement effects survive in larger, preregistered, real-world tests?",
+    "Does sleep restriction confound the arousal and TBR findings?"
+   ]
+  },
+  {
+   "strand": "3. Motivation and reward",
+   "question": "Are delay aversion, reward insensitivity and effort-cost processes separable from executive deficits, and how do incentives change performance?",
+   "findings": [
+    {
+     "pmid": "27722208",
+     "first_author": "Jackson",
+     "year": 2016,
+     "title": "Attention-Deficit/Hyperactivity Disorder and Monetary Delay Discounting: A Meta-Analysis of Case-Control Studies.",
+     "journal": "Biol Psychiatry Cogn Neurosci Neuroimaging",
+     "design": "meta-analysis, 21 investigations, N=3,913",
+     "finding": "Medium difference in monetary delay discounting (d=0.43), with no moderation by age, real vs hypothetical reward or comorbidity; publication bias present.",
+     "supports": "Steeper discounting is robust at group level.",
+     "already_cited": true
+    },
+    {
+     "pmid": "26602954",
+     "first_author": "Patros",
+     "year": 2016,
+     "title": "Choice-impulsivity in children and adolescents with attention-deficit/hyperactivity disorder (ADHD): A meta-analytic review.",
+     "journal": "Clin Psychol Rev",
+     "design": "meta-analysis, 28 tasks, 4320 children",
+     "finding": "Medium effect (g=0.47) for choice impulsivity; larger with single-informant diagnosis.",
+     "supports": "Supports delay-related pathway; effect depends on diagnostic method.",
+     "already_cited": true
+    },
+    {
+     "pmid": "29806533",
+     "first_author": "Marx",
+     "year": 2021,
+     "title": "ADHD and the Choice of Small Immediate Over Larger Delayed Rewards: A Comparative Meta-Analysis of Performance on Simple Choice-Delay and Temporal Discounting Paradigms.",
+     "journal": "J Atten Disord",
+     "design": "meta-analysis, 37 comparisons, 3,763 participants",
+     "finding": "Small-to-medium effects for both paradigms; real rewards almost doubled the odds ratio in the simple choice paradigm.",
+     "supports": "Task format changes the effect size: part of the effect depends on how motivation is probed.",
+     "already_cited": true
+    },
+    {
+     "pmid": "23928090",
+     "first_author": "Plichta",
+     "year": 2014,
+     "title": "Ventral-striatal responsiveness during reward anticipation in ADHD and its relation to trait impulsivity in the healthy population: a meta-analytic review of the fMRI literature.",
+     "journal": "Neurosci Biobehav Rev",
+     "design": "meta-analysis of fMRI studies",
+     "finding": "Ventral-striatal hyporesponsiveness during reward anticipation in ADHD (d=0.48-0.58); in healthy people impulsivity correlated positively with ventral-striatal activation, an opposite pattern.",
+     "supports": "Supports reward-circuit difference but not a simple continuum with trait impulsivity.",
+     "already_cited": true
+    },
+    {
+     "pmid": "15642646",
+     "first_author": "Luman",
+     "year": 2005,
+     "title": "The impact of reinforcement contingencies on AD/HD: a review and theoretical appraisal.",
+     "journal": "Clin Psychol Rev",
+     "design": "review of 22 studies, N=1181",
+     "finding": "Reinforcement improved performance and motivation in both groups, somewhat more in ADHD; children with ADHD preferred immediate reward; psychophysiological response to reinforcement appeared lower; behaviour and theory models were discrepant.",
+     "supports": "Reward helps everybody; ADHD-specific reward insensitivity is not clearly supported behaviourally.",
+     "already_cited": true
+    },
+    {
+     "pmid": "29080475",
+     "first_author": "Chronaki",
+     "year": 2017,
+     "title": "An electrophysiological investigation of reinforcement effects in attention deficit/hyperactivity disorder: Dissociating cue sensitivity from down-stream effects on target engagement and performance.",
+     "journal": "Dev Cogn Neurosci",
+     "design": "32 adolescents with ADHD, 31 controls",
+     "finding": "Contrary to expectation, ADHD showed larger reinforcement-related cue potentials than controls; slower, more variable performance was not modulated by reinforcement.",
+     "supports": "Challenges simple reward-hyposensitivity; small sample.",
+     "already_cited": false
+    },
+    {
+     "pmid": "37040877",
+     "first_author": "Hulsbosch",
+     "year": 2023,
+     "title": "Instrumental learning and behavioral persistence in children with attention-deficit/hyperactivity-disorder: does reinforcement frequency matter?",
+     "journal": "J Child Psychol Psychiatry",
+     "design": "93 ADHD, 73 typically developing",
+     "finding": "ADHD needed more trials to reach criterion under both continuous and partial reinforcement; fewer target responses in extinction after partial reinforcement.",
+     "supports": "Tests dopamine transfer deficit/dynamic developmental theory; learning slower, but a partial-reinforcement-specific pattern is only partly present.",
+     "already_cited": false
+    },
+    {
+     "pmid": "22023275",
+     "first_author": "Karalunas",
+     "year": 2011,
+     "title": "Examining relationships between executive functioning and delay aversion in attention deficit hyperactivity disorder.",
+     "journal": "J Clin Child Adolesc Psychol",
+     "design": "45 ADHD, 46 controls aged 8-12",
+     "finding": "Response inhibition unrelated to delay aversion; delay aversion predicted working memory in both groups; ADHD delay aversion only nonsignificantly worse.",
+     "supports": "Mixed support for separate dual pathways; interacting pathways rather than independent.",
+     "already_cited": false
+    },
+    {
+     "pmid": "40185702",
+     "first_author": "Fernandez-Martin",
+     "year": 2025,
+     "title": "Behavioral and neurofunctional profiles of delay aversion in children with attention-deficit hyperactivity disorder.",
+     "journal": "Transl Psychiatry",
+     "design": "43 ADHD, 47 controls, cluster analysis",
+     "finding": "Five delay-discounting profiles (including steep, shallow and zero discounting); 77.78% of ADHD-C children in steep profiles, 41.67% of ADHD-IN in shallow/zero; clinical ratings did not differ.",
+     "supports": "Delay aversion is itself heterogeneous within ADHD; small sample.",
+     "already_cited": false
+    },
+    {
+     "pmid": "38309319",
+     "first_author": "Wolpe",
+     "year": 2024,
+     "title": "What Is Mental Effort: A Clinical Perspective.",
+     "journal": "Biol Psychiatry",
+     "design": "narrative review",
+     "finding": "Argues effort should be treated as a subjective experience of cognitive cost, so that some cognitive problems in ADHD arise from effort cost rather than impaired apparatus.",
+     "supports": "Conceptual support for effort-cost accounts; no ADHD-specific empirical test.",
+     "already_cited": false
+    }
+   ],
+   "verdict": "well_supported",
+   "summary": "Steeper delay discounting and choice impulsivity are reliable group differences (d about 0.43-0.47), and ventral-striatal hyporesponsiveness during reward anticipation has a medium effect in fMRI meta-analysis. Incentives improve performance in everyone, with a possibly larger effect in ADHD, and the effect varies with task format. Direct tests of the dopamine transfer deficit are few, and electrophysiology has shown reward cue sensitivity in ADHD, not hyposensitivity. Delay aversion and executive deficits are partly dissociable but not cleanly independent. Effort-cost and opportunity-cost accounts are largely conceptual in ADHD; no strong human tests were found here.",
+   "open_questions": [
+    "Do reward-circuit and executive/arousal deficits occur in the same individuals?",
+    "Is effort-cost sensitivity measurable and separable from reward sensitivity in ADHD?",
+    "What does incentive-induced normalisation of performance predict about treatment response?"
+   ]
+  },
+  {
+   "strand": "4. Default mode network interference and mind wandering",
+   "question": "Does failure to suppress the default mode network, or excess spontaneous mind wandering, contribute to ADHD attention lapses?",
+   "findings": [
+    {
+     "pmid": "17445893",
+     "first_author": "Sonuga-Barke",
+     "year": 2007,
+     "title": "Spontaneous attentional fluctuations in impaired states and pathological conditions: a neurobiological hypothesis.",
+     "journal": "Neurosci Biobehav Rev",
+     "design": "theoretical review",
+     "finding": "Proposes that very low frequency (<0.1 Hz) default-network activity intrudes into task periods and produces periodic attentional fluctuations, as a source of ADHD performance variability.",
+     "supports": "Origin of the DMN interference hypothesis; hypothesis, not test.",
+     "already_cited": false
+    },
+    {
+     "pmid": "22983386",
+     "first_author": "Cortese",
+     "year": 2012,
+     "title": "Toward systems neuroscience of ADHD: a meta-analysis of 55 fMRI studies.",
+     "journal": "Am J Psychiatry",
+     "design": "meta-analysis, 55 task fMRI studies",
+     "finding": "Hypoactivation in frontoparietal and ventral attention systems; hyperactivation in default, ventral attention and somatomotor networks in children and default, dorsal attention and visual networks in adults.",
+     "supports": "Partial support; findings depended on task features.",
+     "already_cited": true
+    },
+    {
+     "pmid": "31500674",
+     "first_author": "Gao",
+     "year": 2019,
+     "title": "Impairments of large-scale functional networks in attention-deficit/hyperactivity disorder: a meta-analysis of resting-state functional connectivity.",
+     "journal": "Psychol Med",
+     "design": "meta-analysis, 21 studies, 700 ADHD and 580 controls",
+     "finding": "FPN hyperconnectivity with DMN and affective-network regions and hypoconnectivity with ventral attention and somatosensory regions.",
+     "supports": "Supports triple-network model; DMN involvement mixed in direction.",
+     "already_cited": true
+    },
+    {
+     "pmid": "36100657",
+     "first_author": "Norman",
+     "year": 2023,
+     "title": "Evidence from \"big data\" for the default-mode hypothesis of ADHD: a mega-analysis of multiple large samples.",
+     "journal": "Neuropsychopharmacology",
+     "design": "1301 ADHD vs 1301 matched controls; trait analysis N=10,113",
+     "finding": "Less anticorrelation between default mode and salience/ventral, somatomotor and dorsal attention networks; effect sizes d=0.14-0.17, robust to comorbidity and medication.",
+     "supports": "Replicates DMN effect in large data but effects are very small.",
+     "already_cited": false
+    },
+    {
+     "pmid": "42412230",
+     "first_author": "Shi",
+     "year": 2026,
+     "title": "Altered intrinsic connectivity in default mode and somatomotor networks in children and adolescents with ADHD: a neuroimaging meta-analysis.",
+     "journal": "Eur Child Adolesc Psychiatry",
+     "design": "meta-analysis, 36 studies, 989 ADHD and 878 TD",
+     "finding": "Reduced DMN-dorsal attention connectivity and somatomotor-ventral attention connectivity in seed-based analyses; no significant result in non-seed-based analyses.",
+     "supports": "Consistent with DMN interference but method-dependent.",
+     "already_cited": false
+    },
+    {
+     "pmid": "31322000",
+     "first_author": "Gerrits",
+     "year": 2019,
+     "title": "Probing the \"Default Network Interference Hypothesis\" With EEG: An RDoC Approach Focused on Attention.",
+     "journal": "Clin EEG Neurosci",
+     "design": "N=1397 healthy subjects with prospective replication in ADHD",
+     "finding": "An EEG component indexing DMN/task-network anticorrelation correlated with omission errors, and was replicated in people with ADHD.",
+     "supports": "Dimensional support across healthy and ADHD groups.",
+     "already_cited": false
+    },
+    {
+     "pmid": "30036553",
+     "first_author": "Bozhilova",
+     "year": 2018,
+     "title": "Mind wandering perspective on attention-deficit/hyperactivity disorder.",
+     "journal": "Neurosci Biobehav Rev",
+     "design": "narrative review",
+     "finding": "Proposes a mind-wandering hypothesis: altered DMN deactivation and poor interaction with executive control produce excess spontaneous mind wandering as an endophenotype.",
+     "supports": "Hypothesis; measurement via experience sampling.",
+     "already_cited": false
+    },
+    {
+     "pmid": "31364436",
+     "first_author": "Lanier",
+     "year": 2021,
+     "title": "Mind Wandering (Internal Distractibility) in ADHD: A Literature Review.",
+     "journal": "J Atten Disord",
+     "design": "systematic review, 9 studies (8 adult, 1 paediatric)",
+     "finding": "ADHD frequently associated with spontaneous mind wandering, which predicts greater impairment; evidence base limited.",
+     "supports": "Supports association, but few studies.",
+     "already_cited": false
+    },
+    {
+     "pmid": "42095638",
+     "first_author": "Minamoto",
+     "year": 2026,
+     "title": "Behavioral and Self-Report Measures of Spontaneous Mind Wandering Predict Different Aspects of ADHD in Adults.",
+     "journal": "J Atten Disord",
+     "design": "adult laboratory study with experience sampling",
+     "finding": "Spontaneous mind-wandering scale and Stroop accuracy during spontaneous mind wandering independently predicted ADHD self-report scores.",
+     "supports": "Self-report and behavioural MW capture different aspects; sample size not in abstract.",
+     "already_cited": false
+    }
+   ],
+   "verdict": "mixed",
+   "summary": "Large-sample imaging confirms a small, reliable weakening of default-to-attention-network anticorrelation (d about 0.14-0.17) and meta-analyses find DMN-related differences, but their direction and location vary by method and task. Mind-wandering studies are few, mostly adult and self-report. The idea that DMN intrusions cause RTV lapses is theoretically coherent but direct trial-level tests were not found in this search. The effects are small enough that DMN differences are likely one contributor among several.",
+   "open_questions": [
+    "Do DMN intrusions precede RTV lapses on a trial-by-trial basis in ADHD versus controls?",
+    "Is mind wandering specific to ADHD or shared with anxiety, depression and sleep loss?",
+    "Do the small DMN effects reflect a subgroup?"
+   ]
+  },
+  {
+   "strand": "5. Phenocopies and environmental routes",
+   "question": "Can environmental exposures produce ADHD-like symptoms or diagnoses, and how much does context shape performance and diagnosis?",
+   "findings": [
+    {
+     "pmid": "23071214",
+     "first_author": "Gruber",
+     "year": 2012,
+     "title": "Impact of sleep extension and restriction on children's emotional lability and impulsivity.",
+     "journal": "Pediatrics",
+     "design": "randomized parallel-group study, 34 typically developing children aged 7-11",
+     "finding": "Restricting sleep by about 54 min worsened teacher-rated emotional lability and restless-impulsive behaviour; extending by about 27 min improved them.",
+     "supports": "Modest sleep change shifts ADHD-like behaviour in non-ADHD children; small sample.",
+     "already_cited": false
+    },
+    {
+     "pmid": "23616727",
+     "first_author": "Gruber",
+     "year": 2012,
+     "title": "Short sleep duration is associated with teacher-reported inattention and cognitive problems in healthy school-aged children.",
+     "journal": "Nat Sci Sleep",
+     "design": "35 healthy children, polysomnography/actigraphy",
+     "finding": "Shorter sleep related to teacher-reported inattention and cognitive problems, not hyperactivity.",
+     "supports": "Inattention-like symptoms from short sleep; small and correlational.",
+     "already_cited": false
+    },
+    {
+     "pmid": "20438143",
+     "first_author": "Lim",
+     "year": 2010,
+     "title": "A meta-analysis of the impact of short-term sleep deprivation on cognitive variables.",
+     "journal": "Psychol Bull",
+     "design": "meta-analysis, 70 articles, 147 tests",
+     "finding": "Largest effect on lapses in simple attention (g=-0.776).",
+     "supports": "Sleep loss produces lapses resembling ADHD attention failures in healthy adults.",
+     "already_cited": false
+    },
+    {
+     "pmid": "34901794",
+     "first_author": "Anderson",
+     "year": 2021,
+     "title": "Psychiatric disorders in individuals born very preterm / very low-birth weight: An individual participant data (IPD) meta-analysis.",
+     "journal": "EClinicalMedicine",
+     "design": "IPD meta-analysis, 1385 VP/VLBW and 1780 controls",
+     "finding": "Five times higher odds of meeting ADHD criteria (OR 5.42, 95% CI 3.10-9.46); ASD OR 10.6.",
+     "supports": "Prematurity as an environmental route with overlapping outcomes.",
+     "already_cited": false
+    },
+    {
+     "pmid": "34997222",
+     "first_author": "Robinson",
+     "year": 2023,
+     "title": "ADHD symptoms and diagnosis in adult preterms: systematic review, IPD meta-analysis, and register-linkage study.",
+     "journal": "Pediatr Res",
+     "design": "IPD n=1385 preterm and 1633 term; Finnish register 37,538 preterm vs 691,616 term",
+     "finding": "Self-reported adult ADHD symptoms similar across groups (difference 0.00) but register diagnosis higher in preterms (RR 1.26).",
+     "supports": "Prematurity effect is attenuated or measure-dependent in adulthood.",
+     "already_cited": false
+    },
+    {
+     "pmid": "27264475",
+     "first_author": "Kennedy",
+     "year": 2016,
+     "title": "Early severe institutional deprivation is associated with a persistent variant of adult attention-deficit/hyperactivity disorder: clinical presentation, developmental continuities and life circumstances in the English and Romanian Adoptees study.",
+     "journal": "J Child Psychol Psychiatry",
+     "design": "ERA follow-up, 108 low-deprivation and 86 high-deprivation at 15; 83 and 60 in young adulthood",
+     "finding": "High-deprivation adoptees were nearly 4 times (19%) and over 7 times (29.3%) more likely to meet ADHD criteria at adolescence and adulthood.",
+     "supports": "Early deprivation produces persistent ADHD-like syndrome.",
+     "already_cited": true
+    },
+    {
+     "pmid": "18796052",
+     "first_author": "Sonuga-Barke",
+     "year": 2008,
+     "title": "Inattentive/overactive children with histories of profound institutional deprivation compared with standard ADHD cases: a brief report.",
+     "journal": "Child Care Health Dev",
+     "design": "13 deprivation-related, 20 standard ADHD, 22 ERA controls",
+     "finding": "Symptom profile similar to standard ADHD in boys; girls remitted; neuropsychological impairment greater in deprivation-related group.",
+     "supports": "Same behavioural syndrome, different neuropsychological profile; tiny sample.",
+     "already_cited": false
+    },
+    {
+     "pmid": "39126497",
+     "first_author": "Gu",
+     "year": 2025,
+     "title": "Association between heavy metals exposure and risk of attention deficit hyperactivity disorder (ADHD) in children: a systematic review and meta-analysis.",
+     "journal": "Eur Child Adolesc Psychiatry",
+     "design": "meta-analysis, 31 studies, 25,258 children",
+     "finding": "Lead exposure associated with ADHD (OR 1.95, 95% CI 1.57-2.41); arsenic and manganese in sensitivity analyses; no association for mercury or cadmium.",
+     "supports": "Observational association; causal role and size uncertain.",
+     "already_cited": false
+    },
+    {
+     "pmid": "36068993",
+     "first_author": "Zhang",
+     "year": 2022,
+     "title": "Understanding the association between adverse childhood experiences and subsequent attention deficit hyperactivity disorder: A systematic review and meta-analysis of observational studies.",
+     "journal": "Brain Behav",
+     "design": "meta-analysis, 70 studies, nearly 4 million participants",
+     "finding": "ACEs associated with subsequent ADHD (OR 1.68, 95% CI 1.54-1.83); stronger for multiple ACEs.",
+     "supports": "Observational; reverse causation and genetic confounding cannot be excluded.",
+     "already_cited": false
+    },
+    {
+     "pmid": "31442562",
+     "first_author": "Caye",
+     "year": 2020,
+     "title": "Relative Age and Attention-Deficit/Hyperactivity Disorder: Data From Three Epidemiological Cohorts and a Meta-analysis.",
+     "journal": "J Am Acad Child Adolesc Psychiatry",
+     "design": "3 Brazilian cohorts plus meta-analysis of 25 studies (164,049 ADHD cases)",
+     "finding": "Relatively younger children had higher RR of ADHD diagnosis (1.34), with heterogeneity I2=96.7%; symptom levels also higher in all three cohorts.",
+     "supports": "Developmental immaturity relative to peers raises diagnosis and symptoms.",
+     "already_cited": true
+    },
+    {
+     "pmid": "38767699",
+     "first_author": "Frisira",
+     "year": 2025,
+     "title": "Systematic review and meta-analysis: relative age in attention-deficit/ hyperactivity disorder and autism spectrum disorder.",
+     "journal": "Eur Child Adolesc Psychiatry",
+     "design": "32 studies",
+     "finding": "Younger relative age associated with ADHD diagnosis (RR 1.38) and medication (RR 1.28), with high heterogeneity; effect on teacher but not parent ratings.",
+     "supports": "Part of relative-age effect reflects rater context.",
+     "already_cited": false
+    },
+    {
+     "pmid": "27681531",
+     "first_author": "Ozel-Kizil",
+     "year": 2016,
+     "title": "Hyperfocusing as a dimension of adult attention deficit hyperactivity disorder.",
+     "journal": "Res Dev Disabil",
+     "design": "53 stimulant-naive ADHD, 79 on stimulants, 65 controls",
+     "finding": "Hyperfocusing scale scores higher in ADHD regardless of stimulant use.",
+     "supports": "Interest-contingent attention is reported by ADHD adults; self-report only.",
+     "already_cited": false
+    },
+    {
+     "pmid": "10750548",
+     "first_author": "Antrop",
+     "year": 2000,
+     "title": "Stimulation seeking and hyperactivity in children with ADHD. Attention Deficit Hyperactivity Disorder.",
+     "journal": "J Child Psychol Psychiatry",
+     "design": "30 hyperactive and 30 non-hyperactive children",
+     "finding": "ADHD children showed more activity than controls during waiting only without extra stimulation, not with a videotape.",
+     "supports": "Behaviour depends on environment stimulation; small.",
+     "already_cited": false
+    }
+   ],
+   "verdict": "well_supported",
+   "summary": "Several environmental routes lead to ADHD-like symptoms or diagnoses. Early severe deprivation gives roughly 4 to 7 times higher ADHD rates in the ERA cohort; very preterm birth carries about 5-fold odds in an IPD meta-analysis, though adult self-reported symptoms were not higher in a second IPD analysis. Lead, adversity and relative age show associations (OR 1.95, 1.68; RR 1.34 respectively) that are observational and heterogeneous, with relative age partly rater-dependent. Sleep restriction experiments in healthy children and adults reproduce inattentive and impulsive behaviour, but these studies are small and I found no ADHD-specific restriction trial. Task fit and interest effects rest on small studies and self-report; I found no large controlled test.",
+   "open_questions": [
+    "What proportion of clinic ADHD cases are partly driven by sleep or environmental factors?",
+    "Do environmental-route cases differ in mechanism (for example neuropsychological profile)?",
+    "Can interest and novelty effects on performance be quantified in large controlled studies?"
+   ]
+  },
+  {
+   "strand": "6. Explore/exploit and foraging accounts",
+   "question": "Is ADHD attention better described as a shift toward exploration, and has this been tested empirically?",
+   "findings": [
+    {
+     "pmid": "33040092",
+     "first_author": "Addicott",
+     "year": 2021,
+     "title": "Attention-deficit/hyperactivity disorder and the explore/exploit trade-off.",
+     "journal": "Neuropsychopharmacology",
+     "design": "26 adults with ADHD vs 23 controls, 6-armed bandit, methylphenidate crossover",
+     "finding": "ADHD made more exploratory decisions and earned fewer points; methylphenidate did not change this; exploration related to hyperactive symptoms.",
+     "supports": "Direct support for exploration bias, but exploration was costly and medication did not alter it.",
+     "already_cited": false
+    },
+    {
+     "pmid": "38378153",
+     "first_author": "Barack",
+     "year": 2024,
+     "title": "Attention deficits linked with proclivity to explore while foraging.",
+     "journal": "Proc Biol Sci",
+     "design": "online foraging task, general-population participants screened with self-report",
+     "finding": "Screen-positive participants left patches sooner and achieved higher reward rates.",
+     "supports": "Foraging advantage in some environments; self-report screen, not clinical diagnosis.",
+     "already_cited": false
+    },
+    {
+     "pmid": "40287643",
+     "first_author": "Jami",
+     "year": 2025,
+     "title": "A review on exploration-exploitation trade-off in psychiatric disorders.",
+     "journal": "BMC Psychiatry",
+     "design": "systematic review, 46 studies",
+     "finding": "Concludes ADHD, schizophrenia and OCD show excessive switching and difficulty balancing exploration and exploitation.",
+     "supports": "Review claims transdiagnostic imbalance; ADHD evidence base small.",
+     "already_cited": false
+    },
+    {
+     "pmid": "29547978",
+     "first_author": "Sethi",
+     "year": 2018,
+     "title": "A neurocomputational account of reward and novelty processing and effects of psychostimulants in attention deficit hyperactivity disorder.",
+     "journal": "Brain",
+     "design": "30 adults with ADHD and 30 controls, on and off stimulants, fMRI",
+     "finding": "Off medication, ADHD showed greater selection of novel options (P=0.004), lower learning rate and heightened novelty signalling in the substantia nigra/ventral tegmental area.",
+     "supports": "Novelty-driven exploration plus learning-rate difference; stimulant effect reported in full paper.",
+     "already_cited": false
+    },
+    {
+     "pmid": "35532317",
+     "first_author": "Furukawa",
+     "year": 2023,
+     "title": "Disrupted waiting behavior in ADHD: exploring the impact of reward availability and predictive cues.",
+     "journal": "Child Neuropsychol",
+     "design": "90 ADHD and 46 TD children",
+     "finding": "Children with ADHD collected small immediate reward more often and abandoned waiting more often.",
+     "supports": "Analogue of patch-leaving behaviour: premature switching away from delayed rewards.",
+     "already_cited": false
+    },
+    {
+     "pmid": "36990469",
+     "first_author": "Lee",
+     "year": 2023,
+     "title": "Differential neural processing of value during decision-making in adults with attention-deficit/hyperactivity disorder and healthy controls.",
+     "journal": "J Psychiatry Neurosci",
+     "design": "32 adults with ADHD and 32 controls, fMRI lottery task",
+     "finding": "ADHD had slower responses, tended to accept more low-probability stakes, and reduced sensitivity to probability in VMPFC.",
+     "supports": "Altered value tracking; not a direct explore/exploit test.",
+     "already_cited": false
+    }
+   ],
+   "verdict": "weak",
+   "summary": "A small number of empirical tests exist, mostly in adults, and they point to more exploratory choice in ADHD or ADHD-screen-positive participants (bandit task; novelty-driven choice; earlier patch leaving). Results on outcome conflict: exploration reduced earnings in the clinical bandit study but increased reward rate in the online foraging task. Evidence in children and from true foraging paradigms with clinical samples is thin, and a transdiagnostic review suggests the pattern is not specific. The framework is promising as a computational description but untested as a mechanism for the full syndrome.",
+   "open_questions": [
+    "Do clinically diagnosed samples show earlier patch leaving in matched foraging tasks?",
+    "Is exploration bias distinct from delay aversion and from reward-learning rate?",
+    "Does environment structure decide whether ADHD traits are costly or beneficial?"
+   ]
+  }
+ ]
+}

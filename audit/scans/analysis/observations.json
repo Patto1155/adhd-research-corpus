@@ -1,0 +1,533 @@
+[
+ {
+  "id": "OWN-SCANS-01",
+  "kind": "own_analysis",
+  "title": "Cortical surface area is smaller in ADHD, strongest in frontal regions",
+  "finding": "32/171 regions FDR q<0.05; mean area d=-0.18, thickness d=-0.04, volume d=-0.05.",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "",
+   "first_author": "",
+   "year": 2026,
+   "journal": "",
+   "paper_title": "",
+   "dataset": "ADHD-200 (FS 5.3) + Penn LEAD ses-1",
+   "url": ""
+  },
+  "design": "own_analysis",
+  "design_detail": "Cross-sectional, N=740 (281 ADHD, 459 control), 7 sites, own ComBat harmonisation, ages 7-21",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "young_adult_18_25"
+   ],
+   "n": 740,
+   "setting": "multi-site research MRI"
+  },
+  "domain": [
+   "brain_structure"
+  ],
+  "measure": "Cohen's d across 171 structural measures",
+  "comparison": "ADHD vs control, adjusted for age, sex, eTIV (vol/area)",
+  "effect": {
+   "metric": "d",
+   "value": -0.1796728583307626,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "lower_in_adhd"
+  },
+  "overlap_pct": 92.8,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": false,
+   "title_matches": false,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "notes": "Value is the average d over area regions, not a single test. Site confounding; FS 5.3.",
+  "origin_file": "audit/scans/analysis/results.json"
+ },
+ {
+  "id": "OWN-SCANS-02",
+  "kind": "own_analysis",
+  "title": "Largest regional effect: right rostral middle frontal surface area",
+  "finding": "d=-0.39, q=2.2e-04; medial and lateral orbitofrontal area d about -0.32 to -0.37.",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "",
+   "first_author": "",
+   "year": 2026,
+   "journal": "",
+   "paper_title": "",
+   "dataset": "ADHD-200 (FS 5.3) + Penn LEAD ses-1",
+   "url": ""
+  },
+  "design": "own_analysis",
+  "design_detail": "Cross-sectional, N=740 (281 ADHD, 459 control), 7 sites, own ComBat harmonisation, ages 7-21",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "young_adult_18_25"
+   ],
+   "n": 740,
+   "setting": "multi-site research MRI"
+  },
+  "domain": [
+   "brain_structure"
+  ],
+  "measure": "R rostral middle frontal area",
+  "comparison": "ADHD vs control adjusted for age, sex, eTIV",
+  "effect": {
+   "metric": "d",
+   "value": -0.387800750783195,
+   "ci": [
+    null,
+    null
+   ],
+   "p": 1.300729897013528e-06,
+   "direction": "lower_in_adhd"
+  },
+  "overlap_pct": 84.6,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": false,
+   "title_matches": false,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "notes": "Top of 171 tests, so winner's curse likely. CI in group_comparison.csv.",
+  "origin_file": "audit/scans/analysis/results.json"
+ },
+ {
+  "id": "OWN-SCANS-03",
+  "kind": "own_analysis",
+  "title": "Subcortical volume differences are small, below ENIGMA magnitude",
+  "finding": "Mean subcortical GM d=-0.064 (18/19 negative); largest R caudate d=-0.13; none FDR-significant. eTIV d=-0.24.",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "",
+   "first_author": "",
+   "year": 2026,
+   "journal": "",
+   "paper_title": "",
+   "dataset": "ADHD-200 (FS 5.3) + Penn LEAD ses-1",
+   "url": ""
+  },
+  "design": "own_analysis",
+  "design_detail": "Cross-sectional, N=740 (281 ADHD, 459 control), 7 sites, own ComBat harmonisation, ages 7-21",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "young_adult_18_25"
+   ],
+   "n": 740,
+   "setting": "multi-site research MRI"
+  },
+  "domain": [
+   "brain_structure"
+  ],
+  "measure": "aseg subcortical volumes",
+  "comparison": "ADHD vs control adjusted for age, sex, eTIV",
+  "effect": {
+   "metric": "d",
+   "value": -0.06416848748501378,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "lower_in_adhd"
+  },
+  "overlap_pct": 97.4,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": false,
+   "title_matches": false,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "notes": "ENIGMA subcortical d about -0.1 to -0.2 (not re-verified here).",
+  "origin_file": "audit/scans/analysis/results.json"
+ },
+ {
+  "id": "OWN-SCANS-04",
+  "kind": "own_analysis",
+  "title": "Normative model is well calibrated in controls (out-of-sample)",
+  "finding": "10-fold CV control z: mean 0.001, SD 1.010, excess kurtosis 0.85, 4.76% beyond |2| (expected 4.55%).",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "",
+   "first_author": "",
+   "year": 2026,
+   "journal": "",
+   "paper_title": "",
+   "dataset": "ADHD-200 (FS 5.3) + Penn LEAD ses-1",
+   "url": ""
+  },
+  "design": "own_analysis",
+  "design_detail": "Spline(age, df5)+sex OLS, 10-fold CV; Cross-sectional, N=740 (281 ADHD, 459 control), 7 sites, own ComBat harmonisation, ages 7-21",
+  "population": {
+   "group": "Controls only",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "young_adult_18_25"
+   ],
+   "n": 459,
+   "setting": "multi-site research MRI"
+  },
+  "domain": [
+   "brain_structure"
+  ],
+  "measure": "Normative z-scores, 171 regions",
+  "comparison": "Control z vs N(0,1)",
+  "effect": {
+   "metric": "other",
+   "value": 1.0097606246180335,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": false,
+   "title_matches": false,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "notes": "Heavier tails than normal. Residual site offsets small.",
+  "origin_file": "audit/scans/analysis/results.json"
+ },
+ {
+  "id": "OWN-SCANS-05",
+  "kind": "own_analysis",
+  "title": "Share with at least one extreme deviation does not differ; extreme count is modestly higher in ADHD",
+  "finding": "Any |z|>2: ADHD 96.4% vs control 96.1% (p=0.85). Mean count 10.3 vs 8.1; site-adjusted rate ratio 1.20 (p=0.037).",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "",
+   "first_author": "",
+   "year": 2026,
+   "journal": "",
+   "paper_title": "",
+   "dataset": "ADHD-200 (FS 5.3) + Penn LEAD ses-1",
+   "url": ""
+  },
+  "design": "own_analysis",
+  "design_detail": "Cross-sectional, N=740 (281 ADHD, 459 control), 7 sites, own ComBat harmonisation, ages 7-21",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "young_adult_18_25"
+   ],
+   "n": 740,
+   "setting": "multi-site research MRI"
+  },
+  "domain": [
+   "brain_structure"
+  ],
+  "measure": "Number of regions with |z|>2",
+  "comparison": "ADHD vs control",
+  "effect": {
+   "metric": "IRR",
+   "value": 1.2026232792852585,
+   "ci": [
+    null,
+    null
+   ],
+   "p": 0.036532277342700335,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": false,
+   "title_matches": false,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "notes": "'Any extreme' saturates with 171 regions. Excess is negative deviations. Not present in NYU or NeuroIMAGE. Sensitive to motion/QC.",
+  "origin_file": "audit/scans/analysis/results.json"
+ },
+ {
+  "id": "OWN-SCANS-06",
+  "kind": "own_analysis",
+  "title": "Extreme-deviation maps overlap little; no common region",
+  "finding": "Max regional prevalence in ADHD 12.1% (R fusiform thickness) vs control max 7.0%. Mean pairwise Jaccard ADHD 0.0228 vs control 0.0186, within-site permutation p=0.0038.",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "",
+   "first_author": "",
+   "year": 2026,
+   "journal": "",
+   "paper_title": "",
+   "dataset": "ADHD-200 (FS 5.3) + Penn LEAD ses-1",
+   "url": ""
+  },
+  "design": "own_analysis",
+  "design_detail": "Cross-sectional, N=740 (281 ADHD, 459 control), 7 sites, own ComBat harmonisation, ages 7-21; 5000 permutations",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "young_adult_18_25"
+   ],
+   "n": 712,
+   "setting": "multi-site research MRI"
+  },
+  "domain": [
+   "brain_structure"
+  ],
+  "measure": "Pairwise Jaccard of extreme maps",
+  "comparison": "Within ADHD vs within control",
+  "effect": {
+   "metric": "other",
+   "value": 0.004183521494269371,
+   "ci": [
+    null,
+    null
+   ],
+   "p": 0.003799240151969606,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": false,
+   "title_matches": false,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "notes": "Overlap about 2% in both groups: deviations largely idiosyncratic. Statistically higher in ADHD but small.",
+  "origin_file": "audit/scans/analysis/results.json"
+ },
+ {
+  "id": "OWN-SCANS-07",
+  "kind": "own_analysis",
+  "title": "Deviation burden has only a weak link to symptom severity",
+  "finding": "Spearman r(sum|z|, symptom z) in ADHD=0.10 (n=245, p=0.14); in all participants r=0.12 (n=548, p=0.005).",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "",
+   "first_author": "",
+   "year": 2026,
+   "journal": "",
+   "paper_title": "",
+   "dataset": "ADHD-200 (FS 5.3) + Penn LEAD ses-1",
+   "url": ""
+  },
+  "design": "own_analysis",
+  "design_detail": "Cross-sectional, N=740 (281 ADHD, 459 control), 7 sites, own ComBat harmonisation, ages 7-21",
+  "population": {
+   "group": "ADHD; ADHD plus controls with scores",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "young_adult_18_25"
+   ],
+   "n": 548,
+   "setting": "multi-site research MRI"
+  },
+  "domain": [
+   "brain_structure"
+  ],
+  "measure": "Burden sum|z| vs within-site-z symptom score",
+  "comparison": "Correlation",
+  "effect": {
+   "metric": "r",
+   "value": 0.09537689348489886,
+   "ci": [
+    null,
+    null
+   ],
+   "p": 0.13658075299527134,
+   "direction": "mixed"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": false,
+   "title_matches": false,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "notes": "Symptom scales differ by site; Penn direction unverified; NeuroIMAGE and Pittsburgh lack scores. No region-wise z vs symptom association survives FDR in ADHD.",
+  "origin_file": "audit/scans/analysis/results.json"
+ },
+ {
+  "id": "OWN-SCANS-08",
+  "kind": "own_analysis",
+  "title": "ADHD excess of extreme deviations is concentrated at ages 5-9",
+  "finding": "Mean extreme count ADHD vs control: 5-9 13.1 vs 8.6; 10-14 8.9 vs 7.7; 15-21 6.3 vs 8.4. ADHD x age interaction on burden p=0.014.",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "",
+   "first_author": "",
+   "year": 2026,
+   "journal": "",
+   "paper_title": "",
+   "dataset": "ADHD-200 (FS 5.3) + Penn LEAD ses-1",
+   "url": ""
+  },
+  "design": "own_analysis",
+  "design_detail": "Cross-sectional, N=740 (281 ADHD, 459 control), 7 sites, own ComBat harmonisation, ages 7-21",
+  "population": {
+   "group": "ADHD vs control by age band",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "young_adult_18_25"
+   ],
+   "n": 740,
+   "setting": "multi-site research MRI"
+  },
+  "domain": [
+   "brain_structure"
+  ],
+  "measure": "Extreme count by age band",
+  "comparison": "ADHD vs control within age band",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": 0.014040346066026119,
+   "direction": "mixed"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": false,
+   "title_matches": false,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "notes": "Only 35 ADHD aged 15-21. Young children are more motion-prone; may be artefact or sampling.",
+  "origin_file": "audit/scans/analysis/results.json"
+ },
+ {
+  "id": "OWN-SCANS-09",
+  "kind": "own_analysis",
+  "title": "No ADHD-specific clusters in z-profiles",
+  "finding": "k-means k=2 silhouette 0.23 (BIC favours 2), but controls give 0.22; permuted data 0.08. Bootstrap ARI 0.73; not site-driven.",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "",
+   "first_author": "",
+   "year": 2026,
+   "journal": "",
+   "paper_title": "",
+   "dataset": "ADHD-200 (FS 5.3) + Penn LEAD ses-1",
+   "url": ""
+  },
+  "design": "own_analysis",
+  "design_detail": "Cross-sectional, N=740 (281 ADHD, 459 control), 7 sites, own ComBat harmonisation, ages 7-21",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "young_adult_18_25"
+   ],
+   "n": 281,
+   "setting": "multi-site research MRI"
+  },
+  "domain": [
+   "brain_structure"
+  ],
+  "measure": "Cluster structure of z profiles",
+  "comparison": "ADHD vs control subsamples vs permuted",
+  "effect": {
+   "metric": "other",
+   "value": 0.23357526234694,
+   "ci": [
+    null,
+    null
+   ],
+   "p": 0.009900990099009901,
+   "direction": "no_difference"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": false,
+   "title_matches": false,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "notes": "Beats permuted null but equals control structure: reflects normal covariance (likely global size axis), not subtypes.",
+  "origin_file": "audit/scans/analysis/results.json"
+ }
+]

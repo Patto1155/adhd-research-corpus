@@ -1,0 +1,704 @@
+{
+ "n_raw": 813,
+ "n_after_dx": 745,
+ "n_after_missing": 740,
+ "sites_dropped_lt10_controls": [],
+ "N_final": 740,
+ "N_by_site_dx": {
+  "KKI": {
+   "ADHD": 22,
+   "control": 61
+  },
+  "NYU": {
+   "ADHD": 117,
+   "control": 95
+  },
+  "NeuroIMAGE": {
+   "ADHD": 25,
+   "control": 23
+  },
+  "OHSU": {
+   "ADHD": 42,
+   "control": 69
+  },
+  "Peking": {
+   "ADHD": 48,
+   "control": 88
+  },
+  "Penn": {
+   "ADHD": 27,
+   "control": 34
+  },
+  "Pittsburgh": {
+   "ADHD": 0,
+   "control": 89
+  }
+ },
+ "N_by_dx_sex": {
+  "ADHD": {
+   "F": 79,
+   "M": 202
+  },
+  "control": {
+   "F": 249,
+   "M": 210
+  }
+ },
+ "N_by_dx_ageband": {
+  "ADHD": {
+   "5-9": 119,
+   "10-14": 127,
+   "15-21": 35
+  },
+  "control": {
+   "5-9": 153,
+   "10-14": 220,
+   "15-21": 86
+  }
+ },
+ "age_mean_sd_by_dx": {
+  "ADHD": {
+   "mean": 11.291933570581257,
+   "std": 2.972672575312629
+  },
+  "control": {
+   "mean": 12.032527233115468,
+   "std": 3.2395854338979992
+  }
+ },
+ "n_features": 171,
+ "combat": {
+  "impl": "own parametric empirical-Bayes ComBat (Johnson 2007); covariates preserved: age(linear), sex, diagnosis; batch=site",
+  "mean_site_partial_R2_before": 0.1301478299021747,
+  "mean_site_partial_R2_after": 0.002225112088888895,
+  "median_before": 0.11205313273563966,
+  "median_after": 0.0015039403174229582
+ },
+ "group": {
+  "n_tests": 171,
+  "n_fdr_sig_q05": 32,
+  "n_nominal_p05": 57,
+  "max_abs_d": 0.387800750783195,
+  "max_abs_d_region": "R_rostralmiddlefrontal_area",
+  "mean_d_by_type": {
+   "area": -0.1796728583307626,
+   "eTIV": -0.23729125216683133,
+   "thickness": -0.04086501617662174,
+   "volume": -0.05132073804120385
+  },
+  "mean_abs_d_by_type": {
+   "area": 0.1822003215961396,
+   "eTIV": 0.23729125216683133,
+   "thickness": 0.09513420881789703,
+   "volume": 0.06455491950683918
+  },
+  "subcortical_gm_mean_d": -0.06416848748501378,
+  "subcortical_gm_mean_abs_d": 0.06650633669878322,
+  "subcortical_ADHD_smaller_n": 18,
+  "subcortical_n": 19,
+  "top10": [
+   {
+    "region": "R_rostralmiddlefrontal_area",
+    "d": -0.387800750783195,
+    "p": 1.300729897013528e-06,
+    "q_fdr": 0.00022242481238931327
+   },
+   {
+    "region": "R_medialorbitofrontal_area",
+    "d": -0.3736297304606993,
+    "p": 3.079610562176526e-06,
+    "q_fdr": 0.00026330670306609296
+   },
+   {
+    "region": "L_rostralmiddlefrontal_area",
+    "d": -0.3575340988979122,
+    "p": 7.92416006924599e-06,
+    "q_fdr": 0.0004516771239470214
+   },
+   {
+    "region": "R_lateralorbitofrontal_area",
+    "d": -0.32377280303654665,
+    "p": 5.1149852209694815e-05,
+    "q_fdr": 0.0019887083461162113
+   },
+   {
+    "region": "L_lateralorbitofrontal_area",
+    "d": -0.3180786234863619,
+    "p": 6.895951772652948e-05,
+    "q_fdr": 0.0019887083461162113
+   },
+   {
+    "region": "L_parsopercularis_area",
+    "d": -0.3178515977356457,
+    "p": 6.97792402146039e-05,
+    "q_fdr": 0.0019887083461162113
+   },
+   {
+    "region": "R_middletemporal_area",
+    "d": -0.30956647968297313,
+    "p": 0.00010687060127836926,
+    "q_fdr": 0.0026106961169430204
+   },
+   {
+    "region": "R_superiorfrontal_area",
+    "d": -0.2971881168308764,
+    "p": 0.0001984372670485382,
+    "q_fdr": 0.004241596583162504
+   },
+   {
+    "region": "L_lateraloccipital_area",
+    "d": -0.28794610460139053,
+    "p": 0.0003105735601146562,
+    "q_fdr": 0.005900897642178468
+   },
+   {
+    "region": "L_bankssts_area",
+    "d": -0.2790830652638354,
+    "p": 0.0004718499892282258,
+    "q_fdr": 0.008068634815802661
+   }
+  ],
+  "eTIV_d": -0.23729125216683133,
+  "BrainSegVol_d": -0.25795899784827425,
+  "enigma_note": "ENIGMA-ADHD (Hoogman 2017/2019) subcortical d~-0.1 to -0.2 (children); cortical d~-0.1 to -0.2 (area)."
+ },
+ "calibration_controls_oos": {
+  "mean_z": 0.000626673562161261,
+  "sd_z": 1.0097606246180335,
+  "skew": 0.08248355199443856,
+  "excess_kurtosis": 0.8462317931487067,
+  "frac_abs_gt2": 0.04759902661519449,
+  "expected_frac_gt2_normal": 0.0455,
+  "per_region_sd_range": [
+   1.0012055453517392,
+   1.0283509878758987
+  ],
+  "per_region_mean_range": [
+   -0.0025820874167560718,
+   0.005696431204973234
+  ],
+  "frac_pos_gt2": 0.025748831046388667,
+  "frac_neg_lt_m2": 0.02185019556880582,
+  "mean_abs_regionmean_z_by_site": {
+   "KKI": 0.047509351351563506,
+   "NYU": 0.07398475950458946,
+   "NeuroIMAGE": 0.1329878927814046,
+   "OHSU": 0.05540626025199691,
+   "Peking": 0.045477543226984975,
+   "Penn": 0.09177139180436113,
+   "Pittsburgh": 0.03591672609572952
+  }
+ },
+ "adhd_z_summary": {
+  "mean_z": -0.16305149956151566,
+  "sd_z": 1.0687225805566631,
+  "frac_abs_gt2": 0.060498220640569395
+ },
+ "extreme": {
+  "n_regions": 171,
+  "adhd_prop_ge1": 0.9644128113879004,
+  "adhd_prop_ge1_ci": [
+   0.9357422824153717,
+   0.9805569146207515
+  ],
+  "ctrl_prop_ge1": 0.9607843137254902,
+  "ctrl_prop_ge1_ci": [
+   0.9388673446254653,
+   0.9750525126790014
+  ],
+  "fisher_p_ge1": 0.8457152845789249,
+  "fisher_OR": 1.1061224489795918,
+  "logit_adjusted_site_age_sex_OR_adhd": 0.9024419642706892,
+  "logit_adjusted_p": 0.817218744077401,
+  "adhd_mean_count": 10.345195729537366,
+  "ctrl_mean_count": 8.139433551198257,
+  "adhd_median_count": 6.0,
+  "ctrl_median_count": 5.0,
+  "mannwhitney_p_count": 0.07452467209294435,
+  "negbin_site_adj_rate_ratio_adhd": 1.2026232792852585,
+  "negbin_p": 0.036532277342700335,
+  "adhd_mean_pos_ext": 3.498220640569395,
+  "adhd_mean_neg_ext": 6.846975088967971,
+  "ctrl_mean_pos_ext": 4.403050108932462,
+  "ctrl_mean_neg_ext": 3.736383442265795,
+  "adhd_mean_burden": 144.26523790244144,
+  "ctrl_mean_burden": 135.28576914114956,
+  "burden_site_adj_diff": 8.151628679123316,
+  "burden_site_adj_p": 0.009835520024795501,
+  "burden_d_raw": 0.23143371697248516,
+  "adhd_max_count": 108,
+  "ctrl_max_count": 94
+ },
+ "extreme_by_site": {
+  "NYU": {
+   "n_adhd": 117,
+   "n_ctrl": 95,
+   "mean_count_adhd": 9.444444444444445,
+   "mean_count_ctrl": 9.052631578947368,
+   "prop_ge1_adhd": 0.9572649572649573,
+   "prop_ge1_ctrl": 0.9578947368421052
+  },
+  "OHSU": {
+   "n_adhd": 42,
+   "n_ctrl": 69,
+   "mean_count_adhd": 12.023809523809524,
+   "mean_count_ctrl": 7.608695652173913,
+   "prop_ge1_adhd": 0.9523809523809523,
+   "prop_ge1_ctrl": 0.8840579710144928
+  },
+  "NeuroIMAGE": {
+   "n_adhd": 25,
+   "n_ctrl": 23,
+   "mean_count_adhd": 8.68,
+   "mean_count_ctrl": 8.521739130434783,
+   "prop_ge1_adhd": 0.96,
+   "prop_ge1_ctrl": 1.0
+  },
+  "KKI": {
+   "n_adhd": 22,
+   "n_ctrl": 61,
+   "mean_count_adhd": 12.545454545454545,
+   "mean_count_ctrl": 7.60655737704918,
+   "prop_ge1_adhd": 0.9545454545454546,
+   "prop_ge1_ctrl": 0.9836065573770492
+  },
+  "Peking": {
+   "n_adhd": 48,
+   "n_ctrl": 88,
+   "mean_count_adhd": 11.145833333333334,
+   "mean_count_ctrl": 7.431818181818182,
+   "prop_ge1_adhd": 0.9791666666666666,
+   "prop_ge1_ctrl": 0.9886363636363636
+  },
+  "Penn": {
+   "n_adhd": 27,
+   "n_ctrl": 34,
+   "mean_count_adhd": 9.962962962962964,
+   "mean_count_ctrl": 8.205882352941176,
+   "prop_ge1_adhd": 1.0,
+   "prop_ge1_ctrl": 0.9705882352941176
+  }
+ },
+ "spatial": {
+  "max_pct_adhd_any_region": 12.099644128113878,
+  "max_region_adhd": "R_fusiform_thickness",
+  "max_pct_ctrl_any_region": 6.971677559912854,
+  "max_region_ctrl": "L_middletemporal_thickness",
+  "mean_pct_adhd": 6.04982206405694,
+  "mean_pct_ctrl": 4.759902661519449,
+  "top10_adhd": [
+   {
+    "region": "R_fusiform_thickness",
+    "pct_adhd": 12.099644128113878,
+    "pct_ctrl": 5.88235294117647,
+    "pct_adhd_pos": 1.4234875444839856,
+    "pct_adhd_neg": 10.676156583629894
+   },
+   {
+    "region": "L_fusiform_thickness",
+    "pct_adhd": 11.032028469750891,
+    "pct_ctrl": 4.357298474945534,
+    "pct_adhd_pos": 1.4234875444839856,
+    "pct_adhd_neg": 9.608540925266903
+   },
+   {
+    "region": "R_middletemporal_thickness",
+    "pct_adhd": 9.9644128113879,
+    "pct_ctrl": 4.793028322440087,
+    "pct_adhd_pos": 1.7793594306049825,
+    "pct_adhd_neg": 8.185053380782918
+   },
+   {
+    "region": "L_middletemporal_thickness",
+    "pct_adhd": 9.608540925266903,
+    "pct_ctrl": 6.971677559912854,
+    "pct_adhd_pos": 1.0676156583629894,
+    "pct_adhd_neg": 8.540925266903916
+   },
+   {
+    "region": "R_supramarginal_thickness",
+    "pct_adhd": 9.608540925266903,
+    "pct_ctrl": 5.228758169934641,
+    "pct_adhd_pos": 2.135231316725979,
+    "pct_adhd_neg": 7.473309608540925
+   },
+   {
+    "region": "R_parsorbitalis_thickness",
+    "pct_adhd": 9.608540925266903,
+    "pct_ctrl": 4.357298474945534,
+    "pct_adhd_pos": 2.135231316725979,
+    "pct_adhd_neg": 7.473309608540925
+   },
+   {
+    "region": "R_lateralorbitofrontal_thickness",
+    "pct_adhd": 9.608540925266903,
+    "pct_ctrl": 5.446623093681917,
+    "pct_adhd_pos": 1.4234875444839856,
+    "pct_adhd_neg": 8.185053380782918
+   },
+   {
+    "region": "L_rostralmiddlefrontal_area",
+    "pct_adhd": 9.252669039145907,
+    "pct_ctrl": 5.010893246187364,
+    "pct_adhd_pos": 1.4234875444839856,
+    "pct_adhd_neg": 7.829181494661921
+   },
+   {
+    "region": "aseg_L_Caudate_vol",
+    "pct_adhd": 9.252669039145907,
+    "pct_ctrl": 5.446623093681917,
+    "pct_adhd_pos": 2.8469750889679712,
+    "pct_adhd_neg": 6.405693950177936
+   },
+   {
+    "region": "R_superiorfrontal_thickness",
+    "pct_adhd": 9.252669039145907,
+    "pct_ctrl": 3.485838779956427,
+    "pct_adhd_pos": 3.202846975088968,
+    "pct_adhd_neg": 6.049822064056939
+   }
+  ],
+  "n_regions_pct_adhd_gt_10": 2,
+  "n_regions_fisher_fdr05": 0,
+  "min_fisher_p": 0.0008399312254499874
+ },
+ "jaccard": {
+  "n_adhd_with_ge1": 271,
+  "n_ctrl_with_ge1": 441,
+  "mean_jaccard_adhd": 0.022783953696489334,
+  "mean_jaccard_ctrl": 0.018600432202219963,
+  "diff": 0.004183521494269371,
+  "perm_null_mean": -0.0004031693413853645,
+  "perm_null_sd": 0.0014091615209865457,
+  "p_two_sided": 0.003799240151969606,
+  "perms": 5000,
+  "permutation_within_site": true,
+  "expected_if_uniform_random_placement_adhd_sizes": 0.01929226517677307
+ },
+ "continuity_burden_vs_symptom": {
+  "ADHD_symptom_z": {
+   "n": 245,
+   "spearman_r": 0.09537689348489886,
+   "p": 0.13658075299527134,
+   "partial_r_adj_site_age_sex": 0.07483152979624699,
+   "partial_p": 0.24323237740138404
+  },
+  "all_symptom_z": {
+   "n": 548,
+   "spearman_r": 0.11977684709209903,
+   "p": 0.004990978182762695,
+   "partial_r_adj_site_age_sex": 0.08998193427802148,
+   "partial_p": 0.03521419525652484
+  },
+  "ADHD_noPenn_symptom_z": {
+   "n": 219,
+   "spearman_r": 0.10876014192408832,
+   "p": 0.10848126143971726,
+   "partial_r_adj_site_age_sex": 0.08035479375536995,
+   "partial_p": 0.23631288566560005
+  },
+  "all_noPenn_symptom_z": {
+   "n": 489,
+   "spearman_r": 0.1200064531829837,
+   "p": 0.007894258675792989,
+   "partial_r_adj_site_age_sex": 0.09735119544893242,
+   "partial_p": 0.0313685602668164
+  },
+  "ADHD_inattentive_score_z": {
+   "n": 245,
+   "spearman_r": 0.09333737394111886,
+   "p": 0.1452071320527179,
+   "partial_r_adj_site_age_sex": 0.07346547495870662,
+   "partial_p": 0.2519671030462669
+  },
+  "all_inattentive_score_z": {
+   "n": 548,
+   "spearman_r": 0.13937525166509157,
+   "p": 0.001070843681122504,
+   "partial_r_adj_site_age_sex": 0.10557013940435168,
+   "partial_p": 0.013413289748185148
+  },
+  "ADHD_noPenn_inattentive_score_z": {
+   "n": 219,
+   "spearman_r": 0.10602703624760852,
+   "p": 0.11770241803747682,
+   "partial_r_adj_site_age_sex": 0.06989503075211119,
+   "partial_p": 0.3031543950408056
+  },
+  "all_noPenn_inattentive_score_z": {
+   "n": 489,
+   "spearman_r": 0.1352366065558581,
+   "p": 0.0027295699305589006,
+   "partial_r_adj_site_age_sex": 0.10761195273667501,
+   "partial_p": 0.017289802065925064
+  },
+  "ADHD_hyperactive_score_z": {
+   "n": 245,
+   "spearman_r": 0.07504216588379713,
+   "p": 0.24190459683553206,
+   "partial_r_adj_site_age_sex": 0.052082785865520356,
+   "partial_p": 0.41701748599784266
+  },
+  "all_hyperactive_score_z": {
+   "n": 549,
+   "spearman_r": 0.08719162189553328,
+   "p": 0.041131776120509514,
+   "partial_r_adj_site_age_sex": 0.06064256049534026,
+   "partial_p": 0.15590828992845748
+  },
+  "ADHD_noPenn_hyperactive_score_z": {
+   "n": 219,
+   "spearman_r": 0.09096978193185047,
+   "p": 0.1798203429435947,
+   "partial_r_adj_site_age_sex": 0.06259132543641366,
+   "partial_p": 0.35659615479725587
+  },
+  "all_noPenn_hyperactive_score_z": {
+   "n": 489,
+   "spearman_r": 0.09166112756132426,
+   "p": 0.04276341379302642,
+   "partial_r_adj_site_age_sex": 0.07407936708387133,
+   "partial_p": 0.10179796799458017
+  },
+  "ADHD_site_KKI_symptom_z": {
+   "n": 22,
+   "spearman_r": 0.1434623045064432,
+   "p": 0.5241720571989136,
+   "partial_r_adj_site_age_sex": 0.4059306986697447,
+   "partial_p": 0.06086460715598154
+  },
+  "ADHD_site_NYU_symptom_z": {
+   "n": 116,
+   "spearman_r": 0.09006072094415023,
+   "p": 0.33633371333622797,
+   "partial_r_adj_site_age_sex": 0.08608226368489613,
+   "partial_p": 0.3581997876817699
+  },
+  "ADHD_site_OHSU_symptom_z": {
+   "n": 36,
+   "spearman_r": 0.09254730415191036,
+   "p": 0.5913772228484138,
+   "partial_r_adj_site_age_sex": 0.10275633779906561,
+   "partial_p": 0.5509337988641435
+  },
+  "ADHD_site_Peking_symptom_z": {
+   "n": 45,
+   "spearman_r": -0.08024772766993124,
+   "p": 0.6002673083680314,
+   "partial_r_adj_site_age_sex": 0.028665055963379732,
+   "partial_p": 0.8517247320259609
+  },
+  "ADHD_site_Penn_symptom_z": {
+   "n": 26,
+   "spearman_r": 0.0899145299145299,
+   "p": 0.6622460806602856,
+   "partial_r_adj_site_age_sex": -0.05134777927006306,
+   "partial_p": 0.803275195138992
+  },
+  "ADHD_age5-9_symptom_z": {
+   "n": 116,
+   "spearman_r": 0.058782599337449074,
+   "p": 0.5307943002651716,
+   "partial_r_adj_site_age_sex": 0.047865457994082435,
+   "partial_p": 0.6098858598574047
+  },
+  "all_age5-9_symptom_z": {
+   "n": 243,
+   "spearman_r": 0.15014491372452468,
+   "p": 0.019193594695257946,
+   "partial_r_adj_site_age_sex": 0.10025253837726983,
+   "partial_p": 0.11907840232284708
+  },
+  "ADHD_age10-14_symptom_z": {
+   "n": 112,
+   "spearman_r": 0.11405434495192611,
+   "p": 0.23114738627712944,
+   "partial_r_adj_site_age_sex": 0.11024009328238944,
+   "partial_p": 0.24722582022293726
+  },
+  "all_age10-14_symptom_z": {
+   "n": 264,
+   "spearman_r": 0.12308069581672766,
+   "p": 0.04572340672818773,
+   "partial_r_adj_site_age_sex": 0.119605225320655,
+   "partial_p": 0.05224532825365486
+  },
+  "ADHD_age15-21_symptom_z": {
+   "n": 17,
+   "spearman_r": -0.09558823529411767,
+   "p": 0.7151579154299805,
+   "partial_r_adj_site_age_sex": -0.24004580776971668,
+   "partial_p": 0.3533991023868345
+  },
+  "all_age15-21_symptom_z": {
+   "n": 41,
+   "spearman_r": -0.17210580383002497,
+   "p": 0.28193237162360835,
+   "partial_r_adj_site_age_sex": -0.30772686070547906,
+   "partial_p": 0.05031651163291402
+  }
+ },
+ "burden_by_ageband_dx": [
+  {
+   "ageband": "5-9",
+   "diagnosis": "ADHD",
+   "mean": 151.93875904389515,
+   "count": 119
+  },
+  {
+   "ageband": "5-9",
+   "diagnosis": "control",
+   "mean": 133.86230448197364,
+   "count": 153
+  },
+  {
+   "ageband": "10-14",
+   "diagnosis": "ADHD",
+   "mean": 140.20380208201124,
+   "count": 127
+  },
+  {
+   "ageband": "10-14",
+   "diagnosis": "control",
+   "mean": 135.71662812060524,
+   "count": 220
+  },
+  {
+   "ageband": "15-21",
+   "diagnosis": "ADHD",
+   "mean": 132.9124759984886,
+   "count": 35
+  },
+  {
+   "ageband": "15-21",
+   "diagnosis": "control",
+   "mean": 136.71601469200607,
+   "count": 86
+  }
+ ],
+ "extreme_count_by_ageband_dx": [
+  {
+   "ageband": "5-9",
+   "diagnosis": "ADHD",
+   "n_ext": 13.100840336134453
+  },
+  {
+   "ageband": "5-9",
+   "diagnosis": "control",
+   "n_ext": 8.61437908496732
+  },
+  {
+   "ageband": "10-14",
+   "diagnosis": "ADHD",
+   "n_ext": 8.874015748031496
+  },
+  {
+   "ageband": "10-14",
+   "diagnosis": "control",
+   "n_ext": 7.713636363636364
+  },
+  {
+   "ageband": "15-21",
+   "diagnosis": "ADHD",
+   "n_ext": 6.314285714285714
+  },
+  {
+   "ageband": "15-21",
+   "diagnosis": "control",
+   "n_ext": 8.383720930232558
+  }
+ ],
+ "burden_adhd_x_age_interaction": {
+  "beta": -2.4153083936141106,
+  "p": 0.014040346066026119
+ },
+ "continuity_region_z_vs_symptom": {
+  "ADHD_noPenn": {
+   "n": 219,
+   "n_fdr05": 0,
+   "min_p": 0.007605961799387104,
+   "min_p_region": "L_lingual_area",
+   "r_at_min": -0.17991512289937311,
+   "min_q": 0.30568259151620514,
+   "max_abs_r": 0.17991512289937311
+  },
+  "all_noPenn": {
+   "n": 489,
+   "n_fdr05": 34,
+   "min_p": 4.370153108813556e-06,
+   "min_p_region": "L_rostralmiddlefrontal_area",
+   "r_at_min": -0.20599605595861495,
+   "min_q": 0.0006574626367186155,
+   "max_abs_r": 0.20599605595861495
+  },
+  "ADHD_all_sites": {
+   "n": 245,
+   "n_fdr05": 0,
+   "min_p": 0.020525865762849278,
+   "min_p_region": "R_rostralanteriorcingulate_thickness",
+   "r_at_min": -0.1479429989185693,
+   "min_q": 0.9615714658405509,
+   "max_abs_r": 0.1479429989185693
+  }
+ },
+ "clustering": {
+  "adhd_silhouette_by_k": {
+   "2": 0.23357526234694,
+   "3": 0.21167345841031562,
+   "4": 0.176704565938658,
+   "5": 0.16922021060680104
+  },
+  "adhd_best_k_silhouette": 2,
+  "adhd_best_silhouette": 0.23357526234694,
+  "adhd_bic_by_k": {
+   "2": 13168.567278236167,
+   "3": 13252.656474717069,
+   "4": 13301.25974182879,
+   "5": 13378.288315709924
+  },
+  "adhd_bic_k1": 13221.49723452621,
+  "adhd_bic_best_k": 2,
+  "adhd_bic_gain_vs_1_cluster": 52.929956290043265,
+  "adhd_bootstrap_ARI_at_best_k": 0.7264190942311542,
+  "controls_subsample_best_silhouette_mean": 0.21701789237236863,
+  "controls_best_silhouette_sd": 0.006002565939143908,
+  "controls_bic_gain_mean": 25.935635123213434,
+  "permuted_best_silhouette_mean": 0.07556288176768476,
+  "permuted_best_silhouette_95pct": 0.07936808038841546,
+  "permuted_bic_gain_mean": -82.46664878024168,
+  "p_silhouette_vs_permuted": 0.009900990099009901,
+  "pca_ncomp": 10,
+  "pca_var_explained_adhd": 0.5613617967521917,
+  "cluster_by_site_chi2_p": 0.3325542483243635,
+  "cluster_sizes": [
+   176,
+   105
+  ],
+  "cluster_by_site": {
+   "KKI": {
+    "0": 13,
+    "1": 9
+   },
+   "NYU": {
+    "0": 80,
+    "1": 37
+   },
+   "NeuroIMAGE": {
+    "0": 18,
+    "1": 7
+   },
+   "OHSU": {
+    "0": 25,
+    "1": 17
+   },
+   "Peking": {
+    "0": 25,
+    "1": 23
+   },
+   "Penn": {
+    "0": 15,
+    "1": 12
+   }
+  }
+ }
+}
