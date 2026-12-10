@@ -1,0 +1,286 @@
+[
+ {
+  "kind": "own_analysis",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "10.12688/f1000research.11964.2",
+   "first_author": "Gorgolewski",
+   "year": 2017,
+   "journal": "F1000Research",
+   "paper_title": "A high resolution 7-Tesla resting-state fMRI dataset ... / UCLA Consortium for Neuropsychiatric Phenomics LA5c (ds000030)",
+   "dataset": "UCLA CNP ds000030 (OpenNeuro)",
+   "url": "https://openneuro.org/datasets/ds000030"
+  },
+  "design": "own_analysis",
+  "population": {
+   "group": "ADHD vs community controls",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 165,
+   "setting": "Los Angeles community sample, 2 Siemens Trio 3T scanners; SynthSeg 2.0 volumes on CPU"
+  },
+  "domain": [
+   "brain_structure"
+  ],
+  "grade": "Limited",
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": null,
+   "title_matches": null,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "origin_file": "audit/scans/adults/analysis/results.json",
+  "id": "OWN-ADULTSCAN-01",
+  "title": "Adults with ADHD did not have smaller cortical volumes than adult controls",
+  "finding": "Mean d across 68 cortical parcels = +0.13 (unadjusted), -0.01 after head size; 0 cortical parcels FDR-significant. Children (FreeSurfer, N=740) showed mean area d = -0.18.",
+  "design_detail": "normative model fitted on adult controls (age, age^2, sex, scanner); ADHD n=41, controls n=124",
+  "measure": "SynthSeg cortical parcel volumes (Desikan), normative z",
+  "comparison": "ADHD minus control",
+  "effect": {
+   "metric": "d",
+   "value": 0.129,
+   "ci": null,
+   "p": null,
+   "direction": "none"
+  },
+  "overlap_pct": 94.9,
+  "hypotheses": {
+   "supports": [],
+   "undercuts": [
+    "H03"
+   ]
+  },
+  "notes": "Min detectable d at 80% power = 0.50; small child-sized effects cannot be excluded. Volume, not area."
+ },
+ {
+  "kind": "own_analysis",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "10.12688/f1000research.11964.2",
+   "first_author": "Gorgolewski",
+   "year": 2017,
+   "journal": "F1000Research",
+   "paper_title": "A high resolution 7-Tesla resting-state fMRI dataset ... / UCLA Consortium for Neuropsychiatric Phenomics LA5c (ds000030)",
+   "dataset": "UCLA CNP ds000030 (OpenNeuro)",
+   "url": "https://openneuro.org/datasets/ds000030"
+  },
+  "design": "own_analysis",
+  "population": {
+   "group": "ADHD vs community controls",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 165,
+   "setting": "Los Angeles community sample, 2 Siemens Trio 3T scanners; SynthSeg 2.0 volumes on CPU"
+  },
+  "domain": [
+   "brain_structure"
+  ],
+  "grade": "Limited",
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": null,
+   "title_matches": null,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "origin_file": "audit/scans/adults/analysis/results.json",
+  "id": "OWN-ADULTSCAN-02",
+  "title": "Larger cerebellar white matter in adult ADHD group: probable artefact pending checks",
+  "finding": "Left cerebellar WM d = +0.70 (95% CI 0.34 to 1.06), right +0.65; both FDR q < .05, persists with scanner and head-size covariates. Opposite direction to published meta-analyses (smaller cerebellum in ADHD).",
+  "design_detail": "normative model fitted on adult controls (age, age^2, sex, scanner); ADHD n=41, controls n=124",
+  "measure": "SynthSeg cerebellar white matter volume",
+  "comparison": "ADHD minus control",
+  "effect": {
+   "metric": "d",
+   "value": 0.7,
+   "ci": [
+    0.339,
+    1.061
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": 72.6,
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "notes": "Not treated as a finding: wrong direction vs literature, SynthSeg cerebellar WM is a low-contrast label, crop window bottom near cerebellum, and scanner confounded with diagnosis. Needs visual QC."
+ },
+ {
+  "kind": "own_analysis",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "10.12688/f1000research.11964.2",
+   "first_author": "Gorgolewski",
+   "year": 2017,
+   "journal": "F1000Research",
+   "paper_title": "A high resolution 7-Tesla resting-state fMRI dataset ... / UCLA Consortium for Neuropsychiatric Phenomics LA5c (ds000030)",
+   "dataset": "UCLA CNP ds000030 (OpenNeuro)",
+   "url": "https://openneuro.org/datasets/ds000030"
+  },
+  "design": "own_analysis",
+  "population": {
+   "group": "ADHD vs community controls",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 165,
+   "setting": "Los Angeles community sample, 2 Siemens Trio 3T scanners; SynthSeg 2.0 volumes on CPU"
+  },
+  "domain": [
+   "brain_structure"
+  ],
+  "grade": "Limited",
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": null,
+   "title_matches": null,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "origin_file": "audit/scans/adults/analysis/results.json",
+  "id": "OWN-ADULTSCAN-03",
+  "title": "Almost every adult is \"extreme\" somewhere; ADHD adults do not share a common unusual region",
+  "finding": "At least one region beyond |z|>2: ADHD 90% vs controls 71% (unadjusted), 95% vs 91% (head-size adjusted). Max share of ADHD group extreme in any one region 15%. Jaccard overlap of extreme sets ADHD 0.027 vs control 0.025.",
+  "design_detail": "normative model fitted on adult controls (age, age^2, sex, scanner); ADHD n=41, controls n=124",
+  "measure": "count and overlap of |z|>2 regions",
+  "comparison": "ADHD minus control",
+  "effect": {
+   "metric": "proportion",
+   "value": 0.902,
+   "ci": null,
+   "p": null,
+   "direction": "mixed"
+  },
+  "overlap_pct": null,
+  "hypotheses": {
+   "supports": [
+    "H01"
+   ],
+   "undercuts": []
+  },
+  "notes": "Replicates the child pattern of individually scattered deviations (child Jaccard 0.023 vs 0.019)."
+ },
+ {
+  "kind": "own_analysis",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "10.12688/f1000research.11964.2",
+   "first_author": "Gorgolewski",
+   "year": 2017,
+   "journal": "F1000Research",
+   "paper_title": "A high resolution 7-Tesla resting-state fMRI dataset ... / UCLA Consortium for Neuropsychiatric Phenomics LA5c (ds000030)",
+   "dataset": "UCLA CNP ds000030 (OpenNeuro)",
+   "url": "https://openneuro.org/datasets/ds000030"
+  },
+  "design": "own_analysis",
+  "population": {
+   "group": "ADHD vs community controls",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 165,
+   "setting": "Los Angeles community sample, 2 Siemens Trio 3T scanners; SynthSeg 2.0 volumes on CPU"
+  },
+  "domain": [
+   "brain_structure"
+  ],
+  "grade": "Limited",
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": null,
+   "title_matches": null,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "origin_file": "audit/scans/adults/analysis/results.json",
+  "id": "OWN-ADULTSCAN-04",
+  "title": "Brain deviation burden does not track adult ADHD symptom severity",
+  "finding": "Spearman rho between mean |z| and ASRS score = -0.05 (n=165, p=0.57).",
+  "design_detail": "normative model fitted on adult controls (age, age^2, sex, scanner); ADHD n=41, controls n=124",
+  "measure": "mean |z| across regions vs ASRS total",
+  "comparison": "ADHD minus control",
+  "effect": {
+   "metric": "rho",
+   "value": -0.045,
+   "ci": null,
+   "p": 0.565,
+   "direction": "none"
+  },
+  "overlap_pct": null,
+  "hypotheses": {
+   "supports": [],
+   "undercuts": [
+    "H03"
+   ]
+  },
+  "notes": ""
+ },
+ {
+  "kind": "own_analysis",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "10.12688/f1000research.11964.2",
+   "first_author": "Gorgolewski",
+   "year": 2017,
+   "journal": "F1000Research",
+   "paper_title": "A high resolution 7-Tesla resting-state fMRI dataset ... / UCLA Consortium for Neuropsychiatric Phenomics LA5c (ds000030)",
+   "dataset": "UCLA CNP ds000030 (OpenNeuro)",
+   "url": "https://openneuro.org/datasets/ds000030"
+  },
+  "design": "own_analysis",
+  "population": {
+   "group": "ADHD vs community controls",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 165,
+   "setting": "Los Angeles community sample, 2 Siemens Trio 3T scanners; SynthSeg 2.0 volumes on CPU"
+  },
+  "domain": [
+   "brain_structure"
+  ],
+  "grade": "Limited",
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": null,
+   "title_matches": null,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "origin_file": "audit/scans/adults/analysis/results.json",
+  "id": "OWN-ADULTSCAN-05",
+  "title": "Regional pattern of child differences does not carry into adulthood",
+  "finding": "Across 68 cortical parcels, correlation of adult d with child d: r = 0.09 (vs FreeSurfer child area) and -0.00 (vs SynthSeg child subset). Tool check: SynthSeg child vs FreeSurfer child r = 0.45.",
+  "design_detail": "normative model fitted on adult controls (age, age^2, sex, scanner); ADHD n=41, controls n=124",
+  "measure": "cross-region correlation of effect sizes",
+  "comparison": "ADHD minus control",
+  "effect": {
+   "metric": "r",
+   "value": 0.088,
+   "ci": null,
+   "p": null,
+   "direction": "none"
+  },
+  "overlap_pct": null,
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "notes": "Consistent with a maturational-delay reading (child differences fade) but also with noise: adult n is small."
+ }
+]

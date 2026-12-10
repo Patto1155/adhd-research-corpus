@@ -6,7 +6,7 @@ for l in open(f'{H}/results.jsonl'):
     j=json.loads(l); r=dict(dataset=j['dataset'],subject=j['subject'])
     qc={'qc_'+re.sub(r'[^a-z0-9]+','_',k.lower()).strip('_'):v for k,v in j['qc'].items()}
     r.update(qc); r['qc_min']=min(j['qc'].values()); r['qc_flag_lt_0.65']=r['qc_min']<0.65
-    r['window_fit_ok']=j['crop_fit_ok']; r['seg_seconds']=j['t_seg']
+    r['window_fit_ok']=j['crop_fit_ok']; r['brainstem_clipped']=j.get('brainstem_clipped',False); r['seg_seconds']=j['t_seg']
     v=dict(j['vol']); r['total_intracranial_volume_mm3']=v.pop('total intracranial')
     for k,x in v.items(): r['vol_'+re.sub(r'[^a-z0-9]+','_',k.lower()).strip('_')]=x
     rows.append(r)

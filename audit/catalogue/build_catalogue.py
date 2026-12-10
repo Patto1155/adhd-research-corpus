@@ -77,7 +77,7 @@ for x in load(f"{A}/theory/baselines.json", []):
         overlap_pct=x.get("overlap_pct") or overlap(x.get("metric"), x.get("value")), verification={"abstract_read": True},
         notes=x.get("comparable", ""), origin_file=f"{A}/theory/baselines.json"))
 # 4. Records already in schema form (neuropharmacology, own analyses)
-for f in [f"{A}/theory/neuropharm.json"] + sorted(glob.glob(f"{A}/scans/analysis/observations*.json")):
+for f in [f"{A}/theory/neuropharm.json"] + sorted(glob.glob(f"{A}/scans/analysis/observations*.json")) + sorted(glob.glob(f"{A}/hyperaktiv/observations*.json")):
     for x in load(f, []) or []:
         r = rec(); [r.update({k: v}) if not isinstance(v, dict) else r[k].update(v) for k, v in x.items() if k in r]
         r["origin_file"] = f
