@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 472" width="720" height="472" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif">
+<title id="t">69% of cited sources are labelled Strong or Moderate</title>
+<desc id="d">Stacked bar chart of 467 source entries by folder and evidence label. Overall: 114 strong, 206 moderate, 90 limited, 15 contested, 20 guideline or consensus, 22 commentary or not graded. By folder: 01 Is ADHD real?: 57 sources (14 strong, 27 moderate, 10 limited, 5 guideline or consensus, 1 commentary or not graded); 02 My brain: 74 sources (16 strong, 29 moderate, 15 limited, 5 contested, 4 guideline or consensus, 5 commentary or not graded); 03 How I think and feel: 47 sources (10 strong, 19 moderate, 13 limited, 1 contested, 1 guideline or consensus, 3 commentary or not graded); 04 Causes and outlook: 62 sources (11 strong, 33 moderate, 11 limited, 4 contested, 1 guideline or consensus, 2 commentary or not graded); 05 What comes with it: 37 sources (11 strong, 22 moderate, 3 limited, 1 guideline or consensus); 06 Treatment: 93 sources (22 strong, 43 moderate, 21 limited, 3 contested, 2 guideline or consensus, 2 commentary or not graded); 07 Other people: 55 sources (12 strong, 28 moderate, 13 limited, 1 contested, 1 guideline or consensus); 08 Reading this well: 42 sources (18 strong, 5 moderate, 4 limited, 1 contested, 5 guideline or consensus, 9 commentary or not graded). How I think and feel has the largest share labelled Limited (28%).</desc>
+<rect x="0.5" y="0.5" width="719" height="471" rx="12" fill="#ffffff" stroke="#dce2e7" stroke-width="1"/>
+<text x="24.0" y="40.0" font-size="18" font-weight="600" fill="#182026" text-anchor="start">69% of cited sources are labelled Strong or Moderate</text>
+<text x="24.0" y="66.0" font-size="14" font-weight="400" fill="#4f5b66" text-anchor="start">Sources cited in each folder, by the evidence label given on the page</text>
+<rect x="24" y="82" width="12" height="12" rx="3" fill="#0f4a96"/>
+<text x="42.0" y="92.0" font-size="13" font-weight="400" fill="#4f5b66" text-anchor="start">Strong</text>
+<rect x="108.17" y="82" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="126.2" y="92.0" font-size="13" font-weight="400" fill="#4f5b66" text-anchor="start">Moderate</text>
+<rect x="209.24" y="82" width="12" height="12" rx="3" fill="#84b9f3"/>
+<text x="227.2" y="92.0" font-size="13" font-weight="400" fill="#4f5b66" text-anchor="start">Limited</text>
+<rect x="24" y="104" width="12" height="12" rx="3" fill="#f47230"/>
+<text x="42.0" y="114.0" font-size="13" font-weight="400" fill="#4f5b66" text-anchor="start">Contested</text>
+<rect x="126.11" y="104" width="12" height="12" rx="3" fill="#6a4ce2"/>
+<text x="144.1" y="114.0" font-size="13" font-weight="400" fill="#4f5b66" text-anchor="start">Guideline or consensus</text>
+<rect x="310.11999999999995" y="104" width="12" height="12" rx="3" fill="#8b959e"/>
+<text x="328.1" y="114.0" font-size="13" font-weight="400" fill="#4f5b66" text-anchor="start">Commentary or not graded</text>
+<text x="202.0" y="156.0" font-size="14" font-weight="400" fill="#182026" text-anchor="end">01  Is ADHD real?</text>
+<path d="M214.0,140.0 h64.5 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-64.5 z" fill="#0f4a96"><title>Is ADHD real?: 14 Strong</title></path>
+<text x="246.3" y="155.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">14</text>
+<path d="M280.5,140.0 h126.3 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-126.3 z" fill="#257de0"><title>Is ADHD real?: 27 Moderate</title></path>
+<text x="343.7" y="155.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">27</text>
+<path d="M408.9,140.0 h45.5 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-45.5 z" fill="#84b9f3"><title>Is ADHD real?: 10 Limited</title></path>
+<text x="431.6" y="155.5" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">10</text>
+<path d="M456.4,140.0 h21.8 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-21.8 z" fill="#6a4ce2"><title>Is ADHD real?: 5 Guideline or consensus</title></path>
+<text x="467.3" y="155.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">5</text>
+<path d="M480.2,140.0 h2.4 a2.3763440860215055,2.3763440860215055 0 0 1 2.3763440860215055,2.3763440860215055 v17.2 a2.3763440860215055,2.3763440860215055 0 0 1 -2.3763440860215055,2.3763440860215055 h-2.4 z" fill="#8b959e"><title>Is ADHD real?: 1 Commentary or not graded</title></path>
+<text x="492.9" y="156.0" font-size="14" font-weight="600" fill="#182026" text-anchor="start">57</text>
+<text x="202.0" y="192.0" font-size="14" font-weight="400" fill="#182026" text-anchor="end">02  My brain</text>
+<path d="M214.0,176.0 h74.0 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-74.0 z" fill="#0f4a96"><title>My brain: 16 Strong</title></path>
+<text x="251.0" y="191.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">16</text>
+<path d="M290.0,176.0 h135.8 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-135.8 z" fill="#257de0"><title>My brain: 29 Moderate</title></path>
+<text x="358.0" y="191.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">29</text>
+<path d="M427.9,176.0 h69.3 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-69.3 z" fill="#84b9f3"><title>My brain: 15 Limited</title></path>
+<text x="462.5" y="191.5" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">15</text>
+<path d="M499.2,176.0 h21.8 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-21.8 z" fill="#f47230"><title>My brain: 5 Contested</title></path>
+<text x="510.0" y="191.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">5</text>
+<path d="M522.9,176.0 h17.0 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-17.0 z" fill="#6a4ce2"><title>My brain: 4 Guideline or consensus</title></path>
+<path d="M541.9,176.0 h19.8 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-19.8 z" fill="#8b959e"><title>My brain: 5 Commentary or not graded</title></path>
+<text x="553.8" y="191.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">5</text>
+<text x="573.7" y="192.0" font-size="14" font-weight="600" fill="#182026" text-anchor="start">74</text>
+<text x="202.0" y="228.0" font-size="14" font-weight="400" fill="#182026" text-anchor="end">03  How I think and feel</text>
+<path d="M214.0,212.0 h45.5 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-45.5 z" fill="#0f4a96"><title>How I think and feel: 10 Strong</title></path>
+<text x="236.8" y="227.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">10</text>
+<path d="M261.5,212.0 h88.3 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-88.3 z" fill="#257de0"><title>How I think and feel: 19 Moderate</title></path>
+<text x="305.7" y="227.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">19</text>
+<path d="M351.8,212.0 h59.8 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-59.8 z" fill="#84b9f3"><title>How I think and feel: 13 Limited</title></path>
+<text x="381.7" y="227.5" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">13</text>
+<path d="M413.6,212.0 h2.8 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-2.8 z" fill="#f47230"><title>How I think and feel: 1 Contested</title></path>
+<path d="M418.4,212.0 h2.8 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-2.8 z" fill="#6a4ce2"><title>How I think and feel: 1 Guideline or consensus</title></path>
+<path d="M423.1,212.0 h10.3 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-10.3 z" fill="#8b959e"><title>How I think and feel: 3 Commentary or not graded</title></path>
+<text x="445.4" y="228.0" font-size="14" font-weight="600" fill="#182026" text-anchor="start">47</text>
+<text x="202.0" y="264.0" font-size="14" font-weight="400" fill="#182026" text-anchor="end">04  Causes and outlook</text>
+<path d="M214.0,248.0 h50.3 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-50.3 z" fill="#0f4a96"><title>Causes and outlook: 11 Strong</title></path>
+<text x="239.1" y="263.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">11</text>
+<path d="M266.3,248.0 h154.8 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-154.8 z" fill="#257de0"><title>Causes and outlook: 33 Moderate</title></path>
+<text x="343.7" y="263.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">33</text>
+<path d="M423.1,248.0 h50.3 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-50.3 z" fill="#84b9f3"><title>Causes and outlook: 11 Limited</title></path>
+<text x="448.3" y="263.5" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">11</text>
+<path d="M475.4,248.0 h17.0 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-17.0 z" fill="#f47230"><title>Causes and outlook: 4 Contested</title></path>
+<path d="M494.4,248.0 h2.8 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-2.8 z" fill="#6a4ce2"><title>Causes and outlook: 1 Guideline or consensus</title></path>
+<path d="M499.2,248.0 h5.5 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-5.5 z" fill="#8b959e"><title>Causes and outlook: 2 Commentary or not graded</title></path>
+<text x="516.7" y="264.0" font-size="14" font-weight="600" fill="#182026" text-anchor="start">62</text>
+<text x="202.0" y="300.0" font-size="14" font-weight="400" fill="#182026" text-anchor="end">05  What comes with it</text>
+<path d="M214.0,284.0 h50.3 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-50.3 z" fill="#0f4a96"><title>What comes with it: 11 Strong</title></path>
+<text x="239.1" y="299.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">11</text>
+<path d="M266.3,284.0 h102.6 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-102.6 z" fill="#257de0"><title>What comes with it: 22 Moderate</title></path>
+<text x="317.6" y="299.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">22</text>
+<path d="M370.8,284.0 h12.3 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-12.3 z" fill="#84b9f3"><title>What comes with it: 3 Limited</title></path>
+<path d="M385.1,284.0 h2.4 a2.3763440860215055,2.3763440860215055 0 0 1 2.3763440860215055,2.3763440860215055 v17.2 a2.3763440860215055,2.3763440860215055 0 0 1 -2.3763440860215055,2.3763440860215055 h-2.4 z" fill="#6a4ce2"><title>What comes with it: 1 Guideline or consensus</title></path>
+<text x="397.8" y="300.0" font-size="14" font-weight="600" fill="#182026" text-anchor="start">37</text>
+<text x="202.0" y="336.0" font-size="14" font-weight="400" fill="#182026" text-anchor="end">06  Treatment</text>
+<path d="M214.0,320.0 h102.6 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-102.6 z" fill="#0f4a96"><title>Treatment: 22 Strong</title></path>
+<text x="265.3" y="335.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">22</text>
+<path d="M318.6,320.0 h202.4 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-202.4 z" fill="#257de0"><title>Treatment: 43 Moderate</title></path>
+<text x="419.7" y="335.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">43</text>
+<path d="M522.9,320.0 h97.8 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-97.8 z" fill="#84b9f3"><title>Treatment: 21 Limited</title></path>
+<text x="571.8" y="335.5" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">21</text>
+<path d="M622.7,320.0 h12.3 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-12.3 z" fill="#f47230"><title>Treatment: 3 Contested</title></path>
+<path d="M637.0,320.0 h7.5 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-7.5 z" fill="#6a4ce2"><title>Treatment: 2 Guideline or consensus</title></path>
+<path d="M646.5,320.0 h5.5 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-5.5 z" fill="#8b959e"><title>Treatment: 2 Commentary or not graded</title></path>
+<text x="664.0" y="336.0" font-size="14" font-weight="600" fill="#182026" text-anchor="start">93</text>
+<text x="202.0" y="372.0" font-size="14" font-weight="400" fill="#182026" text-anchor="end">07  Other people</text>
+<path d="M214.0,356.0 h55.0 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-55.0 z" fill="#0f4a96"><title>Other people: 12 Strong</title></path>
+<text x="241.5" y="371.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">12</text>
+<path d="M271.0,356.0 h131.1 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-131.1 z" fill="#257de0"><title>Other people: 28 Moderate</title></path>
+<text x="336.6" y="371.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">28</text>
+<path d="M404.1,356.0 h59.8 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-59.8 z" fill="#84b9f3"><title>Other people: 13 Limited</title></path>
+<text x="434.0" y="371.5" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">13</text>
+<path d="M465.9,356.0 h2.8 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-2.8 z" fill="#f47230"><title>Other people: 1 Contested</title></path>
+<path d="M470.6,356.0 h2.4 a2.3763440860215055,2.3763440860215055 0 0 1 2.3763440860215055,2.3763440860215055 v17.2 a2.3763440860215055,2.3763440860215055 0 0 1 -2.3763440860215055,2.3763440860215055 h-2.4 z" fill="#6a4ce2"><title>Other people: 1 Guideline or consensus</title></path>
+<text x="483.4" y="372.0" font-size="14" font-weight="600" fill="#182026" text-anchor="start">55</text>
+<text x="202.0" y="408.0" font-size="14" font-weight="400" fill="#182026" text-anchor="end">08  Reading this well</text>
+<path d="M214.0,392.0 h83.5 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-83.5 z" fill="#0f4a96"><title>Reading this well: 18 Strong</title></path>
+<text x="255.8" y="407.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">18</text>
+<path d="M299.5,392.0 h21.8 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-21.8 z" fill="#257de0"><title>Reading this well: 5 Moderate</title></path>
+<text x="310.4" y="407.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">5</text>
+<path d="M323.3,392.0 h17.0 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-17.0 z" fill="#84b9f3"><title>Reading this well: 4 Limited</title></path>
+<path d="M342.3,392.0 h2.8 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-2.8 z" fill="#f47230"><title>Reading this well: 1 Contested</title></path>
+<path d="M347.1,392.0 h21.8 a0,0 0 0 1 0,0 v22.0 a0,0 0 0 1 0,0 h-21.8 z" fill="#6a4ce2"><title>Reading this well: 5 Guideline or consensus</title></path>
+<text x="358.0" y="407.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">5</text>
+<path d="M370.8,392.0 h38.8 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-38.8 z" fill="#8b959e"><title>Reading this well: 9 Commentary or not graded</title></path>
+<text x="392.2" y="407.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">9</text>
+<text x="421.6" y="408.0" font-size="14" font-weight="600" fill="#182026" text-anchor="start">42</text>
+<line x1="24" x2="696" y1="430.0" y2="430.0" stroke="#e6eaee" stroke-width="1"/>
+<text x="24.0" y="454.0" font-size="13" font-weight="400" fill="#4f5b66" text-anchor="start">Source: this site's own source lists, generated 2026-11-28. Counts are citations on each folder's pages.</text>
+</svg>

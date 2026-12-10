@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" width="720" height="372" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif">
+<title id="t">Over half are meta-analyses or registry and cohort studies</title>
+<desc id="d">Bar chart of 368 unique sources by study type: meta-analysis 107 (29%), registry, cohort or large dataset 102 (28%), other 86 (23%), systematic or umbrella review 36 (10%), trial 21 (6%), guideline or consensus 16 (4%). Study types were guessed from words in each citation.</desc>
+<rect x="0.5" y="0.5" width="719" height="371" rx="12" fill="#171c20" stroke="#2a3238" stroke-width="1"/>
+<text x="24.0" y="40.0" font-size="18" font-weight="600" fill="#e8edf0" text-anchor="start">Over half are meta-analyses or registry and cohort studies</text>
+<text x="24.0" y="66.0" font-size="14" font-weight="400" fill="#a3aeb7" text-anchor="start">The 368 different sources, each counted once, by kind of study</text>
+<text x="242.0" y="112.0" font-size="14" font-weight="400" fill="#e8edf0" text-anchor="end">Meta-analysis</text>
+<path d="M254.0,96.0 h348.0 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-348.0 z" fill="#338ced"><title>Meta-analysis: 107</title></path>
+<text x="614.0" y="112.0" font-size="14" font-weight="600" fill="#e8edf0" text-anchor="start">107  (29%)</text>
+<text x="242.0" y="150.0" font-size="14" font-weight="400" fill="#e8edf0" text-anchor="end">Registry, cohort or large dataset</text>
+<path d="M254.0,134.0 h331.6 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-331.6 z" fill="#338ced"><title>Registry, cohort or large dataset: 102</title></path>
+<text x="597.6" y="150.0" font-size="14" font-weight="600" fill="#e8edf0" text-anchor="start">102  (28%)</text>
+<text x="242.0" y="188.0" font-size="14" font-weight="400" fill="#e8edf0" text-anchor="end">Systematic or umbrella review</text>
+<path d="M254.0,172.0 h114.4 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-114.4 z" fill="#338ced"><title>Systematic or umbrella review: 36</title></path>
+<text x="380.4" y="188.0" font-size="14" font-weight="600" fill="#e8edf0" text-anchor="start">36  (10%)</text>
+<text x="242.0" y="226.0" font-size="14" font-weight="400" fill="#e8edf0" text-anchor="end">Trial</text>
+<path d="M254.0,210.0 h65.1 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-65.1 z" fill="#338ced"><title>Trial: 21</title></path>
+<text x="331.1" y="226.0" font-size="14" font-weight="600" fill="#e8edf0" text-anchor="start">21  (6%)</text>
+<text x="242.0" y="264.0" font-size="14" font-weight="400" fill="#e8edf0" text-anchor="end">Guideline or consensus</text>
+<path d="M254.0,248.0 h48.6 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-48.6 z" fill="#338ced"><title>Guideline or consensus: 16</title></path>
+<text x="314.6" y="264.0" font-size="14" font-weight="600" fill="#e8edf0" text-anchor="start">16  (4%)</text>
+<text x="242.0" y="302.0" font-size="14" font-weight="400" fill="#e8edf0" text-anchor="end">Other</text>
+<path d="M254.0,286.0 h278.9 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-278.9 z" fill="#1b64be"><title>Other: 86</title></path>
+<text x="544.9" y="302.0" font-size="14" font-weight="600" fill="#e8edf0" text-anchor="start">86  (23%)</text>
+<line x1="254" x2="254" y1="90" y2="314" stroke="#46515a"/>
+<line x1="24" x2="696" y1="330.0" y2="330.0" stroke="#283037" stroke-width="1"/>
+<text x="24.0" y="354.0" font-size="13" font-weight="400" fill="#a3aeb7" text-anchor="start">Source: this site's own source lists, generated 2026-11-28. Types are a keyword guess.</text>
+</svg>
