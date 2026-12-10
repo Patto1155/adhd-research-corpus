@@ -31,8 +31,6 @@ for r in csv.DictReader(open(A + 'group_comparison.csv')):
 for r in csv.DictReader(open(A + 'region_extreme_pct.csv')):
     if r['region'] in stats:
         stats[r['region']].update(pa=round(float(r['pct_adhd']), 1), pc=round(float(r['pct_ctrl']), 1))
-rows = list(csv.DictReader(open(A + 'zscores.csv')))
-cols = [c for c in rows[0] if c.endswith('_area') or c.endswith('_thickness')]
-subs = [dict(dx=r['diagnosis'][0], z=[round(float(r[c]), 1) for c in cols]) for r in rows]
-json.dump(dict(mesh=mesh, stats=stats, zcols=cols, subs=subs), open(out, 'w'), separators=(',', ':'))
-print(len(subs), 'subjects', len(cols), 'cols', len(stats), 'stats')
+# Group-level statistics only: per-participant data are not redistributed (licence terms for ADHD-200/Penn unconfirmed).
+json.dump(dict(mesh=mesh, stats=stats), open(out, 'w'), separators=(',', ':'))
+print(len(stats), 'stats')

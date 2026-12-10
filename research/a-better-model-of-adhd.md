@@ -76,6 +76,18 @@ The average ADHD difference on lab tests is about the size of the effect of one 
 
 We tested H06 and H07 in HYPERAKTIV, an open dataset of 51 adults with ADHD and 52 psychiatric patients without ADHD, with a week of wrist actigraphy, heart rate and a computerised attention test ([report](../audit/hyperaktiv/REPORT.md); our analysis, **Limited**). Predictions were written down before the outcomes were examined. The attention test showed the expected ADHD difference (reaction-time variability *g* 0.62). But adults with ADHD did not sleep later or more irregularly than the comparison group; if anything their sleep timing was more regular (*g* −0.45). Resting heart rate was unrelated to attention variability (rho 0.05). Two caveats limit what this means: the comparison group was mostly people with bipolar disorder, depression or anxiety, who may sleep irregularly themselves, and the sample could only detect large effects, not a subset. The sleep route therefore stays a hypothesis, now with one failed test against it.
 
+## Candidate routes from the psychology (hypotheses, with evidence)
+
+These are recorded as hypotheses, not findings. Each has its evidence and a stated way to break it in `audit/theory/hypotheses.json`.
+
+| ID | Candidate route | Evidence so far | Status |
+|---|---|---|---|
+| H14 | Attentional lapses: occasional very slow responses | Our HYPERAKTIV analysis: lapse measure (tau) g = 0.65, normal spread unchanged; published tau effects d = 0.63–0.99 (PMID 23872284). Lapses did not grow over the session. | Candidate; one own sample, not replicated |
+| H15 | Impulsive responding: fast, poorly inhibited | Commission errors g = 0.84; independent of lapses (rho = −0.07; both elevated in 10% vs 12% by chance). Matches chance-level co-occurrence in PMID 20410727. | Candidate; one own sample |
+| H16 | Emotional dysregulation | Adult emotion dysregulation g = 1.17 vs healthy controls (PMID 32164655). Not yet tested by us: needs data with emotion, depression and anxiety scales together. | Candidate, untested |
+
+([report](../audit/hyperaktiv/psych/REPORT.md); our analysis, **Limited**). An independent methodology review (`audit/methodology_critique.md`) found the brain-scan analyses need reassessment; they are treated as provisional.
+
 ## What this model predicts, and how to break it
 
 Each hypothesis in [`hypotheses.json`](../audit/theory/hypotheses.json) carries a prediction and a result that would falsify it. The most decisive tests:

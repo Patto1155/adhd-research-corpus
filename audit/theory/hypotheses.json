@@ -1,15 +1,309 @@
 [
- {"id":"H01","short":"Continuum, not category","statement":"ADHD traits form a continuous dimension in the population; the diagnostic threshold is a convention, not a natural boundary.","status":"established","supports":["20973595","16866759","22480749","42857221","34041741","21923806","30566181","25065454"],"undercuts":[],"prediction":"No study with adequate indicators will find a taxon; impairment will keep rising smoothly with trait level.","would_falsify":"A replicated taxometric or mixture finding of a discrete group with a step change in impairment."},
- {"id":"H02","short":"Genes give broad, shared liability","statement":"Most genetic risk for ADHD is shared with other conditions and acts as broad neurodevelopmental liability; it does not encode a specific ADHD mechanism.","status":"well_supported","supports":["36702997","31835028","35513722","41372416","29930110","28392908","40962958"],"undercuts":["29934545","33539117"],"prediction":"ADHD polygenic scores will predict several outcomes (education, autism traits, mood) about as well as ADHD itself, and will not predict which mechanism a person shows.","would_falsify":"A substantial set of ADHD-specific variants mapping onto one pathway that explains most heritability."},
- {"id":"H03","short":"Several partly separable processes","statement":"The label covers several partly separable processes: executive control and working memory, delay and reward timing, temporal processing, and arousal/state regulation. Individuals carry different combinations, and many carry none measurable.","status":"well_supported","supports":["15950006","15949992","14624804","20410727","18295151","22023275","29705926","29536801","39946638","26374770"],"undercuts":["22474392"],"prediction":"Profiles found in ADHD will also be found in people without ADHD (they are normal dimensions), and profile will predict treatment response better than diagnosis.","would_falsify":"A single cognitive deficit present in nearly all diagnosed people and rare in others."},
- {"id":"H04","short":"Common surface signature: unstable engagement","statement":"What the routes share at the surface is unstable moment-to-moment engagement (lapses, reaction-time variability). This signature is robust but not specific: other conditions and sleep loss produce it too.","status":"well_supported_nonspecific","supports":["23872284","36877328","30027330","22975296","20438143"],"undercuts":["24628425"],"prediction":"Reaction-time variability will be elevated in ADHD, in sleep-restricted healthy people, and in other clinical groups, and will fall with stimulants in all of them.","would_falsify":"Variability elevated only in ADHD and unchanged by sleep loss or arousal manipulations."},
- {"id":"H05","short":"Different causes, same label (phenocopies)","statement":"Severe early deprivation, very preterm birth, toxic exposures, adversity and being young for one's school year can each produce a presentation that meets ADHD criteria. The label therefore groups different causes.","status":"well_supported","supports":["27264475","18796052","34901794","39126497","36068993","31442562","38767699"],"undercuts":["34997222"],"prediction":"Cause-defined groups will differ in course and treatment response even with equal symptom scores.","would_falsify":"Cause-defined groups indistinguishable on every downstream measure."},
- {"id":"H06","short":"A sleep and body-clock route in some people","statement":"HYPOTHESIS. In a subset of people, delayed body clock and short or broken sleep generate or amplify ADHD symptoms. On lab attention tasks, one lost night produces an effect of the same size as the average ADHD gap.","status":"partly_supported_hypothesis","supports":["29477617","41450833","38759474","24581717","23071214","23616727","33121289"],"undercuts":["26598454"],"prediction":"Treating sleep (e.g. sleep-disordered breathing, delayed phase) will reduce ADHD symptoms in that subset; people with a delayed body clock will show the most variable daytime attention.","would_falsify":"Well-powered trials in which normalising sleep and circadian timing leaves symptoms unchanged in every subgroup."},
- {"id":"H07","short":"Arousal and state regulation in a subset","statement":"Under-arousal and poor state regulation contribute in some people, mainly in slow, low-demand settings. It is not a universal core: the EEG arousal marker failed.","status":"mixed","supports":["31722229","30928724","23062355","38428577","19083090","25863472"],"undercuts":["23086616","32436141","38858282","33388218"],"prediction":"Benefit from stimulation (noise, movement, faster event rates) will be concentrated in those with low baseline arousal.","would_falsify":"No arousal measure predicts performance or response beyond chance in large samples."},
- {"id":"H08","short":"A motivation and reward-timing route","statement":"Steeper delay discounting and weaker anticipation of reward are reliable on average and partly separate from executive problems. Whether this reflects a dopamine transfer deficit is untested.","status":"well_supported_mechanism_open","supports":["27722208","26602954","29806533","23928090","15642646","40185702","22023275"],"undercuts":["29080475"],"prediction":"Those with steep discounting will respond most to immediate, frequent rewards and least to purely executive training.","would_falsify":"Discounting differences disappearing once executive function and IQ are controlled."},
- {"id":"H09","short":"No single ADHD brain","statement":"Brain differences are small on average and individual: deviations rarely share a region, though they may converge on networks. Our own analysis of 740 children agrees.","status":"well_supported","supports":["28219628","31014101","30782224","37580620","42563876","30064848","23060754","35296861","30790635","OWN"],"undercuts":["41739459"],"prediction":"Brain-based classifiers will stay near chance in independent samples; any 'biotypes' will fail to replicate unless they align with H03 profiles.","would_falsify":"A replicated brain biomarker with high accuracy in new, unselected samples."},
- {"id":"H10","short":"Diagnosis = trait meets demand","statement":"HYPOTHESIS, partly supported. Whether someone crosses the threshold depends on trait level and on the demands of their environment; this explains fluctuating courses, relative-age effects and apparent late onset.","status":"partly_supported_hypothesis","supports":["34384227","39431909","33769236","35403686","27192050","25998281","31442562"],"undercuts":["29050505"],"prediction":"Within-person symptom levels will rise with measured demand (exams, new jobs, parenthood) and fall when demand is lowered, independent of treatment.","would_falsify":"Symptom fluctuation unrelated to any measured change in demand or support."},
- {"id":"H11","short":"Medicines boost a general gain, not a specific deficit","statement":"Stimulants raise catecholamine signalling and help attention across the continuum; most evidence for an ADHD-specific dopamine deficit is confounded by prior medication. ADHD medication is better seen as tuning a general system than correcting a broken part.","status":"moderately_supported","supports":["32709551","25591060","24163364","22294258","23696790","24378745","20691429","15229048","33972692"],"undercuts":["19738093","17126039","23928090"],"prediction":"Benefit will scale with baseline performance regardless of diagnosis; medication-naive PET will not show a consistent DAT or D2/D3 deficit.","would_falsify":"Medication-naive studies consistently showing a large, specific dopamine deficit that predicts response."},
- {"id":"H12","short":"Treatment changes state, not course","statement":"Medication benefit is real while it is taken, plateaus with dose, and fades after stopping; it has not been shown to change long-term course.","status":"well_supported","supports":["15060225","19318991","42134365","26598454"],"undercuts":["29129558","38409281"],"prediction":"Randomised discontinuation will show symptom return in most; long-term outcomes will track early trajectory more than treatment duration.","would_falsify":"Randomised evidence that treatment durably changes trajectory after it stops."},
- {"id":"H13","short":"Exploration bias as a description","statement":"SPECULATIVE. Some of the pattern may be a shift toward exploring over exploiting, which costs in some settings and pays in others.","status":"speculative","supports":["33040092","38378153","29547978"],"undercuts":["40287643"],"prediction":"In foraging tasks, ADHD traits will predict earlier switching, with higher payoff when resources deplete fast.","would_falsify":"No exploration difference in clinical samples on well-designed foraging tasks."}
+ {
+  "id": "H01",
+  "short": "Continuum, not category",
+  "statement": "ADHD traits form a continuous dimension in the population; the diagnostic threshold is a convention, not a natural boundary.",
+  "status": "established",
+  "supports": [
+   "20973595",
+   "16866759",
+   "22480749",
+   "42857221",
+   "34041741",
+   "21923806",
+   "30566181",
+   "25065454"
+  ],
+  "undercuts": [],
+  "prediction": "No study with adequate indicators will find a taxon; impairment will keep rising smoothly with trait level.",
+  "would_falsify": "A replicated taxometric or mixture finding of a discrete group with a step change in impairment."
+ },
+ {
+  "id": "H02",
+  "short": "Genes give broad, shared liability",
+  "statement": "Most genetic risk for ADHD is shared with other conditions and acts as broad neurodevelopmental liability; it does not encode a specific ADHD mechanism.",
+  "status": "well_supported",
+  "supports": [
+   "36702997",
+   "31835028",
+   "35513722",
+   "41372416",
+   "29930110",
+   "28392908",
+   "40962958"
+  ],
+  "undercuts": [
+   "29934545",
+   "33539117"
+  ],
+  "prediction": "ADHD polygenic scores will predict several outcomes (education, autism traits, mood) about as well as ADHD itself, and will not predict which mechanism a person shows.",
+  "would_falsify": "A substantial set of ADHD-specific variants mapping onto one pathway that explains most heritability."
+ },
+ {
+  "id": "H03",
+  "short": "Several partly separable processes",
+  "statement": "The label covers several partly separable processes: executive control and working memory, delay and reward timing, temporal processing, and arousal/state regulation. Individuals carry different combinations, and many carry none measurable.",
+  "status": "well_supported",
+  "supports": [
+   "15950006",
+   "15949992",
+   "14624804",
+   "20410727",
+   "18295151",
+   "22023275",
+   "29705926",
+   "29536801",
+   "39946638",
+   "26374770"
+  ],
+  "undercuts": [
+   "22474392"
+  ],
+  "prediction": "Profiles found in ADHD will also be found in people without ADHD (they are normal dimensions), and profile will predict treatment response better than diagnosis.",
+  "would_falsify": "A single cognitive deficit present in nearly all diagnosed people and rare in others."
+ },
+ {
+  "id": "H04",
+  "short": "Common surface signature: unstable engagement",
+  "statement": "What the routes share at the surface is unstable moment-to-moment engagement (lapses, reaction-time variability). This signature is robust but not specific: other conditions and sleep loss produce it too.",
+  "status": "well_supported_nonspecific",
+  "supports": [
+   "23872284",
+   "36877328",
+   "30027330",
+   "22975296",
+   "20438143"
+  ],
+  "undercuts": [
+   "24628425"
+  ],
+  "prediction": "Reaction-time variability will be elevated in ADHD, in sleep-restricted healthy people, and in other clinical groups, and will fall with stimulants in all of them.",
+  "would_falsify": "Variability elevated only in ADHD and unchanged by sleep loss or arousal manipulations."
+ },
+ {
+  "id": "H05",
+  "short": "Different causes, same label (phenocopies)",
+  "statement": "Severe early deprivation, very preterm birth, toxic exposures, adversity and being young for one's school year can each produce a presentation that meets ADHD criteria. The label therefore groups different causes.",
+  "status": "well_supported",
+  "supports": [
+   "27264475",
+   "18796052",
+   "34901794",
+   "39126497",
+   "36068993",
+   "31442562",
+   "38767699"
+  ],
+  "undercuts": [
+   "34997222"
+  ],
+  "prediction": "Cause-defined groups will differ in course and treatment response even with equal symptom scores.",
+  "would_falsify": "Cause-defined groups indistinguishable on every downstream measure."
+ },
+ {
+  "id": "H06",
+  "short": "A sleep and body-clock route in some people",
+  "statement": "HYPOTHESIS. In a subset of people, delayed body clock and short or broken sleep generate or amplify ADHD symptoms. On lab attention tasks, one lost night produces an effect of the same size as the average ADHD gap.",
+  "status": "partly_supported_hypothesis",
+  "supports": [
+   "29477617",
+   "41450833",
+   "38759474",
+   "24581717",
+   "23071214",
+   "23616727",
+   "33121289"
+  ],
+  "undercuts": [
+   "26598454"
+  ],
+  "prediction": "Treating sleep (e.g. sleep-disordered breathing, delayed phase) will reduce ADHD symptoms in that subset; people with a delayed body clock will show the most variable daytime attention.",
+  "would_falsify": "Well-powered trials in which normalising sleep and circadian timing leaves symptoms unchanged in every subgroup."
+ },
+ {
+  "id": "H07",
+  "short": "Arousal and state regulation in a subset",
+  "statement": "Under-arousal and poor state regulation contribute in some people, mainly in slow, low-demand settings. It is not a universal core: the EEG arousal marker failed.",
+  "status": "mixed",
+  "supports": [
+   "31722229",
+   "30928724",
+   "23062355",
+   "38428577",
+   "19083090",
+   "25863472"
+  ],
+  "undercuts": [
+   "23086616",
+   "32436141",
+   "38858282",
+   "33388218"
+  ],
+  "prediction": "Benefit from stimulation (noise, movement, faster event rates) will be concentrated in those with low baseline arousal.",
+  "would_falsify": "No arousal measure predicts performance or response beyond chance in large samples."
+ },
+ {
+  "id": "H08",
+  "short": "A motivation and reward-timing route",
+  "statement": "Steeper delay discounting and weaker anticipation of reward are reliable on average and partly separate from executive problems. Whether this reflects a dopamine transfer deficit is untested.",
+  "status": "well_supported_mechanism_open",
+  "supports": [
+   "27722208",
+   "26602954",
+   "29806533",
+   "23928090",
+   "15642646",
+   "40185702",
+   "22023275"
+  ],
+  "undercuts": [
+   "29080475"
+  ],
+  "prediction": "Those with steep discounting will respond most to immediate, frequent rewards and least to purely executive training.",
+  "would_falsify": "Discounting differences disappearing once executive function and IQ are controlled."
+ },
+ {
+  "id": "H09",
+  "short": "No single ADHD brain",
+  "statement": "Brain differences are small on average and individual: deviations rarely share a region, though they may converge on networks. Our own analysis of 740 children agrees.",
+  "status": "well_supported",
+  "supports": [
+   "28219628",
+   "31014101",
+   "30782224",
+   "37580620",
+   "42563876",
+   "30064848",
+   "23060754",
+   "35296861",
+   "30790635",
+   "OWN"
+  ],
+  "undercuts": [
+   "41739459"
+  ],
+  "prediction": "Brain-based classifiers will stay near chance in independent samples; any 'biotypes' will fail to replicate unless they align with H03 profiles.",
+  "would_falsify": "A replicated brain biomarker with high accuracy in new, unselected samples."
+ },
+ {
+  "id": "H10",
+  "short": "Diagnosis = trait meets demand",
+  "statement": "HYPOTHESIS, partly supported. Whether someone crosses the threshold depends on trait level and on the demands of their environment; this explains fluctuating courses, relative-age effects and apparent late onset.",
+  "status": "partly_supported_hypothesis",
+  "supports": [
+   "34384227",
+   "39431909",
+   "33769236",
+   "35403686",
+   "27192050",
+   "25998281",
+   "31442562"
+  ],
+  "undercuts": [
+   "29050505"
+  ],
+  "prediction": "Within-person symptom levels will rise with measured demand (exams, new jobs, parenthood) and fall when demand is lowered, independent of treatment.",
+  "would_falsify": "Symptom fluctuation unrelated to any measured change in demand or support."
+ },
+ {
+  "id": "H11",
+  "short": "Medicines boost a general gain, not a specific deficit",
+  "statement": "Stimulants raise catecholamine signalling and help attention across the continuum; most evidence for an ADHD-specific dopamine deficit is confounded by prior medication. ADHD medication is better seen as tuning a general system than correcting a broken part.",
+  "status": "moderately_supported",
+  "supports": [
+   "32709551",
+   "25591060",
+   "24163364",
+   "22294258",
+   "23696790",
+   "24378745",
+   "20691429",
+   "15229048",
+   "33972692"
+  ],
+  "undercuts": [
+   "19738093",
+   "17126039",
+   "23928090"
+  ],
+  "prediction": "Benefit will scale with baseline performance regardless of diagnosis; medication-naive PET will not show a consistent DAT or D2/D3 deficit.",
+  "would_falsify": "Medication-naive studies consistently showing a large, specific dopamine deficit that predicts response."
+ },
+ {
+  "id": "H12",
+  "short": "Treatment changes state, not course",
+  "statement": "Medication benefit is real while it is taken, plateaus with dose, and fades after stopping; it has not been shown to change long-term course.",
+  "status": "well_supported",
+  "supports": [
+   "15060225",
+   "19318991",
+   "42134365",
+   "26598454"
+  ],
+  "undercuts": [
+   "29129558",
+   "38409281"
+  ],
+  "prediction": "Randomised discontinuation will show symptom return in most; long-term outcomes will track early trajectory more than treatment duration.",
+  "would_falsify": "Randomised evidence that treatment durably changes trajectory after it stops."
+ },
+ {
+  "id": "H13",
+  "short": "Exploration bias as a description",
+  "statement": "SPECULATIVE. Some of the pattern may be a shift toward exploring over exploiting, which costs in some settings and pays in others.",
+  "status": "speculative",
+  "supports": [
+   "33040092",
+   "38378153",
+   "29547978"
+  ],
+  "undercuts": [
+   "40287643"
+  ],
+  "prediction": "In foraging tasks, ADHD traits will predict earlier switching, with higher payoff when resources deplete fast.",
+  "would_falsify": "No exploration difference in clinical samples on well-designed foraging tasks."
+ },
+ {
+  "id": "H14",
+  "short": "Candidate route: attentional lapses",
+  "statement": "HYPOTHESIS (candidate route). In some people with ADHD, the core problem is occasional lapses of attention: very slow responses (high ex-Gaussian tau) with otherwise normal response timing.",
+  "status": "candidate_route",
+  "supports": [
+   "23872284",
+   "OWN-HYPERAKTIV-PSY-01"
+  ],
+  "undercuts": [
+   "OWN-HYPERAKTIV-PSY-03"
+  ],
+  "prediction": "Tau is elevated in a subset of ADHD and is largely independent of impulsive errors and of emotional dysregulation; it replicates in a second open sample.",
+  "would_falsify": "Tau not elevated against controls in an independent sample, or tau strongly correlated (rho >= 0.5) with commission errors.",
+  "evidence_note": "One own preregistered sample (n=50 vs 47 psychiatric controls), plus published meta-analysis. Not replicated by us."
+ },
+ {
+  "id": "H15",
+  "short": "Candidate route: impulsive responding",
+  "statement": "HYPOTHESIS (candidate route). In some people with ADHD, the core problem is fast, poorly inhibited responding (more commission errors, faster typical responses), separable from lapses.",
+  "status": "candidate_route",
+  "supports": [
+   "20410727",
+   "OWN-HYPERAKTIV-PSY-02"
+  ],
+  "undercuts": [],
+  "prediction": "Commission errors elevated in a subset of ADHD, independent of tau; relate to self-rated symptoms.",
+  "would_falsify": "No independence from lapses in a second sample, or no elevation against controls.",
+  "evidence_note": "One own sample; Sonuga-Barke 2010 found chance-level co-occurrence of deficits (n=71). Commission rests on 36 non-target trials."
+ },
+ {
+  "id": "H16",
+  "short": "Candidate route: emotional dysregulation",
+  "statement": "HYPOTHESIS (candidate route, untested by us). In some people with ADHD, the main pathway runs through emotional dysregulation (irritability, lability, rejection sensitivity, overwhelm), separable from lapses, impulsivity, depression and anxiety.",
+  "status": "candidate_route_untested",
+  "supports": [
+   "32164655"
+  ],
+  "undercuts": [],
+  "prediction": "Emotion-regulation scores form a factor distinct from inattention, hyperactivity, depression and anxiety, elevated in a subset of ADHD and only weakly related to lab lapse/impulsivity measures.",
+  "would_falsify": "Emotion items load on the same factor as depression/anxiety or core ADHD symptoms, or elevation is uniform across ADHD rather than a subset.",
+  "evidence_note": "Published: adult emotion dysregulation g=1.17 vs healthy controls (Beheshti 2020). Awaiting suitable open data."
+ }
 ]

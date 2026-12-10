@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Is there an ADHD brain?</title>
-<meta name="claude:search" content="An interactive 3D brain viewer that steps through MRI results from 740 children and teens, comparing those diagnosed with ADHD against those without. Rotate the brain, click regions for effect sizes, and try to guess which individual brain belongs to which group. Dark scientific style, like a neuroimaging atlas.">
+<meta name="claude:search" content="An interactive 3D brain viewer that steps through MRI results from 740 children and teens, comparing those diagnosed with ADHD against those without. Rotate the brain and click regions for effect sizes and group overlap. Dark scientific style, like a neuroimaging atlas.">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: clinical, honest, quietly dramatic — a radiology reading room.
@@ -39,8 +39,6 @@ button.pri{background:var(--acc);color:#0b0d11;border-color:var(--acc)}
 .tools{position:absolute;left:18px;top:18px;display:flex;gap:6px;flex-wrap:wrap}
 .tools button{min-height:36px;padding:0 12px;font-size:13px;background:rgba(27,31,39,.9)}
 .tools button.on{border-color:var(--acc);color:var(--acc)}
-.game{display:flex;gap:8px;margin:10px 0}
-.score{font-size:14px;color:var(--mute)}
 svg.curves{width:100%;height:150px;display:block;margin:6px 0}
 .load{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:14px}
 .note{font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
@@ -83,40 +81,35 @@ let D,meshes={},mode='pial',colorFn=()=>null,picked=null,scene,cam,ren,ctl;
 const S={};// step state
 const steps=[
  {t:'Start with an average brain',legend:'base',
-  html:()=>`<p>This is a standard template brain, the 3D shape every scan in the study was mapped onto. It is split into the 68 standard regions of the Desikan atlas.</p><p>For each child we measured two things in every region: <b>surface area</b> (how much cortex) and <b>thickness</b> (how deep it is).</p><p>The question: <b>do brains of children with ADHD look different?</b></p><div class="big">281 vs 459</div><p class="sub">children with and without ADHD, ages 5–21, 7 scanning sites, harmonised for site.</p>`,
+  html:()=>`<p>This is a standard template brain, the 3D shape every scan in the study was mapped onto. It is split into the 68 standard regions of the Desikan atlas.</p><p>For each child we measured two things in every region: <b>surface area</b> (how much cortex) and <b>thickness</b> (how deep it is).</p><p class="note" style="border:1px solid var(--line);border-radius:8px;padding:10px;margin:0 0 10px;color:var(--ink)"><b>Read this first.</b> ADHD is real. It is diagnosed clinically from behaviour and how life is affected, and its treatments work for many people. This page asks something narrower: whether brain scans show one shared ADHD pattern. Not finding one does not mean ADHD isn't real, and nothing here is a reason to change treatment.</p><p>The question: <b>do brains of children with ADHD look different on average, and by how much?</b></p><div class="big">281 vs 459</div><p class="sub">children with and without ADHD, ages 5–21, 7 scanning sites, harmonised for site.</p>`,
   color:()=>null},
  {t:'The average difference: surface area',legend:'d',m:'area',
   html:()=>`<p>Each region is coloured by the <b>effect size</b> (Cohen's d): how far apart the two group averages are, measured in units of person-to-person spread.</p><p><span style="color:var(--blue)">Blue</span> means slightly smaller in ADHD. Almost everything is faintly blue: brains in the ADHD group are, on average, a little smaller in surface area <i>(mean d = −0.18)</i>.</p><p>The largest gap is in the right rostral middle frontal area: <b>d = −0.39</b>.</p>`,
   color:r=>dcol(r,'area')},
  {t:'Thickness: almost nothing',legend:'d',m:'thickness',
-  html:()=>`<p>The same scale for cortical <b>thickness</b>. The map is nearly bone-grey: the mean difference is <b>d = −0.04</b>, close to zero.</p><p>So the "ADHD brain" signal, such as it is, is mostly about <i>a bit less surface</i>, not thinner cortex. That fits the idea that the brain is <b>slightly smaller or slower to mature</b> on average, not different in kind.</p>`,
+  html:()=>`<p>The same scale for cortical <b>thickness</b>. The map is nearly bone-grey: the mean difference is <b>d = −0.04</b>, close to zero.</p><p>So the "ADHD brain" signal, such as it is, is mostly about <i>a bit less surface</i>, not thinner cortex.</p>`,
   color:r=>dcol(r,'thickness')},
  {t:'Which differences survive statistics?',legend:'sig',m:'area',
   html:()=>`<p>Out of 171 measures, <b>32</b> passed a correction for multiple testing (FDR q &lt; .05). These are shown in colour; the rest are grey.</p><p>These are real, repeatable <i>group-average</i> differences. But "statistically significant" is not the same as "large". The next plate shows how large.</p>`,
   color:r=>{const s=st(r,'area');if(!s||s.q>=.05)return GREY;return dcol(r,'area')}},
  {t:'What d = −0.39 actually looks like',legend:'d',m:'area',
-  html:()=>`<p>Here is the <b>biggest</b> difference we found, as two populations. Even here, the groups overlap by:</p><div class="big">${ov(-.388).toFixed(0)}%</div><svg class="curves" id="curves"></svg><p>Click any region on the brain to see its own overlap. For most regions it is <b>over 95%</b>. Knowing one child's region size tells you almost nothing about their diagnosis.</p>`,
+  html:()=>`<p>Here is the <b>biggest</b> difference we found, as two populations. Even here, the groups overlap by:</p><div class="big">${ov(-.388).toFixed(0)}%</div><svg class="curves" id="curves"></svg><p>Click any region on the brain to see its own overlap. For most regions it is <b>over 95%</b>.</p>`,
   color:r=>dcol(r,'area'),after:()=>curves(-.388)},
- {t:'Now: guess the ADHD brain',legend:'z',m:'game',
-  html:()=>`<p>The brain now shows <b>one real child's scan</b>: each region coloured by how far it sits from what's typical for their age and sex (blue = smaller, amber = larger).</p><p>Is this child in the ADHD group or not?</p><div class="game"><button id="gA">ADHD</button><button id="gC">No ADHD</button><button id="gN">Skip</button></div><div class="score" id="score"></div><p class="note">If brains revealed ADHD, you'd learn to beat 50%. After 20 tries most people sit around chance, and so do computer clustering algorithms: on these data the brains did not sort into ADHD-like groups.</p>`,
-  color:r=>zcol(r),after:game},
  {t:'Who is unusual, and where?',legend:'pct',m:'area',
   html:()=>`<p>Count how often a child is <b>extreme</b> (more than 2 standard deviations from typical) in each region. Colour = % of the ADHD group extreme there.</p><p>About 5% of children <i>without</i> ADHD are extreme in any given region by chance. In the ADHD group the worst region reaches only <b>12%</b>.</p><p>And almost every child is extreme <i>somewhere</i>: <b>96% of the ADHD group and 96% of controls</b>. The ADHD group's unusual regions also barely overlap between children (Jaccard 0.02). There is no shared "ADHD spot".</p>`,
   color:r=>{const s=st(r,'area');if(!s)return null;return mix(BASE,AMB,Math.min(1,Math.max(0,(s.pa-4)/8)))}},
  {t:'So, is there an ADHD brain?',legend:'d',m:'area',
-  html:()=>`<p><b>Not as a type of brain.</b> On average, the ADHD group's cortex is slightly smaller in area, most in frontal and temporal regions, which is consistent with delayed or reduced growth. But the groups overlap by 85–99% in every region, individual brains can't be sorted, and the unusual spots are different in each child.</p><p>That supports what our model argues: "ADHD" is a label over <b>many different routes</b>, not one brain difference. Scans can test theories about groups; they cannot diagnose a person.</p><p class="note">Caveats: the children are 5–21, adult scans are still processing. Younger children with ADHD move more in scanners, which can make brains look slightly smaller. Data: ADHD-200, PennLINC; FreeSurfer measures; Desikan atlas; analysis in audit/scans/analysis.</p>`,
+  html:()=>`<p><b>Not as one recognisable type of brain, in these data.</b> On average, the ADHD group's cortex is slightly smaller in area, most in frontal and temporal regions. But the groups overlap by 85–99% in every region, and the unusual spots differ from child to child.</p><p>This is consistent with, though it does not prove, the hypothesis that "ADHD" covers <b>several different routes</b>. Brain scans cannot diagnose ADHD in a person, and a diagnosis does not depend on them.</p><p class="note">Caveats (this analysis is under review): the children are 5–21. Scanning site is partly confounded with diagnosis, our site correction is unvalidated, and children with ADHD move more in scanners, which can make brains look slightly smaller. Effects this small could partly be artefacts. Adult scans showed no smaller cortex. Data: ADHD-200, PennLINC; FreeSurfer measures; Desikan atlas; analysis in audit/scans/analysis.</p>`,
   color:r=>dcol(r,'area')}
 ];
 let cur=0;
 function st(r,m){return D.stats[r+'_'+m]}
 function dcol(r,m){const s=st(r,m);if(!s)return null;const t=Math.max(-1,Math.min(1,s.d/.4));return t<0?mix(BASE,BLUE,-t):mix(BASE,AMB,t)}
-function zcol(r){if(!S.sub)return null;const i=D.zcols.indexOf(r+'_area');if(i<0)return null;const z=S.sub.z[i],t=Math.max(-1,Math.min(1,z/2.5));return t<0?mix(BASE,BLUE,-t):mix(BASE,AMB,t)}
 
 function legend(k){const L={
  base:'<b>Template brain</b><div class="ends"><span>light = ridges</span><span>dark = folds</span></div>',
  d:'<b>Effect size, ADHD vs control (d)</b><div class="bar" style="background:linear-gradient(90deg,#4c8dff,#c7c2ba,#ffb03a)"></div><div class="ends"><span>−0.4 smaller</span><span>0</span><span>+0.4 larger</span></div>',
  sig:'<b>FDR-significant regions only</b><div class="bar" style="background:linear-gradient(90deg,#4c8dff,#c7c2ba,#ffb03a)"></div><div class="ends"><span>−0.4</span><span>grey = not significant</span></div>',
- z:'<b>This child vs typical (z)</b><div class="bar" style="background:linear-gradient(90deg,#4c8dff,#c7c2ba,#ffb03a)"></div><div class="ends"><span>−2.5</span><span>typical</span><span>+2.5</span></div>',
  pct:'<b>% of ADHD group extreme in region</b><div class="bar" style="background:linear-gradient(90deg,#c7c2ba,#ffb03a)"></div><div class="ends"><span>4% (chance)</span><span>12%</span></div>'};$('leg').innerHTML=L[k]}
 
 function show(i){cur=i;const s=steps[i];$('step').innerHTML=`<h2>${s.t}</h2>`+s.html();colorFn=s.color;S.m=s.m;legend(s.legend);
@@ -125,11 +118,6 @@ function show(i){cur=i;const s=steps[i];$('step').innerHTML=`<h2>${s.t}</h2>`+s.
 
 function curves(d){const s=$('curves');if(!s)return;const W=s.clientWidth||340,H=150,x=v=>(v+4)/8*W,y=p=>H-20-p*(H-30)/.4,g=(m)=>{let p='';for(let v=-4;v<=4;v+=.1)p+=`${p?'L':'M'}${x(v).toFixed(1)},${y(Math.exp(-((v-m)**2)/2)/Math.sqrt(2*Math.PI)).toFixed(1)}`;return p};
  s.innerHTML=`<path d="${g(0)}" fill="rgba(199,194,186,.25)" stroke="#c7c2ba"/><path d="${g(d)}" fill="rgba(76,141,255,.25)" stroke="#4c8dff"/><text x="${x(1.6)}" y="40" fill="#c7c2ba" font-size="12">no ADHD</text><text x="${x(-3.9)}" y="40" fill="#4c8dff" font-size="12">ADHD</text><text x="4" y="${H-4}" fill="#9aa3b2" font-size="11">smaller ← region size → larger</text>`}
-
-function game(){S.score=S.score||{r:0,n:0};const pick=()=>{S.sub=D.subs[Math.floor(Math.random()*D.subs.length)];recolor()};if(!S.sub)pick();
- const sc=()=>{$('score').textContent=S.score.n?`${S.score.r} of ${S.score.n} correct (${Math.round(100*S.score.r/S.score.n)}%). Last child: ${S.last||''}`:'Make a guess.'};sc();
- const g=a=>{const ok=(a===S.sub.dx);S.score.n++;if(ok)S.score.r++;S.last=(S.sub.dx==='A'?'ADHD':'no ADHD')+(ok?', you were right':', you were wrong');pick();sc()};
- $('gA').onclick=()=>g('A');$('gC').onclick=()=>g('c');$('gN').onclick=()=>{pick()}}
 
 function recolor(){for(const h of['lh','rh']){const m=meshes[h];if(!m)continue;const M=D.mesh[h],col=m.geometry.attributes.color.array;
  const cache={};for(let v=0;v<M.lab.length;v++){const r=(h==='lh'?'L_':'R_')+M.names[M.lab[v]];let c=cache[r];if(c===undefined){c=M.names[M.lab[v]]==='unknown'?null:colorFn(r);cache[r]=c}
@@ -141,7 +129,7 @@ function updateTip(){const t=$('tip');if(!picked){t.style.display='none';return}
  const side=picked[0]==='L'?'Left':'Right',name=pretty(picked.slice(2));
  let h=`<b>${esc(side)} ${esc(name)}</b>`;if(s)h+=`${m}: d = ${s.d.toFixed(2)} [${s.lo.toFixed(2)}, ${s.hi.toFixed(2)}], q = ${s.q<.001?'<.001':s.q.toFixed(3)}<br>Overlap of groups: <b>${ov(s.d).toFixed(0)}%</b><br>Extreme: ${s.pa}% ADHD vs ${s.pc}% control`;
  if(o)h+=`<br><span style="color:#9aa3b2">${m==='area'?'thickness':'area'}: d = ${o.d.toFixed(2)}</span>`;
- if(S.m==='game'&&S.sub){const i=D.zcols.indexOf(picked+'_area');if(i>=0)h+=`<br>This child: z = ${S.sub.z[i].toFixed(1)}`}
+ 
  t.innerHTML=h;t.style.display='block';if(cur===4&&s){const svg=$('curves');if(svg)curves(s.d)}}
 
 function setPos(){for(const h of['lh','rh']){const M=D.mesh[h],src=M[mode],p=meshes[h].geometry.attributes.position.array,off=mode==='infl'?(h==='lh'?-38:38):0;
