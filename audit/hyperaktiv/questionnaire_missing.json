@@ -1,0 +1,16 @@
+{
+ "ADHD": {
+  "WURS": 1,
+  "ASRS": 2,
+  "MADRS": 6,
+  "HADS_A": 7,
+  "HADS_D": 7
+ },
+ "Control": {
+  "WURS": 4,
+  "ASRS": 5,
+  "MADRS": 7,
+  "HADS_A": 8,
+  "HADS_D": 8
+ }
+}

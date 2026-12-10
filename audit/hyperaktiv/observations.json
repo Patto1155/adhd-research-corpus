@@ -1,0 +1,360 @@
+[
+ {
+  "id": "OWN-HYPERAKTIV-01",
+  "kind": "own_analysis",
+  "title": "Night-to-night variability of sleep timing was not higher in adults with ADHD than in clinical controls (it was lower)",
+  "finding": "Preregistered primary P1: SD of nightly sleep midpoint (actigraphy), ADHD n=35 vs control n=36: Hedges g = -0.45 (95% CI -0.88 to -0.01), Mann-Whitney p=0.049, BH q=0.19. Predicted direction was higher in ADHD. Unmedicated-only: g = -0.76 (-1.27 to -0.27).",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "10.1145/3458305.3478454",
+   "first_author": "Hicks",
+   "year": 2021,
+   "journal": "Proc. 12th ACM Multimedia Systems Conference",
+   "paper_title": "HYPERAKTIV: An Activity Dataset from Patients with Attention-Deficit/Hyperactivity Disorder (ADHD)",
+   "dataset": "HYPERAKTIV",
+   "url": "https://osf.io/3agwr/"
+  },
+  "design": "own_analysis",
+  "design_detail": "cross-sectional secondary analysis of open dataset, preregistered; ADHD n=51, clinical controls n=52 (n per test varies)",
+  "population": {
+   "group": "ADHD vs clinical control",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 71,
+   "setting": "Norwegian psychiatric outpatients; wrist actigraphy ~1 week, 24 h RR intervals, CPT-II"
+  },
+  "domain": [
+   "sleep"
+  ],
+  "measure": "SD across nights of actigraphic sleep-period midpoint (h)",
+  "comparison": "ADHD minus clinical control",
+  "effect": {
+   "metric": "g",
+   "value": -0.453,
+   "ci": [
+    -0.877,
+    -0.014
+   ],
+   "p": 0.0486,
+   "direction": "lower_in_adhd"
+  },
+  "overlap_pct": 82.1,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": [
+    "H06"
+   ]
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": false,
+   "title_matches": false,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "notes": "Own analysis of open data (CC-BY 4.0 on OSF), preregistered in audit/hyperaktiv/PREREGISTRATION.md before outcomes were computed. Controls are psychiatric clinical controls (not healthy). Age bands in the file are coded 1-4 and the labels were not verified (paper full text unavailable), so age_bands are an assumption. Cole-Kripke scoring gave implausibly short sleep (mean TST about 4.3 h), so sleep-timing measures are low confidence. Underpowered for subset effects. Single sample, not replicated. Prediction failed in this sample; not significant after FDR. Controls include many with bipolar disorder (24/52), which may drive irregularity in the comparison group.",
+  "origin_file": "audit/hyperaktiv/observations.json"
+ },
+ {
+  "id": "OWN-HYPERAKTIV-02",
+  "kind": "own_analysis",
+  "title": "Rest-activity rhythm regularity (interdaily stability) did not differ between adults with ADHD and clinical controls",
+  "finding": "Preregistered primary P2: interdaily stability, ADHD n=38 vs control n=38: g = 0.23 (95% CI -0.22 to 0.69), p=0.37, q=0.50. Predicted lower IS in ADHD; observed point estimate in the opposite direction.",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "10.1145/3458305.3478454",
+   "first_author": "Hicks",
+   "year": 2021,
+   "journal": "Proc. 12th ACM Multimedia Systems Conference",
+   "paper_title": "HYPERAKTIV: An Activity Dataset from Patients with Attention-Deficit/Hyperactivity Disorder (ADHD)",
+   "dataset": "HYPERAKTIV",
+   "url": "https://osf.io/3agwr/"
+  },
+  "design": "own_analysis",
+  "design_detail": "cross-sectional secondary analysis of open dataset, preregistered; ADHD n=51, clinical controls n=52 (n per test varies)",
+  "population": {
+   "group": "ADHD vs clinical control",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 76,
+   "setting": "Norwegian psychiatric outpatients; wrist actigraphy ~1 week, 24 h RR intervals, CPT-II"
+  },
+  "domain": [
+   "sleep"
+  ],
+  "measure": "Interdaily stability (hourly means, Witting)",
+  "comparison": "ADHD minus clinical control",
+  "effect": {
+   "metric": "g",
+   "value": 0.226,
+   "ci": [
+    -0.219,
+    0.686
+   ],
+   "p": 0.3744,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": 91.0,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": [
+    "H06"
+   ]
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": false,
+   "title_matches": false,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "notes": "Own analysis of open data (CC-BY 4.0 on OSF), preregistered in audit/hyperaktiv/PREREGISTRATION.md before outcomes were computed. Controls are psychiatric clinical controls (not healthy). Age bands in the file are coded 1-4 and the labels were not verified (paper full text unavailable), so age_bands are an assumption. Cole-Kripke scoring gave implausibly short sleep (mean TST about 4.3 h), so sleep-timing measures are low confidence. Underpowered for subset effects. Single sample, not replicated.",
+  "origin_file": "audit/hyperaktiv/observations.json"
+ },
+ {
+  "id": "OWN-HYPERAKTIV-03",
+  "kind": "own_analysis",
+  "title": "In adults with ADHD, night-to-night sleep-timing variability and CPT-II reaction-time variability were weakly positively correlated, not significantly",
+  "finding": "Preregistered primary P3, within ADHD (n=34): Spearman rho = 0.27 (95% CI -0.03 to 0.54), p=0.12, q=0.23. Direction as predicted (more irregular sleep, more variable RTs); controls rho = -0.15. Partial rho adjusting for age band, sex and MADRS = 0.37 (0.005 to 0.65), p=0.04 (sensitivity only).",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "10.1145/3458305.3478454",
+   "first_author": "Hicks",
+   "year": 2021,
+   "journal": "Proc. 12th ACM Multimedia Systems Conference",
+   "paper_title": "HYPERAKTIV: An Activity Dataset from Patients with Attention-Deficit/Hyperactivity Disorder (ADHD)",
+   "dataset": "HYPERAKTIV",
+   "url": "https://osf.io/3agwr/"
+  },
+  "design": "own_analysis",
+  "design_detail": "cross-sectional secondary analysis of open dataset, preregistered; ADHD n=51, clinical controls n=52 (n per test varies)",
+  "population": {
+   "group": "ADHD only",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 34,
+   "setting": "Norwegian psychiatric outpatients; wrist actigraphy ~1 week, 24 h RR intervals, CPT-II"
+  },
+  "domain": [
+   "sleep",
+   "attention"
+  ],
+  "measure": "Spearman correlation: sleep-midpoint SD vs within-person SD of CPT-II hit RTs",
+  "comparison": "within ADHD",
+  "effect": {
+   "metric": "r",
+   "value": 0.274,
+   "ci": [
+    -0.029,
+    0.536
+   ],
+   "p": 0.1169,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": false,
+   "title_matches": false,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "notes": "Own analysis of open data (CC-BY 4.0 on OSF), preregistered in audit/hyperaktiv/PREREGISTRATION.md before outcomes were computed. Controls are psychiatric clinical controls (not healthy). Age bands in the file are coded 1-4 and the labels were not verified (paper full text unavailable), so age_bands are an assumption. Cole-Kripke scoring gave implausibly short sleep (mean TST about 4.3 h), so sleep-timing measures are low confidence. Underpowered for subset effects. Single sample, not replicated. Inconclusive: right sign, CI includes zero, not significant after FDR. Tagged to neither support nor undercut H06.",
+  "origin_file": "audit/hyperaktiv/observations.json"
+ },
+ {
+  "id": "OWN-HYPERAKTIV-04",
+  "kind": "own_analysis",
+  "title": "Resting heart rate did not predict CPT-II reaction-time variability in adults with ADHD",
+  "finding": "Preregistered primary P4, within ADHD (n=37): Spearman rho = 0.05 (95% CI -0.29 to 0.40), p=0.75, q=0.75. Predicted negative (lower arousal, more variable). Unmedicated only: rho = 0.13 (-0.26 to 0.51). Median RMSSD vs RT SD rho = 0.13.",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "10.1145/3458305.3478454",
+   "first_author": "Hicks",
+   "year": 2021,
+   "journal": "Proc. 12th ACM Multimedia Systems Conference",
+   "paper_title": "HYPERAKTIV: An Activity Dataset from Patients with Attention-Deficit/Hyperactivity Disorder (ADHD)",
+   "dataset": "HYPERAKTIV",
+   "url": "https://osf.io/3agwr/"
+  },
+  "design": "own_analysis",
+  "design_detail": "cross-sectional secondary analysis of open dataset, preregistered; ADHD n=51, clinical controls n=52 (n per test varies)",
+  "population": {
+   "group": "ADHD only",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 37,
+   "setting": "Norwegian psychiatric outpatients; wrist actigraphy ~1 week, 24 h RR intervals, CPT-II"
+  },
+  "domain": [
+   "arousal",
+   "attention"
+  ],
+  "measure": "Spearman correlation: resting HR (10th percentile of 5-min windows) vs CPT-II RT SD",
+  "comparison": "within ADHD",
+  "effect": {
+   "metric": "r",
+   "value": 0.054,
+   "ci": [
+    -0.286,
+    0.397
+   ],
+   "p": 0.7507,
+   "direction": "no_difference"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": [
+    "H07"
+   ]
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": false,
+   "title_matches": false,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "notes": "Own analysis of open data (CC-BY 4.0 on OSF), preregistered in audit/hyperaktiv/PREREGISTRATION.md before outcomes were computed. Controls are psychiatric clinical controls (not healthy). Age bands in the file are coded 1-4 and the labels were not verified (paper full text unavailable), so age_bands are an assumption. Cole-Kripke scoring gave implausibly short sleep (mean TST about 4.3 h), so sleep-timing measures are low confidence. Underpowered for subset effects. Single sample, not replicated. Prediction failed in this sample; CI cannot exclude |rho| up to about 0.4 (minimum detectable rho 0.45 at 80% power). HR was a 24-h recording with variable length; resting HR proxy is crude.",
+  "origin_file": "audit/hyperaktiv/observations.json"
+ },
+ {
+  "id": "OWN-HYPERAKTIV-05",
+  "kind": "own_analysis",
+  "title": "A 'delayed or irregular sleep' cluster was not over-represented in adults with ADHD",
+  "finding": "Preregistered H06 subgroup test: flagged (mean midpoint or midpoint SD above the pooled 75th percentile) in 14/35 ADHD (40%) vs 17/36 controls (47%); odds ratio 0.75 (95% CI 0.29 to 1.85), one-sided Fisher p=0.80. Within ADHD, flagged vs non-flagged CPT RT SD: g = 0.22 (-0.32 to 1.27), p=0.06 (n=13 vs 21).",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "10.1145/3458305.3478454",
+   "first_author": "Hicks",
+   "year": 2021,
+   "journal": "Proc. 12th ACM Multimedia Systems Conference",
+   "paper_title": "HYPERAKTIV: An Activity Dataset from Patients with Attention-Deficit/Hyperactivity Disorder (ADHD)",
+   "dataset": "HYPERAKTIV",
+   "url": "https://osf.io/3agwr/"
+  },
+  "design": "own_analysis",
+  "design_detail": "cross-sectional secondary analysis of open dataset, preregistered; ADHD n=51, clinical controls n=52 (n per test varies)",
+  "population": {
+   "group": "ADHD vs clinical control",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 71,
+   "setting": "Norwegian psychiatric outpatients; wrist actigraphy ~1 week, 24 h RR intervals, CPT-II"
+  },
+  "domain": [
+   "sleep"
+  ],
+  "measure": "Proportion in delayed/irregular sleep cluster",
+  "comparison": "ADHD vs clinical control",
+  "effect": {
+   "metric": "OR",
+   "value": 0.751,
+   "ci": [
+    0.289,
+    1.854
+   ],
+   "p": 0.803,
+   "direction": "no_difference"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": [
+    "H06"
+   ]
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": false,
+   "title_matches": false,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "notes": "Own analysis of open data (CC-BY 4.0 on OSF), preregistered in audit/hyperaktiv/PREREGISTRATION.md before outcomes were computed. Controls are psychiatric clinical controls (not healthy). Age bands in the file are coded 1-4 and the labels were not verified (paper full text unavailable), so age_bands are an assumption. Cole-Kripke scoring gave implausibly short sleep (mean TST about 4.3 h), so sleep-timing measures are low confidence. Underpowered for subset effects. Single sample, not replicated. Cut-offs are sample-derived (pooled P75), so this is a relative, not absolute, definition of a delayed cluster. A subset effect would need many more participants to detect.",
+  "origin_file": "audit/hyperaktiv/observations.json"
+ },
+ {
+  "id": "OWN-HYPERAKTIV-06",
+  "kind": "own_analysis",
+  "title": "Positive control: adults with ADHD had more variable CPT-II reaction times and more omissions than clinical controls",
+  "finding": "CPT-II RT SD: ADHD n=50 vs control n=47, g = 0.62 (95% CI 0.28 to 0.97), p=0.0010; omission %: g = 0.74 (0.54 to 1.06), p<0.001. Confirms the attention measure separates the groups even against psychiatric controls.",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "10.1145/3458305.3478454",
+   "first_author": "Hicks",
+   "year": 2021,
+   "journal": "Proc. 12th ACM Multimedia Systems Conference",
+   "paper_title": "HYPERAKTIV: An Activity Dataset from Patients with Attention-Deficit/Hyperactivity Disorder (ADHD)",
+   "dataset": "HYPERAKTIV",
+   "url": "https://osf.io/3agwr/"
+  },
+  "design": "own_analysis",
+  "design_detail": "cross-sectional secondary analysis of open dataset; secondary (not primary) outcome",
+  "population": {
+   "group": "ADHD vs clinical control",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 97,
+   "setting": "Norwegian psychiatric outpatients, CPT-II"
+  },
+  "domain": [
+   "attention"
+  ],
+  "measure": "CPT-II RT SD (ms)",
+  "comparison": "ADHD minus clinical control",
+  "effect": {
+   "metric": "g",
+   "value": 0.62,
+   "ci": [
+    0.281,
+    0.971
+   ],
+   "p": 0.001,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": 75.7,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": false,
+   "title_matches": false,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "notes": "Secondary outcome, BH q<0.01. CPT-II stimulus coding (code 0 = X non-target) was inferred from pooled trial frequencies, not from documentation. Own analysis of open data (CC-BY 4.0 on OSF), preregistered in audit/hyperaktiv/PREREGISTRATION.md before outcomes were computed. Controls are psychiatric clinical controls (not healthy). Age bands in the file are coded 1-4 and the labels were not verified (paper full text unavailable), so age_bands are an assumption. Cole-Kripke scoring gave implausibly short sleep (mean TST about 4.3 h), so sleep-timing measures are low confidence. Underpowered for subset effects. Single sample, not replicated.",
+  "origin_file": "audit/hyperaktiv/observations.json"
+ }
+]

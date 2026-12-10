@@ -48,8 +48,8 @@ The average ADHD difference on lab tests is about the size of the effect of one 
 | :-- | :-- | :-- | :-- |
 | H03 | Executive control and working memory | Well supported, present in a subset | PMIDs 15950006, 29705926, 29536801 |
 | H08 | Delay and reward timing (steeper discounting, weaker reward anticipation) | Well supported; mechanism open | PMIDs 27722208, 23928090 |
-| H06 | Sleep and body clock (later body clock, longer time to fall asleep) | **Hypothesis**, partly supported | PMIDs 29477617, 41450833, 24581717 |
-| H07 | Arousal and state regulation | Mixed: real in slow, dull settings; EEG marker failed | PMIDs 31722229, 23086616 |
+| H06 | Sleep and body clock (later body clock, longer time to fall asleep) | **Hypothesis**, partly supported; failed our preregistered test against psychiatric controls | PMIDs 29477617, 41450833, 24581717; [HYPERAKTIV report](../audit/hyperaktiv/REPORT.md) |
+| H07 | Arousal and state regulation | Mixed: real in slow, dull settings; EEG marker failed; resting heart rate did not track attention in our test | PMIDs 31722229, 23086616; [HYPERAKTIV report](../audit/hyperaktiv/REPORT.md) |
 | H05 | Early adversity, prematurity, toxins | Well supported as routes to the label | PMIDs 27264475, 34901794 |
 | H04 | Shared surface: unstable engagement (lapses, variable reaction times) | Well supported, not specific to ADHD | PMIDs 23872284, 24628425 |
 | H10 | Threshold crossed when trait meets demand | **Hypothesis**, partly supported | PMIDs 34384227, 31442562 |
@@ -71,6 +71,10 @@ The average ADHD difference on lab tests is about the size of the effect of one 
 - Against: never-medicated adults showed lower transporter and receptor availability in the reward pathway in one laboratory (PMIDs 19738093, 17126039), and reward-anticipation activity is lower in ADHD (PMID 23928090).
 
 **Well supported: medicines change state, not course.** Benefit plateaus with dose while side-effect dropouts keep rising (PMID 42134365). The MTA medication advantage halved within about ten months of the trial ending (PMID 15060225) and was gone at 6–8 years (PMID 19318991). Response is not predicted by dopamine-transporter genotype (PMID 23588108) or, in a confirmatory trial, by EEG arousal (PMID 33388218).
+
+## Our first preregistered test
+
+We tested H06 and H07 in HYPERAKTIV, an open dataset of 51 adults with ADHD and 52 psychiatric patients without ADHD, with a week of wrist actigraphy, heart rate and a computerised attention test ([report](../audit/hyperaktiv/REPORT.md); our analysis, **Limited**). Predictions were written down before the outcomes were examined. The attention test showed the expected ADHD difference (reaction-time variability *g* 0.62). But adults with ADHD did not sleep later or more irregularly than the comparison group; if anything their sleep timing was more regular (*g* −0.45). Resting heart rate was unrelated to attention variability (rho 0.05). Two caveats limit what this means: the comparison group was mostly people with bipolar disorder, depression or anxiety, who may sleep irregularly themselves, and the sample could only detect large effects, not a subset. The sleep route therefore stays a hypothesis, now with one failed test against it.
 
 ## What this model predicts, and how to break it
 

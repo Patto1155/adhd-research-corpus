@@ -1,0 +1,62 @@
+[
+ {
+  "group": "ADHD",
+  "N": 51,
+  "female_pct": 54.90196078431373,
+  "age_band_counts": {
+   "1": 12,
+   "2": 15,
+   "3": 16,
+   "4": 8
+  },
+  "acc_avail": 45,
+  "act_valid_rhythm": 38,
+  "act_valid_sleep": 35,
+  "hr_valid": 38,
+  "cpt_valid": 50,
+  "MED1": 14,
+  "MED9": 1,
+  "MED0": 36,
+  "stimulants": 1,
+  "madrs_mean": 13.244444444444444,
+  "asrs_mean": 47.46938775510204,
+  "wurs_mean": 52.8,
+  "hads_a": 9.636363636363637,
+  "hads_d": 4.4772727272727275,
+  "bipolar": 18,
+  "unipolar": 17,
+  "anxiety": 22,
+  "MED_Sleep": 1,
+  "MED_Antidepr": 9
+ },
+ {
+  "group": "Control",
+  "N": 52,
+  "female_pct": 48.07692307692308,
+  "age_band_counts": {
+   "1": 16,
+   "2": 14,
+   "3": 14,
+   "4": 8
+  },
+  "acc_avail": 40,
+  "act_valid_rhythm": 38,
+  "act_valid_sleep": 36,
+  "hr_valid": 42,
+  "cpt_valid": 47,
+  "MED1": 19,
+  "MED9": 1,
+  "MED0": 32,
+  "stimulants": 0,
+  "madrs_mean": 14.444444444444445,
+  "asrs_mean": 32.680851063829785,
+  "wurs_mean": 28.979166666666668,
+  "hads_a": 9.681818181818182,
+  "hads_d": 5.840909090909091,
+  "bipolar": 24,
+  "unipolar": 14,
+  "anxiety": 35,
+  "MED_Sleep": 2,
+  "MED_Antidepr": 10
+ }
+]
