@@ -1,0 +1,3543 @@
+[
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Oral methylphenidate blocks the dopamine transporter in a dose-dependent way in healthy volunteers",
+  "finding": "DAT occupancy 2 h after oral dose was 12% (5 mg), 40% (10 mg), 54% (20 mg), 72% (40 mg) and 74% (60 mg); the dose blocking 50% was about 0.25 mg/kg, so therapeutic doses (0.3-0.6 mg/kg) likely occupy more than 50% of transporters.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "9766762",
+   "doi": "10.1176/ajp.155.10.1325",
+   "first_author": "Volkow ND",
+   "year": 1998,
+   "journal": "Am J Psychiatry",
+   "paper_title": "Dopamine transporter occupancies in the human brain induced by therapeutic doses of oral methylphenidate.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9766762/"
+  },
+  "design": "imaging",
+  "design_detail": "PET with [11C]cocaine, 7 healthy adults (mean age 24) plus baboon pharmacokinetics",
+  "population": {
+   "group": "healthy volunteers (no ADHD)",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 7,
+   "setting": "laboratory PET"
+  },
+  "domain": [
+   "neuropharmacology",
+   "treatment"
+  ],
+  "measure": "striatal DAT occupancy",
+  "comparison": "oral methylphenidate dose vs baseline",
+  "effect": {
+   "metric": "percent",
+   "value": 54,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Value shown is the 20 mg occupancy; range 12-74% across 5-60 mg. Healthy volunteers, so occupancy is not shown to differ in ADHD. Peak brain uptake at 60 min matched the time course of behavioural effect.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Clinically relevant methylphenidate doses occupy the noradrenaline transporter at least as strongly as the dopamine transporter",
+  "finding": "NET occupancy rose with dose; the ED50 was 0.14 mg/kg (versus 0.25 mg/kg for DAT), so average clinical maintenance doses of 0.35-0.55 mg/kg give 70-80% NET occupancy.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "20691429",
+   "doi": "10.1016/j.biopsych.2010.06.017",
+   "first_author": "Hannestad J",
+   "year": 2010,
+   "journal": "Biol Psychiatry",
+   "paper_title": "Clinically relevant doses of methylphenidate significantly occupy norepinephrine transporters in humans in vivo.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20691429/"
+  },
+  "design": "imaging",
+  "design_detail": "PET with (S,S)-[11C]methylreboxetine, within-subject placebo, 2.5, 10 and 40 mg, n=11",
+  "population": {
+   "group": "healthy volunteers",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 11,
+   "setting": "laboratory PET"
+  },
+  "domain": [
+   "neuropharmacology",
+   "arousal",
+   "treatment"
+  ],
+  "measure": "thalamic and other NET binding potential",
+  "comparison": "methylphenidate 2.5/10/40 mg vs placebo",
+  "effect": {
+   "metric": "percent",
+   "value": 75,
+   "ci": [
+    70,
+    80
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Value is the midpoint of the reported 70-80% range (not a pooled estimate). Single-blind, small sample, healthy participants. Shows noradrenergic engagement at clinical doses, which a dopamine-only account omits.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Therapeutic oral methylphenidate raises extracellular dopamine in the human striatum",
+  "finding": "Oral methylphenidate (mean 0.8 mg/kg) reduced striatal D2 receptor availability by 20 +/- 12% (p<0.0005) on [11C]raclopride PET, indicating increased extracellular dopamine.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "11160455",
+   "doi": "10.1523/JNEUROSCI.21-02-j0001.2001",
+   "first_author": "Volkow ND",
+   "year": 2001,
+   "journal": "J Neurosci",
+   "paper_title": "Therapeutic doses of oral methylphenidate significantly increase extracellular dopamine in the human brain.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11160455/"
+  },
+  "design": "imaging",
+  "design_detail": "PET with [11C]raclopride, 11 healthy controls, drug vs baseline",
+  "population": {
+   "group": "healthy volunteers",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 11,
+   "setting": "laboratory PET"
+  },
+  "domain": [
+   "neuropharmacology",
+   "reward"
+  ],
+  "measure": "striatal D2 receptor availability (Bmax/Kd)",
+  "comparison": "oral methylphenidate vs baseline",
+  "effect": {
+   "metric": "percent",
+   "value": -20,
+   "ci": [
+    null,
+    null
+   ],
+   "p": 0.0005,
+   "direction": "worsens"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Dose averaged 0.8 mg/kg, higher than usual clinical maintenance doses. Authors argue the drug amplifies spontaneous release and so acts on task-relevant signals rather than flooding the synapse. Lower raclopride binding is the proxy for more dopamine; the direction label is therefore not meaningful here.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Amphetamines release catecholamines by emptying vesicles and reversing transporters, unlike methylphenidate which blocks uptake",
+  "finding": "Review of the two primary routes by which amphetamines raise extracellular catecholamines: redistribution from synaptic vesicles to cytosol, and reverse transport through plasma-membrane carriers, plus effects on uptake, exocytosis, synthesis and metabolism.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "15955613",
+   "doi": "10.1016/j.pneurobio.2005.04.003",
+   "first_author": "Sulzer D",
+   "year": 2005,
+   "journal": "Prog Neurobiol",
+   "paper_title": "Mechanisms of neurotransmitter release by amphetamines: a review.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15955613/"
+  },
+  "design": "narrative_review",
+  "design_detail": "Narrative review of cellular mechanisms; no sample",
+  "population": {
+   "group": "preclinical and in vitro literature",
+   "age_bands": [],
+   "n": null,
+   "setting": "review"
+  },
+  "domain": [
+   "neuropharmacology"
+  ],
+  "measure": "mechanism of catecholamine release by amphetamines",
+  "comparison": "amphetamine class (including methylphenidate as a comparator)",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Abstract does not mention TAAR1 or VMAT2 by name; vesicular redistribution is the VMAT2-related step. The review says numerous molecular questions remain open. No human ADHD data.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "TAAR1 over-expression in mice alters monoamine transmission and blunts amphetamine response",
+  "finding": "Transgenic mice over-expressing Taar1 had higher extracellular dopamine and noradrenaline in nucleus accumbens, and were hyposensitive to amphetamine (weak locomotor activation, no change in catecholamine release); a TAAR1 partial agonist restored the stimulant effect.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "22763617",
+   "doi": "10.1038/npp.2012.109",
+   "first_author": "Revel FG",
+   "year": 2012,
+   "journal": "Neuropsychopharmacology",
+   "paper_title": "Brain-specific overexpression of trace amine-associated receptor 1 alters monoaminergic neurotransmission and decreases sensitivity to amphetamine.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22763617/"
+  },
+  "design": "experimental",
+  "design_detail": "Transgenic mouse study with in vitro firing recordings",
+  "population": {
+   "group": "mouse model",
+   "age_bands": [],
+   "n": null,
+   "setting": "preclinical"
+  },
+  "domain": [
+   "neuropharmacology"
+  ],
+  "measure": "amphetamine-induced locomotion and accumbal catecholamine release",
+  "comparison": "Taar1 transgenic vs wild-type mice",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Preclinical. Only evidence found in this search for TAAR1 involvement in amphetamine action; no human ADHD study of TAAR1 was found. TAAR1 involvement in clinical ADHD effect is untested.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Atomoxetine raises prefrontal noradrenaline and dopamine but not striatal dopamine; methylphenidate raises both",
+  "finding": "In rats atomoxetine increased extracellular NE and DA in prefrontal cortex about 3-fold without altering striatal or accumbal DA; methylphenidate raised prefrontal NE and DA equally but also raised striatal and accumbal DA. Ki for NET, SERT, DAT were 5, 77 and 1451 nM.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "12431845",
+   "doi": "10.1016/S0893-133X(02)00346-9",
+   "first_author": "Bymaster FP",
+   "year": 2002,
+   "journal": "Neuropsychopharmacology",
+   "paper_title": "Atomoxetine increases extracellular levels of norepinephrine and dopamine in prefrontal cortex of rat: a potential mechanism for efficacy in attention deficit/hyperactivity disorder.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12431845/"
+  },
+  "design": "experimental",
+  "design_detail": "Rat microdialysis and in vitro transporter binding",
+  "population": {
+   "group": "rat",
+   "age_bands": [],
+   "n": null,
+   "setting": "preclinical"
+  },
+  "domain": [
+   "neuropharmacology"
+  ],
+  "measure": "extracellular monoamines by region",
+  "comparison": "atomoxetine vs methylphenidate",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Preclinical. Explains how a drug with no direct dopamine-transporter action still raises prefrontal dopamine (cortical DA is cleared partly by NET). The authors' extension to ADHD is a hypothesis.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Methylphenidate and atomoxetine show inverted-U dose-response on monkey working memory via alpha-2 and D1 receptors",
+  "finding": "Both drugs improved spatial working memory at moderate doses but not higher doses; benefit was blocked by the alpha-2 antagonist idazoxan or the D1 antagonist SCH23390. In prefrontal neurons atomoxetine raised firing for preferred directions and lowered it for non-preferred ones (signal up, noise down) in an inverted-U pattern.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "20855046",
+   "doi": "10.1016/j.jaac.2010.06.015",
+   "first_author": "Gamo NJ",
+   "year": 2010,
+   "journal": "J Am Acad Child Adolesc Psychiatry",
+   "paper_title": "Methylphenidate and atomoxetine enhance prefrontal function through α2-adrenergic and dopamine D1 receptors.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20855046/"
+  },
+  "design": "experimental",
+  "design_detail": "Monkey behaviour plus single-neuron iontophoresis study",
+  "population": {
+   "group": "rhesus monkey",
+   "age_bands": [],
+   "n": null,
+   "setting": "preclinical"
+  },
+  "domain": [
+   "neuropharmacology",
+   "working_memory",
+   "attention"
+  ],
+  "measure": "working-memory accuracy and delay-period firing",
+  "comparison": "methylphenidate or atomoxetine dose range vs vehicle, with receptor antagonists",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "improves"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Direct primate evidence for the inverted-U and for a shared alpha-2/D1 final pathway for a stimulant and a non-stimulant. Not tested in humans with ADHD.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Alpha-2A stimulation strengthens prefrontal working-memory networks by closing HCN channels",
+  "finding": "Alpha-2A stimulation inhibited cAMP, closed HCN channels in dendritic spines and enhanced spatially tuned delay-period firing in primate prefrontal neurons; excessive cAMP collapsed network firing; HCN1 blockade or knockdown in prefrontal cortex improved working memory.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "17448997",
+   "doi": "10.1016/j.cell.2007.03.015",
+   "first_author": "Wang M",
+   "year": 2007,
+   "journal": "Cell",
+   "paper_title": "Alpha2A-adrenoceptors strengthen working memory networks by inhibiting cAMP-HCN channel signaling in prefrontal cortex.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17448997/"
+  },
+  "design": "experimental",
+  "design_detail": "Primate electrophysiology, ultrastructure and behaviour",
+  "population": {
+   "group": "rhesus monkey and rat",
+   "age_bands": [],
+   "n": null,
+   "setting": "preclinical"
+  },
+  "domain": [
+   "neuropharmacology",
+   "working_memory"
+  ],
+  "measure": "delay-related firing and working-memory performance",
+  "comparison": "alpha-2A agonist, cAMP and HCN manipulations vs control",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "improves"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Mechanistic basis for guanfacine. Animal data; link to ADHD symptoms is by translation, not demonstrated here.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Guanfacine acts on postsynaptic alpha-2A receptors in prefrontal cortex to strengthen network connectivity",
+  "finding": "Review: guanfacine acts via post-synaptic alpha-2A receptors on dendritic spines, inhibiting cAMP-PKA-K+ channel signalling, strengthening prefrontal network connectivity and cognition; effects are especially evident in primates; extra alpha-2 actions in amygdala and microglia are proposed.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "33075480",
+   "doi": "10.1016/j.nlm.2020.107327",
+   "first_author": "Arnsten AFT",
+   "year": 2020,
+   "journal": "Neurobiol Learn Mem",
+   "paper_title": "Guanfacine's mechanism of action in treating prefrontal cortical disorders: Successful translation across species.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33075480/"
+  },
+  "design": "narrative_review",
+  "design_detail": "Narrative review of animal and human translation",
+  "population": {
+   "group": "primate, rodent and human literature",
+   "age_bands": [],
+   "n": null,
+   "setting": "review"
+  },
+  "domain": [
+   "neuropharmacology",
+   "arousal",
+   "working_memory"
+  ],
+  "measure": "mechanism of guanfacine",
+  "comparison": "guanfacine vs vehicle across species",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Author-led review from the group that developed the model (Arnsten), so not independent. Says guanfacine coordinates 'arousal state with cognitive state'.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Most neuromodulators have a narrow inverted-U dose response that links arousal state to cognitive state in prefrontal cortex",
+  "finding": "Review of primate and human work: depletion of prefrontal noradrenaline, dopamine or acetylcholine is as damaging as removing the cortex; most neuromodulators have a narrow inverted-U response, tying arousal state to cognitive state, and catecholamines stabilise representations in a baseline-dependent manner in human imaging.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "34312496",
+   "doi": "10.1038/s41386-021-01100-8",
+   "first_author": "Cools R",
+   "year": 2022,
+   "journal": "Neuropsychopharmacology",
+   "paper_title": "Neuromodulation of prefrontal cortex cognitive function in primates: the powerful roles of monoamines and acetylcholine.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34312496/"
+  },
+  "design": "narrative_review",
+  "design_detail": "Narrative review",
+  "population": {
+   "group": "primate and human literature",
+   "age_bands": [],
+   "n": null,
+   "setting": "review"
+  },
+  "domain": [
+   "neuropharmacology",
+   "arousal",
+   "working_memory"
+  ],
+  "measure": "prefrontal neuromodulation and cognition",
+  "comparison": "neuromodulator level vs prefrontal function",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Review by the group that proposed the model. The abstract links the inverted-U to fatigue and uncontrollable stress, which is the bridge to sleep/arousal accounts; not tested in ADHD samples in this abstract.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Viloxazine occupies NET and binds 5-HT2C, 5-HT2B and 5-HT7 receptors at clinically relevant concentrations (in vitro)",
+  "finding": "Viloxazine Ki was 0.13 uM at NET and 0.66, 0.83 and 1.90 uM at 5-HT2C, 5-HT2B and 5-HT7; at clinical unbound concentrations projected occupancy was about 95% of NET and over 80% of 5-HT2C; ex vivo rat NET occupancy was 67-94%.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "41931242",
+   "doi": "10.1007/s40268-026-00543-y",
+   "first_author": "Garcia-Olivares J",
+   "year": 2026,
+   "journal": "Drugs R D",
+   "paper_title": "Updated Viloxazine Pharmacology: Experiments Establish Norepinephrine Transporter Occupancy and Serotonin 5-HT2C, 5-HT2B, and 5-HT7 Receptor Binding at Therapeutically Relevant Concentrations.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41931242/"
+  },
+  "design": "experimental",
+  "design_detail": "In vitro binding and functional assays plus ex vivo rat occupancy",
+  "population": {
+   "group": "in vitro and rat",
+   "age_bands": [],
+   "n": null,
+   "setting": "preclinical"
+  },
+  "domain": [
+   "neuropharmacology",
+   "arousal"
+  ],
+  "measure": "transporter and receptor affinity and occupancy",
+  "comparison": "viloxazine across concentrations",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Funder not stated in this abstract (sister viloxazine studies in this set state Supernus Pharmaceuticals funding). Preclinical; the serotonin contribution to clinical benefit is unproven.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Viloxazine occupies 60-72% of 5-HT2C receptors in macaque brain at clinically relevant plasma concentrations",
+  "finding": "[11C]CIMBI-36 PET showed viloxazine reduced 5-HT2C binding at concentrations 10- to 20-fold lower than for 5-HT2A (EC50 4.1 vs 45.1 uM); estimated 5-HT2C occupancy at ADHD-relevant unbound plasma levels was 60-72%.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "42335010",
+   "doi": "10.1093/ijnp/pyag034",
+   "first_author": "Garcia-Olivares J",
+   "year": 2026,
+   "journal": "Int J Neuropsychopharmacol",
+   "paper_title": "Viloxazine occupies the 5-HT2C receptor in the Macaca fascicularis brain in vivo: a [11C]CIMBI-36 positron emission tomography study.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42335010/"
+  },
+  "design": "imaging",
+  "design_detail": "PET in Macaca fascicularis",
+  "population": {
+   "group": "macaque",
+   "age_bands": [],
+   "n": null,
+   "setting": "preclinical PET"
+  },
+  "domain": [
+   "neuropharmacology"
+  ],
+  "measure": "5-HT2C/5-HT2A receptor occupancy",
+  "comparison": "viloxazine concentration vs baseline",
+  "effect": {
+   "metric": "percent",
+   "value": 66,
+   "ci": [
+    60,
+    72
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Value is the midpoint of the reported 60-72% range. Primate study; funder not stated in the abstract (sister viloxazine studies state Supernus funding). Whether serotonergic action contributes to ADHD efficacy is untested.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Modafinil blocks the dopamine transporter and raises dopamine in the human brain",
+  "finding": "In 10 healthy men, modafinil lowered [11C]raclopride binding in caudate (6.1%), putamen (6.7%) and nucleus accumbens (19.4%), and lowered [11C]cocaine binding (DAT occupancy) in caudate (53.8%), putamen (47.2%) and accumbens (39.3%).",
+  "source": {
+   "type": "pubmed",
+   "pmid": "19293415",
+   "doi": "10.1001/jama.2009.351",
+   "first_author": "Volkow ND",
+   "year": 2009,
+   "journal": "JAMA",
+   "paper_title": "Effects of modafinil on dopamine and dopamine transporters in the male human brain: clinical implications.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19293415/"
+  },
+  "design": "imaging",
+  "design_detail": "PET with [11C]raclopride and [11C]cocaine, 10 healthy men, 200 and 400 mg vs placebo",
+  "population": {
+   "group": "healthy men",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 10,
+   "setting": "laboratory PET"
+  },
+  "domain": [
+   "neuropharmacology",
+   "arousal"
+  ],
+  "measure": "D2/D3 availability and DAT availability",
+  "comparison": "modafinil vs placebo",
+  "effect": {
+   "metric": "percent",
+   "value": 53.8,
+   "ci": [
+    43.9,
+    63.6
+   ],
+   "p": 0.001,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Value is caudate DAT occupancy as reported. Pilot, men only, doses not separated in abstract. Modafinil, though marketed as distinct from stimulants, shares the DAT mechanism.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Modafinil's wake-promoting effect in mice depends on mesencephalic dopamine neurons",
+  "finding": "Modafinil increased accumbal and dorsal striatal dopamine dose-dependently; its wake effect was reduced 6.7% by SNc lesions and 32.8% by VTA lesions, and completely blocked by combined SNc-VTA lesions; dorsal raphe lesions had no effect.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "34399438",
+   "doi": "10.1111/bph.15660",
+   "first_author": "Yang YF",
+   "year": 2021,
+   "journal": "Br J Pharmacol",
+   "paper_title": "Mesencephalic dopamine neurons are essential for modafinil-induced arousal.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34399438/"
+  },
+  "design": "experimental",
+  "design_detail": "Mouse dLight photometry and lesion study",
+  "population": {
+   "group": "mouse",
+   "age_bands": [],
+   "n": null,
+   "setting": "preclinical"
+  },
+  "domain": [
+   "neuropharmacology",
+   "arousal",
+   "sleep"
+  ],
+  "measure": "modafinil-induced wakefulness",
+  "comparison": "lesioned vs control mice",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Preclinical. Useful for the arousal question: a drug with partial ADHD efficacy acts on wakefulness through dopamine neurons. Not an ADHD model.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Bupropion beat placebo for adult ADHD in six small trials, with low-quality evidence",
+  "finding": "Six studies (438 participants, 150-450 mg/day, 6-10 weeks): bupropion lowered symptom severity (SMD -0.50, 95% CI -0.86 to -0.15; 3 studies, 129 participants) and raised clinical-improvement rate (RR 1.50, 1.13 to 1.99).",
+  "source": {
+   "type": "pubmed",
+   "pmid": "28965364",
+   "doi": "10.1002/14651858.CD009504.pub2",
+   "first_author": "Verbeeck W",
+   "year": 2017,
+   "journal": "Cochrane Database Syst Rev",
+   "paper_title": "Bupropion for attention deficit hyperactivity disorder (ADHD) in adults.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28965364/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "Cochrane review of 6 RCTs, N=438",
+  "population": {
+   "group": "adults with ADHD",
+   "age_bands": [
+    "adult_26_64"
+   ],
+   "n": 438,
+   "setting": "randomised trials"
+  },
+  "domain": [
+   "neuropharmacology",
+   "treatment"
+  ],
+  "measure": "ADHD symptom severity",
+  "comparison": "bupropion vs placebo",
+  "effect": {
+   "metric": "SMD",
+   "value": -0.5,
+   "ci": [
+    -0.86,
+    -0.15
+   ],
+   "p": null,
+   "direction": "improves"
+  },
+  "overlap_pct": 80.3,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Quality rated low (risk of bias, imprecision). Bupropion is a dopamine/noradrenaline reuptake inhibitor and nicotinic antagonist, so benefit is consistent with either catecholamine or nicotinic routes. Only SMD from 3 of 6 studies.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Dose-effect curves differ by drug class: efficacy plateaus for stimulants and guanfacine, not for atomoxetine or modafinil",
+  "finding": "113 RCTs (children 14,138; adults 11,016): in children methylphenidate, amphetamines and guanfacine showed no further benefit above about 45, 25 and 4 mg/day; adult amphetamine plateaued near 50 mg/day; no dose-effect pattern for atomoxetine (fixed-dose studies) or modafinil; discontinuation for adverse events rose with dose for amphetamines and methylphenidate.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "42134365",
+   "doi": "10.1016/S2215-0366(26)00091-X",
+   "first_author": "Nourredine M",
+   "year": 2026,
+   "journal": "Lancet Psychiatry",
+   "paper_title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42134365/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "Dose-effect network meta-analysis of 113 RCTs (68 child, 45 adult), N about 25,000",
+  "population": {
+   "group": "ADHD, children, adolescents and adults",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 25154,
+   "setting": "randomised double-blind trials"
+  },
+  "domain": [
+   "neuropharmacology",
+   "treatment"
+  ],
+  "measure": "efficacy and discontinuation due to adverse events by dose",
+  "comparison": "dose levels within drug, with placebo",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Strong",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "N is the sum of the two stated groups (14,138 + 11,016). A plateau fits saturating transporter occupancy more naturally than a classic inverted-U within licensed doses; harms rise while benefit flattens. Wide credible intervals at high doses.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Most children show a linear dose-response to methylphenidate, but not all",
+  "finding": "In a double-blind crossover of placebo and 5, 10, 15 and 20 mg twice daily (N=45), group-level dose-response was linear; 73-88% of children, but not all, had a positive linear individual curve; more doses did not help every child.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "36862163",
+   "doi": "10.1007/s00787-023-02176-x",
+   "first_author": "Vertessen K",
+   "year": 2024,
+   "journal": "Eur Child Adolesc Psychiatry",
+   "paper_title": "Methylphenidate dose-response in children with ADHD: evidence from a double-blind, randomized placebo-controlled titration trial.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36862163/"
+  },
+  "design": "rct",
+  "design_detail": "Double-blind randomised placebo-controlled crossover titration trial, N=45",
+  "population": {
+   "group": "children aged 5-13 with ADHD",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": 45,
+   "setting": "clinic trial"
+  },
+  "domain": [
+   "neuropharmacology",
+   "treatment"
+  ],
+  "measure": "parent and teacher ADHD ratings by dose",
+  "comparison": "methylphenidate 5-20 mg twice daily vs placebo",
+  "effect": {
+   "metric": "percent",
+   "value": 73,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Value is the lower bound of the 73-88% range of children with positive linear curves. Single-centre, small. The remaining 12-27% did not show a monotone gain, which is individual heterogeneity relevant to the inverted-U idea.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Striatal DAT density is about 14% higher in ADHD overall, but only in people previously exposed to stimulants",
+  "finding": "Meta-analysis of 9 PET/SPECT studies (169 ADHD, 173 controls): striatal DAT density was 14% higher on average in ADHD with large heterogeneity; meta-regression showed density was higher in previously medicated patients and lower in medication-naive patients.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "22294258",
+   "doi": "10.1176/appi.ajp.2011.11060940",
+   "first_author": "Fusar-Poli P",
+   "year": 2012,
+   "journal": "Am J Psychiatry",
+   "paper_title": "Striatal dopamine transporter alterations in ADHD: pathophysiology or adaptation to psychostimulants? A meta-analysis.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22294258/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "9 SPECT/PET studies, 169 ADHD and 173 controls",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "adult_26_64"
+   ],
+   "n": 342,
+   "setting": "imaging studies"
+  },
+  "domain": [
+   "neuropharmacology",
+   "reward"
+  ],
+  "measure": "striatal DAT binding potential",
+  "comparison": "ADHD vs healthy controls, split by prior stimulant exposure",
+  "effect": {
+   "metric": "percent",
+   "value": 14,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Abstract reports Hedges' g was used but gives no g value, so none is recorded. N is sum of the two groups. Medication-naive subgroup had lower DAT. Already cited on the site's dopamine page.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Twelve months of methylphenidate raises DAT availability by 24% in previously unmedicated adults with ADHD",
+  "finding": "In 18 never-medicated adults with ADHD, PET [11C]cocaine DAT availability rose about 24% across caudate, putamen and ventral striatum (p<0.01) after 12 months of methylphenidate, with no change in 11 controls rescanned; ADHD and controls did not differ before treatment but did afterwards (caudate p<0.007).",
+  "source": {
+   "type": "pubmed",
+   "pmid": "23696790",
+   "doi": "10.1371/journal.pone.0063023",
+   "first_author": "Wang GJ",
+   "year": 2013,
+   "journal": "PLoS One",
+   "paper_title": "Long-term stimulant treatment affects brain dopamine transporter level in patients with attention deficit hyperactive disorder.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23696790/"
+  },
+  "design": "imaging",
+  "design_detail": "Longitudinal PET, 18 ADHD adults (before and after 12 months MPH) and 11 untreated controls",
+  "population": {
+   "group": "adults with ADHD, never medicated",
+   "age_bands": [
+    "adult_26_64"
+   ],
+   "n": 29,
+   "setting": "clinic, PET"
+  },
+  "domain": [
+   "neuropharmacology",
+   "treatment",
+   "course"
+  ],
+  "measure": "striatal DAT non-displaceable binding potential",
+  "comparison": "12 months methylphenidate vs baseline in ADHD; controls rescanned at 12 months",
+  "effect": {
+   "metric": "percent",
+   "value": 24,
+   "ci": [
+    null,
+    null
+   ],
+   "p": 0.01,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "No randomisation or blinding described; no untreated ADHD comparison arm. Gives a direct demonstration of DAT up-regulation with treatment, and baseline DAT did not differ from controls. N is sum of both groups.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Never-medicated adults with ADHD have lower, not higher, DAT in left caudate and accumbens",
+  "finding": "In 20 never-medicated adults with ADHD and 25 controls, DAT was lower in left caudate (13%, p<0.05) and left nucleus accumbens (p<0.005); putamen DAT did not differ but correlated with inattention in both groups.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "17126039",
+   "doi": "10.1016/j.neuroimage.2006.10.014",
+   "first_author": "Volkow ND",
+   "year": 2007,
+   "journal": "Neuroimage",
+   "paper_title": "Brain dopamine transporter levels in treatment and drug naïve adults with ADHD.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17126039/"
+  },
+  "design": "imaging",
+  "design_detail": "PET with [11C]cocaine, 20 never-medicated ADHD vs 25 controls",
+  "population": {
+   "group": "adults with ADHD, never medicated",
+   "age_bands": [
+    "adult_26_64"
+   ],
+   "n": 45,
+   "setting": "laboratory PET"
+  },
+  "domain": [
+   "neuropharmacology",
+   "reward",
+   "attention"
+  ],
+  "measure": "striatal DAT binding",
+  "comparison": "ADHD vs healthy controls",
+  "effect": {
+   "metric": "percent",
+   "value": -13,
+   "ci": [
+    null,
+    null
+   ],
+   "p": 0.05,
+   "direction": "lower_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Authors note that for a given DAT level, inattention scores were on average five times greater in ADHD than controls, so additional pathology is needed. Contradicts Spencer 2007 (higher DAT), consistent with the medication-exposure explanation.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Treatment-naive adults with ADHD showed higher DAT binding in right caudate",
+  "finding": "In 47 treatment-naive, non-smoking, non-comorbid adults, [11C]altropane PET showed significantly increased DAT binding in right caudate in ADHD versus controls.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "17511972",
+   "doi": "10.1016/j.biopsych.2006.12.008",
+   "first_author": "Spencer TJ",
+   "year": 2007,
+   "journal": "Biol Psychiatry",
+   "paper_title": "Further evidence of dopamine transporter dysregulation in ADHD: a controlled PET imaging study using altropane.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17511972/"
+  },
+  "design": "imaging",
+  "design_detail": "PET with [11C]altropane, 47 adults with and without ADHD",
+  "population": {
+   "group": "adults with ADHD, treatment-naive",
+   "age_bands": [
+    "adult_26_64"
+   ],
+   "n": 47,
+   "setting": "laboratory PET"
+  },
+  "domain": [
+   "neuropharmacology",
+   "reward"
+  ],
+  "measure": "striatal DAT binding",
+  "comparison": "ADHD vs controls",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Abstract gives no effect size or group split. Opposite direction to Volkow 2007/2009 in similarly unmedicated adults; different radioligand. Illustrates why the field is unresolved.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "In five children, DAT fell during methylphenidate treatment and returned to pre-treatment level after withdrawal",
+  "finding": "SPECT in 5 children showed reduced striatal DAT three months after starting methylphenidate (given 9-20 months) and an increase back to pretreatment values after withdrawal.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "16139732",
+   "doi": "10.1016/j.pediatrneurol.2005.04.008",
+   "first_author": "Feron FJ",
+   "year": 2005,
+   "journal": "Pediatr Neurol",
+   "paper_title": "Dopamine transporter in attention-deficit hyperactivity disorder normalizes after cessation of methylphenidate.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16139732/"
+  },
+  "design": "imaging",
+  "design_detail": "SPECT, 5 children, before/on/off methylphenidate",
+  "population": {
+   "group": "children with ADHD",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": 5,
+   "setting": "clinic"
+  },
+  "domain": [
+   "neuropharmacology",
+   "treatment",
+   "course"
+  ],
+  "measure": "striatal DAT density",
+  "comparison": "on methylphenidate vs pre-treatment and post-withdrawal",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Five participants, no control group, no effect size. Opposite direction on treatment to Wang 2013 (DAT up); the abstract does not explain the discrepancy.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Unmedicated adults with ADHD show lower dopamine transporter and D2/D3 binding in the reward pathway",
+  "finding": "In 53 nonmedicated adults with ADHD and 44 controls, DAT and D2/D3 binding were lower in left accumbens, midbrain and caudate (e.g. accumbens DAT 0.63 vs 0.71, p=.004; D2/D3 2.68 vs 2.85, p=.004); inattention correlated with D2/D3 in accumbens (r=0.35).",
+  "source": {
+   "type": "pubmed",
+   "pmid": "19738093",
+   "doi": "10.1001/jama.2009.1308",
+   "first_author": "Volkow ND",
+   "year": 2009,
+   "journal": "JAMA",
+   "paper_title": "Evaluating dopamine reward pathway in ADHD: clinical implications.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19738093/"
+  },
+  "design": "imaging",
+  "design_detail": "PET with [11C]cocaine and [11C]raclopride, 53 ADHD vs 44 controls",
+  "population": {
+   "group": "adults with ADHD, nonmedicated",
+   "age_bands": [
+    "adult_26_64"
+   ],
+   "n": 97,
+   "setting": "laboratory PET"
+  },
+  "domain": [
+   "neuropharmacology",
+   "reward",
+   "attention"
+  ],
+  "measure": "DAT and D2/D3 binding potential",
+  "comparison": "ADHD vs controls",
+  "effect": {
+   "metric": "percent",
+   "value": -11,
+   "ci": [
+    null,
+    null
+   ],
+   "p": 0.004,
+   "direction": "lower_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Value is the accumbens DAT difference computed from the reported means (0.63 vs 0.71, about -11%), not stated in the abstract. Left side only; some participants overlap with other Brookhaven reports. Already cited on the site.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Adults with ADHD and controls had equal D2/D3 availability; low attention performers in both groups had low caudate dopamine",
+  "finding": "In 16 adults with ADHD and 16 controls, groups had equivalent D2/D3 availability and equivalent methylphenidate-induced dopamine increases; poor attentional performers from both groups had reduced left caudate dopamine activity, which methylphenidate normalised, and the behavioural benefit depended on baseline performance irrespective of diagnosis.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "24163364",
+   "doi": "10.1093/brain/awt263",
+   "first_author": "del Campo N",
+   "year": 2013,
+   "journal": "Brain",
+   "paper_title": "A positron emission tomography study of nigro-striatal dopaminergic mechanisms underlying attention: implications for ADHD and its treatment.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24163364/"
+  },
+  "design": "imaging",
+  "design_detail": "[18F]fallypride PET + MRI, double-blind placebo-controlled crossover, 16 ADHD and 16 controls",
+  "population": {
+   "group": "adults with ADHD vs controls",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 32,
+   "setting": "laboratory PET"
+  },
+  "domain": [
+   "neuropharmacology",
+   "attention",
+   "brain_structure"
+  ],
+  "measure": "D2/D3 availability, dopamine release, sustained attention",
+  "comparison": "methylphenidate 0.5 mg/kg vs placebo, ADHD vs control, high vs low performers",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "no_difference"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Supports a dimensional (performance-linked) rather than diagnosis-linked dopamine effect. Authors conclude dopamine dysregulation per se is unlikely to be the primary cause in adults. Small sample.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Treatment-naive adults with ADHD show a larger amphetamine-induced striatal dopamine response, not a smaller one",
+  "finding": "In 15 treatment-free men with ADHD and 18 controls, d-amphetamine (0.3 mg/kg) caused greater decreases in striatal raclopride binding in ADHD; greater change related to poorer response inhibition and more ADHD symptoms across groups.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "24378745",
+   "doi": "10.1038/npp.2013.349",
+   "first_author": "Cherkasova MV",
+   "year": 2014,
+   "journal": "Neuropsychopharmacology",
+   "paper_title": "Amphetamine-induced dopamine release and neurocognitive function in treatment-naive adults with ADHD.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24378745/"
+  },
+  "design": "imaging",
+  "design_detail": "[11C]raclopride PET, double-blind placebo-controlled, 15 ADHD vs 18 controls",
+  "population": {
+   "group": "adult men with ADHD, treatment-naive",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 33,
+   "setting": "laboratory PET"
+  },
+  "domain": [
+   "neuropharmacology",
+   "inhibition",
+   "reward"
+  ],
+  "measure": "amphetamine-induced change in striatal raclopride binding",
+  "comparison": "ADHD vs controls",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Men only, 33 participants. Direction contradicts a simple low-dopamine account; authors suggest exaggerated phasic dopamine release. Replication not found in this search.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Ventral striatum activation during reward anticipation is lower in ADHD (medium effect)",
+  "finding": "Meta-analysis of fMRI reward-anticipation studies reported a medium effect for ventral-striatal hyporesponsiveness in ADHD (Cohen's d = 0.48-0.58); the opposite relationship (higher activation with higher impulsivity) appears in healthy people.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "23928090",
+   "doi": "10.1016/j.neubiorev.2013.07.012",
+   "first_author": "Plichta MM",
+   "year": 2014,
+   "journal": "Neurosci Biobehav Rev",
+   "paper_title": "Ventral-striatal responsiveness during reward anticipation in ADHD and its relation to trait impulsivity in the healthy population: a meta-analytic review of the fMRI literature.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23928090/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "Meta-analytic review of fMRI reward-anticipation studies in ADHD and trait impulsivity",
+  "population": {
+   "group": "ADHD vs control and general population",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "adult_26_64"
+   ],
+   "n": null,
+   "setting": "fMRI"
+  },
+  "domain": [
+   "neuropharmacology",
+   "reward"
+  ],
+  "measure": "ventral striatal BOLD during reward anticipation",
+  "comparison": "ADHD vs controls",
+  "effect": {
+   "metric": "d",
+   "value": 0.48,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "lower_in_adhd"
+  },
+  "overlap_pct": 81.0,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Value is the lower end of the stated 0.48-0.58 range. Study number and sample not given in the abstract; the authors say the number of studies is too small for a final answer. Already cited on the site.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Dopamine increase in ventral striatum after a methylphenidate challenge predicted 12-month improvement in inattention",
+  "finding": "In 20 treatment-naive adults with ADHD scanned before and after 12 months of titrated methylphenidate, the dopamine rise to a 0.5 mg/kg IV challenge in ventral striatum was associated with reduced inattention ratings; cortical dopamine increases also correlated.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "22262882",
+   "doi": "10.1523/JNEUROSCI.4461-11.2012",
+   "first_author": "Volkow ND",
+   "year": 2012,
+   "journal": "J Neurosci",
+   "paper_title": "Methylphenidate-elicited dopamine increases in ventral striatum are associated with long-term symptom improvement in adults with attention deficit hyperactivity disorder.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22262882/"
+  },
+  "design": "imaging",
+  "design_detail": "Prospective PET [11C]raclopride study, 20 adults",
+  "population": {
+   "group": "adults with ADHD, treatment-naive",
+   "age_bands": [
+    "adult_26_64"
+   ],
+   "n": 20,
+   "setting": "clinic, PET"
+  },
+  "domain": [
+   "neuropharmacology",
+   "treatment",
+   "reward",
+   "attention"
+  ],
+  "measure": "dopamine increase vs change in inattention",
+  "comparison": "IV methylphenidate challenge vs 12-month response",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "No placebo arm is described in the abstract, so spontaneous improvement cannot be separated; n=20. Links response to reward-circuit dopamine rather than to baseline deficit.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Methylphenidate raised striatal dopamine only when paired with a task people found interesting",
+  "finding": "In 16 healthy volunteers, 20 mg oral methylphenidate increased extracellular striatal dopamine during a mathematics task with monetary reinforcement but not during a neutral task; interest and motivation ratings correlated with the dopamine increase.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "15229048",
+   "doi": "10.1176/appi.ajp.161.7.1173",
+   "first_author": "Volkow ND",
+   "year": 2004,
+   "journal": "Am J Psychiatry",
+   "paper_title": "Evidence that methylphenidate enhances the saliency of a mathematical task by increasing dopamine in the human brain.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15229048/"
+  },
+  "design": "imaging",
+  "design_detail": "PET [11C]raclopride, 16 healthy volunteers",
+  "population": {
+   "group": "healthy volunteers",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 16,
+   "setting": "laboratory PET"
+  },
+  "domain": [
+   "neuropharmacology",
+   "reward",
+   "attention"
+  ],
+  "measure": "striatal dopamine and task interest",
+  "comparison": "methylphenidate with salient task vs neutral task",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Healthy adults, not ADHD. Supports a salience/motivation route over a 'fills a deficit' route. Authors infer school tasks should be made more interesting; that inference is theirs.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "In healthy non-sleep-deprived adults methylphenidate has a small cognitive benefit, modafinil smaller, amphetamine none",
+  "finding": "Meta-analyses of 47 studies: methylphenidate SMD 0.21 (p=.0004; recall 0.43, sustained attention 0.42, inhibitory control 0.27), modafinil SMD 0.12 (p=.01; memory updating 0.28), d-amphetamine no overall effect.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "32709551",
+   "doi": "10.1016/j.euroneuro.2020.07.002",
+   "first_author": "Roberts CA",
+   "year": 2020,
+   "journal": "Eur Neuropsychopharmacol",
+   "paper_title": "How effective are pharmaceuticals for cognitive enhancement in healthy adults? A series of meta-analyses of cognitive performance during acute administration of modafinil, methylphenidate and D-amphetamine.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32709551/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "3 meta-analyses, k=47 studies (24 MPH, 14 modafinil, 10 d-amphetamine)",
+  "population": {
+   "group": "healthy adults, not sleep-deprived",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": null,
+   "setting": "laboratory trials"
+  },
+  "domain": [
+   "neuropharmacology",
+   "attention",
+   "working_memory",
+   "inhibition"
+  ],
+  "measure": "cognitive performance by domain",
+  "comparison": "stimulant vs placebo",
+  "effect": {
+   "metric": "SMD",
+   "value": 0.21,
+   "ci": [
+    null,
+    null
+   ],
+   "p": 0.0004,
+   "direction": "improves"
+  },
+  "overlap_pct": 91.6,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Value is the methylphenidate overall effect. Sustained-attention and inhibition benefit in people without ADHD is consistent with a general rather than deficit-specific effect. Authors stress effects are small and from artificial settings; participant total not in abstract.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Methylphenidate and amphetamine give healthy people small gains in inhibitory control and short-term memory",
+  "finding": "Meta-analysis of 48 studies (1,409 participants): small significant enhancement of inhibitory control and short-term episodic memory, working memory only on one analytic approach, medium effect on delayed episodic memory, with publication bias qualifying the long-term and working-memory results.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "25591060",
+   "doi": "10.1162/jocn_a_00776",
+   "first_author": "Ilieva IP",
+   "year": 2015,
+   "journal": "J Cogn Neurosci",
+   "paper_title": "Prescription Stimulants' Effects on Healthy Inhibitory Control, Working Memory, and Episodic Memory: A Meta-analysis.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25591060/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "48 studies, N=1,409",
+  "population": {
+   "group": "healthy adults",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 1409,
+   "setting": "laboratory trials"
+  },
+  "domain": [
+   "neuropharmacology",
+   "inhibition",
+   "working_memory"
+  ],
+  "measure": "inhibitory control, working memory, episodic memory",
+  "comparison": "methylphenidate or amphetamine vs placebo",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "improves"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Abstract gives effect sizes in words only, so none recorded. Authors suggest healthy users may mainly gain energy and motivation rather than cognition.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Prescription stimulants speed healthy adults' processing accuracy modestly (g=0.28) without clear effects on planning or decision-making",
+  "finding": "Meta-analysis found a positive effect on processing-speed accuracy (g = 0.282, 95% CI 0.077 to 0.488; n=345) and no improvement or impairment for planning time, planning accuracy, advantageous decision-making or cognitive perseveration.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "27454675",
+   "doi": "10.1037/pha0000079",
+   "first_author": "Marraccini ME",
+   "year": 2016,
+   "journal": "Exp Clin Psychopharmacol",
+   "paper_title": "Neurocognitive enhancement or impairment? A systematic meta-analysis of prescription stimulant effects on processing speed, decision-making, planning, and cognitive perseveration.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27454675/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "Meta-analysis of studies in healthy adults; n=345 for processing speed",
+  "population": {
+   "group": "healthy adults",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 345,
+   "setting": "laboratory trials"
+  },
+  "domain": [
+   "neuropharmacology",
+   "attention"
+  ],
+  "measure": "processing speed accuracy",
+  "comparison": "prescription stimulants vs placebo",
+  "effect": {
+   "metric": "g",
+   "value": 0.282,
+   "ci": [
+    0.077,
+    0.488
+   ],
+   "p": null,
+   "direction": "improves"
+  },
+  "overlap_pct": 88.8,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Few studies per outcome (authors state this). Complements 32709551 on domains beyond attention.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Placebo and drug effects in ADHD trials are positively correlated, so some of the response is non-specific",
+  "finding": "In 128 RCTs (10,578 children/adolescents, 9,175 adults) placebo effects were significant and heterogeneous for all efficacy outcomes, largest for clinician raters; placebo and drug changes were positively correlated, and placebo and nocebo effects did not differ among drugs.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "33972692",
+   "doi": "10.1038/s41380-021-01134-w",
+   "first_author": "Faraone SV",
+   "year": 2022,
+   "journal": "Mol Psychiatry",
+   "paper_title": "Placebo and nocebo responses in randomised, controlled trials of medications for ADHD: a systematic review and meta-analysis.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33972692/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "Systematic review and meta-analysis of 128 double-blind RCTs, N=19,753",
+  "population": {
+   "group": "children, adolescents and adults with ADHD",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 19753,
+   "setting": "randomised placebo-controlled trials"
+  },
+  "domain": [
+   "neuropharmacology",
+   "treatment"
+  ],
+  "measure": "baseline-to-endpoint change on placebo and on drug",
+  "comparison": "placebo vs active ADHD medication",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "N is the sum of the two stated groups; effect sizes are not in the abstract. Authors say shared non-specific factors influence both placebo and active responses.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Placebo response in FDA ADHD trials rose over 2000-2009 while drug-placebo difference held",
+  "finding": "Across 17 FDA-reviewed trials (4,917 patients, 29 arms), placebo response rose with year of approval (r=0.636, p=0.006) while effect size (r<0.0001) and drug-placebo difference (r=-0.238, p=0.214) were unaffected because medication response also rose; stimulants and paediatric trials showed larger effects.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "28755620",
+   "doi": "10.1016/j.jpsychires.2017.07.018",
+   "first_author": "Khan A",
+   "year": 2017,
+   "journal": "J Psychiatr Res",
+   "paper_title": "Does the increasing placebo response impact outcomes of adult and pediatric ADHD clinical trials? Data from the US Food and Drug Administration 2000-2009.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28755620/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "FDA review data, 10 programmes, 17 trials, 29 arms, N=4,917",
+  "population": {
+   "group": "children and adults with ADHD",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "adult_26_64"
+   ],
+   "n": 4917,
+   "setting": "regulatory trial data"
+  },
+  "domain": [
+   "neuropharmacology",
+   "treatment"
+  ],
+  "measure": "placebo response and drug-placebo difference over time",
+  "comparison": "placebo vs medication by year",
+  "effect": {
+   "metric": "r",
+   "value": 0.636,
+   "ci": [
+    null,
+    null
+   ],
+   "p": 0.006,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "The r value is placebo response vs approval year, not an effect size, so overlap is not computed. Percent-reduction outcome. Trial-level correlation only.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "True non-response to stimulants was rare when both drugs and wide dose ranges were tried",
+  "finding": "In a double-blind crossover of dextroamphetamine, methylphenidate and placebo in 48 boys with ADHD, both drugs were highly and equally efficacious as a group, one drug was often better for an individual child, and only 1 of 48 boys (2%) was discharged without a recommendation for stimulant treatment.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "2017529",
+   "doi": "10.1016/0165-1781(91)90126-a",
+   "first_author": "Elia J",
+   "year": 1991,
+   "journal": "Psychiatry Res",
+   "paper_title": "Methylphenidate and dextroamphetamine treatments of hyperactivity: are there true nonresponders?",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2017529/"
+  },
+  "design": "rct",
+  "design_detail": "Double-blind placebo-controlled crossover, 48 boys, day-hospital setting",
+  "population": {
+   "group": "boys with ADHD",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": 48,
+   "setting": "day hospital"
+  },
+  "domain": [
+   "neuropharmacology",
+   "treatment"
+  ],
+  "measure": "response to stimulant",
+  "comparison": "dextroamphetamine vs methylphenidate vs placebo",
+  "effect": {
+   "metric": "percent",
+   "value": 2,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "1991 study, boys only, single centre, intensive dose range. Value is the non-responder percentage. Suggests 'non-response' in routine practice is partly a matter of drug/dose choice and tolerability.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "About 20% of adults with ADHD did not respond to a central stimulant; reward-related feelings after one dose separated responders",
+  "finding": "Of 29 ADHD patients, 5 (about 20%) were non-responders; responders had higher 'wanting' and 'liking' scores after a single dose than controls and non-responders, and 'wanting' correlated with ventral striatal connectivity change.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "37269772",
+   "doi": "10.1016/j.jpsychires.2023.05.073",
+   "first_author": "Rode J",
+   "year": 2023,
+   "journal": "J Psychiatr Res",
+   "paper_title": "Salience and hedonic experience as predictors of central stimulant treatment response in ADHD - A resting state fMRI study.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37269772/"
+  },
+  "design": "cohort",
+  "design_detail": "Open clinical study with resting fMRI, 29 ADHD vs 25 controls",
+  "population": {
+   "group": "adults with ADHD and healthy controls",
+   "age_bands": [
+    "adult_26_64"
+   ],
+   "n": 54,
+   "setting": "clinic, fMRI"
+  },
+  "domain": [
+   "neuropharmacology",
+   "treatment",
+   "reward"
+  ],
+  "measure": "stimulant response and subjective salience",
+  "comparison": "responders vs non-responders vs controls",
+  "effect": {
+   "metric": "percent",
+   "value": 20,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Small, not randomised, patients on either methylphenidate or lisdexamfetamine at clinician-chosen doses. Introduction states 20-30% fail to respond. Values are the percentage of non-responders.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "62% of children were responders to methylphenidate; low frontal alpha peak frequency marked male adolescent non-responders",
+  "finding": "In 336 children and adolescents with ADHD (iSPOT-A), 62% were responders at 6 weeks; responders did not differ on age, dose or baseline severity; low frontal alpha peak frequency (8.1 vs 9.2 Hz, ES 0.83) marked male-adolescent non-responders; theta/beta ratio did not predict response.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "29937325",
+   "doi": "10.1016/j.euroneuro.2018.06.002",
+   "first_author": "Arns M",
+   "year": 2018,
+   "journal": "Eur Neuropsychopharmacol",
+   "paper_title": "Electroencephalographic biomarkers as predictors of methylphenidate response in attention-deficit/hyperactivity disorder.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29937325/"
+  },
+  "design": "cohort",
+  "design_detail": "Prospective open-label multicentre trial, 336 ADHD and 158 controls",
+  "population": {
+   "group": "children and adolescents with ADHD",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": 494,
+   "setting": "multicentre clinical trial"
+  },
+  "domain": [
+   "neuropharmacology",
+   "treatment",
+   "arousal"
+  ],
+  "measure": "response to methylphenidate vs EEG markers",
+  "comparison": "responders vs non-responders",
+  "effect": {
+   "metric": "percent",
+   "value": 62,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Value is the responder percentage. Open-label, so placebo response is included in 'responders'. N is ADHD plus controls. Replicates earlier work on alpha peak frequency; theta/beta did not replicate.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "No clinical factor reliably predicted medication response in 638 children",
+  "finding": "In a prospective naturalistic cohort (N=638, ages 6-17), multinomial regression suggested symptom severity, region, relative age and continued medication were associated with response, but none were significant when validated with Bootstrap Forest.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "39875602",
+   "doi": "10.1007/s00787-025-02650-8",
+   "first_author": "Lilja MM",
+   "year": 2025,
+   "journal": "Eur Child Adolesc Psychiatry",
+   "paper_title": "Can response to ADHD medication be predicted?",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39875602/"
+  },
+  "design": "cohort",
+  "design_detail": "Prospective naturalistic cohort, N=638, 3-month follow-up",
+  "population": {
+   "group": "children and adolescents with ADHD starting medication",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": 638,
+   "setting": "routine clinical care"
+  },
+  "domain": [
+   "neuropharmacology",
+   "treatment"
+  ],
+  "measure": "SNAP-IV reduction >=40% (responder), 20-40%, <20% (non-responder)",
+  "comparison": "responder groups",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Response definition by SNAP-IV percent reduction; open treatment, so includes expectancy. Authors say no clinically relevant predictor could be identified.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "The dopamine-transporter gene VNTR does not reliably predict methylphenidate response",
+  "finding": "Meta-analysis of 16 studies (1,572 participants) found no summary effect of SLC6A3 VNTR on response (P>0.5); in naturalistic trials only, 10R homozygotes improved less (d=-0.36, P=0.03).",
+  "source": {
+   "type": "pubmed",
+   "pmid": "23588108",
+   "doi": "10.1038/tpj.2013.9",
+   "first_author": "Kambeitz J",
+   "year": 2014,
+   "journal": "Pharmacogenomics J",
+   "paper_title": "Meta-analysis of the association between dopamine transporter genotype and response to methylphenidate treatment in ADHD.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23588108/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "Meta-analysis of 16 studies, N=1,572",
+  "population": {
+   "group": "people with ADHD",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "adult_26_64"
+   ],
+   "n": 1572,
+   "setting": "clinical studies"
+  },
+  "domain": [
+   "neuropharmacology",
+   "genetics",
+   "treatment"
+  ],
+  "measure": "methylphenidate response by SLC6A3 genotype",
+  "comparison": "10R/10R vs other genotypes",
+  "effect": {
+   "metric": "d",
+   "value": -0.36,
+   "ci": [
+    null,
+    null
+   ],
+   "p": 0.03,
+   "direction": "worsens"
+  },
+  "overlap_pct": 85.7,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Value applies only to the naturalistic subset; overall effect null. A dopamine-transporter gene variant not predicting response to a dopamine-transporter blocker weakens a simple DAT-deficit account.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "A noradrenaline-transporter variant (rs28386840 T) predicted methylphenidate response (OR 2.05)",
+  "finding": "Meta-analysis of 15 studies (1,382 patients): rs28386840 T-allele carriers were more likely to respond (OR 2.051, 95% CI 1.316-3.197); ADRA2A MspI G carriers had greater inattention improvement (mean difference 0.31); no ADRA2A polymorphism predicted response overall.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "34797323",
+   "doi": "10.1097/MD.0000000000027858",
+   "first_author": "Yuan D",
+   "year": 2021,
+   "journal": "Medicine (Baltimore)",
+   "paper_title": "Noradrenergic genes polymorphisms and response to methylphenidate in children with ADHD: A systematic review and meta-analysis.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34797323/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "Systematic review and meta-analysis of 15 candidate-gene studies, N=1,382",
+  "population": {
+   "group": "children with ADHD",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": 1382,
+   "setting": "clinical studies"
+  },
+  "domain": [
+   "neuropharmacology",
+   "genetics",
+   "treatment"
+  ],
+  "measure": "methylphenidate response by NET/ADRA2A genotype",
+  "comparison": "T-allele carriers vs non-carriers",
+  "effect": {
+   "metric": "OR",
+   "value": 2.051,
+   "ci": [
+    1.316,
+    3.197
+   ],
+   "p": 0.001,
+   "direction": "improves"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Candidate-gene meta-analysis; no replication shown; authors call for larger samples. Noradrenergic rather than dopaminergic variant predicts response, in line with the NET occupancy findings.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Polygenic scores for ADHD and related traits did not predict methylphenidate response",
+  "finding": "In a meta-analysis of three cohorts (1,000 ADHD cases from Norway, Brazil and Spain), no polygenic score (ADHD, autism, bipolar disorder, education, depression, neuroticism, schizophrenia) was significantly associated with response; effects were small and consistent.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "41655471",
+   "doi": "10.1016/j.psychres.2026.116988",
+   "first_author": "Rovaris DL",
+   "year": 2026,
+   "journal": "Psychiatry Res",
+   "paper_title": "A multi-cohort assessment of the polygenic prediction in ADHD treatment response.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41655471/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "Multi-cohort fixed-effects meta-analysis, 1,000 cases",
+  "population": {
+   "group": "people with ADHD treated with methylphenidate",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "adult_26_64"
+   ],
+   "n": 1000,
+   "setting": "real-world clinical cohorts"
+  },
+  "domain": [
+   "neuropharmacology",
+   "genetics",
+   "treatment"
+  ],
+  "measure": "responder vs non-responder",
+  "comparison": "polygenic score levels",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "no_difference"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Real-world global-improvement outcomes; ADHD genetic liability as captured by polygenic scores did not tell who responds.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Resting EEG arousal instability did not predict methylphenidate response in adults (a smaller pilot found it did)",
+  "finding": "In 112 adults, 46% had unstable brain arousal; therapy success (30% CAARS reduction) was 23% in the unstable and 35% in the stable group, a 12 percentage point difference (95% CI -5 to 29, p=0.17) in the opposite direction to the hypothesis. The same group's 28-patient pilot reported OR 1.28 (95% CI 1.0-1.65, p=0.027) for stability predicting response (PMID 31773256).",
+  "source": {
+   "type": "pubmed",
+   "pmid": "33388218",
+   "doi": "10.1016/j.euroneuro.2020.12.003",
+   "first_author": "Strauß M",
+   "year": 2021,
+   "journal": "Eur Neuropsychopharmacol",
+   "paper_title": "The \"VIP-ADHD trial\": Does brain arousal have prognostic value for predicting response to psychostimulants in adult ADHD patients?",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33388218/"
+  },
+  "design": "cohort",
+  "design_detail": "Open-label single-arm multicentre confirmatory trial, N=112",
+  "population": {
+   "group": "adults with ADHD",
+   "age_bands": [
+    "adult_26_64"
+   ],
+   "n": 112,
+   "setting": "multicentre clinical trial"
+  },
+  "domain": [
+   "neuropharmacology",
+   "arousal",
+   "treatment"
+  ],
+  "measure": "CAARS response vs EEG arousal stability (VIGALL)",
+  "comparison": "unstable vs stable arousal regulation",
+  "effect": {
+   "metric": "percent",
+   "value": 12,
+   "ci": [
+    -5,
+    29
+   ],
+   "p": 0.17,
+   "direction": "no_difference"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Confirmatory trial did not support the arousal-prediction hypothesis; the pilot (PMID 31773256, no separate record) found that less stable arousal predicted response, whereas here the stable group did slightly better (non-significant). Value is the percentage-point difference. Open-label.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "In healthy adults the attention gain from methylphenidate tracked baseline D1:D2/3 receptor ratio, not size of dopamine surge",
+  "finding": "In 37 healthy adults given placebo and 60 mg methylphenidate, drug-induced frontoparietal activity change correlated with performance change (partial r=0.686); the effect was linked to baseline caudate D1-to-D2/3 ratio, not to the magnitude of striatal dopamine increase, with lower ratios showing greater improvement.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "40127280",
+   "doi": "10.1073/pnas.2423785122",
+   "first_author": "Manza P",
+   "year": 2025,
+   "journal": "Proc Natl Acad Sci U S A",
+   "paper_title": "Neural basis for individual differences in the attention-enhancing effects of methylphenidate.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40127280/"
+  },
+  "design": "imaging",
+  "design_detail": "PET (D1, D2/3, MP-induced dopamine) plus fMRI, single-blind counterbalanced, 37 healthy adults",
+  "population": {
+   "group": "healthy adults",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 37,
+   "setting": "laboratory PET/fMRI"
+  },
+  "domain": [
+   "neuropharmacology",
+   "attention"
+  ],
+  "measure": "MP-induced change in task performance and network activity",
+  "comparison": "methylphenidate 60 mg vs placebo, by receptor profile",
+  "effect": {
+   "metric": "r",
+   "value": 0.686,
+   "ci": [
+    null,
+    null
+   ],
+   "p": 0.001,
+   "direction": "improves"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Single-blind, healthy sample. Baseline-dependent response in people without ADHD is consistent with a general baseline-dependent mechanism. Mediation CI quoted in abstract looks inconsistent with its estimate, so mediation result is not used.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Methylphenidate may lower glutamate in children's fronto-cerebellar circuits, but adult studies show no change",
+  "finding": "Systematic review of 10 MRS studies: three in children found significantly lower glutamate in fronto-cerebellar circuit and amygdala after methylphenidate; most adult studies found no significant change.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "40532563",
+   "doi": "10.1016/j.jpsychires.2025.06.004",
+   "first_author": "Richards T",
+   "year": 2025,
+   "journal": "J Psychiatr Res",
+   "paper_title": "Effect of methylphenidate exposure on glutamate and glutamate-related metabolites in patients with ADHD: a systematic review.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40532563/"
+  },
+  "design": "systematic_review",
+  "design_detail": "Systematic review of 10 pre/post MRS studies",
+  "population": {
+   "group": "children and adults with ADHD on methylphenidate",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "adult_26_64"
+   ],
+   "n": null,
+   "setting": "MRS studies"
+  },
+  "domain": [
+   "neuropharmacology"
+  ],
+  "measure": "glutamate and related metabolites",
+  "comparison": "before vs after methylphenidate",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "mixed"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Small studies, low field strength; the authors call for blinded controlled designs. Participant total not in abstract.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Twelve weeks of methylphenidate did not change anterior cingulate or cerebellar glutamate in a double-blind adult trial",
+  "finding": "In the COMPAS double-blind trial, neither methylphenidate nor group psychotherapy changed Glx or other metabolites in anterior cingulate or left cerebellum after 12 weeks; baseline levels did not differ from healthy controls.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "32796630",
+   "doi": "10.3390/jcm9082601",
+   "first_author": "Maier S",
+   "year": 2020,
+   "journal": "J Clin Med",
+   "paper_title": "Effects of 12-Week Methylphenidate Treatment on Neurometabolism in Adult Patients with ADHD: The First Double-Blind Placebo-Controlled MR Spectroscopy Study.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32796630/"
+  },
+  "design": "rct",
+  "design_detail": "Double-blind placebo-controlled MRS substudy of a multicentre trial",
+  "population": {
+   "group": "adults with ADHD",
+   "age_bands": [
+    "adult_26_64"
+   ],
+   "n": null,
+   "setting": "multicentre RCT"
+  },
+  "domain": [
+   "neuropharmacology"
+  ],
+  "measure": "Glx and other metabolites by MRS",
+  "comparison": "methylphenidate vs placebo, with or without psychotherapy",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "no_difference"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Sample size not stated in the abstract. MRS cannot separate synaptic from tissue glutamate (authors' caveat). Null at baseline against controls means there was no abnormality to normalise.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Brain metabolite differences in ADHD are limited to higher NAA in medial prefrontal cortex in children",
+  "finding": "Meta-analysis of 16 MRS studies (270 ADHD, 235 controls): only NAA in medial prefrontal cortex was higher than normal; no differences for other metabolites or regions; the NAA excess disappeared with age.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "23735885",
+   "doi": "10.1016/j.neubiorev.2013.04.019",
+   "first_author": "Aoki Y",
+   "year": 2013,
+   "journal": "Neurosci Biobehav Rev",
+   "paper_title": "Age-related change of neurochemical abnormality in attention-deficit hyperactivity disorder: a meta-analysis.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23735885/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "16 proton MRS studies, 270 ADHD and 235 controls",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "adult_26_64"
+   ],
+   "n": 505,
+   "setting": "MRS studies"
+  },
+  "domain": [
+   "neuropharmacology",
+   "brain_structure"
+  ],
+  "measure": "regional neurometabolites (NAA, choline, creatine, glutamate/glutamine)",
+  "comparison": "ADHD vs healthy controls",
+  "effect": {
+   "metric": "SMD",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "mixed"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Abstract reports SMD was used but gives no values. N is sum of groups. No glutamate difference found at the meta-analytic level.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Brain GABA levels by MRS did not differ between ADHD and controls",
+  "finding": "Across 40 studies in seven disorders (N=1,591) GABA was lower in autism (SMD -0.74) and acute depression (SMD -0.52); no significant differences were found in ADHD (173 participants), bipolar disorder, panic disorder or PTSD.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "27145016",
+   "doi": "10.1002/hbm.23244",
+   "first_author": "Schür RR",
+   "year": 2016,
+   "journal": "Hum Brain Mapp",
+   "paper_title": "Brain GABA levels across psychiatric disorders: A systematic literature review and meta-analysis of (1) H-MRS studies.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27145016/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "Meta-analysis of 40 1H-MRS studies across seven disorders; 173 with ADHD",
+  "population": {
+   "group": "psychiatric patients vs controls",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "adult_26_64"
+   ],
+   "n": 173,
+   "setting": "MRS studies"
+  },
+  "domain": [
+   "neuropharmacology"
+  ],
+  "measure": "brain GABA levels",
+  "comparison": "patients vs healthy controls",
+  "effect": {
+   "metric": "SMD",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "no_difference"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "N is the ADHD subgroup size; the ADHD-specific SMD is not given in the abstract. 7T single-study finding of lower striatal GABA in unmedicated children (PMID 32438277, not read in full) was not included.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Caffeine did not improve ADHD symptoms in children in four randomised trials",
+  "finding": "Systematic review of 7 RCTs (104 children) with 4 in meta-analysis (n=76): general ADHD symptoms SMD -0.12 (95% CI -0.44 to 0.20; p=0.45; I2=0%); four studies found no improvement and others mixed findings.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "37759905",
+   "doi": "10.3390/brainsci13091304",
+   "first_author": "Perrotte G",
+   "year": 2023,
+   "journal": "Brain Sci",
+   "paper_title": "Effects of Caffeine on Main Symptoms in Children with ADHD: A Systematic Review and Meta-Analysis of Randomized Trials.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37759905/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "Systematic review of 7 RCTs (N=104); meta-analysis of 4 (n=76)",
+  "population": {
+   "group": "children aged 5-15 with ADHD",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": 76,
+   "setting": "randomised trials"
+  },
+  "domain": [
+   "neuropharmacology",
+   "treatment",
+   "arousal"
+  ],
+  "measure": "general ADHD symptoms",
+  "comparison": "caffeine vs placebo",
+  "effect": {
+   "metric": "SMD",
+   "value": -0.12,
+   "ci": [
+    -0.44,
+    0.2
+   ],
+   "p": 0.45,
+   "direction": "no_difference"
+  },
+  "overlap_pct": 95.2,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Very small trials, short; absence of benefit here does not exclude an effect of habitual caffeine use. Self-medication with caffeine is not supported by this treatment evidence.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Caffeine raised skin conductance in children with ADHD and controls, but its dose-dependence differed",
+  "finding": "In a double-blind crossover with 18 children with ADHD and an age- and gender-matched control group, resting skin conductance level was lower in ADHD (hypoarousal) and caffeine raised it in both groups; arousal rose dose-dependently in controls but not in ADHD, where the rise related to hyperactivity/impulsivity.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "22266163",
+   "doi": "10.1016/j.biopsycho.2012.01.004",
+   "first_author": "Barry RJ",
+   "year": 2012,
+   "journal": "Biol Psychol",
+   "paper_title": "Caffeine effects on resting-state electrodermal levels in AD/HD suggest an anomalous arousal mechanism.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22266163/"
+  },
+  "design": "rct",
+  "design_detail": "Randomised double-blind placebo-controlled crossover, 18 ADHD vs 18 matched controls",
+  "population": {
+   "group": "children aged 8-13 with ADHD and matched controls",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": 18,
+   "setting": "laboratory"
+  },
+  "domain": [
+   "neuropharmacology",
+   "arousal"
+  ],
+  "measure": "resting skin conductance level",
+  "comparison": "caffeine vs placebo",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "lower_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "N is the ADHD group (18); controls were individually matched, control number not separately stated. Skin conductance was lower in ADHD than controls across conditions.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Self-medication is the leading explanation reviewed for nicotine dependence in ADHD",
+  "finding": "Systematic review applying Bradford Hill criteria: ADHD medication reduces early smoking initiation and eases withdrawal; nicotine patches, bupropion and probably varenicline ameliorate ADHD symptoms; self-medication best explains the ADHD-nicotine dependence link, while general smoking is best explained by imitation, peer pressure and ADHD traits.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "29039714",
+   "doi": "10.1080/10826084.2017.1334066",
+   "first_author": "van Amsterdam J",
+   "year": 2018,
+   "journal": "Subst Use Misuse",
+   "paper_title": "Causal Factors of Increased Smoking in ADHD: A Systematic Review.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29039714/"
+  },
+  "design": "systematic_review",
+  "design_detail": "Systematic review with causal ranking by Bradford Hill criteria",
+  "population": {
+   "group": "people with ADHD and nicotine use",
+   "age_bands": [
+    "adolescent_13_17",
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": null,
+   "setting": "review"
+  },
+  "domain": [
+   "neuropharmacology",
+   "comorbidity",
+   "reward"
+  ],
+  "measure": "causal factors for smoking in ADHD",
+  "comparison": "competing explanations of the ADHD-smoking association",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Authors state the hypothesis awaits confirmation from longitudinal naturalistic studies. Study count not in abstract.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Young adults with ADHD found first-time nicotine more pleasant and self-administered more of it",
+  "finding": "In 61 nonsmoking young adults with ADHD and 75 controls given 0, 0.5 and 1.0 mg intranasal nicotine, ADHD participants reported greater pleasant subjective effects across conditions and self-administered more nicotine; their choices were not influenced by cognitive demand.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "31785588",
+   "doi": "10.1038/s41386-019-0581-7",
+   "first_author": "Kollins SH",
+   "year": 2020,
+   "journal": "Neuropsychopharmacology",
+   "paper_title": "Increased subjective and reinforcing effects of initial nicotine exposure in young adults with attention deficit hyperactivity disorder (ADHD) compared to matched peers: results from an experimental model of first-time tobacco use.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31785588/"
+  },
+  "design": "experimental",
+  "design_detail": "Experimental dose-response nicotine study, 61 ADHD vs 75 controls",
+  "population": {
+   "group": "young adults aged 18-25, nonsmokers",
+   "age_bands": [
+    "young_adult_18_25"
+   ],
+   "n": 136,
+   "setting": "laboratory"
+  },
+  "domain": [
+   "neuropharmacology",
+   "reward",
+   "comorbidity"
+  ],
+  "measure": "subjective and reinforcing effects of nicotine",
+  "comparison": "ADHD vs controls",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Higher reinforcement does not require cognitive-demand relief (cognitive condition did not alter choice), which does not fit a pure cognitive self-medication account. Effect sizes not in abstract.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Stimulant-treated children with low ADHD symptoms had normal insula and accumbens structure; untreated high-symptom children did not",
+  "finding": "In ABCD data (273 stimulant-treated, 1,002 unmedicated high-symptom, 5,378 controls aged 9-11), untreated ADHD showed lower right insula cortical thickness (d=0.340) and lower left accumbens volume (d=0.371); the treated low-symptom group did not differ from controls.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "38409281",
+   "doi": "10.1038/s41386-024-01831-4",
+   "first_author": "Wu F",
+   "year": 2024,
+   "journal": "Neuropsychopharmacology",
+   "paper_title": "Stimulant medications in children with ADHD normalize the structure of brain regions associated with attention and reward.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38409281/"
+  },
+  "design": "cross_sectional",
+  "design_detail": "Cross-sectional ABCD analysis, N=6,653",
+  "population": {
+   "group": "children aged 9-11, high ADHD symptoms vs treated low-symptom vs typical",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": 6653,
+   "setting": "population cohort"
+  },
+  "domain": [
+   "neuropharmacology",
+   "brain_structure",
+   "treatment"
+  ],
+  "measure": "cortical thickness and subcortical volume",
+  "comparison": "unmedicated ADHD vs stimulant-treated vs controls",
+  "effect": {
+   "metric": "d",
+   "value": 0.371,
+   "ci": [
+    null,
+    null
+   ],
+   "p": 0.003,
+   "direction": "lower_in_adhd"
+  },
+  "overlap_pct": 85.3,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Value is the accumbens difference. Cross-sectional with treated group selected for low symptoms, so cannot tell normalisation from selection; N is the sum of three groups. Nucleus accumbens and insula are salience/reward regions.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Untreated adults with ADHD lost putamen volume over three years; treated adults did not",
+  "finding": "In 41 medication-naive adults with ADHD followed three years (25 stimulant-treated, 16 untreated) plus 25 controls, a group-by-time effect showed left putamen volume fell in the untreated group relative to both treated and controls.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "29129558",
+   "doi": "10.1016/j.euroneuro.2017.10.035",
+   "first_author": "Pretus C",
+   "year": 2017,
+   "journal": "Eur Neuropsychopharmacol",
+   "paper_title": "Time and psychostimulants: Opposing long-term structural effects in the adult ADHD brain. A longitudinal MR study.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29129558/"
+  },
+  "design": "cohort",
+  "design_detail": "Longitudinal MRI over 3 years, 41 ADHD (25 treated, 16 untreated) and 25 controls",
+  "population": {
+   "group": "adults with ADHD, initially medication-naive",
+   "age_bands": [
+    "adult_26_64"
+   ],
+   "n": 66,
+   "setting": "clinic, MRI"
+  },
+  "domain": [
+   "neuropharmacology",
+   "brain_structure",
+   "treatment",
+   "course"
+  ],
+  "measure": "left putamen grey matter volume",
+  "comparison": "treated vs untreated vs controls over 3 years",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Not randomised; treatment allocation was naturalistic. Small. Abstract proposes a normalising effect but cannot exclude selection.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Medication advantages in the MTA were gone 6-8 years after the 14-month trial; early symptom trajectory predicted outcome",
+  "finding": "At 6 and 8 years the randomised treatment groups did not differ significantly in nearly every analysis; medication use fell by 62% after the trial; early symptom trajectory predicted 55% of outcomes; MTA participants fared worse than non-ADHD peers on 91% of variables.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "19318991",
+   "doi": "10.1097/CHI.0b013e31819c23d0",
+   "first_author": "Molina BSG",
+   "year": 2009,
+   "journal": "J Am Acad Child Adolesc Psychiatry",
+   "paper_title": "The MTA at 8 years: prospective follow-up of children treated for combined-type ADHD in a multisite study.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19318991/"
+  },
+  "design": "rct",
+  "design_detail": "Prospective follow-up of a randomised trial, N=436 plus 261 comparison",
+  "population": {
+   "group": "children with combined-type ADHD followed to adolescence",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": 697,
+   "setting": "multisite randomised trial follow-up"
+  },
+  "domain": [
+   "neuropharmacology",
+   "course",
+   "outcomes",
+   "treatment"
+  ],
+  "measure": "symptoms and functioning at 6 and 8 years",
+  "comparison": "originally randomised treatment groups",
+  "effect": {
+   "metric": "percent",
+   "value": 62,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "no_difference"
+  },
+  "overlap_pct": null,
+  "grade": "Strong",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Value is the 62% fall in medication use. N is the sum of 436 trial and 261 comparison participants. Post-trial treatment was not controlled, so 'no long-term effect' means no effect of the initial assignment, not of ongoing medication.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "The medication advantage in the MTA shrank by half within ten months of the trial ending",
+  "finding": "The effect size fell by 50% from end of treatment to first follow-up; the groups that benefited most (combined, medication management) deteriorated in follow-up; those who stopped medication deteriorated most and those who started it improved; growth suppression ended once treatment differences ended.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "15060225",
+   "doi": "10.1542/peds.113.4.762",
+   "first_author": "MTA Cooperative Group",
+   "year": 2004,
+   "journal": "Pediatrics",
+   "paper_title": "National Institute of Mental Health Multimodal Treatment Study of ADHD follow-up: changes in effectiveness and growth after the end of treatment.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15060225/"
+  },
+  "design": "rct",
+  "design_detail": "Follow-up analysis of the NIMH MTA randomised trial, 14- to 24-month change",
+  "population": {
+   "group": "children with combined-type ADHD",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": null,
+   "setting": "multisite randomised trial follow-up"
+  },
+  "domain": [
+   "neuropharmacology",
+   "course",
+   "treatment"
+  ],
+  "measure": "symptom ratings and growth",
+  "comparison": "medication-use subgroups (Med/Med, Med/NoMed, NoMed/Med, NoMed/NoMed)",
+  "effect": {
+   "metric": "percent",
+   "value": 50,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "worsens"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Value is the 50% fall in effect size. Medication subgroups are naturalistic and exploratory. Pattern (benefit tracks current use) is consistent with symptomatic, not disease-modifying, action. Sample size not in abstract.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Chronic methylphenidate and atomoxetine each improve executive-function test performance with small-to-large effects",
+  "finding": "Meta-analysis of weeks-long studies: methylphenidate (18 studies, 1,667 participants) beat placebo in all cognitive domains (Hedges g 0.34-0.59); atomoxetine (7 studies, 829) was superior in all but working memory (g 0.36-0.64); no drug difference.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "38718988",
+   "doi": "10.1016/j.neubiorev.2024.105703",
+   "first_author": "Isfandnia F",
+   "year": 2024,
+   "journal": "Neurosci Biobehav Rev",
+   "paper_title": "The effects of chronic administration of stimulant and non-stimulant medications on executive functions in ADHD: A systematic review and meta-analysis.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38718988/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "Meta-analysis, 20 methylphenidate and 8 atomoxetine studies",
+  "population": {
+   "group": "people with ADHD",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "adult_26_64"
+   ],
+   "n": null,
+   "setting": "randomised and controlled trials"
+  },
+  "domain": [
+   "neuropharmacology",
+   "attention",
+   "working_memory",
+   "inhibition"
+  ],
+  "measure": "reaction time, attention, inhibition, working memory",
+  "comparison": "chronic stimulant or atomoxetine vs placebo",
+  "effect": {
+   "metric": "g",
+   "value": 0.34,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "improves"
+  },
+  "overlap_pct": 86.5,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Value is the lower bound of the stated 0.34-0.59 range for methylphenidate. Studies at least 1 week (MPH) or 3 weeks (ATX), so evidence for maintained benefit past a few weeks is not provided. Participant total not given for the combined set.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Stimulants consistently increase right inferior frontal/insula activation in ADHD",
+  "finding": "A 14-dataset meta-analysis (212 children with ADHD) found stimulants most consistently enhanced right inferior frontal cortex/insula activation; in the accompanying 20-adolescent placebo-controlled fMRI study methylphenidate increased bilateral IFC/insula activation during inhibition and time discrimination, with no effect on working-memory networks.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "24314347",
+   "doi": "10.1016/j.biopsych.2013.10.016",
+   "first_author": "Rubia K",
+   "year": 2014,
+   "journal": "Biol Psychiatry",
+   "paper_title": "Effects of stimulants on brain function in attention-deficit/hyperactivity disorder: a systematic review and meta-analysis.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24314347/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "Systematic review and meta-analysis of 14 fMRI datasets (212 children) plus RCT of 20 adolescents",
+  "population": {
+   "group": "children and adolescents with ADHD",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": 232,
+   "setting": "fMRI"
+  },
+  "domain": [
+   "neuropharmacology",
+   "inhibition",
+   "attention",
+   "treatment"
+  ],
+  "measure": "BOLD activation during cognitive tasks",
+  "comparison": "stimulant vs placebo or off medication",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "improves"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "N is 212 plus 20. Whether the same insula/IFC effect occurs in people without ADHD was not tested in this paper.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Unmedicated boys with ADHD had low skin conductance, which methylphenidate-treated boys did not show",
+  "finding": "Skin conductance level and responses were lower in 45 boys with ADHD without methylphenidate than in 22 controls; the 35 boys on methylphenidate never differed from controls; all groups rated and reacted normally to emotional pictures.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "24410179",
+   "doi": "10.3109/15622975.2013.829584",
+   "first_author": "Conzelmann A",
+   "year": 2014,
+   "journal": "World J Biol Psychiatry",
+   "paper_title": "Autonomic hypoactivity in boys with attention-deficit/hyperactivity disorder and the influence of methylphenidate.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24410179/"
+  },
+  "design": "cross_sectional",
+  "design_detail": "Cross-sectional comparison: 35 ADHD on MPH, 45 ADHD off MPH, 22 controls",
+  "population": {
+   "group": "boys with ADHD",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": 102,
+   "setting": "laboratory"
+  },
+  "domain": [
+   "neuropharmacology",
+   "arousal",
+   "treatment"
+  ],
+  "measure": "skin conductance level and response",
+  "comparison": "ADHD off MPH vs ADHD on MPH vs controls",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "lower_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Non-randomised, so medicated boys may differ (e.g. selection). The authors read it as supporting a cognitive-energetic hypoarousal account. N is sum of three groups.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "State-regulation deficit in ADHD was not changed by seven weeks of methylphenidate or clonidine",
+  "finding": "In a double-blind crossover trial, task performance (reaction time, errors) at fast, medium and slow event rates did not differ between placebo, methylphenidate and clonidine after 7 weeks; the authors concluded the state-regulation problem was resistant to both drugs.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "10188712",
+   "doi": "10.1017/s0021963098003424",
+   "first_author": "van der Meere J",
+   "year": 1999,
+   "journal": "J Child Psychol Psychiatry",
+   "paper_title": "The effect of methylphenidate and clonidine on response inhibition and state regulation in children with ADHD.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10188712/"
+  },
+  "design": "rct",
+  "design_detail": "Double-blind crossover trial with go/no-go task at three event rates",
+  "population": {
+   "group": "children with ADHD",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": null,
+   "setting": "laboratory"
+  },
+  "domain": [
+   "neuropharmacology",
+   "arousal",
+   "inhibition"
+  ],
+  "measure": "go/no-go performance across event rates",
+  "comparison": "methylphenidate vs clonidine vs placebo",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "no_difference"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "1999, sample size not in abstract; contradicts the idea that stimulants simply normalise arousal; counter-evidence needed from newer trials.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Adults with ADHD had lower locus coeruleus activity at rest, with no link to behaviour",
+  "finding": "In 27 adults with ADHD and 28 controls (high-resolution fMRI), LC activity during rest was lower in ADHD regardless of event rate; task performance did not differ; LC activity did not relate to behaviour, which the authors say raises doubt about a direct role for LC-noradrenaline in state-regulation deficits.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "41993143",
+   "doi": "10.1162/IMAG.a.1200",
+   "first_author": "Drescher LH",
+   "year": 2026,
+   "journal": "Imaging Neurosci (Camb)",
+   "paper_title": "An fMRI examination of the role of the Locus Coeruleus in state regulation in ADHD.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41993143/"
+  },
+  "design": "imaging",
+  "design_detail": "High-resolution fMRI of the locus coeruleus, 27 ADHD vs 28 controls",
+  "population": {
+   "group": "adults with ADHD",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 55,
+   "setting": "laboratory fMRI"
+  },
+  "domain": [
+   "neuropharmacology",
+   "arousal",
+   "attention"
+  ],
+  "measure": "locus coeruleus BOLD at rest and during events",
+  "comparison": "ADHD vs controls at three event rates",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "lower_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "N is the sum of both groups. Imaging of the LC is technically difficult. Supports 'general underarousal' but not a link to performance.",
+  "origin_file": "audit/theory/neuropharm.json"
+ },
+ {
+  "id": null,
+  "kind": "published_finding",
+  "title": "Stimulants worsen objective sleep in youth with ADHD: longer latency, lower efficiency, shorter sleep",
+  "finding": "Meta-analysis of 9 randomised studies (N=246) with objective sleep measures: stimulants lengthened sleep latency (adjusted effect 0.54), lowered sleep efficiency (-0.32) and shortened total sleep time (-0.59); effects were less evident with longer time on medication.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "26598454",
+   "doi": "10.1542/peds.2015-1708",
+   "first_author": "Kidwell KM",
+   "year": 2015,
+   "journal": "Pediatrics",
+   "paper_title": "Stimulant Medications and Sleep for Youth With ADHD: A Meta-analysis.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26598454/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "Meta-analysis of 9 articles, N=246",
+  "population": {
+   "group": "children and adolescents with ADHD",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": 246,
+   "setting": "randomised studies with PSG or actigraphy"
+  },
+  "domain": [
+   "neuropharmacology",
+   "sleep",
+   "arousal",
+   "treatment"
+  ],
+  "measure": "sleep latency, efficiency and total sleep time",
+  "comparison": "stimulant vs placebo",
+  "effect": {
+   "metric": "SMD",
+   "value": 0.54,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "worsens"
+  },
+  "overlap_pct": 78.7,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Value is the sleep-latency effect (positive = longer latency). Total sleep time effect -0.59 gives overlap about 77%. Shows stimulants are alerting in ADHD, and are therefore not neutral to sleep; whether poor sleep contributes to ADHD symptoms is not addressed.",
+  "origin_file": "audit/theory/neuropharm.json"
+ }
+]

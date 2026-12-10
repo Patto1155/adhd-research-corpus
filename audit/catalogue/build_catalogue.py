@@ -112,6 +112,16 @@ for n, r in enumerate(R, 1):
         r["source"]["journal"] = r["source"]["journal"] or m.get("source", "")
         r["verification"]["by"] = "script"
     if p and p in pages_by_pmid: r["cited_on_pages"] = sorted(set(r["cited_on_pages"]) | pages_by_pmid[p])
+# Attach hypothesis links (audit/theory/hypotheses.json; "OWN" = all own_analysis records)
+H = load(f"{A}/theory/hypotheses.json", [])
+for r in R:
+    for h in H:
+        for key in ("supports", "undercuts"):
+            if r["source"]["pmid"] in h[key] or (r["kind"] == "own_analysis" and "OWN" in h[key]):
+                if h["id"] not in r["hypotheses"][key]: r["hypotheses"][key].append(h["id"])
+have = {r["source"]["pmid"] for r in R}
+missing = sorted({p for h in H for k in ("supports", "undercuts") for p in h[k] if p != "OWN" and p not in have})
+if missing: print("hypothesis PMIDs not in catalogue:", missing)
 with open(f"{A}/catalogue/catalogue.jsonl", "w") as fh:
     for r in R: fh.write(json.dumps(r, ensure_ascii=False) + "\n")
 from collections import Counter
