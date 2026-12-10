@@ -2,7 +2,7 @@
 
 This is a working register for editors, not a reader page. It lists places where good sources disagree about a claim on this site, including evidence the pages do not yet cite. Each entry gives both sides, why they may differ, how the page currently handles it, and a next step. It was compiled in November 2026 by AI agents searching PubMed and Crossref; every PubMed ID was resolved against PubMed, but sources were read at abstract level and no clinician has reviewed the entries.
 
-Generated 2026-11-28 by `python3 tools/conflicts/build.py` from `research/conflicts/g*.json` (schema in [SCHEMA.md](conflicts/SCHEMA.md); merged data in [conflicts.json](conflicts/conflicts.json)).
+Generated 2026-12-10 by `python3 tools/conflicts/build.py` from `research/conflicts/g*.json` (schema in [SCHEMA.md](conflicts/SCHEMA.md); merged data in [conflicts.json](conflicts/conflicts.json)).
 
 ## At a glance
 

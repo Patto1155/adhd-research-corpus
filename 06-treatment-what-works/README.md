@@ -13,7 +13,7 @@ What ADHD treatments do, how well they work, what the safety data show, and what
 - [Neurofeedback, diet, supplements, exercise: do they help ADHD?](lifestyle-and-other-approaches.md): what is left once raters are blinded.
 
 <!-- corpus:folder-stats -->
-**In this folder:** 9 pages · 93 sources · 70% labelled Strong or Moderate · 23% Limited. [Compare the folders](../08-reading-this-well/the-evidence-at-a-glance.md#how-strong-is-the-evidence-folder-by-folder)
+**In this folder:** 9 pages · 117 sources · 71% labelled Strong or Moderate · 25% Limited. [Compare the folders](../08-reading-this-well/the-evidence-at-a-glance.md#how-strong-is-the-evidence-folder-by-folder)
 <!-- /corpus:folder-stats -->
 
 Previous: [05 What else often comes with ADHD?](../05-what-often-comes-with-it/README.md) · [Back to all worries](../README.md#find-your-worry) · Next: [07 ADHD and other people](../07-family-work-and-other-people/README.md)

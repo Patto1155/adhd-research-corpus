@@ -8,7 +8,7 @@ What genetics, brain imaging and brain chemistry show about ADHD, and why "is my
 - [Why is my ADHD so different from someone else's?](why-no-two-adhd-brains-are-alike.md): many routes to ADHD, and no single brain or test signature.
 
 <!-- corpus:folder-stats -->
-**In this folder:** 4 pages · 74 sources · 61% labelled Strong or Moderate · 20% Limited. [Compare the folders](../08-reading-this-well/the-evidence-at-a-glance.md#how-strong-is-the-evidence-folder-by-folder)
+**In this folder:** 4 pages · 85 sources · 66% labelled Strong or Moderate · 24% Limited. [Compare the folders](../08-reading-this-well/the-evidence-at-a-glance.md#how-strong-is-the-evidence-folder-by-folder)
 <!-- /corpus:folder-stats -->
 
 Previous: [01 Is ADHD real?](../01-is-this-real/README.md) · [Back to all worries](../README.md#find-your-worry) · Next: [03 Why do I think and feel this way?](../03-why-i-think-and-feel-this-way/README.md)

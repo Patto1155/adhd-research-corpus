@@ -1,0 +1,555 @@
+[
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "hormones-cycles-and-menopause-005",
+  "action": "cited_new",
+  "detail": "Cited Wynchank & Kooij 2026 (PMID 42018215), abstract states no RCTs specific to (peri)menopausal women"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "hormones-cycles-and-menopause-006",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as our reading; online sources not surveyed systematically"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "hormones-cycles-and-menopause-029",
+  "action": "reworded_hypothesis",
+  "detail": "Labelled as general limits of record studies, our reasoning"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "hormones-cycles-and-menopause-048",
+  "action": "cited_new",
+  "detail": "Cited Bangle 2026 meta-analysis (PMID 41066270); added 'we found none' wording for separation from ADHD"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "hormones-cycles-and-menopause-049",
+  "action": "reworded_hypothesis",
+  "detail": "Reworded to 'we found only a handful of studies' with [6],[7],[9]"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "hormones-cycles-and-menopause-050",
+  "action": "reworded_hypothesis",
+  "detail": "Reworded to our non-systematic search finding"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "hormones-cycles-and-menopause-051",
+  "action": "cited_existing",
+  "detail": "Cited [1],[3]"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "hormones-cycles-and-menopause-052",
+  "action": "reworded_hypothesis",
+  "detail": "Prefaced 'On the evidence above, we cannot yet say'"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "hormones-cycles-and-menopause-053",
+  "action": "skipped",
+  "detail": "Advice to see a prescriber; left as is"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md",
+  "issue_type": "consistency",
+  "issue_ref": "K023",
+  "action": "fixed_number",
+  "detail": "Expert review wording changed to 'argued/said'; systematic review's 'largely suggestive' quoted beside it"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 8 (now 9)",
+  "action": "relabelled",
+  "detail": "Expert review -> Limited, expert review"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md",
+  "issue_type": "candidates",
+  "issue_ref": "42617113",
+  "action": "integrated_candidate",
+  "detail": "Groenman 2026 PMDD survey with selection-bias warning (newer_update)"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md",
+  "issue_type": "candidates",
+  "issue_ref": "40528384",
+  "action": "integrated_candidate",
+  "detail": "Broughton 2025 PMDD survey (one adds_missing_topic)"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md",
+  "issue_type": "candidates",
+  "issue_ref": "42018215",
+  "action": "integrated_candidate",
+  "detail": "Wynchank & Kooij 2026 menopause pharmacotherapy review (newer_update)"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/hormones-cycles-and-menopause.md",
+  "issue_type": "candidates",
+  "issue_ref": "41067916",
+  "action": "skipped",
+  "detail": "Madsen postpartum registry: adds_missing_topic, optional; one added already"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-adhd-changes-over-life-011",
+  "action": "reworded_hypothesis",
+  "detail": "Replaced with definition-dependent summary; 85% is our subtraction from [1]; added Sibley 2017 (PMID 27642116)"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-adhd-changes-over-life-015",
+  "action": "cited_existing",
+  "detail": "Linked to older-adult review [9] as interpretation"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-adhd-changes-over-life-025",
+  "action": "reworded_hypothesis",
+  "detail": "Prefaced as our reading; cited [11],[3],[10]"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-adhd-changes-over-life-026",
+  "action": "cited_existing",
+  "detail": "Cited [2],[11] comparison"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-adhd-changes-over-life-027",
+  "action": "cited_new",
+  "detail": "Cited Dobrosavljevic 2022 (PMID 34924079) and Levine 2023 (PMID 37847497)"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-adhd-changes-over-life-028",
+  "action": "cited_new",
+  "detail": "Replaced with Sibley 2017 finding: parent report gives higher persistence"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-adhd-changes-over-life-029",
+  "action": "cited_new",
+  "detail": "Replaced with Osianlis 2026 survey (PMID 41330200): about 98% perceived worsening, scores similar"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-adhd-changes-over-life-030",
+  "action": "reworded_hypothesis",
+  "detail": "Reworded to 'we found almost no' with [9]"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-adhd-changes-over-life-031",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as hypothesis not tested"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-adhd-changes-over-life-032",
+  "action": "reworded_hypothesis",
+  "detail": "Marked 'in principle'; no direct comparison found"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-adhd-changes-over-life-033",
+  "action": "cited_new",
+  "detail": "Cited Jakobsdottir 2025 (PMID 40903825) and Chapman 2025 (PMID 40738484)"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-adhd-changes-over-life-034",
+  "action": "cited_existing",
+  "detail": "Cited [1],[8]"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-adhd-changes-over-life-035",
+  "action": "reworded_hypothesis",
+  "detail": "Kept as page's own reasoning, 'so they cannot say'; cited [4] for fluctuation"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "consistency",
+  "issue_ref": "K019",
+  "action": "fixed_number",
+  "detail": "'Half outgrow' replaced by definition-dependent statement: 15% strict / 65% with partial remission; 85% marked as our subtraction"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "consistency",
+  "issue_ref": "K018",
+  "action": "skipped",
+  "detail": "Page already labels 2.58% persistent vs 6.76% symptomatic correctly"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "consistency",
+  "issue_ref": "K020",
+  "action": "skipped",
+  "detail": "Suggested canonical None; both sides already presented as contested"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "candidates",
+  "issue_ref": "42365682",
+  "action": "integrated_candidate",
+  "detail": "van der Plas 2026 18-year follow-up (newer_update)"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "candidates",
+  "issue_ref": "37898142",
+  "action": "skipped",
+  "detail": "Optional adds_missing_topic; SIMBA relative age; page length limit"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "candidates",
+  "issue_ref": "42878194",
+  "action": "skipped",
+  "detail": "Optional adds_missing_topic; Leffa PRS (on stats page instead); page length limit"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+  "issue_type": "candidates",
+  "issue_ref": "38804256",
+  "action": "skipped",
+  "detail": "Optional adds_missing_topic; Libutzki somatic burden; page length limit"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "the-hard-statistics-in-context-028",
+  "action": "reworded_hypothesis",
+  "detail": "Now 'one possible explanation, not tested'"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "the-hard-statistics-in-context-042",
+  "action": "cited_existing",
+  "detail": "Cited [10]: Israeli study found mild evidence of reverse causation"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "the-hard-statistics-in-context-047",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as our reading; no study shows change alters outcomes"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "the-hard-statistics-in-context-056",
+  "action": "cited_existing",
+  "detail": "Linked to how-to-read-the-evidence page"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "the-hard-statistics-in-context-057",
+  "action": "reworded_hypothesis",
+  "detail": "Cited UK authors [4]; severity part marked as our inference"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "the-hard-statistics-in-context-058",
+  "action": "cited_existing",
+  "detail": "Cited [1],[4],[10],[11]"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "the-hard-statistics-in-context-059",
+  "action": "reworded_hypothesis",
+  "detail": "Softened to 'cannot fully separate'; cited [1],[11]; marked as our judgement"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "the-hard-statistics-in-context-062",
+  "action": "cited_existing",
+  "detail": "Cited [1],[4],[7],[10],[11]; general caution labelled"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "the-hard-statistics-in-context-064",
+  "action": "cited_existing",
+  "detail": "Cited [1],[8],[2],[9]; 'can change' marked as our reading"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "the-hard-statistics-in-context-065",
+  "action": "skipped",
+  "detail": "General statistical statement; left as is"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "issue_type": "consistency",
+  "issue_ref": "K001",
+  "action": "fixed_number",
+  "detail": "Abstract does not state measure for 12.7; stated lead-author split (12.7 healthy / 11.1 total) as unchecked, gave like-for-like pairs; chart alt text updated"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "issue_type": "consistency",
+  "issue_ref": "K022",
+  "action": "fixed_number",
+  "detail": "Added adjusted IRR 0.83 (about 17% lower) from abstract of PMID 40803836 beside raw 14.5 v 16.9 (about 14%, our calculation)"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "issue_type": "consistency",
+  "issue_ref": "K021",
+  "action": "skipped",
+  "detail": "Suggested canonical None; already consistent"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "issue_type": "consistency",
+  "issue_ref": "K024",
+  "action": "skipped",
+  "detail": "Suggested canonical None; already consistent"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "issue_type": "CHECK",
+  "issue_ref": "CHECK:2026 dementia meta-analysis cohorts",
+  "action": "resolved_check",
+  "detail": "Abstract (PMID 42352655) does not name studies; reworded as overlap unconfirmed, comment removed"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "issue_type": "candidates",
+  "issue_ref": "42878194",
+  "action": "integrated_candidate",
+  "detail": "Leffa 2026 polygenic risk and cognitive impairment (newer_update)"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "issue_type": "candidates",
+  "issue_ref": "31389973",
+  "action": "skipped",
+  "detail": "Optional (stronger_design/adds_missing_topic); page length"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "issue_type": "candidates",
+  "issue_ref": "37408455",
+  "action": "skipped",
+  "detail": "Optional (stronger_design/adds_missing_topic); page length"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+  "issue_type": "candidates",
+  "issue_ref": "42061731",
+  "action": "skipped",
+  "detail": "Optional (stronger_design/adds_missing_topic); page length"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-does-and-doesnt-cause-adhd-005",
+  "action": "cited_existing",
+  "detail": "Cited [2], authors' conclusion of familial confounding"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-does-and-doesnt-cause-adhd-006",
+  "action": "reworded_hypothesis",
+  "detail": "Reworded: finding is only about ADHD, not evidence of safety; unsupported 'harms other ways' claim removed"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-does-and-doesnt-cause-adhd-025",
+  "action": "reworded_hypothesis",
+  "detail": "Replaced news-report claim with 'we did not find an official update'"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-does-and-doesnt-cause-adhd-028",
+  "action": "cited_existing",
+  "detail": "Cited [15] (Harold), 'in this study'"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-does-and-doesnt-cause-adhd-031",
+  "action": "cited_new",
+  "detail": "Hoover & Milich 1994 (PMID 7963081)"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-does-and-doesnt-cause-adhd-032",
+  "action": "cited_new",
+  "detail": "Nigg 2012 (PMID 22176942), numbers from abstract"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-does-and-doesnt-cause-adhd-036",
+  "action": "reworded_hypothesis",
+  "detail": "Reworded as possibility, pointing to longitudinal review below"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-does-and-doesnt-cause-adhd-042",
+  "action": "cited_new",
+  "detail": "Popova 2016 (PMID 26777270) for FASD from prenatal alcohol exposure"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-does-and-doesnt-cause-adhd-047",
+  "action": "cited_new",
+  "detail": "Ernhart 1988 (PMID 3056071); null-bias step marked as would"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-does-and-doesnt-cause-adhd-055",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as our reading"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-does-and-doesnt-cause-adhd-060",
+  "action": "reworded_hypothesis",
+  "detail": "Paracetamol removed from blanket dismissal; now states most sibling studies null, review and FDA more cautious"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-does-and-doesnt-cause-adhd-061",
+  "action": "cited_existing",
+  "detail": "Cited [1]"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-does-and-doesnt-cause-adhd-062",
+  "action": "reworded_hypothesis",
+  "detail": "Reworded as separate question, linked to parenting page"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "consistency",
+  "issue_ref": "K002",
+  "action": "fixed_number",
+  "detail": "Closing paragraph now matches body: sibling data mostly null, one review and FDA dissent"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "D'Antonio 2026",
+  "action": "skipped",
+  "detail": "doi_not_in_pubmed; searched PubMed by title, not indexed"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "FDA notice",
+  "action": "skipped",
+  "detail": "non_pubmed_source"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 6",
+  "action": "relabelled",
+  "detail": "Commentary -> Limited, expert commentary"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 11 (now 14)",
+  "action": "relabelled",
+  "detail": "Regulatory notice -> Guideline, regulatory notice"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "CHECK",
+  "issue_ref": "CHECK:OR 0.95 / 17 of 43",
+  "action": "resolved_check",
+  "detail": "Not confirmable (not in PubMed); figures removed, result marked unconfirmed, ref relabelled Moderate; comment removed"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "candidates",
+  "issue_ref": "42371637",
+  "action": "integrated_candidate",
+  "detail": "Luo 2026 Hong Kong sibling cohort (newer_update)"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "candidates",
+  "issue_ref": "42773841",
+  "action": "integrated_candidate",
+  "detail": "Tayebi-Hillali 2026 umbrella review (newer_update)"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "candidates",
+  "issue_ref": "41801232",
+  "action": "integrated_candidate",
+  "detail": "Lee 2026 Taiwan cohort (newer_update)"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "candidates",
+  "issue_ref": "40209722",
+  "action": "integrated_candidate",
+  "detail": "Ye 2025 maternal diabetes meta-analysis (one adds_missing_topic)"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "candidates",
+  "issue_ref": "33069318",
+  "action": "skipped",
+  "detail": "Optional (stronger_design/adds_missing_topic); length and one-per-page limit"
+ },
+ {
+  "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
+  "issue_type": "candidates",
+  "issue_ref": "39153625",
+  "action": "skipped",
+  "detail": "Optional (stronger_design/adds_missing_topic); length and one-per-page limit"
+ }
+]

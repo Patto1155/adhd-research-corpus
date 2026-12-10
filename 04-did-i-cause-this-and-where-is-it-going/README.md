@@ -8,7 +8,7 @@ Where ADHD comes from, how it changes across a lifetime, and what the frightenin
 - [Will ADHD shorten my life? The hard statistics in context](the-hard-statistics-in-context.md): death rates, life expectancy, accidents, suicide and dementia, with absolute risks.
 
 <!-- corpus:folder-stats -->
-**In this folder:** 4 pages · 62 sources · 71% labelled Strong or Moderate · 18% Limited. [Compare the folders](../08-reading-this-well/the-evidence-at-a-glance.md#how-strong-is-the-evidence-folder-by-folder)
+**In this folder:** 4 pages · 82 sources · 67% labelled Strong or Moderate · 27% Limited. [Compare the folders](../08-reading-this-well/the-evidence-at-a-glance.md#how-strong-is-the-evidence-folder-by-folder)
 <!-- /corpus:folder-stats -->
 
 Previous: [03 Why do I think and feel this way?](../03-why-i-think-and-feel-this-way/README.md) · [Back to all worries](../README.md#find-your-worry) · Next: [05 What else often comes with ADHD?](../05-what-often-comes-with-it/README.md)

@@ -11,41 +11,41 @@ If you or someone else is in immediate danger, call your local emergency number.
 
 ### Australia
 
-- Emergency: 000
-- **Lifeline 13 11 14** (call), text 0477 13 11 14, or chat at lifeline.org.au. 24 hours.
+- Emergency: 000 [1]
+- **Lifeline 13 11 14** (call), text 0477 13 11 14, or chat at lifeline.org.au. 24 hours [1].
 
 ### United Kingdom
 
-- Emergency: 999, or go to A&E
-- **Samaritans 116 123**, free, 24 hours.
-- In England, **NHS 111** and choose the mental health option for urgent mental health help.
+- Emergency: 999, or go to A&E [2]
+- **Samaritans 116 123**, free, 24 hours [2].
+- In England, **NHS 111** and choose the mental health option for urgent mental health help [3].
 
 ### Ireland
 
 - Emergency: 112 or 999
-- **Samaritans 116 123**, free, 24 hours.
-- **Pieta 1800 247 247**, or text HELP to 51444 (standard text rates).
+- **Samaritans 116 123**, free, 24 hours [2].
+- **Pieta 1800 247 247**, or text HELP to 51444 (standard text rates) [4].
 
 ### United States
 
 - Emergency: 911
-- **988 Suicide & Crisis Lifeline**: call or text 988, or chat at 988lifeline.org.
+- **988 Suicide & Crisis Lifeline**: call or text 988, or chat at 988lifeline.org [5].
 
 ### Canada
 
 - Emergency: 911
-- **9-8-8 Suicide Crisis Helpline**: call or text 9-8-8, 24 hours, in English and French.
+- **9-8-8 Suicide Crisis Helpline**: call or text 9-8-8, 24 hours, in English and French [6].
 
 ### New Zealand
 
 - Emergency: 111
-- **1737 Need to talk?**: free call or text 1737, 24 hours.
+- **1737 Need to talk?**: free call or text 1737, 24 hours [7].
 
 ### Anywhere else
 
-[findahelpline.com](https://findahelpline.com) lists free, confidential helplines in more than 130 countries, searchable by country and topic. It is a directory, not an emergency service, so in immediate danger call your local emergency number first.
+[findahelpline.com](https://findahelpline.com) describes itself as listing free, confidential helplines in more than 130 countries, searchable by country and topic [8]. It is a directory, not an emergency service, so in immediate danger call your local emergency number first.
 
-These numbers were checked by web search in November 2026. Services change; if a number does not connect, use findahelpline.com or your local emergency number.
+These numbers were checked by web search in November 2026 (see Sources). Services change; if a number does not connect, use findahelpline.com or your local emergency number.
 
 ## What these pages can and cannot do
 
@@ -81,7 +81,9 @@ If reading them is hard, it is fine to stop and come back later, or to read them
 
 ## Who wrote this and how
 
-These pages were drafted with AI assistance, and separate AI checkers then tested the claims against the abstracts and PubMed or Crossref records of the cited sources, in three rounds, rarely against their full texts. They are not written by or for a clinical service, and no clinician has reviewed them. Errors can remain; the full account is in [where the information on these pages comes from](sources-and-guidelines.md#how-these-pages-were-written).
+These pages were drafted with AI assistance, and separate AI checkers then tested the claims against the abstracts and PubMed or Crossref records of the cited sources, in three rounds, rarely against their full texts.
+
+This is the maintainers' own account of the process and has not been audited by anyone outside the project. The pages are not written by or for a clinical service, and no clinician has reviewed them. Errors can remain; the full account is in [where the information on these pages comes from](sources-and-guidelines.md#how-these-pages-were-written).
 
 If you find an error, please open an issue on GitHub, as the [contributing guide](../.github/CONTRIBUTING.md) describes.
 
@@ -97,7 +99,7 @@ If you find an error, please open an issue on GitHub, as the [contributing guide
 
 ## Sources
 
-Crisis contacts were checked twice by web search on 24 November 2026: once against the service's own pages and once against an official government or health-service page.
+Crisis contacts were checked twice by web search on 24 November 2026: once against the service's own pages and once against an official government or health-service page. The emergency numbers for the United States, Canada and New Zealand (911, 911, 111) are the standard national numbers and were not separately sourced.
 
 1. Lifeline Australia. lifeline.org.au (13 11 14; text 0477 13 11 14, 24/7; online chat). Also listed by healthdirect (healthdirect.gov.au, "Mental health helplines"), which gives 000 for immediate danger, and the Australian Government Department of Health announcement that the text service runs 24/7.
 2. Samaritans. samaritans.org (116 123, free from UK and Irish landlines and mobiles, 24 hours). Also listed by NHS (nhs.uk, "Where to get urgent help for mental health") and HSE Ireland (hse.ie).

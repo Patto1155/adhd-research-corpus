@@ -1,0 +1,528 @@
+{
+ "uncited_claims": [
+  {
+   "id": "brain-structure-and-development-001",
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "text": "Large scan studies comparing people with and without ADHD find small average differences, not damage, mostly in children.",
+   "section_heading": "Short answer (blockquote)"
+  },
+  {
+   "id": "brain-structure-and-development-078",
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "text": "The AUROC runs from 0.5 (a coin toss) to 1.0 (perfect).",
+   "section_heading": "### No single region, and no diagnostic scan"
+  },
+  {
+   "id": "brain-structure-and-development-079",
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "text": "Because the groups overlap so heavily, a scan cannot tell whether an individual has ADHD.",
+   "section_heading": "### No single region, and no diagnostic scan"
+  },
+  {
+   "id": "brain-structure-and-development-084",
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "text": "The popular claim that people with ADHD are about 30% behind in 'executive age' has been attributed to talks by the psychologist Russell Barkley.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "brain-structure-and-development-085",
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "text": "At group level, ADHD is associated with small, mostly childhood differences in brain structure, not with damage or a missing part.",
+   "section_heading": "## What this means for you"
+  },
+  {
+   "id": "brain-structure-and-development-086",
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "text": "If you were diagnosed as an adult, the largest adult scan comparisons found no reliable differences in brain volume or cortex.",
+   "section_heading": "## What this means for you"
+  },
+  {
+   "id": "brain-structure-and-development-087",
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "text": "The white matter findings in adults are inconsistent.",
+   "section_heading": "## What this means for you"
+  },
+  {
+   "id": "dopamine-noradrenaline-and-myths-047",
+   "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+   "text": "The older 'dopamine genes' have only small effects.",
+   "section_heading": "### Medicines, dopamine and noradrenaline"
+  },
+  {
+   "id": "dopamine-noradrenaline-and-myths-052",
+   "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+   "text": "There is no validated blood, urine or scan test of a 'dopamine level' that can diagnose ADHD or guide treatment.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "dopamine-noradrenaline-and-myths-054",
+   "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+   "text": "Most activity and EEG data come from children, and most chemical scans from adults.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "dopamine-noradrenaline-and-myths-055",
+   "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+   "text": "Effective noradrenaline-focused medicines suggest noradrenaline matters a lot, but the relative contributions of the two chemicals are unknown.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "dopamine-noradrenaline-and-myths-056",
+   "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+   "text": "On average, brain circuits regulated by dopamine and noradrenaline tend to work somewhat differently in ADHD.",
+   "section_heading": "## What this means for you"
+  },
+  {
+   "id": "genes-and-inheritance-002",
+   "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+   "text": "A child of a parent with ADHD probably has a raised chance, not a certainty; no figure specific to parents was found.",
+   "section_heading": "Short answer (blockquote)"
+  },
+  {
+   "id": "genes-and-inheritance-005",
+   "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+   "text": "ADHD is caused by thousands of common genetic variants, each with a tiny effect, plus non-inherited factors.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "genes-and-inheritance-033",
+   "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+   "text": "High heritability is compatible with environment mattering a great deal for how ADHD plays out.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "genes-and-inheritance-034",
+   "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+   "text": "A polygenic score explains only a small share of who has ADHD and cannot tell an individual whether they, or their child, will develop it.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "genes-and-inheritance-036",
+   "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+   "text": "If you have ADHD, there is a reasonable chance a close relative does too, and your children have a higher chance than average.",
+   "section_heading": "## What this means for you"
+  },
+  {
+   "id": "genes-and-inheritance-037",
+   "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+   "text": "Most of the genetic risk is spread thinly across thousands of common variants that everyone carries in some combination.",
+   "section_heading": "## What this means for you"
+  },
+  {
+   "id": "genes-and-inheritance-038",
+   "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+   "text": "No genetic test can predict ADHD, and heritability says nothing about blame.",
+   "section_heading": "## What this means for you"
+  },
+  {
+   "id": "why-no-two-adhd-brains-are-alike-028",
+   "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+   "text": "For comparison, 50% is what a coin toss would achieve when the two groups are the same size.",
+   "section_heading": "### Why a brain scan cannot sort individuals"
+  },
+  {
+   "id": "why-no-two-adhd-brains-are-alike-037",
+   "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+   "text": "Most of this evidence comes from children.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "why-no-two-adhd-brains-are-alike-038",
+   "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+   "text": "A normal result on one test or scan does not rule ADHD out, and an unusual result does not rule it in.",
+   "section_heading": "## What this means for you"
+  },
+  {
+   "id": "why-no-two-adhd-brains-are-alike-039",
+   "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+   "text": "No single explanation is likely to describe a given person completely.",
+   "section_heading": "## What this means for you"
+  }
+ ],
+ "consistency": [
+  {
+   "id": "K025",
+   "type": "population_drift",
+   "topic": "Brain-scan effect-size scale (volume d=0.1-0.2 vs cortical 0.21 vs 0.3)",
+   "severity": "low",
+   "claims": [
+    {
+     "claim_id": "how-to-read-the-evidence-002",
+     "page": "08-reading-this-well/how-to-read-the-evidence.md",
+     "text": "Brain-region volumes in ADHD differ from controls by about d = 0.1 to 0.2."
+    },
+    {
+     "claim_id": "brain-structure-and-development-007",
+     "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+     "text": "All six listed effect sizes sit inside the conventional 'small' range, below 0.2."
+    },
+    {
+     "claim_id": "brain-structure-and-development-037",
+     "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+     "text": "Children with ADHD had slightly lower total cortical surface area, d = -0.21, meaning the groups overlap by about 92%."
+    },
+    {
+     "claim_id": "brain-structure-and-development-064",
+     "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+     "text": "The largest group difference in those tracts was d = -0.3, about 88% overlap (this page's calculation)."
+    }
+   ],
+   "note": "'About 0.1 to 0.2' and 'all six below 0.2' for subcortical volumes, yet cortical surface d=-0.21 and tract d=-0.3 appear on the same page; how-to-read-the-evidence generalises 0.1-0.2 to 'brain-region volumes'.",
+   "suggested_canonical": null
+  }
+ ],
+ "missing_pmids": [
+  {
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "line": "11. National Institute of Mental Health. Brain matures a few years late in ADHD, but follows normal pattern. Press release, 12 November 2007. nimh.nih.gov. — **Evidence: Expert commentary**, institutional summary of source 10; the lead author's caution was confirmed from search excerpts, not the ful",
+   "doi": null,
+   "pmid_from_doi": null,
+   "kind": "non_pubmed_source"
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "line": "26. National Institute for Health and Care Excellence. Attention deficit hyperactivity disorder: diagnosis and management (NG87). Published March 2018; last substantive update September 2019; minor change May 2025 (link to HealthTech guidance added); last reviewed July 2026. nice.org.uk/guidance/ng8",
+   "doi": null,
+   "pmid_from_doi": null,
+   "kind": "non_pubmed_source"
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "line": "27. American Psychiatric Association, Work Group on Neuroimaging Markers of Psychiatric Disorders (chair: First M). Consensus report of the APA Work Group on Neuroimaging Markers of Psychiatric Disorders. Resource document, approved by the APA Board of Trustees, July 2012. psychiatry.org. — **Eviden",
+   "doi": null,
+   "pmid_from_doi": null,
+   "kind": "non_pubmed_source"
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+   "line": "15. US Food and Drug Administration. De novo classification of the Neuropsychiatric EEG-Based ADHD Assessment Aid (NEBA) System, DEN110019. 2013. accessdata.fda.gov. — **Regulatory decision**, not an evidence summary. Confirmed from search-result summaries of the FDA record; the FDA site could not b",
+   "doi": null,
+   "pmid_from_doi": null,
+   "kind": "non_pubmed_source"
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+   "line": "1. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders*, 5th edition, text revision (DSM-5-TR). 2022. — **Evidence: Consensus definition**, not an evidence summary. The presentation names follow DSM-5-TR as cited elsewhere in these pages; the reason for the \"pres",
+   "doi": null,
+   "pmid_from_doi": null,
+   "kind": "non_pubmed_source"
+  }
+ ],
+ "citation_issues": [],
+ "one_sided_conflicts": [],
+ "nonstandard_labels": [
+  {
+   "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+   "ref": 1,
+   "label": "Consensus definition"
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+   "ref": 3,
+   "label": "Expert review"
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+   "ref": 4,
+   "label": "Expert review"
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+   "ref": 15,
+   "label": "Regulatory decision"
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "ref": 6,
+   "label": "Limited to moderate"
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "ref": 11,
+   "label": "Expert commentary"
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "ref": 14,
+   "label": "Limited to moderate"
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "ref": 17,
+   "label": "Limited to moderate"
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "ref": 27,
+   "label": "Expert consensus"
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "ref": 28,
+   "label": "Expert commentary"
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "ref": 29,
+   "label": "Expert commentary"
+  }
+ ],
+ "candidates": [
+  {
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "topic": "Stimulants and brain structure",
+   "pmid": "38409281",
+   "doi": "10.1038/s41386-024-01831-4",
+   "first_author": "Wu",
+   "year": 2024,
+   "title": "Stimulant medications in children with ADHD normalize the structure of brain regions associated with attention and reward.",
+   "journal": "Neuropsychopharmacology",
+   "design": "cross-sectional ABCD study, 273 medicated low-symptom, 1,002 unmedicated ADHD, 5,378 controls (ages 9-11)",
+   "key_finding": "Unmedicated ADHD showed lower right insula cortical thickness (d=0.340) and left nucleus accumbens volume versus controls, with no difference between medicated children and controls.",
+   "relation": "stronger_design",
+   "why": "Large sample on the medication-and-brain-structure question (C02-002), though cross-sectional.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "topic": "Stimulants and brain structure",
+   "pmid": "40527386",
+   "doi": "10.1016/j.pnpbp.2025.111429",
+   "first_author": "Chang",
+   "year": 2025,
+   "title": "Age-dependent effects of cumulative methylphenidate exposure on brain structure and symptom amelioration in youth with ADHD: A longitudinal MRI study.",
+   "journal": "Prog Neuropsychopharmacol Biol Psychiatry",
+   "design": "longitudinal MRI study of youth with ADHD and controls",
+   "key_finding": "Higher cumulative methylphenidate exposure was associated with greater frontal gray matter volume in early-exposure (baseline age under 12) but not late-exposure youth.",
+   "relation": "adds_missing_topic",
+   "why": "Longitudinal dose-related evidence with an age-dependent pattern.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "topic": "Developmental trajectories and the three-years-behind idea",
+   "pmid": "42503306",
+   "doi": "10.1111/pcn.70100",
+   "first_author": "Ishii-Takahashi",
+   "year": 2026,
+   "title": "Longitudinal MRI studies of children with attention-deficit/hyperactivity disorder: A systematic review.",
+   "journal": "Psychiatry Clin Neurosci",
+   "design": "systematic review of longitudinal MRI studies in children with ADHD, with meta-analysis of total grey matter change",
+   "key_finding": "Children with ADHD had a delayed peak in cortical thickness, surface area and gyrification, but meta-analysis showed no significant group difference in longitudinal change in total grey matter volume.",
+   "relation": "newer_update",
+   "why": "Newest synthesis of longitudinal trajectories relevant to the maturation-delay claim (C02-003).",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "topic": "Cortical thickness",
+   "pmid": "38433204",
+   "doi": "10.1186/s12916-024-03313-2",
+   "first_author": "You",
+   "year": 2024,
+   "title": "Common and distinct cortical thickness alterations in youth with autism spectrum disorder and attention-deficit/hyperactivity disorder.",
+   "journal": "BMC Med",
+   "design": "comparative meta-analysis, 10 ADHD datasets (383 individuals) and 12 ASD datasets",
+   "key_finding": "ADHD showed decreased cortical thickness in bilateral precentral gyri, right postcentral gyrus and right temporoparietal junction relative to controls.",
+   "relation": "adds_missing_topic",
+   "why": "Adds cortical thickness meta-analysis and overlap with autism.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+   "topic": "White matter",
+   "pmid": "37070806",
+   "doi": "10.1177/10870547231167499",
+   "first_author": "Cui",
+   "year": 2023,
+   "title": "Altered White Matter Integrity in ADHD Revealed by Meta-analysis of Tract-based Spatial Statistics.",
+   "journal": "J Atten Disord",
+   "design": "coordinate-based meta-analysis of TBSS diffusion studies",
+   "key_finding": "Consistent fractional anisotropy reduction in the splenium of the corpus callosum, with adults showing clusters in splenium and body.",
+   "relation": "newer_update",
+   "why": "Addresses whether white-matter differences are robust (C02-006).",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+   "topic": "How medicines act",
+   "pmid": "39098738",
+   "doi": "10.1016/j.neubiorev.2024.105841",
+   "first_author": "Parlatini",
+   "year": 2024,
+   "title": "From neurons to brain networks, pharmacodynamics of stimulant medication for ADHD.",
+   "journal": "Neurosci Biobehav Rev",
+   "design": "narrative review of nuclear medicine and MRI findings on stimulants",
+   "key_finding": "Stimulant modulation of dopamine and norepinephrine optimises task-related network engagement and reduces default mode network interference.",
+   "relation": "adds_missing_topic",
+   "why": "Mechanism review linking drug action to networks rather than a simple low-dopamine story.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+   "topic": "EEG theta/beta ratio",
+   "pmid": "38858282",
+   "doi": "10.1007/s10484-024-09649-y",
+   "first_author": "Boxum",
+   "year": 2025,
+   "title": "Challenging the Diagnostic Value of Theta/Beta Ratio: Insights From an EEG Subtyping Meta-Analytical Approach in ADHD.",
+   "journal": "Appl Psychophysiol Biofeedback",
+   "design": "EEG subtyping meta-analytic approach, 417 children (6-18 years)",
+   "key_finding": "Behavioral differences between EEG subgroups were non-significant and small (d between -0.212 and 0.218); authors conclude theta/beta ratio has no diagnostic value.",
+   "relation": "newer_update",
+   "why": "Recent evidence on the EEG marker question (C02-008).",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+   "topic": "Resting-state connectivity",
+   "pmid": "42412230",
+   "doi": "10.1007/s00787-026-03122-3",
+   "first_author": "Shi",
+   "year": 2026,
+   "title": "Altered intrinsic connectivity in default mode and somatomotor networks in children and adolescents with ADHD: a neuroimaging meta-analysis.",
+   "journal": "Eur Child Adolesc Psychiatry",
+   "design": "ALE meta-analysis of 36 studies (989 ADHD, 878 typically developing)",
+   "key_finding": "Seed-based analysis found reduced connectivity between default mode and dorsal attention networks and between somatomotor and ventral attention networks; non-seed analysis found none.",
+   "relation": "newer_update",
+   "why": "Newest connectivity meta-analysis relevant to C02-007.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+   "topic": "Resting-state connectivity by age",
+   "pmid": "36468409",
+   "doi": "10.1111/cns.14032",
+   "first_author": "Liu",
+   "year": 2023,
+   "title": "Different functional alteration in attention-deficit/hyperactivity disorder across developmental age groups: A meta-analysis and an independent validation of resting-state functional connectivity studies.",
+   "journal": "CNS Neurosci Ther",
+   "design": "ALE meta-analysis with independent validation dataset",
+   "key_finding": "No convergent results across all ages, but age-split analysis showed distinct hyper- and hypo-connectivity patterns in children versus adults.",
+   "relation": "adds_missing_topic",
+   "why": "Shows age moderates the resting-state pattern.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+   "topic": "Common-variant genetics",
+   "pmid": "40962958",
+   "doi": "10.1038/s41588-025-02295-y",
+   "first_author": "van",
+   "year": 2025,
+   "title": "Genome-wide association meta-analysis of childhood ADHD symptoms and diagnosis identifies new loci and potential effector genes.",
+   "journal": "Nat Genet",
+   "design": "GWAS meta-analysis of 290,134 symptom measures (70,953 individuals) combined with diagnosis GWAS",
+   "key_finding": "Combined analysis identified 39 independent loci, 17 of them new.",
+   "relation": "newer_update",
+   "why": "Latest ADHD GWAS indicating ADHD is the extreme end of a continuous liability.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+   "topic": "Polygenic scores and prediction",
+   "pmid": "35988304",
+   "doi": "10.1016/j.jpsychires.2022.07.032",
+   "first_author": "Green",
+   "year": 2022,
+   "title": "Examining the impact of ADHD polygenic risk scores on ADHD and associated outcomes: A systematic review and meta-analysis.",
+   "journal": "J Psychiatr Res",
+   "design": "systematic review (33 studies) and meta-analysis (16 studies)",
+   "key_finding": "Higher ADHD polygenic scores were associated with ADHD diagnosis (OR 1.37) and symptoms (beta 0.06).",
+   "relation": "adds_missing_topic",
+   "why": "Quantifies how weakly polygenic scores predict individuals.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+   "topic": "Genetics and rising diagnoses",
+   "pmid": "42268594",
+   "doi": "10.1001/jamapsychiatry.2026.1450",
+   "first_author": "LaBianca",
+   "year": 2026,
+   "title": "Changes in Genetic Contributions to ASD and ADHD by Year of Diagnosis.",
+   "journal": "JAMA Psychiatry",
+   "design": "Danish iPSYCH registry-genetic study, 20,111 ADHD diagnoses",
+   "key_finding": "Later year of ADHD diagnosis was associated with lower ADHD polygenic score (beta -0.06 SD per 10 years).",
+   "relation": "adds_missing_topic",
+   "why": "Links genetic liability to changing diagnostic practice.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+   "topic": "Neuroimaging subtypes",
+   "pmid": "41249125",
+   "doi": "10.1038/s41398-025-03662-3",
+   "first_author": "Chen",
+   "year": 2025,
+   "title": "Distinct neuroimaging subtypes of ADHD among adolescents based on semi-supervised learning.",
+   "journal": "Transl Psychiatry",
+   "design": "ABCD-based semi-supervised subtyping, 6,509 adolescents with external replication",
+   "key_finding": "Three cortical-thickness subtypes (under-developed, over-developed, mixed) differed in cognition, socioeconomic status and stimulant response.",
+   "relation": "adds_missing_topic",
+   "why": "Data-driven brain subtypes bearing on heterogeneity.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+   "topic": "Heterogeneity across diagnoses",
+   "pmid": "39839588",
+   "doi": "10.3389/frcha.2023.1171337",
+   "first_author": "Sadat-Nejad",
+   "year": 2023,
+   "title": "Investigating heterogeneity across autism, ADHD, and typical development using measures of cortical thickness, surface area, cortical/subcortical volume, and structural covariance.",
+   "journal": "Front Child Adolesc Psychiatry",
+   "design": "graph neural network clustering of 565 children (ADHD n=171, autism n=262, controls n=132)",
+   "key_finding": "Two large structural clusters differed in adaptive functioning, inattention, hyperactivity and IQ, cutting across diagnostic labels.",
+   "relation": "adds_missing_topic",
+   "why": "Shows brain-based clusters do not map neatly onto diagnoses.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+   "topic": "No single brain signature",
+   "pmid": "42563876",
+   "doi": "10.1002/cns3.20108",
+   "first_author": "Wall",
+   "year": 2025,
+   "title": "Coordinate Network Mapping of Focal Brain Volume Differences in ADHD Reveals Common Patterns That Lack Specificity: A Systematic Review.",
+   "journal": "Ann Child Neurol Soc",
+   "design": "systematic review with ALE and coordinate network mapping",
+   "key_finding": "No spatial convergence across studies; a reward and cingulo-opercular network emerged but could not be distinguished from other disorders and controls.",
+   "relation": "adds_missing_topic",
+   "why": "Supports the claim that imaging cannot pinpoint ADHD in individuals.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+   "topic": "EEG subtypes",
+   "pmid": "35760387",
+   "doi": "10.1016/j.neubiorev.2022.104752",
+   "first_author": "Slater",
+   "year": 2022,
+   "title": "Can electroencephalography (EEG) identify ADHD subtypes? A systematic review.",
+   "journal": "Neurosci Biobehav Rev",
+   "design": "systematic review of EEG studies",
+   "key_finding": "EEG diagnostic biomarkers are not yet supported, though alpha, beta and theta power and N2/P3 components show promise for distinguishing subtypes.",
+   "relation": "adds_missing_topic",
+   "why": "Evidence on EEG and heterogeneity.",
+   "group": "g01-02",
+   "verified": true
+  }
+ ]
+}

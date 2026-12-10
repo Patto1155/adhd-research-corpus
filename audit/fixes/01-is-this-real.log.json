@@ -1,0 +1,373 @@
+[
+ {
+  "page": "01-is-this-real/after-the-diagnosis.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "after-the-diagnosis-014",
+  "action": "cited_existing",
+  "detail": "Sample sizes 6 and 21 now cited to refs 3 and 7 and marked as our reading of those sources"
+ },
+ {
+  "page": "01-is-this-real/after-the-diagnosis.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "after-the-diagnosis-015",
+  "action": "reworded_hypothesis",
+  "detail": "Reworded as 'we did not find' a follow-up study, reflecting our search, not a proven gap"
+ },
+ {
+  "page": "01-is-this-real/after-the-diagnosis.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "after-the-diagnosis-016",
+  "action": "cited_existing",
+  "detail": "Cited to ref 5 (Masuch 2019, abstract confirms doubt about validity was the most perceived stereotype); inner-doubt link marked as untested possibility"
+ },
+ {
+  "page": "01-is-this-real/diagnosed-as-an-adult.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "diagnosed-as-an-adult-021",
+  "action": "cited_new",
+  "detail": "Added DSM-5-TR as ref 14 (non-PubMed consensus definition)"
+ },
+ {
+  "page": "01-is-this-real/how-diagnosis-works.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-diagnosis-works-005",
+  "action": "cited_new",
+  "detail": "Kessler 2005 ASRS (PMID 15841682) added; abstract read"
+ },
+ {
+  "page": "01-is-this-real/how-diagnosis-works.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-diagnosis-works-006",
+  "action": "cited_new",
+  "detail": "Dunlop 2018 (PMID 29596328): ASRS score rose with anxiety, PPV 21.4% in depression; sleep and stress marked as untested"
+ },
+ {
+  "page": "01-is-this-real/how-diagnosis-works.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-diagnosis-works-020",
+  "action": "cited_new",
+  "detail": "Breda 2020 (PMID 30968792): recall accuracy 55.4% at age 22"
+ },
+ {
+  "page": "01-is-this-real/what-adhd-is.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-adhd-is-001",
+  "action": "fixed_number",
+  "detail": "Reworded to roughly 6% with the 5.9% and 7.6%/5.6% figures already cited to refs 1 and 2"
+ },
+ {
+  "page": "01-is-this-real/what-adhd-is.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-adhd-is-011",
+  "action": "cited_new",
+  "detail": "Demontis 2023 (PMID 36702997): 27 loci; 'thousands of variants' now flagged as modelling-based estimate described on genetics page"
+ },
+ {
+  "page": "01-is-this-real/what-adhd-is.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-adhd-is-019",
+  "action": "reworded_hypothesis",
+  "detail": "Screening-questionnaire overestimate marked as our untested suggestion; method-dependence cited to ref 4"
+ },
+ {
+  "page": "01-is-this-real/women-and-girls.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "women-and-girls-016",
+  "action": "reworded_hypothesis",
+  "detail": "Framed as one explanation; cited boys' hyperactivity to refs 8 and 9 and referral bias to ref 11"
+ },
+ {
+  "page": "01-is-this-real/women-and-girls.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "women-and-girls-018",
+  "action": "cited_new",
+  "detail": "Added Jakobsdottir 2025 (PMID 40903825) and Chapman 2025 (PMID 40738484); abstracts read, figures from abstracts"
+ },
+ {
+  "page": "01-is-this-real/what-adhd-is.md",
+  "issue_type": "consistency",
+  "issue_ref": "K016",
+  "action": "fixed_number",
+  "detail": "Page now says roughly 6% (5.9% consensus; 7.6% ages 3-12, 5.6% ages 12-18). 5-8% on 07 children page is a cross-section fix"
+ },
+ {
+  "page": "01-is-this-real/how-diagnosis-works.md",
+  "issue_type": "consistency",
+  "issue_ref": "K017",
+  "action": "fixed_number",
+  "detail": "Stated that the 13% by age 12 is a share diagnosed, not prevalence; same for 10.2% on more-diagnoses page"
+ },
+ {
+  "page": "01-is-this-real/more-diagnoses-than-ever.md",
+  "issue_type": "consistency",
+  "issue_ref": "K017",
+  "action": "fixed_number",
+  "detail": "Stated parent-reported 10.2% is a share diagnosed, not comparable with prevalence figures"
+ },
+ {
+  "page": "01-is-this-real/diagnosed-as-an-adult.md",
+  "issue_type": "consistency",
+  "issue_ref": "K018",
+  "action": "skipped",
+  "detail": "Pages already label 2.6% persistent vs 6.8% symptomatic correctly; no change"
+ },
+ {
+  "page": "01-is-this-real/diagnosed-as-an-adult.md",
+  "issue_type": "consistency",
+  "issue_ref": "K019",
+  "action": "fixed_number",
+  "detail": "Clarified Pelotas 78% is a symptom trajectory, not full-criteria count, so not comparable with 15%/65%"
+ },
+ {
+  "page": "01-is-this-real/diagnosed-as-an-adult.md",
+  "issue_type": "consistency",
+  "issue_ref": "K020",
+  "action": "skipped",
+  "detail": "Late-onset already presented as contested with both sides; no change"
+ },
+ {
+  "page": "01-is-this-real/women-and-girls.md",
+  "issue_type": "consistency",
+  "issue_ref": "K021",
+  "action": "fixed_number",
+  "detail": "Added whole-cohort 2.07 and 1.50 after exclusions beside the 2.85/1.27 sex-specific figures (confirmed from abstract); how-to-read-the-evidence fix is another section"
+ },
+ {
+  "page": "01-is-this-real/after-the-diagnosis.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "25884685",
+  "action": "added_pmid",
+  "detail": "ref 3: esummary title matched; PMID added"
+ },
+ {
+  "page": "01-is-this-real/after-the-diagnosis.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "30374709",
+  "action": "added_pmid",
+  "detail": "ref 7: esummary title matched; PMID added"
+ },
+ {
+  "page": "01-is-this-real/after-the-diagnosis.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "33984295",
+  "action": "added_pmid",
+  "detail": "ref 8: esummary title matched; PMID added"
+ },
+ {
+  "page": "01-is-this-real/after-the-diagnosis.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "33334235",
+  "action": "added_pmid",
+  "detail": "ref 10: esummary title matched; PMID added"
+ },
+ {
+  "page": "01-is-this-real/after-the-diagnosis.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "33855872",
+  "action": "added_pmid",
+  "detail": "ref 11: esummary title matched; PMID added"
+ },
+ {
+  "page": "01-is-this-real/diagnosed-as-an-adult.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "30453134",
+  "action": "added_pmid",
+  "detail": "ref 2: esummary title matched; PMID added"
+ },
+ {
+  "page": "01-is-this-real/what-adhd-is.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "26386541",
+  "action": "added_pmid",
+  "detail": "ref 5: esummary title matched; PMID added"
+ },
+ {
+  "page": "01-is-this-real/what-adhd-is.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "33984295",
+  "action": "added_pmid",
+  "detail": "ref 8: esummary title matched; PMID added"
+ },
+ {
+  "page": "01-is-this-real/women-and-girls.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "25998281",
+  "action": "added_pmid",
+  "detail": "ref 2: esummary title matched; PMID added"
+ },
+ {
+  "page": "01-is-this-real/after-the-diagnosis.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "doi_not_in_pubmed (Urquhart 2025)",
+  "action": "skipped",
+  "detail": "DOI not in PubMed; left"
+ },
+ {
+  "page": "01-is-this-real/how-diagnosis-works.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "DSM-5-TR / NICE NG87",
+  "action": "skipped",
+  "detail": "Non-PubMed sources; left"
+ },
+ {
+  "page": "01-is-this-real/what-adhd-is.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "DSM-5-TR",
+  "action": "skipped",
+  "detail": "Non-PubMed source; left"
+ },
+ {
+  "page": "01-is-this-real/diagnosed-as-an-adult.md",
+  "issue_type": "citation_issues",
+  "issue_ref": "30453134",
+  "action": "fixed_number",
+  "detail": "Replaced bracketed title with exact PubMed title for Kooij 2019 (found while adding PMID)"
+ },
+ {
+  "page": "01-is-this-real/women-and-girls.md",
+  "issue_type": "citation_issues",
+  "issue_ref": "32787804",
+  "action": "fixed_number",
+  "detail": "Ref 10 title replaced with exact PubMed title ('Females with ADHD: An expert consensus statement...')"
+ },
+ {
+  "page": "01-is-this-real/women-and-girls.md",
+  "issue_type": "one_sided_conflicts",
+  "issue_ref": "C01-007",
+  "action": "added_side",
+  "detail": "Added Pelotas female-predominant young-adult ADHD (Caye 2016) and Welsh 1.9:1 adult ratio"
+ },
+ {
+  "page": "01-is-this-real/diagnosed-as-an-adult.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 2",
+  "action": "relabelled",
+  "detail": "'Expert consensus' -> Limited, specific type kept in note"
+ },
+ {
+  "page": "01-is-this-real/women-and-girls.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 10",
+  "action": "relabelled",
+  "detail": "'Expert consensus' -> Limited, specific type kept in note"
+ },
+ {
+  "page": "01-is-this-real/what-adhd-is.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 7",
+  "action": "relabelled",
+  "detail": "'Consensus definition' -> Guideline, specific type kept in note"
+ },
+ {
+  "page": "01-is-this-real/how-diagnosis-works.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 1",
+  "action": "relabelled",
+  "detail": "'Consensus definition' -> Guideline, specific type kept in note"
+ },
+ {
+  "page": "01-is-this-real/how-diagnosis-works.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 2",
+  "action": "relabelled",
+  "detail": "'Expert commentary' -> Limited, specific type kept in note"
+ },
+ {
+  "page": "01-is-this-real/diagnosed-as-an-adult.md",
+  "issue_type": "candidates",
+  "issue_ref": "40287009",
+  "action": "integrated_candidate",
+  "detail": "van der Plas 2026 meta-analysis (newer_update); abstract read; interpretation of stimulant link marked as ours"
+ },
+ {
+  "page": "01-is-this-real/diagnosed-as-an-adult.md",
+  "issue_type": "candidates",
+  "issue_ref": "37708807",
+  "action": "skipped",
+  "detail": "stronger_design only; not required"
+ },
+ {
+  "page": "01-is-this-real/diagnosed-as-an-adult.md",
+  "issue_type": "candidates",
+  "issue_ref": "37898142",
+  "action": "skipped",
+  "detail": "adds_missing_topic; not required, length cap"
+ },
+ {
+  "page": "01-is-this-real/more-diagnoses-than-ever.md",
+  "issue_type": "candidates",
+  "issue_ref": "39381949",
+  "action": "integrated_candidate",
+  "detail": "Popit 2024 (newer_update): prevalence by study type"
+ },
+ {
+  "page": "01-is-this-real/more-diagnoses-than-ever.md",
+  "issue_type": "candidates",
+  "issue_ref": "42268594",
+  "action": "integrated_candidate",
+  "detail": "LaBianca 2026 (optional adds_missing_topic): genetic score by diagnosis year, flagged as indirect"
+ },
+ {
+  "page": "01-is-this-real/more-diagnoses-than-ever.md",
+  "issue_type": "candidates",
+  "issue_ref": "37495084",
+  "action": "skipped",
+  "detail": "stronger_design only; not required"
+ },
+ {
+  "page": "01-is-this-real/how-diagnosis-works.md",
+  "issue_type": "candidates",
+  "issue_ref": "41385457",
+  "action": "integrated_candidate",
+  "detail": "Glenn 2026 (newer_update) ethnic prevalence meta-analysis"
+ },
+ {
+  "page": "01-is-this-real/how-diagnosis-works.md",
+  "issue_type": "candidates",
+  "issue_ref": "34958872",
+  "action": "integrated_candidate",
+  "detail": "Mulraney 2022 (optional adds_missing_topic), also supports screener claim"
+ },
+ {
+  "page": "01-is-this-real/how-diagnosis-works.md",
+  "issue_type": "candidates",
+  "issue_ref": "38523599",
+  "action": "skipped",
+  "detail": "stronger_design only; length cap"
+ },
+ {
+  "page": "01-is-this-real/how-diagnosis-works.md",
+  "issue_type": "candidates",
+  "issue_ref": "37254562",
+  "action": "skipped",
+  "detail": "adds_missing_topic; only one optional per page"
+ },
+ {
+  "page": "01-is-this-real/women-and-girls.md",
+  "issue_type": "candidates",
+  "issue_ref": "39952337",
+  "action": "integrated_candidate",
+  "detail": "Williams 2025 (newer_update) item-level presentation"
+ },
+ {
+  "page": "01-is-this-real/women-and-girls.md",
+  "issue_type": "candidates",
+  "issue_ref": "38340761",
+  "action": "integrated_candidate",
+  "detail": "Martin 2024 Lancet Psychiatry (newer_update) reasons for later diagnosis"
+ },
+ {
+  "page": "01-is-this-real/women-and-girls.md",
+  "issue_type": "candidates",
+  "issue_ref": "38864317",
+  "action": "integrated_candidate",
+  "detail": "Martin 2024 Wales records (stronger_design) used for C01-007 and overshadowing"
+ },
+ {
+  "page": "01-is-this-real/women-and-girls.md",
+  "issue_type": "candidates",
+  "issue_ref": "36995125",
+  "action": "skipped",
+  "detail": "adds_missing_topic; not required"
+ }
+]

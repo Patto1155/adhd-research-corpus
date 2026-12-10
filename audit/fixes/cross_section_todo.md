@@ -1,0 +1,14 @@
+- 08 how-to-read-the-evidence: brain volume d "0.1 to 0.2" -> 0.1-0.2 deep volumes, 0.21 cortical surface area, up to 0.3 white matter (from 02 agent)
+- 07 adhd-in-children-and-teenagers (K016): uncited "5-8%" -> about 6% (5.9%, PMID 33549739; 5.6-7.6% by age band), cite
+- 08 how-to-read-the-evidence (K021): 2.07 mortality ratio -> note 1.50 after excluding conduct/substance disorders; 2.85 women, 1.27 men
+- 04 how-adhd-changes-over-life (K019): "half outgrow" set against strict 15% figure
+- 08 myths-and-corrections claim 015: 12.7 vs 8.4 mixes measures -> like-for-like (12.7 vs 9.5 healthy, or 11.1 vs 8.4 total; 11.1 not in abstract)
+- 06 what-registries-show claim 014: use adjusted rate ratio 0.83 (~17% lower), not raw 14.5 vs 16.9
+- CHART: assets/charts/04/life-expectancy-counted-vs-modelled.svg must not show 12.7 and 8.4 as same measure (alt text updated only)
+- 03 emotions-and-rejection: label 0.8 as Moukhtarian 9-trial figure; Ostinelli ~0.6 (03 agent says done partly - verify)
+- 03 sleep-and-the-body-clock: "may increase" for MPH & sleep problems (Cochrane RR 1.23) - verify vs 03 agent's RR 1.60 edit
+- 07 children-and-medication: add later MTA 4.1 cm and 3.3 cm height figures alongside 2.5 cm
+- 08 how-to-read-the-evidence: mention 2023 Cochrane omega-3 null (SMD -0.08)
+- 05 physical-health, 07 children-and-medication: qualify "lower injury risk" (first injuries IRR 0.98)
+- 04 what-does-and-doesnt-cause-adhd + 07 adhd-in-children-and-teenagers (K002): soften "does not support paracetamol as a cause" lines to match body (verify 04 agent)
+- LAST: python3 tools/charts/corpus.py to refresh the-evidence-at-a-glance counts; also regen conflicts register

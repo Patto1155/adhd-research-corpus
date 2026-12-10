@@ -1,6 +1,6 @@
 # ADHD terms explained: what do the technical words mean?
 
-> **Short answer:** This is an A to Z list of the 135 technical terms used on these pages, each explained in one to three sentences, with a link to the page where it matters most. Pages define a term the first time they use it; this list is for when you have forgotten or want to check.
+> **Short answer:** This is an A to Z list of the 135 technical terms used on these pages (our count), each explained in one to three sentences, with a link to the page where it matters most. Pages define a term the first time they use it; this list is for when you have forgotten or want to check.
 
 For the ideas behind effect sizes, heritability and risk, with worked examples, see [Reading ADHD research: what do the numbers really mean?](how-to-read-the-evidence.md) The definitions here follow the wording the pages themselves use.
 
@@ -14,7 +14,7 @@ Jump to a letter: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f)
 
 **ADHD (attention deficit hyperactivity disorder).** A neurodevelopmental condition defined by persistent inattention and/or hyperactivity and impulsivity that start in childhood and cause problems in daily life. "ADD" is an older name, now covered by the mainly inattentive presentation. → [What is ADHD, actually?](../01-is-this-real/what-adhd-is.md)
 
-**ADHD-RS (ADHD Rating Scale).** A standard questionnaire scoring the 18 ADHD symptoms, from 0 to 72 points, used in many medication trials to measure change. → [How well does ADHD medication work?](../06-treatment-what-works/how-well-medication-works.md)
+**ADHD-RS (ADHD Rating Scale).** A standard symptom questionnaire used in medication trials to measure change. The Cochrane review of methylphenidate in children describes its range as 0 to 72 points [1]. → [How well does ADHD medication work?](../06-treatment-what-works/how-well-medication-works.md)
 
 **Adjusted.** A result is adjusted when the analysis has statistically accounted for other factors, such as age or sex, that could explain the link. Adjustment only covers the factors that were measured. → [Reading ADHD research: what do the numbers really mean?](how-to-read-the-evidence.md)
 
@@ -22,9 +22,9 @@ Jump to a letter: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f)
 
 **Amphetamines.** A family of stimulant medicines (including dexamfetamine and lisdexamfetamine) that block the transporters for dopamine and noradrenaline and also push extra of both out of nerve cells. → [How do ADHD medicines work?](../06-treatment-what-works/how-adhd-medicines-work.md)
 
-**Amygdala.** A small structure deep in each side of the brain, involved in emotion. In the largest scan study it was very slightly smaller on average in ADHD (effect size −0.19), with about 92% overlap between groups. → [Does ADHD mean my brain is damaged or "three years behind"?](../02-whats-happening-in-my-brain/brain-structure-and-development.md)
+**Amygdala.** A small structure deep in each side of the brain, involved in emotion. In the largest scan study it was very slightly smaller on average in ADHD (effect size −0.19) [2], which means about 92% overlap between groups (our calculation). → [Does ADHD mean my brain is damaged or "three years behind"?](../02-whats-happening-in-my-brain/brain-structure-and-development.md)
 
-**ASRS (Adult ADHD Self-Report Scale).** A short questionnaire, in its screening form six questions, used to flag adults who may have ADHD. A high score suggests an assessment is worthwhile; it is not a diagnosis. → [How is ADHD diagnosed, and why is there no test?](../01-is-this-real/how-diagnosis-works.md)
+**ASRS (Adult ADHD Self-Report Scale).** A short questionnaire, in its screening form six questions chosen from the full 18, used to flag adults who may have ADHD [3]. A high score suggests an assessment is worthwhile; it is not a diagnosis. → [How is ADHD diagnosed, and why is there no test?](../01-is-this-real/how-diagnosis-works.md)
 
 **Association.** Two things occurring together more often than chance would predict. An association does not show that one causes the other. → [Reading ADHD research: what do the numbers really mean?](how-to-read-the-evidence.md)
 
@@ -54,7 +54,7 @@ Jump to a letter: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f)
 
 **Classifier.** A machine-learning program trained to sort people into groups, such as "ADHD" and "no ADHD", from scans or other data. Classifiers tested on separate data have worked less well than early studies claimed. → [Does ADHD mean my brain is damaged or "three years behind"?](../02-whats-happening-in-my-brain/brain-structure-and-development.md)
 
-**Cochrane review.** A systematic review produced under the methods of Cochrane, an international research network known for strict appraisal of trial quality. Its reviews sometimes rate evidence lower than other groups do. → [How well does ADHD medication work?](../06-treatment-what-works/how-well-medication-works.md)
+**Cochrane review.** A systematic review produced under the methods of Cochrane, an international research network known for strict appraisal of trial quality. Its reviews sometimes rate evidence lower than other groups do: the Cochrane review of methylphenidate in children rated the certainty of its main outcomes very low [1], while the 2025 BMJ umbrella review rated the evidence for methylphenidate in children as moderate or high certainty [4]. → [How well does ADHD medication work?](../06-treatment-what-works/how-well-medication-works.md)
 
 **Cognitive behavioural therapy (CBT).** A structured talking therapy that works on thoughts, habits and practical skills. Adapted versions for adult ADHD focus on organisation, planning and procrastination. → [Therapy, coaching and skills training: do they work for ADHD?](../06-treatment-what-works/therapy-and-skills.md)
 
@@ -72,7 +72,7 @@ Jump to a letter: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f)
 
 **Co-occurring condition (comorbidity).** A second condition present at the same time, such as anxiety alongside ADHD. → [Anxiety and depression with ADHD: why are they so common?](../05-what-often-comes-with-it/anxiety-and-depression.md)
 
-**Copy number variant (CNV).** A large, rare deletion or duplication of a stretch of DNA. CNVs are about twice as common in children with ADHD, but are found in only a minority. → [Is ADHD genetic, and will my children have it?](../02-whats-happening-in-my-brain/genes-and-inheritance.md)
+**Copy number variant (CNV).** A large, rare deletion or duplication of a stretch of DNA. In one study, CNVs were about twice as common in children with ADHD (0.156 against 0.075 per person; 366 children with ADHD, 1,047 without) [5]. Only a minority of children carry one: 57 CNVs among 366 children means at most about 16% (our calculation). → [Is ADHD genetic, and will my children have it?](../02-whats-happening-in-my-brain/genes-and-inheritance.md)
 
 **Cortex.** The brain's thin, folded outer layer, involved in thinking, planning and perception. Studies measure its thickness and surface area. → [Does ADHD mean my brain is damaged or "three years behind"?](../02-whats-happening-in-my-brain/brain-structure-and-development.md)
 
@@ -88,7 +88,7 @@ Jump to a letter: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f)
 
 **Delay aversion.** A strong dislike of waiting. In the dual pathway model it is one of two partly separate routes into ADHD. → [Time and waiting in ADHD: why do I lose track and hate waiting?](../03-why-i-think-and-feel-this-way/time-waiting-and-rewards.md)
 
-**Delay discounting.** The tendency to value a reward less the longer you have to wait for it. People with ADHD discount delayed rewards more steeply, on average. → [Time and waiting in ADHD: why do I lose track and hate waiting?](../03-why-i-think-and-feel-this-way/time-waiting-and-rewards.md)
+**Delay discounting.** The tendency to value a reward less the longer you have to wait for it. People with ADHD discount delayed rewards more steeply, on average: a meta-analysis of 21 studies found a medium-sized difference (*d* = 0.43) [6]. → [Time and waiting in ADHD: why do I lose track and hate waiting?](../03-why-i-think-and-feel-this-way/time-waiting-and-rewards.md)
 
 **Diagnostic criteria.** The agreed list of symptoms, duration, age of onset and impairment that must be met for a diagnosis, set out in the DSM and ICD. → [How is ADHD diagnosed, and why is there no test?](../01-is-this-real/how-diagnosis-works.md)
 
@@ -98,9 +98,9 @@ Jump to a letter: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f)
 
 **DLMO (dim-light melatonin onset).** The time in the evening when the body starts releasing the hormone melatonin under dim light. It is the standard laboratory marker of body-clock timing, and it is later on average in ADHD. → [Sleep and ADHD: why can't I fall asleep, and is sleep the cause?](../03-why-i-think-and-feel-this-way/sleep-and-the-body-clock.md)
 
-**Dopamine.** A brain chemical messenger involved in motivation, reward, movement and attention. It is one of the main targets of ADHD medicines, but "ADHD is low dopamine" is not an established fact. → [Is ADHD caused by low dopamine?](../02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md)
+**Dopamine.** A brain chemical messenger involved in motivation, reward, movement and attention. It is one of the main targets of ADHD medicines, but "ADHD is low dopamine" is not an established fact. Scan studies have given mixed results: one PET study of 53 unmedicated adults found lower dopamine-system binding in a reward pathway [7], while a meta-analysis found that dopamine transporter levels depended on earlier stimulant exposure [8]. → [Is ADHD caused by low dopamine?](../02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md)
 
-**DSM-5-TR.** The *Diagnostic and Statistical Manual of Mental Disorders*, 5th edition, text revision (2022), published by the American Psychiatric Association. It is used for diagnosis in the US, Australia and many other places. → [How is ADHD diagnosed, and why is there no test?](../01-is-this-real/how-diagnosis-works.md)
+**DSM-5-TR.** The *Diagnostic and Statistical Manual of Mental Disorders*, 5th edition, text revision (2022), published by the American Psychiatric Association [9]. It is used for diagnosis in the US, Australia and many other places. → [How is ADHD diagnosed, and why is there no test?](../01-is-this-real/how-diagnosis-works.md)
 
 **Dual pathway model.** A theory that at least two partly separate routes lead to ADHD: one through executive difficulties and one through motivation, especially delay aversion. It is a theoretical model, not a tested finding. → [Why is my ADHD so different from someone else's?](../02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md)
 
@@ -108,13 +108,13 @@ Jump to a letter: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f)
 
 **EEG and QEEG.** EEG (electroencephalography) records the brain's electrical waves through the scalp; QEEG (quantitative EEG) converts them into numbers. Neither can diagnose ADHD. → [Is ADHD caused by low dopamine?](../02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md)
 
-**Effect size.** A measure of how big a difference is between groups, in units of how spread out people are (standard deviations). Common versions are Cohen's *d*, Hedges' *g* and the standardised mean difference (SMD); by convention 0.2 is small, 0.5 medium and 0.8 large. → [Reading ADHD research: what do the numbers really mean?](how-to-read-the-evidence.md)
+**Effect size.** A measure of how big a difference is between groups, in units of how spread out people are (standard deviations). Common versions are Cohen's *d*, Hedges' *g* and the standardised mean difference (SMD); by a rule-of-thumb convention (not a finding), 0.2 is small, 0.5 medium and 0.8 large. → [Reading ADHD research: what do the numbers really mean?](how-to-read-the-evidence.md)
 
 **Emotional blunting.** Feeling flatter or less emotional than usual. How often it happens on ADHD medication in adults has not been measured. → [Will ADHD medication change my personality or make me a zombie?](../06-treatment-what-works/will-medication-change-me.md)
 
-**Emotional lability.** Rapid, intense shifts of mood. On average ADHD medicines reduce it in adults, by about half as much as they reduce core symptoms. → [Emotions and rejection in ADHD: why do they hit so hard?](../03-why-i-think-and-feel-this-way/emotions-and-rejection.md)
+**Emotional lability.** Rapid, intense shifts of mood. On average stimulants and atomoxetine reduce it in adults, but by about half as much as they reduce core symptoms (effect sizes −0.41 against −0.8 in nine trials) [10]. → [Emotions and rejection in ADHD: why do they hit so hard?](../03-why-i-think-and-feel-this-way/emotions-and-rejection.md)
 
-**Emotion dysregulation.** Difficulty controlling how quickly, how strongly and for how long emotions are felt and expressed. It is common in ADHD but is not part of the diagnostic criteria. → [Emotions and rejection in ADHD: why do they hit so hard?](../03-why-i-think-and-feel-this-way/emotions-and-rejection.md)
+**Emotion dysregulation.** Difficulty controlling how quickly, how strongly and for how long emotions are felt and expressed. It is common in ADHD [11], but it is not among the DSM-5-TR symptoms [9], although some researchers argue it should be treated as a core feature. → [Emotions and rejection in ADHD: why do they hit so hard?](../03-why-i-think-and-feel-this-way/emotions-and-rejection.md)
 
 **ENIGMA.** An international consortium that pools brain scans from many research sites to get large samples. Its ADHD working group produced the main studies on brain volume. → [Does ADHD mean my brain is damaged or "three years behind"?](../02-whats-happening-in-my-brain/brain-structure-and-development.md)
 
@@ -176,7 +176,7 @@ Jump to a letter: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f)
 
 **Meta-analysis.** A statistical method that combines the results of many studies on the same question into one overall estimate. A meta-analysis of small, unblinded trials is still small and unblinded. → [Reading ADHD research: what do the numbers really mean?](how-to-read-the-evidence.md)
 
-**Meta-regression.** A meta-analysis that tests whether study features, such as year or method, explain differences between results. It showed that ADHD prevalence in children has not risen once methods are standardised. → [Why are ADHD diagnoses rising, and is it a fad?](../01-is-this-real/more-diagnoses-than-ever.md)
+**Meta-regression.** A meta-analysis that tests whether study features, such as year or method, explain differences between results. In one such analysis, ADHD prevalence in children showed no increase over three decades when standardised diagnostic methods were used [12]. → [Why are ADHD diagnoses rising, and is it a fad?](../01-is-this-real/more-diagnoses-than-ever.md)
 
 **Methylphenidate.** A stimulant medicine that blocks the dopamine and noradrenaline transporters, so these messengers stay active for longer. It is sold under brand names such as Ritalin and Concerta. → [How do ADHD medicines work?](../06-treatment-what-works/how-adhd-medicines-work.md)
 
@@ -186,7 +186,7 @@ Jump to a letter: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f)
 
 **MRI (magnetic resonance imaging).** A scanner that uses magnetic fields, not radiation, to take pictures of the brain's size, shape and wiring. Structural MRI measures anatomy; fMRI measures activity. → [Does ADHD mean my brain is damaged or "three years behind"?](../02-whats-happening-in-my-brain/brain-structure-and-development.md)
 
-**MTA study.** The US Multimodal Treatment Study, which randomly assigned 579 children with ADHD to different treatments for 14 months and then followed them into adulthood. Later follow-up papers report on slightly different numbers of children, such as 558. → [ADHD medication for children: is it safe and worthwhile?](../07-family-work-and-other-people/children-and-medication.md)
+**MTA study.** The US Multimodal Treatment Study, which assigned 579 children with ADHD to different treatments for 14 months [13], and then followed them for years. Later follow-up papers report slightly different numbers of children, such as 558 in a remission analysis [14]. → [ADHD medication for children: is it safe and worthwhile?](../07-family-work-and-other-people/children-and-medication.md)
 
 ## N
 
@@ -200,7 +200,7 @@ Jump to a letter: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f)
 
 **Neurodiversity.** The view that ADHD and similar conditions are natural variation in how brains work, rather than only disorders. It can sit alongside a clinical view. → [Just diagnosed with ADHD: why do I feel relieved, sad and doubtful?](../01-is-this-real/after-the-diagnosis.md)
 
-**Neurofeedback.** A training method in which people watch a live display of their brain activity and try to change it. Blinded trials have not shown it reduces ADHD symptoms. → [Neurofeedback, diet, supplements, exercise: do they help ADHD?](../06-treatment-what-works/lifestyle-and-other-approaches.md)
+**Neurofeedback.** A training method in which people watch a live display of their brain activity and try to change it. In a 2025 meta-analysis of 38 trials, ratings by people probably unaware of who got the treatment showed no significant improvement (SMD 0.04), and the authors concluded it did not appear to meaningfully benefit people with ADHD [15]. → [Neurofeedback, diet, supplements, exercise: do they help ADHD?](../06-treatment-what-works/lifestyle-and-other-approaches.md)
 
 **Non-stimulant.** An ADHD medicine that is not a stimulant, such as atomoxetine, viloxazine, guanfacine or clonidine. Non-stimulants work more slowly or act differently. → [How do ADHD medicines work?](../06-treatment-what-works/how-adhd-medicines-work.md)
 
@@ -214,7 +214,7 @@ Jump to a letter: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f)
 
 **Odds ratio (OR).** A relative measure comparing the odds of an outcome in two groups. When outcomes are rare it is close to the relative risk. → [Reading ADHD research: what do the numbers really mean?](how-to-read-the-evidence.md)
 
-**Overlap.** How much two groups' scores fall in the same range. Small effect sizes mean large overlap: at an effect size of 0.2, about 92%. → [Reading ADHD research: what do the numbers really mean?](how-to-read-the-evidence.md)
+**Overlap.** How much two groups' scores fall in the same range. Small effect sizes mean large overlap: at an effect size of 0.2, about 92% (our calculation, assuming bell-shaped distributions with equal spread). → [Reading ADHD research: what do the numbers really mean?](how-to-read-the-evidence.md)
 
 ## P
 
@@ -254,7 +254,7 @@ Jump to a letter: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f)
 
 **Registry study.** A study using national records, such as Swedish or Danish health and prescription registers, that cover whole populations. Registries include only diagnosed people and cannot prove cause on their own. → [Real-life outcomes on ADHD medication: what do registries show?](../06-treatment-what-works/what-registries-show.md)
 
-**Rejection sensitive dysphoria (RSD).** A popular term for intense emotional pain after perceived rejection. It is not in the DSM-5-TR or ICD-11, and no validated questionnaire for RSD and no systematic review of RSD in ADHD was found. → [Emotions and rejection in ADHD: why do they hit so hard?](../03-why-i-think-and-feel-this-way/emotions-and-rejection.md)
+**Rejection sensitive dysphoria (RSD).** A popular term for intense emotional pain after perceived rejection. It is not a diagnosis in the DSM-5-TR [9], and a 2026 critical review notes limited empirical evidence for it [16]. Our own searches found no validated questionnaire for RSD and no systematic review of RSD in ADHD. → [Emotions and rejection in ADHD: why do they hit so hard?](../03-why-i-think-and-feel-this-way/emotions-and-rejection.md)
 
 **Rejection sensitivity.** An established psychology concept: a tendency to anxiously expect, readily perceive and react strongly to rejection. It is studied across many conditions, and is different from RSD. → [Emotions and rejection in ADHD: why do they hit so hard?](../03-why-i-think-and-feel-this-way/emotions-and-rejection.md)
 
@@ -272,7 +272,7 @@ Jump to a letter: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f)
 
 **Screening tool.** A short questionnaire that identifies who might have a condition and should be assessed. It does not diagnose. → [How is ADHD diagnosed, and why is there no test?](../01-is-this-real/how-diagnosis-works.md)
 
-**Sensitivity and specificity.** Sensitivity is how many people with a condition a test correctly picks up; specificity is how many people without it the test correctly clears. An American Psychiatric Association work group proposed that a diagnostic imaging test should reach at least 80% on both. → [Does ADHD mean my brain is damaged or "three years behind"?](../02-whats-happening-in-my-brain/brain-structure-and-development.md)
+**Sensitivity and specificity.** Sensitivity is how many people with a condition a test correctly picks up; specificity is how many people without it the test correctly clears. A 2012 American Psychiatric Association work group proposed that a diagnostic imaging test should reach at least 80% on both [17]. → [Does ADHD mean my brain is damaged or "three years behind"?](../02-whats-happening-in-my-brain/brain-structure-and-development.md)
 
 **Sibling comparison (sibling-control design).** A study design comparing brothers and sisters who differ in an exposure, which removes much of the confounding from shared genes and family environment. → [What causes ADHD, and is it my fault or my parents'?](../04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md)
 
@@ -302,15 +302,15 @@ Jump to a letter: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f)
 
 ## U
 
-**Umbrella review.** A review of existing systematic reviews and meta-analyses, used to summarise a whole field, such as the 2025 BMJ review of ADHD treatments. → [Where does the information on these pages come from?](sources-and-guidelines.md)
+**Umbrella review.** A review of existing systematic reviews and meta-analyses, used to summarise a whole field, such as the 2025 BMJ review of ADHD treatments [4]. → [Where does the information on these pages come from?](sources-and-guidelines.md)
 
-**Unblinded rating.** A rating made by someone who knows which treatment a person received, such as a parent in a diet trial. Unblinded ratings tend to overstate benefits. → [Parent training and school support for ADHD: do they help?](../07-family-work-and-other-people/parenting-and-what-helps.md)
+**Unblinded rating.** A rating made by someone who knows which treatment a person received, such as a parent in a diet trial. Unblinded ratings may overstate benefits, because raters who know who got the treatment may expect improvement (an explanation, not something directly measured). In a 2013 meta-analysis, diet and psychological treatments looked effective on ratings by those closest to the treatment, but most effects shrank to non-significant on the best probably-blinded ratings [18]. → [Parent training and school support for ADHD: do they help?](../07-family-work-and-other-people/parenting-and-what-helps.md)
 
 ## V
 
 **Vigilance.** Keeping attention on a long, dull or unrewarding task. It is among the more consistent test weaknesses in ADHD. → [ADHD and hyperfocus: why can I focus for hours on some things?](../03-why-i-think-and-feel-this-way/attention-regulation-and-hyperfocus.md)
 
-**Viloxazine.** A non-stimulant medicine that blocks the noradrenaline transporter more moderately and acts on some serotonin receptors. Its extended-release form is approved for ADHD in the United States; no UK or EU licence for ADHD was found. → [How do ADHD medicines work?](../06-treatment-what-works/how-adhd-medicines-work.md)
+**Viloxazine.** A non-stimulant medicine that blocks the noradrenaline transporter more moderately and acts on some serotonin receptors. Its extended-release form is approved for ADHD in the United States for children and adults [19]; we found no UK or EU licence for ADHD, which is our own search result, not a statement from a regulator. → [How do ADHD medicines work?](../06-treatment-what-works/how-adhd-medicines-work.md)
 
 ## W
 
@@ -325,6 +325,30 @@ Jump to a letter: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f)
 - [Where does the information on these pages come from?](sources-and-guidelines.md)
 - [What evidence do these pages rest on, taken as a whole?](the-evidence-at-a-glance.md)
 - [Back to all worries](../README.md#find-your-worry)
+
+## Sources
+
+These support the specific numbers and factual claims in the entries above; definitions of terms are the pages' own wording. Each linked page carries its own full source list.
+
+1. Storebø OJ, et al. Methylphenidate for children and adolescents with attention deficit hyperactivity disorder (ADHD). *Cochrane Database Syst Rev*. 2023;3:CD009885. DOI 10.1002/14651858.CD009885.pub3. PMID 36971690. — **Evidence: Contested**, the effect size is consistent across reviews while its certainty rating is disputed; the 0 to 72 range and the very low certainty rating are from the abstract.
+2. Hoogman M, et al. Subcortical brain volume differences in participants with attention deficit hyperactivity disorder in children and adults: a cross-sectional mega-analysis. *Lancet Psychiatry*. 2017;4(4):310–9. DOI 10.1016/S2215-0366(17)30049-4. PMID 28219628. — **Evidence: Strong**, pooled data from 23 sites, 1,713 with ADHD and 1,529 controls.
+3. Kessler RC, et al. The World Health Organization Adult ADHD Self-Report Scale (ASRS): a short screening scale for use in the general population. *Psychol Med*. 2005;35(2):245–56. DOI 10.1017/S0033291704002892. PMID 15841682. — **Evidence: Moderate**, 154 respondents compared with blind clinical ratings; the six-question screener is described in the abstract.
+4. Gosling CJ, et al. Benefits and harms of ADHD interventions: umbrella review and platform for shared decision making. *BMJ*. 2025;391:e085875. DOI 10.1136/bmj-2025-085875. PMID 41297970. — **Evidence: Strong**, umbrella review covering 221 treatment–comparison–outcome combinations.
+5. Williams NM, et al. Rare chromosomal deletions and duplications in attention-deficit hyperactivity disorder: a genome-wide analysis. *Lancet*. 2010;376(9750):1401–8. DOI 10.1016/S0140-6736(10)61109-9. PMID 20888040. — **Evidence: Moderate**, 366 cases and 1,047 controls, with an Icelandic replication.
+6. Jackson JN, MacKillop J. Attention-deficit/hyperactivity disorder and monetary delay discounting: a meta-analysis of case-control studies. *Biol Psychiatry Cogn Neurosci Neuroimaging*. 2016;1(4):316–25. DOI 10.1016/j.bpsc.2016.01.007. PMID 27722208. — **Evidence: Strong**, meta-analysis of 21 studies (25 comparisons, 3,913 participants).
+7. Volkow ND, et al. Evaluating dopamine reward pathway in ADHD: clinical implications. *JAMA*. 2009;302(10):1084–91. DOI 10.1001/jama.2009.1308. PMID 19738093. — **Evidence: Limited**, one PET study, 53 never-medicated adults with ADHD and 44 controls, single site.
+8. Fusar-Poli P, et al. Striatal dopamine transporter alterations in ADHD: pathophysiology or adaptation to psychostimulants? A meta-analysis. *Am J Psychiatry*. 2012;169(3):264–72. DOI 10.1176/appi.ajp.2011.11060940. PMID 22294258. — **Evidence: Contested**, 9 small imaging studies with large heterogeneity.
+9. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders*, 5th edition, text revision (DSM-5-TR). 2022. — **Evidence: Guideline**, diagnostic manual; used here for its title, year and for what it does not list.
+10. Moukhtarian TR, et al. Effects of stimulants and atomoxetine on emotional lability in adults: a systematic review and meta-analysis. *Eur Psychiatry*. 2017;44:198–207. DOI 10.1016/j.eurpsy.2017.05.021. PMID 28646732. — **Evidence: Moderate**, 9 randomised placebo-controlled trials; lability was a secondary outcome; effect sizes are from the abstract.
+11. Shaw P, et al. Emotion dysregulation in attention deficit hyperactivity disorder. *Am J Psychiatry*. 2014;171(3):276–93. DOI 10.1176/appi.ajp.2013.13070966. PMID 24480998. — **Evidence: Strong**, authoritative review, mostly child and adolescent data.
+12. Polanczyk GV, et al. ADHD prevalence estimates across three decades: an updated systematic review and meta-regression analysis. *Int J Epidemiol*. 2014;43(2):434–42. DOI 10.1093/ije/dyt261. PMID 24464188. — **Evidence: Strong**, meta-regression of 135 community studies of children and adolescents.
+13. The MTA Cooperative Group. A 14-month randomized clinical trial of treatment strategies for attention-deficit/hyperactivity disorder. *Arch Gen Psychiatry*. 1999;56(12):1073–86. DOI 10.1001/archpsyc.56.12.1073. PMID 10591283. — **Evidence: Strong**, randomised trial of 579 children; core-symptom ratings not fully blinded.
+14. Sibley MH, et al. Variable patterns of remission from ADHD in the Multimodal Treatment Study of ADHD. *Am J Psychiatry*. 2022;179(2):142–51. DOI 10.1176/appi.ajp.2021.21010032. PMID 34384227. — **Evidence: Strong**, 558 participants, eight assessments.
+15. Westwood SJ, et al. Neurofeedback for attention-deficit/hyperactivity disorder: a systematic review and meta-analysis. *JAMA Psychiatry*. 2025;82(2):118–29. DOI 10.1001/jamapsychiatry.2024.3702. PMID 39661381. — **Evidence: Strong**, 38 RCTs, 2,472 participants.
+16. van Asselt A. [Rejection sensitivity dysphoria: a critical reflection]. *Tijdschr Psychiatr*. 2026;68(3):127–30. PMID 41944472. — **Evidence: Limited**, expert commentary; critical reflection in Dutch, read from the English abstract.
+17. American Psychiatric Association, Work Group on Neuroimaging Markers of Psychiatric Disorders. Consensus report of the APA Work Group on Neuroimaging Markers of Psychiatric Disorders. Resource document approved by the APA Board of Trustees, July 2012. psychiatry.org. — **Evidence: Guideline**, expert consensus report; the 80% criterion was confirmed from search excerpts, not the full text.
+18. Sonuga-Barke EJS, et al. Nonpharmacological interventions for ADHD: systematic review and meta-analyses of randomized controlled trials of dietary and psychological treatments. *Am J Psychiatry*. 2013;170(3):275–89. DOI 10.1176/appi.ajp.2012.12070991. PMID 23360949. — **Evidence: Strong**, meta-analyses split by rater blinding; findings from the abstract.
+19. Syed YY. Viloxazine extended-release: a review in attention-deficit/hyperactivity disorder in adults. *CNS Drugs*. 2025;39(12):1355–64. DOI 10.1007/s40263-025-01227-y. PMID 41123831. — **Evidence: Limited**, drug review, cited only for US approval status; the author declares being a salaried employee of the publisher (Adis, Springer Nature).
 
 ---
 Last reviewed: November 2026 · [How these pages are made](../08-reading-this-well/sources-and-guidelines.md) · [Not medical advice](../08-reading-this-well/not-medical-advice.md)

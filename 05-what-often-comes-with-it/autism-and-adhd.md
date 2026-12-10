@@ -4,7 +4,7 @@
 
 ## What the evidence shows
 
-**The manuals stopped ruling out a double diagnosis.** The fourth edition of the US diagnostic manual (DSM-IV) treated an autism diagnosis as ruling out ADHD. DSM-5, published in 2013, removed that rule, and its 2022 revision (DSM-5-TR) allows both diagnoses [1]. Studies from before these changes may undercount people with both.
+**The manuals stopped ruling out a double diagnosis.** The fourth edition of the US diagnostic manual (DSM-IV) treated an autism diagnosis as ruling out ADHD. DSM-5, published in 2013, removed that rule, and its 2022 revision (DSM-5-TR) allows both diagnoses [1]. It is likely, though we have not checked, that studies from before these changes undercount people with both.
 
 The World Health Organization's ICD-11 also allows autism and ADHD to be diagnosed together [2]. That point comes from a conference abstract comparing ICD-10, DSM-5 and ICD-11, not from the ICD-11 text itself.
 
@@ -27,18 +27,18 @@ A 2019 meta-analysis that counted only confirmed clinical diagnoses found a lowe
 
 The authors read the pattern as pointing to shared genetic influences [6]. These are relative figures; the abstract does not give the share of relatives affected.
 
-Genome-wide studies also find that most ADHD-linked variants are shared with other conditions, including autism; see [genes and inheritance](../02-whats-happening-in-my-brain/genes-and-inheritance.md).
+Genome-wide studies are reported to find that most ADHD-linked variants are shared with other conditions, including autism; this page did not check those studies itself, so see [genes and inheritance](../02-whats-happening-in-my-brain/genes-and-inheritance.md).
 
-**Some traits look alike for different reasons.** Difficulty paying attention in conversation, being overwhelmed by noise, social difficulties and intense focus on a topic can appear in both. A common clinical description, not checked against a source for this page, is that in autism inattention may come from sensory overload or from a topic not engaging the person, while in ADHD it may come from difficulty holding attention at all.
+**Some traits look alike for different reasons.** Difficulty paying attention in conversation, being overwhelmed by noise, social difficulties and intense focus on a topic can appear in both. A common clinical description, which we have not verified against a source and which is best read as a hypothesis, is that in autism inattention may come from sensory overload or from a topic not engaging the person, while in ADHD it may come from difficulty holding attention at all.
 
 A careful assessment looks at whether ADHD-like traits are better explained by autism, or the reverse, and whether both are present. A review of the overlap concluded that the two share features but are distinct enough to warrant separate diagnoses [1].
 
 ## What is uncertain or debated
 
 - **Prevalence figures vary a lot** with how samples were found, which assessment was used, and age. The two main meta-analyses of ADHD in autism differ by about ten percentage points (28% and 38.5%) [4, 5], and each pooled estimate hides wide ranges.
-- **Adults, especially women, are under-studied.** Most data are from children. Adults diagnosed late with either condition may be missed for the other.
+- **Adults, especially women, may be under-studied.** Most of the data we found are from children, though we did not search systematically for adult studies. Adults diagnosed late with either condition may be missed for the other.
 - **Overlap or one combined condition?** Some researchers see autism and ADHD as distinct conditions that often co-occur; others see them as overlapping parts of a broader neurodevelopmental spectrum. Current evidence does not settle this.
-- **Treatment in people with both** has fewer trials than treatment of ADHD alone. Medication response may differ, and these decisions are for a prescriber.
+- **Treatment in people with both.** A 2024 systematic review of 22 publications found that methylphenidate improved hyperactivity, inattention and irritability compared with placebo in autistic people, and atomoxetine had a modest effect on hyperactivity and inattention; side effects from methylphenidate led to more people dropping out of trials, and evidence for other drugs was preliminary or absent [7]. We think, but did not check, that there are fewer trials in people with both diagnoses than in ADHD alone, and that response may differ from person to person. These decisions are for a prescriber.
 - **Hyperfocus and intense interests** are described in both, but research on them is thin; see [attention regulation and hyperfocus](../03-why-i-think-and-feel-this-way/attention-regulation-and-hyperfocus.md).
 
 ## What this means for you
@@ -61,6 +61,7 @@ If you have one diagnosis and recognise traits of the other, that is common and 
 4. Rong Y, et al. Prevalence of attention-deficit/hyperactivity disorder in individuals with autism spectrum disorder: a meta-analysis. *Res Autism Spectr Disord*. 2021;83:101759. DOI 10.1016/j.rasd.2021.101759. — **Evidence: Moderate**, meta-analysis of 63 articles with high heterogeneity; record confirmed in Crossref (not indexed in PubMed), figures from index-record abstracts.
 5. Lai MC, et al. Prevalence of co-occurring mental health diagnoses in the autism population: a systematic review and meta-analysis. *Lancet Psychiatry*. 2019;6(10):819–29. DOI 10.1016/S2215-0366(19)30289-5. PMID 31447415. — **Evidence: Strong**, meta-analysis of 96 studies using confirmed clinical diagnoses.
 6. Ghirardi L, et al. The familial co-aggregation of ASD and ADHD: a register-based cohort study. *Mol Psychiatry*. 2018;23(2):257–62. DOI 10.1038/mp.2017.17. PMID 28242872. — **Evidence: Strong**, national family registry.
+7. Martins PLB, et al. Effectiveness of pharmacological interventions for managing ADHD symptoms in individuals with autism spectrum disorder: a systematic review and meta-analysis. *Prog Neuropsychopharmacol Biol Psychiatry*. 2024. DOI 10.1016/j.pnpbp.2024.111089. PMID 39004333. — **Evidence: Moderate**, systematic review of 22 publications with a meta-analysis of 8 randomised trials; confirmed against the PubMed abstract.
 
 ---
 Last reviewed: November 2026 · [How these pages are made](../08-reading-this-well/sources-and-guidelines.md) · [Not medical advice](../08-reading-this-well/not-medical-advice.md)

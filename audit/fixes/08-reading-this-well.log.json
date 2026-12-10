@@ -1,0 +1,667 @@
+[
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-to-read-the-evidence-001",
+  "action": "reworded_hypothesis",
+  "detail": "Effect-size thresholds marked as a rule-of-thumb convention, not a finding"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-to-read-the-evidence-003",
+  "action": "reworded_hypothesis",
+  "detail": "Overlap figure marked as our own calculation"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-to-read-the-evidence-006",
+  "action": "reworded_hypothesis",
+  "detail": "Overlap figure marked as our own calculation"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-to-read-the-evidence-008",
+  "action": "reworded_hypothesis",
+  "detail": "Overlap figure marked as our own calculation"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-to-read-the-evidence-004",
+  "action": "reworded_hypothesis",
+  "detail": "Scan claim reworded as our reasoning from overlap; no scan-study claim stated as fact"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-to-read-the-evidence-007",
+  "action": "cited_new",
+  "detail": "Added Cortese 2018 network meta-analysis (PMID 30097390): SMD 0.78 and 1.02 from abstract"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-to-read-the-evidence-010",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as the definition of heritability"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-to-read-the-evidence-015",
+  "action": "cited_existing",
+  "detail": "Cited Dalsgaard/Layton; arithmetic labelled as our calculation"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-to-read-the-evidence-016",
+  "action": "cited_existing",
+  "detail": "Cited Dalsgaard/Layton; arithmetic labelled as our calculation"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-to-read-the-evidence-019",
+  "action": "cited_existing",
+  "detail": "Cited Dalsgaard/Layton; arithmetic labelled as our calculation"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-to-read-the-evidence-017",
+  "action": "reworded_hypothesis",
+  "detail": "Person-year described as a standard unit"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-to-read-the-evidence-024",
+  "action": "fixed_number",
+  "detail": "Reworded to match abstract: ratings by raters closest to treatment, cited Sonuga-Barke 2013"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-to-read-the-evidence-027",
+  "action": "reworded_hypothesis",
+  "detail": "Parent-expectation effect now stated as an explanation, not a measured finding"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "consistency",
+  "issue_ref": "K003",
+  "action": "fixed_number",
+  "detail": "Added 2023 Cochrane (SMD -0.08, high certainty; PMID 37058600) next to SMD 0.16"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "consistency",
+  "issue_ref": "K004",
+  "action": "fixed_number",
+  "detail": "Neurofeedback SMD 0.04 (20 trials) with the 0.21 standard-protocol result added from abstract"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "consistency",
+  "issue_ref": "K021",
+  "action": "fixed_number",
+  "detail": "Added that ratio fell 2.07 to 1.50 after excluding ODD/CD/SUD (Dalsgaard abstract)"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "consistency",
+  "issue_ref": "K025",
+  "action": "fixed_number",
+  "detail": "Narrowed 0.1-0.2 to the six deep-brain volumes; noted 0.2-0.3 for other measures, linked to brain page"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "Lichtenstein 2012",
+  "action": "added_pmid",
+  "detail": "PMID 23171097 verified by esummary"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "Westwood 2025",
+  "action": "added_pmid",
+  "detail": "PMID 39661381 verified by esummary"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "candidates",
+  "issue_ref": "42371637",
+  "action": "integrated_candidate",
+  "detail": "Luo 2026 sibling-matched study added as second paracetamol example; abstract read, erratum noted"
+ },
+ {
+  "page": "08-reading-this-well/how-to-read-the-evidence.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "labels section",
+  "action": "relabelled",
+  "detail": "Label explanation rewritten to the five grades; types kept in notes"
+ },
+ {
+  "page": "08-reading-this-well/myths-and-corrections.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "myths-and-corrections-005",
+  "action": "cited_new",
+  "detail": "Cited Shaw 2007 (PMID 18024590); median 10.5 vs 7.5 years from abstract"
+ },
+ {
+  "page": "08-reading-this-well/myths-and-corrections.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "myths-and-corrections-007",
+  "action": "cited_new",
+  "detail": "Cited Hoogman 2017; effect sizes 0.1-0.2, overlap labelled our calculation"
+ },
+ {
+  "page": "08-reading-this-well/myths-and-corrections.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "myths-and-corrections-008",
+  "action": "cited_new",
+  "detail": "Cited Samea 2019 (PMID 30790635)"
+ },
+ {
+  "page": "08-reading-this-well/myths-and-corrections.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "myths-and-corrections-011",
+  "action": "cited_new",
+  "detail": "Cited Ahlqvist, new Skoglund 2014 (PMID 25359172) and Luo 2026"
+ },
+ {
+  "page": "08-reading-this-well/myths-and-corrections.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "myths-and-corrections-017",
+  "action": "cited_new",
+  "detail": "Cited Jakobsdottir Smari 2025 (PMID 40903825) and Chapman 2025 (PMID 40738484); abstracts read"
+ },
+ {
+  "page": "08-reading-this-well/myths-and-corrections.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "myths-and-corrections-020",
+  "action": "cited_new",
+  "detail": "Cited Westwood 2025 abstract (SMD 0.04); added Cochrane PUFA 2023"
+ },
+ {
+  "page": "08-reading-this-well/myths-and-corrections.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "myths-and-corrections-006",
+  "action": "reworded_hypothesis",
+  "detail": "30% figure: stated as attributed to talks, no peer-reviewed source found by us"
+ },
+ {
+  "page": "08-reading-this-well/myths-and-corrections.md",
+  "issue_type": "consistency",
+  "issue_ref": "K001",
+  "action": "fixed_number",
+  "detail": "Stated measures: 9.5 healthy / 8.4 total for childhood group; 12.7 for persistent group (abstract names no measure)"
+ },
+ {
+  "page": "08-reading-this-well/myths-and-corrections.md",
+  "issue_type": "consistency",
+  "issue_ref": "K002",
+  "action": "added_side",
+  "detail": "Added 2026 sibling study and FDA notice reference so body shows both sides; summary lines on other pages not edited"
+ },
+ {
+  "page": "08-reading-this-well/myths-and-corrections.md",
+  "issue_type": "consistency",
+  "issue_ref": "K004",
+  "action": "fixed_number",
+  "detail": "Neurofeedback line now states SMD 0.04 with citation"
+ },
+ {
+  "page": "08-reading-this-well/myths-and-corrections.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "myths ref 13",
+  "action": "relabelled",
+  "detail": "Now Evidence: Limited, expert commentary"
+ },
+ {
+  "page": "08-reading-this-well/myths-and-corrections.md",
+  "issue_type": "candidates",
+  "issue_ref": "42371637",
+  "action": "integrated_candidate",
+  "detail": "Luo 2026 integrated into causes paragraph"
+ },
+ {
+  "page": "08-reading-this-well/myths-and-corrections.md",
+  "issue_type": "candidates",
+  "issue_ref": "41232032",
+  "action": "integrated_candidate",
+  "detail": "Sieferle 2025 TikTok study (50.4% misleading) added"
+ },
+ {
+  "page": "08-reading-this-well/myths-and-corrections.md",
+  "issue_type": "candidates",
+  "issue_ref": "41787830",
+  "action": "integrated_candidate",
+  "detail": "Cortese 2026 BJPsych overdiagnosis position paper added as opposing view"
+ },
+ {
+  "page": "08-reading-this-well/myths-and-corrections.md",
+  "issue_type": "candidates",
+  "issue_ref": "37163581",
+  "action": "skipped",
+  "detail": "Optional adds_missing_topic (screen time, Liu 2024) added then removed to keep page within +25% length"
+ },
+ {
+  "page": "08-reading-this-well/myths-and-corrections.md",
+  "issue_type": "candidates",
+  "issue_ref": "33069318",
+  "action": "skipped",
+  "detail": "stronger_design, not required; length limit"
+ },
+ {
+  "page": "08-reading-this-well/sources-and-guidelines.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "sources-and-guidelines-001",
+  "action": "reworded_hypothesis",
+  "detail": "Anchor described as the pages own choice"
+ },
+ {
+  "page": "08-reading-this-well/sources-and-guidelines.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "sources-and-guidelines-002",
+  "action": "reworded_hypothesis",
+  "detail": "Process claim marked as maintainers own account, not externally audited"
+ },
+ {
+  "page": "08-reading-this-well/sources-and-guidelines.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "sources-and-guidelines-003",
+  "action": "reworded_hypothesis",
+  "detail": "Process claim marked as maintainers own account, not externally audited"
+ },
+ {
+  "page": "08-reading-this-well/sources-and-guidelines.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "sources-and-guidelines-004",
+  "action": "reworded_hypothesis",
+  "detail": "Process claim marked as maintainers own account, not externally audited"
+ },
+ {
+  "page": "08-reading-this-well/sources-and-guidelines.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "sources-and-guidelines-009",
+  "action": "skipped",
+  "detail": "Own statement about page status, left as is"
+ },
+ {
+  "page": "08-reading-this-well/sources-and-guidelines.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "sources-and-guidelines-021",
+  "action": "cited_existing",
+  "detail": "Dates cited to NICE, AADPA, CADDRA and Gosling refs"
+ },
+ {
+  "page": "08-reading-this-well/sources-and-guidelines.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "sources-and-guidelines-022",
+  "action": "reworded_hypothesis",
+  "detail": "Stated as untested working assumption"
+ },
+ {
+  "page": "08-reading-this-well/sources-and-guidelines.md",
+  "issue_type": "one_sided_conflicts",
+  "issue_ref": "C08-001",
+  "action": "added_side",
+  "detail": "Added first-line medicine comparison: NICE (read on NICE site), AADPA (PMC full text), CADDRA unconfirmed, Cortese 2018"
+ },
+ {
+  "page": "08-reading-this-well/sources-and-guidelines.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "Faraone 2021",
+  "action": "added_pmid",
+  "detail": "PMID 33549739 verified"
+ },
+ {
+  "page": "08-reading-this-well/sources-and-guidelines.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "May 2023 AADPA",
+  "action": "added_pmid",
+  "detail": "PMID 37254562 verified"
+ },
+ {
+  "page": "08-reading-this-well/sources-and-guidelines.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 3",
+  "action": "relabelled",
+  "detail": "Expert consensus -> Guideline, expert consensus statement"
+ },
+ {
+  "page": "08-reading-this-well/sources-and-guidelines.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 4",
+  "action": "relabelled",
+  "detail": "Expert consensus -> Guideline, expert consensus statement"
+ },
+ {
+  "page": "08-reading-this-well/sources-and-guidelines.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 8 (now 9)",
+  "action": "relabelled",
+  "detail": "Not yet published -> Guideline, but not yet published"
+ },
+ {
+  "page": "08-reading-this-well/sources-and-guidelines.md",
+  "issue_type": "candidates",
+  "issue_ref": "42874105",
+  "action": "integrated_candidate",
+  "detail": "Buitelaar and Newcorn NEJM 2026 added as adult review bullet"
+ },
+ {
+  "page": "08-reading-this-well/sources-and-guidelines.md",
+  "issue_type": "candidates",
+  "issue_ref": "37030086",
+  "action": "skipped",
+  "detail": "stronger_design, not required; not integrated"
+ },
+ {
+  "page": "08-reading-this-well/not-medical-advice.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "not-medical-advice-001",
+  "action": "cited_existing",
+  "detail": "Numbered [n] markers added linking to the page source list"
+ },
+ {
+  "page": "08-reading-this-well/not-medical-advice.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "not-medical-advice-002",
+  "action": "cited_existing",
+  "detail": "Numbered [n] markers added linking to the page source list"
+ },
+ {
+  "page": "08-reading-this-well/not-medical-advice.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "not-medical-advice-003",
+  "action": "cited_existing",
+  "detail": "Numbered [n] markers added linking to the page source list"
+ },
+ {
+  "page": "08-reading-this-well/not-medical-advice.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "not-medical-advice-004",
+  "action": "cited_existing",
+  "detail": "Numbered [n] markers added linking to the page source list"
+ },
+ {
+  "page": "08-reading-this-well/not-medical-advice.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "not-medical-advice-005",
+  "action": "cited_existing",
+  "detail": "Numbered [n] markers added linking to the page source list"
+ },
+ {
+  "page": "08-reading-this-well/not-medical-advice.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "not-medical-advice-006",
+  "action": "cited_existing",
+  "detail": "Numbered [n] markers added linking to the page source list"
+ },
+ {
+  "page": "08-reading-this-well/not-medical-advice.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "not-medical-advice-007",
+  "action": "cited_existing",
+  "detail": "Numbered [n] markers added linking to the page source list"
+ },
+ {
+  "page": "08-reading-this-well/not-medical-advice.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "not-medical-advice-008",
+  "action": "cited_existing",
+  "detail": "Numbered [n] markers added linking to the page source list"
+ },
+ {
+  "page": "08-reading-this-well/not-medical-advice.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "not-medical-advice-009",
+  "action": "cited_existing",
+  "detail": "Numbered [n] markers added linking to the page source list"
+ },
+ {
+  "page": "08-reading-this-well/not-medical-advice.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "not-medical-advice-010",
+  "action": "reworded_hypothesis",
+  "detail": "Pointed to Sources"
+ },
+ {
+  "page": "08-reading-this-well/not-medical-advice.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "not-medical-advice-011",
+  "action": "reworded_hypothesis",
+  "detail": "Noted US/Canada/NZ emergency numbers are standard and not separately sourced"
+ },
+ {
+  "page": "08-reading-this-well/not-medical-advice.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "not-medical-advice-012",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as maintainers own account"
+ },
+ {
+  "page": "08-reading-this-well/not-medical-advice.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "not-medical-advice-013",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as maintainers own account"
+ },
+ {
+  "page": "08-reading-this-well/the-evidence-at-a-glance.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "the-evidence-at-a-glance-001..039",
+  "action": "reworded_hypothesis",
+  "detail": "Added statement that all numbers are our own script counts, not published figures, and may be stale"
+ },
+ {
+  "page": "08-reading-this-well/the-evidence-at-a-glance.md",
+  "issue_type": "candidates",
+  "issue_ref": "42134365",
+  "action": "integrated_candidate",
+  "detail": "Nourredine 2026 dose-effect NMA added with 2018 NMA reference"
+ },
+ {
+  "page": "08-reading-this-well/the-evidence-at-a-glance.md",
+  "issue_type": "candidates",
+  "issue_ref": "37974470",
+  "action": "skipped",
+  "detail": "stronger_design, not required"
+ },
+ {
+  "page": "08-reading-this-well/the-evidence-at-a-glance.md",
+  "issue_type": "candidates",
+  "issue_ref": "42371637",
+  "action": "skipped",
+  "detail": "Luo candidate for this page belongs to how-to-read (done there)"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-002",
+  "action": "cited_new",
+  "detail": "Cochrane abstract gives 0-72 range; 18-symptom claim dropped"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-003",
+  "action": "cited_new",
+  "detail": "Kessler 2005 (PMID 15841682)"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-004",
+  "action": "cited_new",
+  "detail": "Hoogman 2017"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-005",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as convention"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-006",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as our calculation"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-007",
+  "action": "skipped",
+  "detail": "Definitional"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-008",
+  "action": "cited_new",
+  "detail": "MTA 1999 (PMID 10591283)"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-009",
+  "action": "cited_new",
+  "detail": "Sibley 2022 558"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-010",
+  "action": "cited_new",
+  "detail": "Moukhtarian 2017: -0.41 vs -0.8"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-011",
+  "action": "cited_new",
+  "detail": "APA work group, flagged as search-excerpt confirmed"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-012",
+  "action": "cited_new",
+  "detail": "Williams 2010: 0.156 vs 0.075; minority is our calculation"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-013",
+  "action": "skipped",
+  "detail": "Definitional"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-014",
+  "action": "cited_new",
+  "detail": "Jackson 2016 d=0.43"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-015",
+  "action": "cited_new",
+  "detail": "DSM-5-TR reference"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-016",
+  "action": "cited_new",
+  "detail": "Volkow 2009 and Fusar-Poli 2012; reworded as mixed results"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-017",
+  "action": "cited_new",
+  "detail": "DSM, van Asselt 2026; absence stated as our search"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-018",
+  "action": "cited_new",
+  "detail": "Shaw 2014, DSM; debate noted"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-019",
+  "action": "cited_new",
+  "detail": "Westwood 2025"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-020",
+  "action": "cited_new",
+  "detail": "Storebo 2023 and Gosling 2025"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-021",
+  "action": "cited_new",
+  "detail": "Sonuga-Barke 2013; expectation explanation labelled"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-022",
+  "action": "cited_existing",
+  "detail": "Gosling 2025"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-023",
+  "action": "cited_new",
+  "detail": "Syed 2025; UK/EU absence marked as our search"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-024",
+  "action": "cited_new",
+  "detail": "Polanczyk 2014"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-025",
+  "action": "skipped",
+  "detail": "Definitional brand names"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "glossary-001",
+  "action": "reworded_hypothesis",
+  "detail": "Marked 135 as our count (verified 135 entries)"
+ },
+ {
+  "page": "08-reading-this-well/glossary.md",
+  "issue_type": "consistency",
+  "issue_ref": "K004",
+  "action": "fixed_number",
+  "detail": "Neurofeedback entry gives SMD 0.04 with citation"
+ }
+]

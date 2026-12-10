@@ -1,0 +1,779 @@
+[
+ {
+  "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-adhd-medicines-work-001",
+  "action": "cited_existing",
+  "detail": "already cited [1, 2] at paragraph end; no change needed"
+ },
+ {
+  "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-adhd-medicines-work-010",
+  "action": "cited_existing",
+  "detail": "added [4] (Cortese abstract confirms teacher-rating result)"
+ },
+ {
+  "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-adhd-medicines-work-013",
+  "action": "cited_existing",
+  "detail": "added [1]"
+ },
+ {
+  "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-adhd-medicines-work-017",
+  "action": "cited_new",
+  "detail": "added [8] Gautam 2018 (PMID 30605269) for formulation-dependent duration"
+ },
+ {
+  "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-adhd-medicines-work-018",
+  "action": "cited_new",
+  "detail": "atomoxetine cited [7] and [9] Clemow (PMID 26349559); alpha-2A timing explicitly stated as not sourced"
+ },
+ {
+  "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-adhd-medicines-work-021",
+  "action": "reworded_hypothesis",
+  "detail": "animal basis cited [1]; single-dose human work marked as our impression, unchecked"
+ },
+ {
+  "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+  "issue_type": "candidates",
+  "issue_ref": "39806554",
+  "action": "integrated_candidate",
+  "detail": "Pan 2024 fMRI meta-analysis added as [10]"
+ },
+ {
+  "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+  "issue_type": "candidates",
+  "issue_ref": "37166701",
+  "action": "integrated_candidate",
+  "detail": "Radonjic 2023 adult non-stimulant meta-analysis added as [11]"
+ },
+ {
+  "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+  "issue_type": "candidates",
+  "issue_ref": "38950507",
+  "action": "integrated_candidate",
+  "detail": "Maji 2024 NMA added as [12]"
+ },
+ {
+  "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+  "issue_type": "candidates",
+  "issue_ref": "40386549",
+  "action": "integrated_candidate",
+  "detail": "Maneeton 2025 viloxazine review added as [13]"
+ },
+ {
+  "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+  "issue_type": "candidates",
+  "issue_ref": "42267239",
+  "action": "skipped",
+  "detail": "optional adds_missing_topic (centanafadine); not integrated to limit page length"
+ },
+ {
+  "page": "06-treatment-what-works/how-well-medication-works.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-well-medication-works-011",
+  "action": "reworded_hypothesis",
+  "detail": "marked as three untested explanations"
+ },
+ {
+  "page": "06-treatment-what-works/how-well-medication-works.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-well-medication-works-021",
+  "action": "cited_existing",
+  "detail": "reworded to short trials, main comparison ~12 weeks, cited [1, 2]"
+ },
+ {
+  "page": "06-treatment-what-works/how-well-medication-works.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-well-medication-works-023",
+  "action": "reworded_hypothesis",
+  "detail": "removed unsupported 'fewer, shorter'; kept smaller adult effects cited [1, 2]; heading changed"
+ },
+ {
+  "page": "06-treatment-what-works/how-well-medication-works.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-well-medication-works-024",
+  "action": "cited_existing",
+  "detail": "cited [2] for quality of life/long-term understudied; school/work claim stated as unsourced"
+ },
+ {
+  "page": "06-treatment-what-works/how-well-medication-works.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-well-medication-works-025",
+  "action": "reworded_hypothesis",
+  "detail": "labelled as rule of thumb, not clinical threshold"
+ },
+ {
+  "page": "06-treatment-what-works/how-well-medication-works.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "how-well-medication-works-026",
+  "action": "reworded_hypothesis",
+  "detail": "labelled 'by our calculation'"
+ },
+ {
+  "page": "06-treatment-what-works/how-well-medication-works.md",
+  "issue_type": "consistency",
+  "issue_ref": "K005",
+  "action": "fixed_number",
+  "detail": "Ostinelli relabelled Strong->Moderate (certainty very low to moderate); noted adult-only stimulant QoL unknown"
+ },
+ {
+  "page": "06-treatment-what-works/how-well-medication-works.md",
+  "issue_type": "consistency",
+  "issue_ref": "K006",
+  "action": "skipped",
+  "detail": "wording compatible, no canonical; page already says mixed"
+ },
+ {
+  "page": "06-treatment-what-works/how-well-medication-works.md",
+  "issue_type": "consistency",
+  "issue_ref": "K007",
+  "action": "fixed_number",
+  "detail": "0.8 attributed to Moukhtarian 9-trial review vs ~0.6 in Ostinelli; emotions-and-rejection page (section 03) should do the same"
+ },
+ {
+  "page": "06-treatment-what-works/how-well-medication-works.md",
+  "issue_type": "consistency",
+  "issue_ref": "K008",
+  "action": "skipped",
+  "detail": "known dispute stated openly; no canonical"
+ },
+ {
+  "page": "06-treatment-what-works/how-well-medication-works.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "39701638",
+  "action": "added_pmid",
+  "detail": "Ostinelli; title verified"
+ },
+ {
+  "page": "06-treatment-what-works/how-well-medication-works.md",
+  "issue_type": "candidates",
+  "issue_ref": "42134365",
+  "action": "integrated_candidate",
+  "detail": "Nourredine 2026 dose-effect NMA added as [9]"
+ },
+ {
+  "page": "06-treatment-what-works/how-well-medication-works.md",
+  "issue_type": "candidates",
+  "issue_ref": "37878348",
+  "action": "skipped",
+  "detail": "optional adds_missing_topic not integrated (length)"
+ },
+ {
+  "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "lifestyle-and-other-approaches-026",
+  "action": "cited_existing",
+  "detail": "cited [1, 2]; softened 'largely disappear' to 'shrink or disappear'"
+ },
+ {
+  "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+  "issue_type": "consistency",
+  "issue_ref": "K003",
+  "action": "fixed_number",
+  "detail": "explained 0.16 / 0.31 / -0.08 differences and made Cochrane 2023 the highest-certainty figure; added Liu 2023. how-to-read-the-evidence (08) should mention newer Cochrane null"
+ },
+ {
+  "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+  "issue_type": "consistency",
+  "issue_ref": "K004",
+  "action": "fixed_number",
+  "detail": "0.21 described as subgroup, 0.04 stated as the figure relied on; 08 pages unchanged"
+ },
+ {
+  "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "27238063",
+  "action": "added_pmid",
+  "detail": "Cortese 2016 neurofeedback; title matches"
+ },
+ {
+  "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "26838555",
+  "action": "added_pmid",
+  "detail": "Cairncross mindfulness; title matches"
+ },
+ {
+  "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "10.31189/2165-7629-13-s2.387",
+  "action": "skipped",
+  "detail": "doi_not_in_pubmed"
+ },
+ {
+  "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+  "issue_type": "candidates",
+  "issue_ref": "40750997",
+  "action": "integrated_candidate",
+  "detail": "Zhong 2025 neurofeedback executive function; stated blinding not in abstract"
+ },
+ {
+  "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+  "issue_type": "candidates",
+  "issue_ref": "37656283",
+  "action": "integrated_candidate",
+  "detail": "Liu 2023 omega-3 meta-analysis"
+ },
+ {
+  "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+  "issue_type": "candidates",
+  "issue_ref": "40084538",
+  "action": "integrated_candidate",
+  "detail": "Yang 2025 adult exercise inhibitory control"
+ },
+ {
+  "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+  "issue_type": "candidates",
+  "issue_ref": "39429382",
+  "action": "integrated_candidate",
+  "detail": "Abhishek 2024 diet and supplements review"
+ },
+ {
+  "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+  "issue_type": "candidates",
+  "issue_ref": "36862162",
+  "action": "skipped",
+  "detail": "optional adds_missing_topic (game-based digital therapeutics); not added for length"
+ },
+ {
+  "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+  "issue_type": "check_comment",
+  "issue_ref": "lifestyle-and-other-approaches:van-doren",
+  "action": "resolved_check",
+  "detail": "Van Doren PubMed record's COI statement lists commercial neurofeedback/EEG links for two authors; wording made specific, comment removed"
+ },
+ {
+  "page": "06-treatment-what-works/medication-safety.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "medication-safety-041",
+  "action": "cited_existing",
+  "detail": "cited [3] (short trials) and observational sources"
+ },
+ {
+  "page": "06-treatment-what-works/medication-safety.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "medication-safety-042",
+  "action": "reworded_hypothesis",
+  "detail": "marked as untested possible explanation"
+ },
+ {
+  "page": "06-treatment-what-works/medication-safety.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "medication-safety-043",
+  "action": "cited_existing",
+  "detail": "restated as the cited US/Sweden studies; generalisation removed"
+ },
+ {
+  "page": "06-treatment-what-works/medication-safety.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "medication-safety-044",
+  "action": "reworded_hypothesis",
+  "detail": "now says we did not find studies; limit of search"
+ },
+ {
+  "page": "06-treatment-what-works/medication-safety.md",
+  "issue_type": "consistency",
+  "issue_ref": "K009",
+  "action": "fixed_number",
+  "detail": "page already gives 2.5 cm (age 25 subgroups) and 4.1/3.3 cm (growth curves) with sources; children-and-medication (07) needs to quote the later 4.1 cm figure"
+ },
+ {
+  "page": "06-treatment-what-works/medication-safety.md",
+  "issue_type": "consistency",
+  "issue_ref": "K011",
+  "action": "fixed_number",
+  "detail": "added sentence explaining 0.10-0.21% vs 2.3/2.8/3.7% differ by outcome definition, population and follow-up"
+ },
+ {
+  "page": "06-treatment-what-works/medication-safety.md",
+  "issue_type": "consistency",
+  "issue_ref": "K012",
+  "action": "fixed_number",
+  "detail": "short answer now says 'in one large observational study'; added Taiwanese cohort Liao 2024"
+ },
+ {
+  "page": "06-treatment-what-works/medication-safety.md",
+  "issue_type": "consistency",
+  "issue_ref": "K013",
+  "action": "fixed_number",
+  "detail": "first Cochrane sentence now 'associated with' 2015 review; later versions keep 'may increase' RR 1.23. sleep-and-the-body-clock (03) should use 'may increase'"
+ },
+ {
+  "page": "06-treatment-what-works/medication-safety.md",
+  "issue_type": "candidates",
+  "issue_ref": "37589730",
+  "action": "integrated_candidate",
+  "detail": "Duong 2024 height meta-analysis"
+ },
+ {
+  "page": "06-treatment-what-works/medication-safety.md",
+  "issue_type": "candidates",
+  "issue_ref": "37084883",
+  "action": "integrated_candidate",
+  "detail": "Ahlberg 2023 height before/after stimulants (contradicts_page)"
+ },
+ {
+  "page": "06-treatment-what-works/medication-safety.md",
+  "issue_type": "candidates",
+  "issue_ref": "39231572",
+  "action": "integrated_candidate",
+  "detail": "Liao 2024 Taiwan cardiovascular cohort"
+ },
+ {
+  "page": "06-treatment-what-works/medication-safety.md",
+  "issue_type": "candidates",
+  "issue_ref": "38084080",
+  "action": "skipped",
+  "detail": "optional adds_missing_topic (atomoxetine arrhythmia) not added; length"
+ },
+ {
+  "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "pregnancy-and-breastfeeding-006",
+  "action": "reworded_hypothesis",
+  "detail": "press-coverage figure marked untraceable; replaced by our own calculation from [1] with assumed 10/1000 baseline"
+ },
+ {
+  "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "pregnancy-and-breastfeeding-007",
+  "action": "reworded_hypothesis",
+  "detail": "labelled our calculation/illustration"
+ },
+ {
+  "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "pregnancy-and-breastfeeding-015",
+  "action": "reworded_hypothesis",
+  "detail": "labelled our calculation from [4]"
+ },
+ {
+  "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "pregnancy-and-breastfeeding-041",
+  "action": "cited_existing",
+  "detail": "restated as the studies cited here, cited [1, 2, 3, 5]"
+ },
+ {
+  "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+  "issue_type": "consistency",
+  "issue_ref": "K014",
+  "action": "fixed_number",
+  "detail": "linked 2026 meta-analysis null to the claims-data paragraph; explanation of 1.43 retained"
+ },
+ {
+  "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+  "issue_type": "consistency",
+  "issue_ref": "K015",
+  "action": "fixed_number",
+  "detail": "added caveat that stopped-before-pregnancy comparison cannot show causation; this-means-for-you cites [9]"
+ },
+ {
+  "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "39504019",
+  "action": "added_pmid",
+  "detail": "di Giacomo 2024; title verified via esummary"
+ },
+ {
+  "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "LactMed x2",
+  "action": "skipped",
+  "detail": "non_pubmed_source"
+ },
+ {
+  "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+  "issue_type": "check_comment",
+  "issue_ref": "pregnancy:NICE",
+  "action": "resolved_check",
+  "detail": "Tai abstract does not mention NICE; claim removed, page now says national guidance not checked"
+ },
+ {
+  "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+  "issue_type": "check_comment",
+  "issue_ref": "pregnancy:modafinil",
+  "action": "resolved_check",
+  "detail": "two JAMA letters have no abstract; findings no longer stated, signal marked unconfirmed; ref notes updated"
+ },
+ {
+  "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+  "issue_type": "candidates",
+  "issue_ref": "41199455",
+  "action": "integrated_candidate",
+  "detail": "Srinivas 2026 miscarriage case-control added; short answer changed to say miscarriage studies disagree"
+ },
+ {
+  "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+  "issue_type": "candidates",
+  "issue_ref": "41772326",
+  "action": "skipped",
+  "detail": "optional adds_missing_topic; only one allowed per page"
+ },
+ {
+  "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "staying-on-or-stopping-medication-017",
+  "action": "reworded_hypothesis",
+  "detail": "restricted to the cited adult trial [2]; states we did not survey others"
+ },
+ {
+  "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "staying-on-or-stopping-medication-018",
+  "action": "skipped",
+  "detail": "already states that robust evidence was not found; no change"
+ },
+ {
+  "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "staying-on-or-stopping-medication-019",
+  "action": "reworded_hypothesis",
+  "detail": "marked as our reasoning about the design"
+ },
+ {
+  "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "staying-on-or-stopping-medication-020",
+  "action": "cited_new",
+  "detail": "Sibley 2024 MTA fluctuating course cited"
+ },
+ {
+  "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "staying-on-or-stopping-medication-021",
+  "action": "cited_existing",
+  "detail": "tied to Dutch trial [1]"
+ },
+ {
+  "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+  "issue_type": "consistency",
+  "issue_ref": "K006",
+  "action": "skipped",
+  "detail": "wording already compatible (QoL dip children only); no canonical"
+ },
+ {
+  "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "24839883",
+  "action": "added_pmid",
+  "detail": "Coghill; title verified"
+ },
+ {
+  "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "32237294",
+  "action": "added_pmid",
+  "detail": "Tsujii; title verified"
+ },
+ {
+  "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "19318991",
+  "action": "added_pmid",
+  "detail": "Molina MTA 8 years; title verified"
+ },
+ {
+  "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "NICE",
+  "action": "skipped",
+  "detail": "non_pubmed_source"
+ },
+ {
+  "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+  "issue_type": "candidates",
+  "issue_ref": "39431909",
+  "action": "integrated_candidate",
+  "detail": "Sibley 2024 MTA fluctuation"
+ },
+ {
+  "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+  "issue_type": "candidates",
+  "issue_ref": "38035876",
+  "action": "integrated_candidate",
+  "detail": "Brikell 2024 persistence (the one optional adds_missing_topic)"
+ },
+ {
+  "page": "06-treatment-what-works/therapy-and-skills.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "therapy-and-skills-008",
+  "action": "reworded_hypothesis",
+  "detail": "marked as our inference; abstract does not state clinician knowledge"
+ },
+ {
+  "page": "06-treatment-what-works/therapy-and-skills.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "therapy-and-skills-011",
+  "action": "cited_existing",
+  "detail": "cited Cortese 2015 (abstract confirms 16 trials, 759 children)"
+ },
+ {
+  "page": "06-treatment-what-works/therapy-and-skills.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "therapy-and-skills-017",
+  "action": "reworded_hypothesis",
+  "detail": "coaching: states no trials/reviews found; removed 'few and small' claim"
+ },
+ {
+  "page": "06-treatment-what-works/therapy-and-skills.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "therapy-and-skills-019",
+  "action": "cited_existing",
+  "detail": "narrowed to 'some trials' tested CBT plus medication, cited Cochrane [1]"
+ },
+ {
+  "page": "06-treatment-what-works/therapy-and-skills.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "therapy-and-skills-020",
+  "action": "reworded_hypothesis",
+  "detail": "marked as untested possible reason"
+ },
+ {
+  "page": "06-treatment-what-works/therapy-and-skills.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "therapy-and-skills-021",
+  "action": "reworded_hypothesis",
+  "detail": "now states a gap in what we found"
+ },
+ {
+  "page": "06-treatment-what-works/therapy-and-skills.md",
+  "issue_type": "citation_issue",
+  "issue_ref": "Cochrane CBT 2018",
+  "action": "fixed_number",
+  "detail": "added Cochrane overall conclusion 'low quality' and CBT vs supportive therapy detail from abstract"
+ },
+ {
+  "page": "06-treatment-what-works/therapy-and-skills.md",
+  "issue_type": "relabel",
+  "issue_ref": "Ostinelli",
+  "action": "relabelled",
+  "detail": "Strong->Moderate (certainty very low to moderate), consistent with how-well-medication-works"
+ },
+ {
+  "page": "06-treatment-what-works/therapy-and-skills.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "39701638",
+  "action": "added_pmid",
+  "detail": "Ostinelli"
+ },
+ {
+  "page": "06-treatment-what-works/therapy-and-skills.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "36977764",
+  "action": "added_pmid",
+  "detail": "Westwood 2023 cognitive training; title verified"
+ },
+ {
+  "page": "06-treatment-what-works/therapy-and-skills.md",
+  "issue_type": "candidates",
+  "issue_ref": "39732478",
+  "action": "integrated_candidate",
+  "detail": "Matsumoto 2024 CBT components NMA"
+ },
+ {
+  "page": "06-treatment-what-works/therapy-and-skills.md",
+  "issue_type": "candidates",
+  "issue_ref": "36794797",
+  "action": "integrated_candidate",
+  "detail": "Liu 2023 adult CBT meta-analysis"
+ },
+ {
+  "page": "06-treatment-what-works/therapy-and-skills.md",
+  "issue_type": "candidates",
+  "issue_ref": "40958241",
+  "action": "integrated_candidate",
+  "detail": "Kim 2025 mindfulness in adults"
+ },
+ {
+  "page": "06-treatment-what-works/therapy-and-skills.md",
+  "issue_type": "candidates",
+  "issue_ref": "36429915",
+  "action": "skipped",
+  "detail": "optional adds_missing_topic; length"
+ },
+ {
+  "page": "06-treatment-what-works/what-registries-show.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-registries-show-022",
+  "action": "reworded_hypothesis",
+  "detail": "labelled as general limit of the design, not a study finding"
+ },
+ {
+  "page": "06-treatment-what-works/what-registries-show.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-registries-show-035",
+  "action": "skipped",
+  "detail": "statement about what the page's own abstract checks found; no change"
+ },
+ {
+  "page": "06-treatment-what-works/what-registries-show.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-registries-show-036",
+  "action": "cited_existing",
+  "detail": "restated with the specific cited studies by country"
+ },
+ {
+  "page": "06-treatment-what-works/what-registries-show.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "what-registries-show-037",
+  "action": "cited_existing",
+  "detail": "cited Bangs 2008/2014 (abstract: acute trials, suicidal ideation)"
+ },
+ {
+  "page": "06-treatment-what-works/what-registries-show.md",
+  "issue_type": "consistency",
+  "issue_ref": "K010",
+  "action": "fixed_number",
+  "detail": "added Li 2025 within-person injury result (IRR 0.87-0.93) to reconcile with target-trial IRR 0.98; physical-health (05) and children-and-medication (07) generic 'lower injuries' wording should be qualified"
+ },
+ {
+  "page": "06-treatment-what-works/what-registries-show.md",
+  "issue_type": "consistency",
+  "issue_ref": "K022",
+  "action": "fixed_number",
+  "detail": "17% = adjusted IRR 0.83; raw rates differ by ~14%; adjusted ratios for all four outcomes now stated"
+ },
+ {
+  "page": "06-treatment-what-works/what-registries-show.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "23171097",
+  "action": "added_pmid",
+  "detail": "Lichtenstein 2012; title verified"
+ },
+ {
+  "page": "06-treatment-what-works/what-registries-show.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "29162520",
+  "action": "added_pmid",
+  "detail": "Ruiz-Goikoetxea 2018; title verified"
+ },
+ {
+  "page": "06-treatment-what-works/what-registries-show.md",
+  "issue_type": "check_comment",
+  "issue_ref": "registries:regulators",
+  "action": "resolved_check",
+  "detail": "Bangs abstract does not mention regulators; claim removed and page says warnings not separately sourced; added risk-ratio CI from abstract"
+ },
+ {
+  "page": "06-treatment-what-works/what-registries-show.md",
+  "issue_type": "candidates",
+  "issue_ref": "40560574",
+  "action": "integrated_candidate",
+  "detail": "Li 2025 time trends"
+ },
+ {
+  "page": "06-treatment-what-works/what-registries-show.md",
+  "issue_type": "candidates",
+  "issue_ref": "38251676",
+  "action": "skipped",
+  "detail": "optional adds_missing_topic (veteran suicide mortality) not added; length"
+ },
+ {
+  "page": "06-treatment-what-works/will-medication-change-me.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "will-medication-change-me-009",
+  "action": "reworded_hypothesis",
+  "detail": "marked 'in our reading'"
+ },
+ {
+  "page": "06-treatment-what-works/will-medication-change-me.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "will-medication-change-me-012",
+  "action": "skipped",
+  "detail": "statement about search results; already worded as such"
+ },
+ {
+  "page": "06-treatment-what-works/will-medication-change-me.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "will-medication-change-me-013",
+  "action": "skipped",
+  "detail": "statement that the source could not be traced; already worded as such"
+ },
+ {
+  "page": "06-treatment-what-works/will-medication-change-me.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "will-medication-change-me-014",
+  "action": "reworded_hypothesis",
+  "detail": "marked as our judgement"
+ },
+ {
+  "page": "06-treatment-what-works/will-medication-change-me.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "will-medication-change-me-019",
+  "action": "cited_new",
+  "detail": "inverted-U cited to Arnsten 2011 (PMID 21295057), marked untested hypothesis for blunting"
+ },
+ {
+  "page": "06-treatment-what-works/will-medication-change-me.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "will-medication-change-me-020",
+  "action": "skipped",
+  "detail": "statement about search; already worded as such"
+ },
+ {
+  "page": "06-treatment-what-works/will-medication-change-me.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "will-medication-change-me-021",
+  "action": "cited_new",
+  "detail": "depression/anxiety in ADHD cited to Zhang 2025; flatness link marked our interpretation; burnout softened"
+ },
+ {
+  "page": "06-treatment-what-works/will-medication-change-me.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "will-medication-change-me-023",
+  "action": "reworded_hypothesis",
+  "detail": "now 'we did not find a figure'"
+ },
+ {
+  "page": "06-treatment-what-works/will-medication-change-me.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "10.1007/s12152-008-9031-7",
+  "action": "skipped",
+  "detail": "doi_not_in_pubmed"
+ },
+ {
+  "page": "06-treatment-what-works/will-medication-change-me.md",
+  "issue_type": "candidates",
+  "issue_ref": "40343695",
+  "action": "integrated_candidate",
+  "detail": "Oliva 2025 stimulant adverse events meta-analysis"
+ },
+ {
+  "page": "06-treatment-what-works/will-medication-change-me.md",
+  "issue_type": "candidates",
+  "issue_ref": "39740618",
+  "action": "integrated_candidate",
+  "detail": "Zhang 2025 depression/anxiety"
+ },
+ {
+  "page": "06-treatment-what-works/will-medication-change-me.md",
+  "issue_type": "candidates",
+  "issue_ref": "38491855",
+  "action": "skipped",
+  "detail": "optional adds_missing_topic; length"
+ },
+ {
+  "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 5",
+  "action": "relabelled",
+  "detail": "'Drug review' -> Evidence: Limited, drug review"
+ },
+ {
+  "page": "06-treatment-what-works/how-well-medication-works.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 7",
+  "action": "relabelled",
+  "detail": "'Commentary' -> Evidence: Limited, commentary"
+ }
+]

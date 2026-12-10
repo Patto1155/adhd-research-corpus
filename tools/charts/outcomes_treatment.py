@@ -264,9 +264,10 @@ def life_years(theme):
              "the “13 years” figure is a calculator estimate")
     desc = ("Horizontal bars of years of life lost. Counted, from UK GP records of 30,039 diagnosed adults: "
             "men 6.8 years (73.3 against 80.0), women 8.6 years (75.2 against 83.8). Modelled with an online "
-            "life-expectancy calculator in one Milwaukee clinical cohort, with no deaths counted: 8.4 fewer "
-            "years of total life for the childhood hyperactivity group, and a 12.7-year reduction for those "
-            "whose ADHD persisted into adulthood.")
+            "life-expectancy calculator in one Milwaukee clinical cohort, with no deaths counted: for the "
+            "childhood hyperactivity group, 9.5 fewer years of healthy life and 8.4 fewer years of total life; "
+            "for those whose ADHD persisted into adulthood, a 12.7-year reduction whose measure the abstract "
+            "does not name.")
     s = Svg(theme, title, desc)
     t = s.t
     hatch_def(s, "est", t["ref"])
@@ -282,8 +283,9 @@ def life_years(theme):
             ("Men", 6.8, "6.8 years (73.3 v 80.0)", False),
             ("Women", 8.6, "8.6 years (75.2 v 83.8)", False)]),
         ("Milwaukee childhood cohort, calculator [5]", [
+            ("Whole group, healthy life", 9.5, "9.5 years", True),
             ("Whole group, total life", 8.4, "8.4 years", True),
-            ("ADHD persisted into adulthood", 12.7, "12.7 years", True)]),
+            ("Persisted to adulthood, measure unstated", 12.7, "12.7 years", True)]),
     ]
     y_top = s.y
     y = y_top + 4
@@ -598,7 +600,7 @@ def psychosis(theme):
     s.para(PAD, "A case is new psychosis treated with an antipsychotic, in US insurance data. "
                 "In relative terms: hazard ratio 1.65 for amphetamine compared with methylphenidate. "
                 "About 1 in 660 people overall.", 14, t["ink"], lh=1.4)
-    s.footer("Source: Moran et al., N Engl J Med 2019 [10]. Two US insurance cohorts, 221,846 people aged "
+    s.footer("Source: Moran et al., N Engl J Med 2019 [13]. Two US insurance cohorts, 221,846 people aged "
              "13 to 25. Young people only; may not apply to older adults.")
     return s
 

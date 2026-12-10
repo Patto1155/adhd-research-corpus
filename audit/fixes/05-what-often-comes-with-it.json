@@ -1,0 +1,783 @@
+{
+ "uncited_claims": [
+  {
+   "id": "alcohol-drugs-and-addiction-008",
+   "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+   "text": "ADHD can be hard to assess during heavy substance use or withdrawal, so specialist assessment is usually needed.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "alcohol-drugs-and-addiction-016",
+   "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+   "text": "Comparing a person with themselves removes fixed differences between people, such as genes and upbringing, though not things that change over time.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "alcohol-drugs-and-addiction-023",
+   "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+   "text": "These Mendelian randomisation studies assume the genetic variants act only through ADHD, which may not hold.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "alcohol-drugs-and-addiction-026",
+   "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+   "text": "Within-person comparisons are strong designs, but something else changing at the same time as starting medication could explain part of the difference.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "alcohol-drugs-and-addiction-027",
+   "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+   "text": "People with a current substance use disorder are often excluded from medication trials, so evidence on treating ADHD in this group is thinner.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "alcohol-drugs-and-addiction-028",
+   "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+   "text": "Cannabis is widely used by adults with ADHD, but a cannabis-specific pooled figure was not found in the sources checked.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "alcohol-drugs-and-addiction-029",
+   "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+   "text": "Having ADHD raises the average risk of problems with nicotine, alcohol and other drugs.",
+   "section_heading": "## What this means for you"
+  },
+  {
+   "id": "alcohol-drugs-and-addiction-030",
+   "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+   "text": "The large studies do not support the fear that prescribed ADHD medication starts people down a path to addiction: long-term follow-ups find no effect either way.",
+   "section_heading": "## What this means for you"
+  },
+  {
+   "id": "anxiety-and-depression-007",
+   "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+   "text": "People with diagnosed ADHD are often more severely affected and more often assessed for other conditions, which is one reason these ratios are higher than the pooled estimate.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "anxiety-and-depression-016",
+   "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+   "text": "Most of the common genetic variants linked to ADHD are also linked to other psychiatric conditions.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "anxiety-and-depression-017",
+   "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+   "text": "Poor concentration, restlessness, poor sleep and irritability can come from ADHD, anxiety or depression.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "anxiety-and-depression-019",
+   "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+   "text": "Questionnaires for anxiety and depression include concentration and restlessness items, which people with ADHD may endorse because of ADHD alone.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "anxiety-and-depression-020",
+   "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+   "text": "Registry studies link ADHD medication with fewer episodes of depression and suicidal behaviour, but they are observational.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "anxiety-and-depression-022",
+   "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+   "text": "Having ADHD and anxiety or depression together is common, not a sign that one diagnosis is wrong.",
+   "section_heading": "## What this means for you"
+  },
+  {
+   "id": "autism-and-adhd-002",
+   "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+   "text": "Studies from before these changes may undercount people with both.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "autism-and-adhd-016",
+   "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+   "text": "Most ADHD-linked genetic variants are shared with other conditions, including autism.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "autism-and-adhd-017",
+   "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+   "text": "In autism, inattention may come from sensory overload or from a topic not engaging the person, while in ADHD it may come from difficulty holding attention at all.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "autism-and-adhd-020",
+   "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+   "text": "Adults, especially women, are under-studied, and most data on autism and ADHD come from children.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "autism-and-adhd-021",
+   "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+   "text": "Medication response in people with both diagnoses may differ, and these decisions are for a prescriber.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "autism-and-adhd-022",
+   "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+   "text": "Treatment in people with both autism and ADHD has fewer trials than treatment of ADHD alone.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "is-it-adhd-or-something-else-008",
+   "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+   "text": "Hypervigilance, poor sleep and difficulty concentrating occur in PTSD and can resemble ADHD.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "is-it-adhd-or-something-else-014",
+   "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+   "text": "About one in five children with ADHD meet criteria for autism, and both can be diagnosed together.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "is-it-adhd-or-something-else-015",
+   "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+   "text": "Heavy use of alcohol, cannabis or stimulants, and withdrawal from them, affect attention and impulsivity.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "is-it-adhd-or-something-else-018",
+   "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+   "text": "An overactive thyroid can cause restlessness, anxiety and poor concentration, and an underactive one can cause slowed thinking and tiredness.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "is-it-adhd-or-something-else-019",
+   "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+   "text": "How often each lookalike is misdiagnosed as ADHD is not well measured in adults.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "is-it-adhd-or-something-else-020",
+   "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+   "text": "Establishing childhood onset decades later depends on recall and old records, which can be patchy.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "is-it-adhd-or-something-else-021",
+   "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+   "text": "High co-occurrence partly reflects real shared risk and partly symptom lists that overlap.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "physical-health-020",
+   "page": "05-what-often-comes-with-it/physical-health.md",
+   "text": "Few studies test whether treating ADHD, or helping with sleep, activity or smoking, changes physical health outcomes in people with ADHD.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "physical-health-021",
+   "page": "05-what-often-comes-with-it/physical-health.md",
+   "text": "Poor sleep, smoking, alcohol, diet, inactivity, stress, poverty and side effects of other treatments could each sit between ADHD and illness.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "physical-health-022",
+   "page": "05-what-often-comes-with-it/physical-health.md",
+   "text": "At group level, ADHD comes with higher rates of many physical conditions.",
+   "section_heading": "## What this means for you"
+  }
+ ],
+ "consistency": [
+  {
+   "id": "K010",
+   "type": "direction_conflict",
+   "topic": "Medication and accidental injury",
+   "severity": "medium",
+   "claims": [
+    {
+     "claim_id": "what-registries-show-018",
+     "page": "06-treatment-what-works/what-registries-show.md",
+     "text": "First accidental injuries were not clearly reduced by starting medication (88.5 against 90.1; incidence rate ratio 0.98)."
+    },
+    {
+     "claim_id": "what-registries-show-019",
+     "page": "06-treatment-what-works/what-registries-show.md",
+     "text": "Repeat accidental injuries fell slightly after starting medication (incidence rate ratio 0.96), and all repeat events fell more than first events."
+    },
+    {
+     "claim_id": "what-registries-show-016",
+     "page": "06-treatment-what-works/what-registries-show.md",
+     "text": "Starting medication was linked to 12% lower rates of transport accidents (24.0 against 27.5 per 1,000 person-years)."
+    },
+    {
+     "claim_id": "physical-health-017",
+     "page": "05-what-often-comes-with-it/physical-health.md",
+     "text": "Studies comparing the same children on and off ADHD medication found about 12% lower injury risk during medicated periods, at least in the short term."
+    },
+    {
+     "claim_id": "children-and-medication-039",
+     "page": "07-family-work-and-other-people/children-and-medication.md",
+     "text": "Registry studies comparing the same person on and off medication suggest lower rates of injuries and other harms during medicated periods."
+    }
+   ],
+   "note": "Generic statements say injury risk is lower on medication (about 12% lower, 'lower rates of injuries'), whereas the 2025 Swedish target-trial found no clear reduction in first accidental injuries (IRR 0.98), a small drop in repeats and 12% fewer transport accidents. Different designs and outcomes.",
+   "suggested_canonical": "what-registries-show 016-019 (most specific)"
+  },
+  {
+   "id": "K012",
+   "type": "certainty_drift",
+   "topic": "Medication and cardiovascular disease",
+   "severity": "medium",
+   "claims": [
+    {
+     "claim_id": "medication-safety-011",
+     "page": "06-treatment-what-works/medication-safety.md",
+     "text": "Each additional year of ADHD medication was associated with about 4% higher odds of cardiovascular disease (adjusted odds ratio 1.04)."
+    },
+    {
+     "claim_id": "medication-safety-012",
+     "page": "06-treatment-what-works/medication-safety.md",
+     "text": "The rise in cardiovascular risk was steeper, about 8% per year, during the first three years of medication use (adjusted odds ratio 1.08)."
+    },
+    {
+     "claim_id": "medication-safety-018",
+     "page": "06-treatment-what-works/medication-safety.md",
+     "text": "A 2022 meta-analysis of 19 observational studies (3.9 million people, median follow-up 1.5 years) found no statistically significant link between ADHD medication and cardiovascular disease in children (relative risk 1.18), younger and middle-aged adults (1.04) or older adults (1.59)."
+    },
+    {
+     "claim_id": "physical-health-015",
+     "page": "05-what-often-comes-with-it/physical-health.md",
+     "text": "For cardiovascular disease, the rate among adults with ADHD was about twice the rate without (hazard ratio 2.05), falling to 1.65 after adjusting for other factors."
+    }
+   ],
+   "note": "Swedish study: about 4% higher odds per year of medication (8% in the first 3 years); 2022 meta-analysis: no statistically significant link; physical-health: ADHD itself has HR 2.05 (1.65 adjusted). Short answer holds both 'modestly higher odds' and 'no clear link', with different hedging on each.",
+   "suggested_canonical": null
+  }
+ ],
+ "missing_pmids": [
+  {
+   "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+   "line": "2. Hartman CA, et al. Anxiety, mood, and substance use disorders in adult men and women with and without attention-deficit/hyperactivity disorder: a substantive and methodological overview. *Neurosci Biobehav Rev*. 2023;151:105209. DOI 10.1016/j.neubiorev.2023.105209. — **Evidence: Strong**, meta-an",
+   "doi": "10.1016/j.neubiorev.2023.105209",
+   "pmid_from_doi": "37149075",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+   "line": "4. Humphreys KL, et al. Stimulant medication and substance use outcomes: a meta-analysis. *JAMA Psychiatry*. 2013. DOI 10.1001/jamapsychiatry.2013.1273. — **Evidence: Moderate**, meta-analysis of 15 observational studies; could not control for baseline severity.",
+   "doi": "10.1001/jamapsychiatry.2013.1273",
+   "pmid_from_doi": "23754458",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+   "line": "8. Zhang L, et al. ADHD drug treatment and risk of suicidal behaviours, substance misuse, accidental injuries, transport accidents, and criminality: emulation of target trials. *BMJ*. 2025;390:e083658. DOI 10.1136/bmj-2024-083658. — **Evidence: Moderate**, target-trial emulation in 148,581 people.",
+   "doi": "10.1136/bmj-2024-083658",
+   "pmid_from_doi": "40803836",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+   "line": "2. Zigic N, et al. Neurodevelopmental disorders in ICD-11 classification. *Eur Psychiatry*. 2023 (conference abstract). PMC10411432. — **Evidence: Limited**, conference abstract describing the classification; cited only for the ICD-11 co-diagnosis point, which its abstract states.",
+   "doi": null,
+   "pmid_from_doi": null,
+   "kind": "non_pubmed_source"
+  },
+  {
+   "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+   "line": "4. Rong Y, et al. Prevalence of attention-deficit/hyperactivity disorder in individuals with autism spectrum disorder: a meta-analysis. *Res Autism Spectr Disord*. 2021;83:101759. DOI 10.1016/j.rasd.2021.101759. — **Evidence: Moderate**, meta-analysis of 63 articles with high heterogeneity; record c",
+   "doi": "10.1016/j.rasd.2021.101759",
+   "pmid_from_doi": null,
+   "kind": "doi_not_in_pubmed"
+  },
+  {
+   "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+   "line": "1. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders*, 5th edition, text revision (DSM-5-TR). 2022. — **Evidence: Consensus definition**, the diagnostic standard (consensus criteria, not an evidence review).",
+   "doi": null,
+   "pmid_from_doi": null,
+   "kind": "non_pubmed_source"
+  },
+  {
+   "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+   "line": "2. Hartman CA, et al. Anxiety, mood, and substance use disorders in adult men and women with and without attention-deficit/hyperactivity disorder: a substantive and methodological overview. *Neurosci Biobehav Rev*. 2023;151:105209. DOI 10.1016/j.neubiorev.2023.105209. — **Evidence: Strong**, meta-an",
+   "doi": "10.1016/j.neubiorev.2023.105209",
+   "pmid_from_doi": "37149075",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+   "line": "8. Sadek J. Attention deficit hyperactivity disorder misdiagnosis: why medical evaluation should be a part of ADHD assessment. *Brain Sci*. 2023. DOI 10.3390/brainsci13111522. PMC10669410. — **Evidence: Limited**, single-author selective (not systematic) review.",
+   "doi": "10.3390/brainsci13111522",
+   "pmid_from_doi": "38002482",
+   "kind": "pmid_available"
+  }
+ ],
+ "citation_issues": [],
+ "one_sided_conflicts": [
+  {
+   "id": "C05-008",
+   "topic": "PTSD and ADHD: both directions, or mainly ADHD to PTSD?",
+   "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+   "claim": "Trauma and PTSD overlap in both directions: PTSD about 2.9 times as common with ADHD and ADHD about 1.7 times as common with PTSD; smaller (1.6) when the comparison group had also been through trauma.",
+   "positions": [
+    {
+     "label": "A",
+     "summary": "Meta-analysis of 22 studies: association in both directions, smaller against trauma-exposed controls, consistent with symptom overlap and with trauma's own effects.",
+     "sources": [
+      {
+       "citation": "Spencer AE, et al. Examining the association between posttraumatic stress disorder and attention-deficit/hyperactivity disorder: a systematic review and meta-analysis. J Clin Psychiatry. 2016.",
+       "doi": "10.4088/JCP.14r09479",
+       "pmid": "26114394",
+       "year": 2016,
+       "design": "meta-analysis",
+       "n": "22 studies",
+       "cited_on_page": true,
+       "verified": "PubMed record"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "summary": "Genetic and sibling evidence points mainly one way: genetic liability to ADHD was causally linked to PTSD but not the reverse, and people diagnosed with ADHD had about 2.4 times the risk of later PTSD compared with their own undiagnosed siblings.",
+     "sources": [
+      {
+       "citation": "Wendt FR, et al. The Relationship of Attention-Deficit/Hyperactivity Disorder With Posttraumatic Stress Disorder: A Two-Sample Mendelian Randomization and Population-Based Sibling Comparison Study. Biol Psychiatry. 2023.",
+       "doi": "10.1016/j.biopsych.2022.08.012",
+       "pmid": "36335070",
+       "year": 2023,
+       "design": "Mendelian randomisation plus Swedish sibling comparison",
+       "n": null,
+       "cited_on_page": false,
+       "verified": "PubMed record + abstract"
+      }
+     ]
+    }
+   ],
+   "conflict_type": "causal interpretation",
+   "why_they_may_differ": "Co-occurrence 'in both directions' describes prevalence, which can arise even if causation runs one way (ADHD raises exposure to accidents and adversity, and thus PTSD) or if trauma symptoms are mistaken for ADHD. MR tests genetic liability, not trauma-induced ADHD-like symptoms, so it cannot rule out that trauma produces ADHD-like presentations; the page's clinical point about timing relative to trauma remains valid.",
+   "page_handling": "not mentioned",
+   "severity": "minor",
+   "next_step": "Add a sentence that genetic and sibling evidence suggests ADHD raises the later risk of PTSD (Wendt 2023), while trauma can still produce ADHD-like symptoms, which is why timing matters in assessment.",
+   "new_research": true
+  }
+ ],
+ "nonstandard_labels": [
+  {
+   "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+   "ref": 1,
+   "label": "Consensus definition"
+  }
+ ],
+ "candidates": [
+  {
+   "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+   "topic": "How common ADHD is in people with substance use disorder",
+   "pmid": "36674031",
+   "doi": "10.3390/ijerph20021275",
+   "first_author": "Rohner",
+   "year": 2023,
+   "title": "Prevalence of Attention Deficit Hyperactivity Disorder (ADHD) among Substance Use Disorder (SUD) Populations: Meta-Analysis.",
+   "journal": "Int J Environ Res Public Health",
+   "design": "meta-analysis of 31 studies",
+   "key_finding": "Pooled prevalence of ADHD among patients with substance use disorder was 21%.",
+   "relation": "newer_update",
+   "why": "Newer pooled estimate than the 2012 meta-analysis the page cites.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+   "topic": "Cannabis use disorder in ADHD",
+   "pmid": "38452637",
+   "doi": "10.1016/j.jpsychires.2024.02.050",
+   "first_author": "Froude",
+   "year": 2024,
+   "title": "The prevalence of cannabis use disorder in attention-deficit hyperactivity disorder: A clinical epidemiological meta-analysis.",
+   "journal": "J Psychiatr Res",
+   "design": "meta-analysis of 14 articles",
+   "key_finding": "Meta-analysis of lifetime and current prevalence of cannabis use disorder in people with ADHD (14 articles).",
+   "relation": "adds_missing_topic",
+   "why": "Page has no cannabis-specific evidence.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+   "topic": "Treating substance use disorder when ADHD is present",
+   "pmid": "33289928",
+   "doi": "10.1111/ajad.13133",
+   "first_author": "Fluyau",
+   "year": 2021,
+   "title": "Systematic Review and Meta-Analysis: Treatment of Substance Use Disorder in Attention Deficit Hyperactivity Disorder.",
+   "journal": "Am J Addict",
+   "design": "systematic review and meta-analysis of pharmacological trials",
+   "key_finding": "Medication vs placebo gave small reductions in substance use (SMD 0.41) and ADHD symptoms (SMD 0.42), and moderate gains in withdrawal and ADHD severity.",
+   "relation": "adds_missing_topic",
+   "why": "Covers treatment of people who already have both conditions.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+   "topic": "ADHD treatment in people with both ADHD and SUD",
+   "pmid": "39724095",
+   "doi": "10.4088/JCP.24m15494",
+   "first_author": "Brynte",
+   "year": 2024,
+   "title": "Treatments and Treatment Predictors in Patients With Substance Use Disorders and Comorbid Attention-Deficit/Hyperactivity Disorder: First Results From the International Naturalistic Cohort Study of ADHD and SUD (INCAS).",
+   "journal": "J Clin Psychiatry",
+   "design": "international naturalistic cohort, 578 treatment-seeking patients",
+   "key_finding": "62.8% of patients with SUD plus ADHD received any ADHD treatment (54.0% pharmacological); treatment site explained more variation than patient factors.",
+   "relation": "adds_missing_topic",
+   "why": "Shows real-world treatment gaps for the dual-diagnosis group.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+   "topic": "Does childhood ADHD bring earlier substance use",
+   "pmid": "42152537",
+   "doi": "10.1080/10826084.2026.2670635",
+   "first_author": "Shanbhag",
+   "year": 2026,
+   "title": "The Longitudinal Link: A Systematic Review of Childhood ADHD and Early Onset of Substance Use in Adulthood.",
+   "journal": "Subst Use Misuse",
+   "design": "systematic review and meta-analysis",
+   "key_finding": "People with childhood ADHD began tobacco (MD -1.43 y), alcohol (-1.03 y) and cannabis (-1.15 y) use earlier than peers.",
+   "relation": "newer_update",
+   "why": "2026 quantified onset-age evidence supporting the page risk statement.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+   "topic": "Medication and depression/anxiety risk in young people",
+   "pmid": "39740618",
+   "doi": "10.1016/j.jpsychires.2024.12.022",
+   "first_author": "Zhang",
+   "year": 2025,
+   "title": "Effects of ADHD and ADHD medications on depression and anxiety in children and adolescents: A systematic review and meta-analysis.",
+   "journal": "J Psychiatr Res",
+   "design": "systematic review and meta-analysis",
+   "key_finding": "Stimulant medication was associated with lower depression risk (pooled RR 0.80, 95% CI 0.72-0.89); ADHD itself raised depression and phobia risk.",
+   "relation": "newer_update",
+   "why": "Directly tests medication effect on mood and anxiety, newer than page sources.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+   "topic": "Suicide risk in ADHD",
+   "pmid": "40534226",
+   "doi": "10.1002/brb3.70618",
+   "first_author": "Garas",
+   "year": 2025,
+   "title": "Longitudinal Suicide Risk in Children and Adolescents With Attention Deficit and Hyperactivity Disorder: A Systematic Review and Meta-Analysis.",
+   "journal": "Brain Behav",
+   "design": "meta-analysis of 9 longitudinal studies",
+   "key_finding": "Longitudinal odds of overall suicidality were OR 3.34 (2.20-5.06) in children and adolescents with ADHD; suicide death OR 3.89.",
+   "relation": "adds_missing_topic",
+   "why": "Page has little on suicidality, a key mood-related outcome.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+   "topic": "Social anxiety with ADHD",
+   "pmid": "38651640",
+   "doi": "10.1177/10870547241247448",
+   "first_author": "Jakobsson",
+   "year": 2024,
+   "title": "The Relationship Between Social Anxiety Disorder and ADHD in Adolescents and Adults: A Systematic Review.",
+   "journal": "J Atten Disord",
+   "design": "systematic review",
+   "key_finding": "Prevalence of ADHD in people with social anxiety disorder ranged 1.1-72.3%; those with both showed greater impairment.",
+   "relation": "adds_missing_topic",
+   "why": "Anxiety subtype overlap is not covered.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+   "topic": "Risk factors for suicidal behaviour in ADHD",
+   "pmid": "37605105",
+   "doi": "10.1186/s12888-023-05099-8",
+   "first_author": "Austgulen",
+   "year": 2023,
+   "title": "Risk factors of suicidal spectrum behaviors in adults and adolescents with attention-deficit / hyperactivity disorder - a systematic review.",
+   "journal": "BMC Psychiatry",
+   "design": "systematic review of 40 studies",
+   "key_finding": "ADHD was an independent risk factor for suicidal spectrum behaviours even after adjusting for psychiatric comorbidity.",
+   "relation": "adds_missing_topic",
+   "why": "Gives risk factors and screening implications.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+   "topic": "Self-harm in ADHD",
+   "pmid": "41633106",
+   "doi": "10.1016/j.psychres.2026.116975",
+   "first_author": "Smaniotto",
+   "year": 2026,
+   "title": "Non-suicidal self-injury in individuals with attention-deficit/hyperactivity disorder: A systematic review and Meta-analysis with Age- and Sex-stratified findings.",
+   "journal": "Psychiatry Res",
+   "design": "meta-analysis",
+   "key_finding": "Pooled prevalence of non-suicidal self-injury in ADHD was 27%; odds 2.26 times those without ADHD.",
+   "relation": "adds_missing_topic",
+   "why": "Recent 2026 evidence on self-injury.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+   "topic": "Medicines for ADHD symptoms in autistic people",
+   "pmid": "39004333",
+   "doi": "10.1016/j.pnpbp.2024.111089",
+   "first_author": "Martins",
+   "year": 2024,
+   "title": "Effectiveness of pharmacological interventions for managing ADHD symptoms in individuals with autism spectrum disorder: A systematic review and meta-analysis.",
+   "journal": "Prog Neuropsychopharmacol Biol Psychiatry",
+   "design": "systematic review (22 studies) and meta-analysis (8 studies)",
+   "key_finding": "Methylphenidate and atomoxetine improved hyperactivity and inattention versus placebo in autistic people; methylphenidate side effects raised dropout.",
+   "relation": "adds_missing_topic",
+   "why": "Page lacks treatment evidence for co-occurring ADHD and autism.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+   "topic": "Medication in autism plus ADHD",
+   "pmid": "32845025",
+   "doi": "10.1111/jcpp.13305",
+   "first_author": "Rodrigues",
+   "year": 2021,
+   "title": "Practitioner Review: Pharmacological treatment of attention-deficit/hyperactivity disorder symptoms in children and youth with autism spectrum disorder: a systematic review and meta-analysis.",
+   "journal": "J Child Psychol Psychiatry",
+   "design": "systematic review and meta-analysis, 25 studies",
+   "key_finding": "Methylphenidate reduced parent-rated hyperactivity (SMD -0.63) and inattention (SMD -0.36) in youth with autism; evidence quality low/very low.",
+   "relation": "adds_missing_topic",
+   "why": "Treatment of the dual diagnosis.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+   "topic": "ADHD symptoms in autistic young people",
+   "pmid": "37287320",
+   "doi": "10.1177/10870547231177466",
+   "first_author": "Eaton",
+   "year": 2023,
+   "title": "The Prevalence of Attention Deficit/Hyperactivity Disorder Symptoms in Children and Adolescents With Autism Spectrum Disorder Without Intellectual Disability: A Systematic Review.",
+   "journal": "J Atten Disord",
+   "design": "systematic review",
+   "key_finding": "ADHD symptom prevalence in autistic youth without intellectual disability ranged from 2.6% to 95.5%, with wide variation by measure and informant.",
+   "relation": "stronger_design",
+   "why": "Highlights measurement uncertainty on overlap estimates.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+   "topic": "What having both looks like",
+   "pmid": "34961363",
+   "doi": "10.1177/13623613211065545",
+   "first_author": "Rosello",
+   "year": 2022,
+   "title": "Cognitive, social, and behavioral manifestations of the co-occurrence of autism spectrum disorder and attention-deficit/hyperactivity disorder: A systematic review.",
+   "journal": "Autism",
+   "design": "systematic review of 34 studies",
+   "key_finding": "Most studies found co-occurring autism and ADHD associated with more cognitive, social and behavioural difficulties.",
+   "relation": "adds_missing_topic",
+   "why": "Clinical profile of the combined presentation.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+   "topic": "Cost of missing both diagnoses",
+   "pmid": "37341291",
+   "doi": "10.1177/10870547231176862",
+   "first_author": "French",
+   "year": 2023,
+   "title": "Risks Associated With Undiagnosed ADHD and/or Autism: A Mixed-Method Systematic Review.",
+   "journal": "J Atten Disord",
+   "design": "mixed-method systematic review, 17 studies",
+   "key_finding": "Undiagnosed ADHD/autism linked to poorer wellbeing, more substance misuse, accidents and offending, lower income and education.",
+   "relation": "adds_missing_topic",
+   "why": "Supports why recognising both matters.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+   "topic": "ADHD and bipolar disorder",
+   "pmid": "36657649",
+   "doi": "10.1016/j.neubiorev.2023.105050",
+   "first_author": "Khoury",
+   "year": 2023,
+   "title": "Meta-analysis of personal and familial co-occurrence of Attention Deficit/Hyperactivity Disorder and Bipolar Disorder.",
+   "journal": "Neurosci Biobehav Rev",
+   "design": "meta-analysis",
+   "key_finding": "Personal history of ADHD raised bipolar risk (OR 6.06) and bipolar raised ADHD risk (OR 8.94).",
+   "relation": "newer_update",
+   "why": "Quantifies the bipolar overlap beyond the page source.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+   "topic": "Later bipolar in people with ADHD",
+   "pmid": "34217137",
+   "doi": "10.1016/j.jad.2021.06.033",
+   "first_author": "Brancati",
+   "year": 2021,
+   "title": "Development of bipolar disorder in patients with attention-deficit/hyperactivity disorder: A systematic review and meta-analysis of prospective studies.",
+   "journal": "J Affect Disord",
+   "design": "meta-analysis of 10 prospective studies",
+   "key_finding": "About 10% of people with ADHD developed bipolar disorder in follow-up; risk ratio 8.97 vs controls.",
+   "relation": "adds_missing_topic",
+   "why": "Prospective evidence about differential diagnosis over time.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+   "topic": "ADHD in adults with bipolar disorder",
+   "pmid": "35786010",
+   "doi": "10.1177/00048674221106669",
+   "first_author": "Bartoli",
+   "year": 2023,
+   "title": "Clinical correlates of comorbid attention deficit hyperactivity disorder in adults suffering from bipolar disorder: A meta-analysis.",
+   "journal": "Aust N Z J Psychiatry",
+   "design": "meta-analysis of 43 studies",
+   "key_finding": "Bipolar patients with comorbid ADHD had earlier onset, more mood episodes and higher odds of suicide attempts.",
+   "relation": "adds_missing_topic",
+   "why": "Clinical consequences of overlap.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+   "topic": "Sleep apnoea mimicking or accompanying ADHD",
+   "pmid": "41910119",
+   "doi": "10.1177/10870547261426094",
+   "first_author": "Leow",
+   "year": 2026,
+   "title": "Association between Attention Deficit Hyperactivity Disorder and Obstructive Sleep Apnea in Children: A Systematic Review and Meta-Analysis.",
+   "journal": "J Atten Disord",
+   "design": "systematic review and meta-analysis, 11 studies, 903 children",
+   "key_finding": "Pooled prevalence of obstructive sleep apnoea in children with ADHD was 44%; adenotonsillectomy improved both.",
+   "relation": "newer_update",
+   "why": "Updates the sleep-apnoea point beyond the 2013 trial.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+   "topic": "Adult-onset ADHD debate",
+   "pmid": "40401353",
+   "doi": "10.1192/bjp.2025.129",
+   "first_author": "Suetani",
+   "year": 2025,
+   "title": "May we have your attention, please? Adult-onset attention-deficit hyperactivity disorder.",
+   "journal": "Br J Psychiatry",
+   "design": "editorial / conceptual review",
+   "key_finding": "Argues psychiatry should reconsider concepts for adults with impairing inattention but no childhood impairment.",
+   "relation": "contradicts_page",
+   "why": "Challenges the childhood-onset requirement the page treats as settled.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/physical-health.md",
+   "topic": "Overweight and obesity in young people with ADHD",
+   "pmid": "36952326",
+   "doi": "10.1089/chi.2022.0230",
+   "first_author": "Zhu",
+   "year": 2024,
+   "title": "Risk of Overweight and Obesity in Children and Adolescents With Attention-Deficit/Hyperactivity Disorder: A Systematic Review and Meta-Analysis.",
+   "journal": "Child Obes",
+   "design": "systematic review and meta-analysis",
+   "key_finding": "Children and adolescents with ADHD had higher odds of overweight/obesity (OR 1.56, 1.32-1.85).",
+   "relation": "newer_update",
+   "why": "Newer than the page obesity source and covers young people.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/physical-health.md",
+   "topic": "Epilepsy and ADHD",
+   "pmid": "37326829",
+   "doi": "10.1007/s00415-023-11794-z",
+   "first_author": "Wang",
+   "year": 2023,
+   "title": "Comorbidity of epilepsy and attention-deficit/hyperactivity disorder: a systematic review and meta-analysis.",
+   "journal": "J Neurol",
+   "design": "systematic review and meta-analysis",
+   "key_finding": "Pooled prevalence of ADHD in epilepsy was 22.3%; epilepsy in ADHD was 3.4%.",
+   "relation": "adds_missing_topic",
+   "why": "Neurological comorbidity absent from the page.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/physical-health.md",
+   "topic": "Diabetes and ADHD",
+   "pmid": "36245747",
+   "doi": "10.3389/fped.2022.936813",
+   "first_author": "Ai",
+   "year": 2022,
+   "title": "The relationship between diabetes mellitus and attention deficit hyperactivity disorder: A systematic review and meta-analysis.",
+   "journal": "Front Pediatr",
+   "design": "meta-analysis of 17 observational studies",
+   "key_finding": "ADHD associated with type 1 (OR 1.37) and type 2 diabetes (OR 2.05), bidirectionally.",
+   "relation": "adds_missing_topic",
+   "why": "Metabolic link beyond obesity.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/physical-health.md",
+   "topic": "Dementia risk",
+   "pmid": "38461502",
+   "doi": "10.3233/JAD-230904",
+   "first_author": "Carr",
+   "year": 2024,
+   "title": "Attention-Deficit/Hyperactivity Disorder as a Potential Risk Factor for Dementia and Other Neurocognitive Disorders: A Systematic Review.",
+   "journal": "J Alzheimers Dis",
+   "design": "systematic review of 16 studies",
+   "key_finding": "Seven of 16 studies found ADHD associated with dementia or other neurocognitive disorders; absolute risk small, evidence limited.",
+   "relation": "adds_missing_topic",
+   "why": "Late-life health outcomes not covered.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/physical-health.md",
+   "topic": "Heart disease: genetic evidence",
+   "pmid": "40801611",
+   "doi": "10.3390/cells14151180",
+   "first_author": "Ryszkiewicz",
+   "year": 2025,
+   "title": "Evaluating the Causal Effects of ADHD and Autism on Cardiovascular Diseases and Vice Versa: A Systematic Review and Meta-Analysis of Mendelian Randomization Studies.",
+   "journal": "Cells",
+   "design": "meta-analysis of Mendelian randomisation studies",
+   "key_finding": "Genetic liability for ADHD linked to higher coronary artery disease, heart failure and stroke risk.",
+   "relation": "newer_update",
+   "why": "Adds causal-inference evidence to the cardiovascular section.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "05-what-often-comes-with-it/physical-health.md",
+   "topic": "Sleep",
+   "pmid": "37657199",
+   "doi": "10.1016/j.psychres.2023.115447",
+   "first_author": "Liang",
+   "year": 2023,
+   "title": "Objectively measured sleep continuity in children and adolescents with ADHD: A systematic review and meta-analysis.",
+   "journal": "Psychiatry Res",
+   "design": "meta-analysis",
+   "key_finding": "Children with ADHD had longer actigraphy sleep latency and moderately lower sleep efficiency; polysomnography differences not significant.",
+   "relation": "adds_missing_topic",
+   "why": "Sleep problems are a common physical-health issue.",
+   "group": "g05-06",
+   "verified": true
+  }
+ ]
+}

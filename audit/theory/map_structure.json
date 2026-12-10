@@ -1,0 +1,674 @@
+{
+ "strands": [
+  {
+   "strand": "1. Dimensional vs categorical",
+   "question": "Is there a natural boundary (taxon) between ADHD and the rest of the population, or is ADHD the tail of a continuous distribution with an arbitrary cut-off?",
+   "findings": [
+    {
+     "pmid": "20973595",
+     "first_author": "Marcus",
+     "year": 2011,
+     "title": "Does attention-deficit/hyperactivity disorder have a dimensional latent structure? A taxometric analysis.",
+     "journal": "J Abnorm Psychol",
+     "design": "taxometric analysis, NICHD SECCYD sample, ns 667-1,078",
+     "finding": "Dimensional latent structure across several taxometric analyses and indicator sets for inattention, hyperactivity/impulsivity and ADHD; dimensional models had stronger validity coefficients with criterion measures than dichotomous models.",
+     "supports": "Supports continuum: no latent ADHD taxon in children.",
+     "already_cited": false
+    },
+    {
+     "pmid": "16866759",
+     "first_author": "Haslam",
+     "year": 2006,
+     "title": "The latent structure of attention-deficit/hyperactivity disorder: a taxometric analysis.",
+     "journal": "Aust N Z J Psychiatry",
+     "design": "taxometric analysis (MAXEIG, MAMBAC), 1,774 children and 1,222 adolescents, Australian epidemiological sample",
+     "finding": "Findings failed to support a latent category underpinning ADHD; the authors concluded ADHD is best modelled as a continuum and that the diagnostic threshold should be set on pragmatic grounds such as impairment or need for treatment.",
+     "supports": "Supports continuum; threshold is a convention.",
+     "already_cited": false
+    },
+    {
+     "pmid": "22480749",
+     "first_author": "Marcus",
+     "year": 2012,
+     "title": "The latent structure of attention deficit/hyperactivity disorder in an adult sample.",
+     "journal": "J Psychiatr Res",
+     "design": "taxometric analysis, N=600 adults, self-report",
+     "finding": "Dimensional latent structure for inattention, hyperactivity/impulsivity and ADHD, consistent with the child and adolescent taxometric studies.",
+     "supports": "Extends continuum finding to adults.",
+     "already_cited": false
+    },
+    {
+     "pmid": "42857221",
+     "first_author": "Toffalini",
+     "year": 2026,
+     "title": "Categories or dimensions? A critical systematic review of taxometric evidence in autism, ADHD, and language disorders.",
+     "journal": "JCPP Adv",
+     "design": "preregistered systematic review of taxometric studies; 14 studies included from 126 records, plus Monte Carlo simulations",
+     "finding": "ADHD and language impairment studies largely supported dimensional models, whereas most autism and subtype studies reported taxonic patterns; artificial admixture was common in taxonic studies and generated false-positive taxonic findings in simulations.",
+     "supports": "Best current synthesis for continuum; also shows subtype/taxon claims are vulnerable to sampling artefact.",
+     "already_cited": false
+    },
+    {
+     "pmid": "34041741",
+     "first_author": "Arildskov",
+     "year": 2022,
+     "title": "How much impairment is required for ADHD? No evidence of a discrete threshold.",
+     "journal": "J Child Psychol Psychiatry",
+     "design": "general-population sample of 1st-3rd graders, N=1,914-2,044, parent ratings",
+     "finding": "Impairment rose gradually and linearly with ADHD-RS-IV symptom score, with no step increase or change in rate at any high score; authors found no evidence for a discrete, non-arbitrary severity threshold.",
+     "supports": "Directly tests whether a natural cut-off exists: none found.",
+     "already_cited": false
+    },
+    {
+     "pmid": "21923806",
+     "first_author": "Larsson",
+     "year": 2012,
+     "title": "Childhood attention-deficit hyperactivity disorder as an extreme of a continuous trait: a quantitative genetic study of 8,500 twin pairs.",
+     "journal": "J Child Psychol Psychiatry",
+     "design": "twin study, about 8,500 twin pairs, Swedish 9- and 12-year-olds",
+     "finding": "Extremes analyses showed a strong genetic link between the extreme and the subthreshold range, with almost identical group heritability near .60 for the diagnostic (prevalence 1.78%) and screening (prevalence 9.75%) criteria.",
+     "supports": "Same aetiological factors across the whole symptom range: diagnosis is the extreme of a trait.",
+     "already_cited": false
+    },
+    {
+     "pmid": "30566181",
+     "first_author": "Taylor",
+     "year": 2019,
+     "title": "Association of Genetic Risk Factors for Psychiatric Disorders and Traits of These Disorders in a Swedish Population Twin Sample.",
+     "journal": "JAMA Psychiatry",
+     "design": "Swedish twin sample, 13,923 twin pairs at age 9, plus polygenic risk scores",
+     "finding": "Twin genetic correlations between psychiatric diagnoses and corresponding population traits ranged from 0.31 to 0.69 across disorders; ADHD polygenic score was associated with ADHD traits at age 9 (beta 0.27, SE 0.03).",
+     "supports": "Genetic risk for diagnosis also acts on milder population variation.",
+     "already_cited": false
+    },
+    {
+     "pmid": "40962958",
+     "first_author": "van",
+     "year": 2025,
+     "title": "Genome-wide association meta-analysis of childhood ADHD symptoms and diagnosis identifies new loci and potential effector genes.",
+     "journal": "Nat Genet",
+     "design": "genome-wide association meta-analysis of 290,134 symptom measures in 70,953 individuals, combined with a diagnosis GWAS",
+     "finding": "The symptom GWAS alone found no genome-wide significant variants; the combined analysis found 39 loci (17 new). Authors state findings support clinical ADHD being the extreme end of a continuous liability indexed by symptoms.",
+     "supports": "Molecular support for continuous liability; also shows symptom-level GWAS is underpowered.",
+     "already_cited": false
+    },
+    {
+     "pmid": "25065454",
+     "first_author": "Salum",
+     "year": 2014,
+     "title": "Mechanisms underpinning inattention and hyperactivity: neurocognitive support for ADHD dimensionality.",
+     "journal": "Psychol Med",
+     "design": "1,547 children aged 6-12, DAWBA groups from asymptomatic to clinical, diffusion-model decomposition of reaction-time tasks",
+     "finding": "Deficits in basic information processing appeared at subthreshold and clinical levels and increased linearly with severity; inhibition-based executive function was unrelated to ADHD.",
+     "supports": "Cognitive correlates scale with severity (continuum) but inhibitory EF did not track ADHD in this sample.",
+     "already_cited": false
+    },
+    {
+     "pmid": "31014101",
+     "first_author": "Hoogman",
+     "year": 2019,
+     "title": "Brain Imaging of the Cortex in ADHD: A Coordinated Analysis of Large-Scale Clinical and Population-Based Samples.",
+     "journal": "Am J Psychiatry",
+     "design": "ENIGMA-ADHD, 2,246 cases and 1,934 controls, plus Generation-R population sample N=2,707",
+     "finding": "Cortical surface-area differences were linked to attention problems in the population sample; authors state this extends evidence that ADHD behaves as a continuous trait.",
+     "supports": "Brain correlates also vary continuously in the population.",
+     "already_cited": true
+    }
+   ],
+   "verdict": "well_supported",
+   "summary": "Every taxometric study located, in children, adolescents and adults, found a dimensional structure, and a 2026 systematic review concluded ADHD is best treated as continuous, noting that taxonic findings in neurodevelopmental work are often produced by artificial admixture. A population study found no step in impairment at any symptom level, and twin and polygenic work shows the same aetiological factors across the symptom range. What is untested is whether a single continuum is the right model: taxometrics reject a discrete category but do not show that the continuum is one dimension rather than several correlated ones, and a continuous trait is compatible with an abstraction over multiple processes. Several taxometric studies are older and based on rating scales.",
+   "open_questions": [
+    "Do dimensional models hold when the indicators are cognitive or neural rather than symptom ratings?",
+    "Does a continuous liability remain one dimension at the level of mechanism, or is it a composite of partly independent dimensions?",
+    "Is there evidence of discontinuity at the extreme (for example rare-variant or CNV-driven cases)?"
+   ]
+  },
+  {
+   "strand": "2. Shared liability and placement among conditions",
+   "question": "How much of ADHD's genetic and phenotypic liability is shared with other conditions, and does a general factor (p) or the HiTOP structure better describe it than a discrete ADHD entity?",
+   "findings": [
+    {
+     "pmid": "36702997",
+     "first_author": "Demontis",
+     "year": 2023,
+     "title": "Genome-wide analyses of ADHD identify 27 risk loci, refine the genetic architecture and implicate several cognitive domains.",
+     "journal": "Nat Genet",
+     "design": "GWAS meta-analysis, 38,691 ADHD cases and 186,843 controls",
+     "finding": "Bivariate Gaussian mixture modelling estimated that 84-98% of ADHD-influencing variants are shared with other psychiatric disorders; common-variant ADHD risk was associated with impaired complex cognition including executive functions.",
+     "supports": "Strong overlap of ADHD risk variants with other conditions.",
+     "already_cited": true
+    },
+    {
+     "pmid": "31835028",
+     "first_author": "Cross-Disorder",
+     "year": 2019,
+     "title": "Genomic Relationships, Novel Loci, and Pleiotropic Mechanisms across Eight Psychiatric Disorders.",
+     "journal": "Cell",
+     "design": "cross-disorder GWAS, 232,964 cases and 494,162 controls across eight disorders incl. ADHD",
+     "finding": "Genetic correlations showed three groups of inter-related disorders; 109 loci were associated with at least two disorders, 23 with four or more, and 11 had antagonistic effects across disorders.",
+     "supports": "Pleiotropy is pervasive but structured, not a single undifferentiated factor.",
+     "already_cited": false
+    },
+    {
+     "pmid": "35513722",
+     "first_author": "Grotzinger",
+     "year": 2022,
+     "title": "Genetic architecture of 11 major psychiatric disorders at biobehavioral, functional genomic and molecular genetic levels of analysis.",
+     "journal": "Nat Genet",
+     "design": "genomic SEM of 11 psychiatric disorders",
+     "finding": "Four broad genetic factors (neurodevelopmental, compulsive, psychotic, internalizing) explained genetic correlations; despite moderate-to-high correlations, the authors found little utility of a single dimension of genetic risk.",
+     "supports": "Undercuts a single general genetic factor; supports a neurodevelopmental cluster.",
+     "already_cited": false
+    },
+    {
+     "pmid": "41372416",
+     "first_author": "Grotzinger",
+     "year": 2026,
+     "title": "Mapping the genetic landscape across 14 psychiatric disorders.",
+     "journal": "Nature",
+     "design": "genomic SEM across 14 psychiatric disorders, 1,056,201 cases",
+     "finding": "Five genomic factors explained on average about 66% of genetic variance of individual disorders and were associated with 238 pleiotropic loci.",
+     "supports": "Most of a disorder's genetic variance is shared at factor level.",
+     "already_cited": false
+    },
+    {
+     "pmid": "29930110",
+     "first_author": "Brainstorm",
+     "year": 2018,
+     "title": "Analysis of shared heritability in common disorders of the brain.",
+     "journal": "Science",
+     "design": "genetic correlation analysis of 25 brain disorders, 265,218 patients and 784,643 controls",
+     "finding": "Psychiatric disorders share common-variant risk, whereas neurological disorders appear more distinct; significant sharing was found with cognitive measures.",
+     "supports": "Shared liability is characteristic of psychiatric conditions.",
+     "already_cited": false
+    },
+    {
+     "pmid": "29934545",
+     "first_author": "Brikell",
+     "year": 2020,
+     "title": "The contribution of common genetic risk variants for ADHD to a general factor of childhood psychopathology.",
+     "journal": "Mol Psychiatry",
+     "design": "Swedish twin sample, 13,457 children aged 9 or 12, ADHD polygenic scores with structural equation modelling",
+     "finding": "ADHD polygenic score explained about 1% of variance in a general childhood psychopathology factor and about 0.50% in specific hyperactivity/impulsivity; the specific association survived accounting for the general factor.",
+     "supports": "ADHD genetics act on both a general liability and a specific component; effects small.",
+     "already_cited": false
+    },
+    {
+     "pmid": "33539117",
+     "first_author": "Forbes",
+     "year": 2021,
+     "title": "Three recommendations based on a comparison of the reliability and validity of the predominant models used in research on the empirical structure of psychopathology.",
+     "journal": "J Abnorm Psychol",
+     "design": "two waves of US national data, n=43,093 and n=34,653, structured interviews",
+     "finding": "Narrower factors (fear, distress, externalizing) were needed to capture multidimensionality; the general factor performed similarly across higher-order and bifactor models, and the authors urge caution in interpreting unique effects of specific factors.",
+     "supports": "Cautions against reifying p; hierarchy of dimensions is the safer description.",
+     "already_cited": false
+    },
+    {
+     "pmid": "28333488",
+     "first_author": "Kotov",
+     "year": 2017,
+     "title": "The Hierarchical Taxonomy of Psychopathology (HiTOP): A dimensional alternative to traditional nosologies.",
+     "journal": "J Abnorm Psychol",
+     "design": "narrative review of the HiTOP consortium model",
+     "finding": "HiTOP builds syndromes, subfactors and spectra from symptom covariation and treats psychopathology dimensionally, aiming to address boundary problems, comorbidity, heterogeneity and instability of traditional diagnoses.",
+     "supports": "Frames ADHD as a component within dimensional spectra rather than a standalone disease.",
+     "already_cited": false
+    },
+    {
+     "pmid": "28392908",
+     "first_author": "Stergiakouli",
+     "year": 2017,
+     "title": "Shared genetic influences between dimensional ASD and ADHD symptoms during child and adolescent development.",
+     "journal": "Mol Autism",
+     "design": "ALSPAC birth cohort, N up to 5,678, plus PGC genome-wide summary statistics",
+     "finding": "Genetic influences on ASD-type social-communication difficulties and ADHD symptoms were shared throughout development; cross-trait genetic correlations were as strong as within-trait correlations across ages (cross-trait rg up to 1).",
+     "supports": "ADHD-autism overlap is genetic and population-wide.",
+     "already_cited": false
+    },
+    {
+     "pmid": "27694570",
+     "first_author": "Stergiakouli",
+     "year": 2017,
+     "title": "Association between polygenic risk scores for attention-deficit hyperactivity disorder and educational and cognitive outcomes in the general population.",
+     "journal": "Int J Epidemiol",
+     "design": "ALSPAC, up to 6,928 children and 7,280 mothers, ADHD polygenic scores",
+     "finding": "High ADHD polygenic scores were associated with worse educational outcomes (Key Stage 3 beta -1.4) and lower IQ at age 15.5 (beta -0.8) in adolescents, with parallel associations in mothers.",
+     "supports": "Links ADHD liability to cognitive ability and education in the general population.",
+     "already_cited": false
+    }
+   ],
+   "verdict": "well_supported",
+   "summary": "Shared genetic liability between ADHD and other psychiatric conditions is established: 84-98% of ADHD-influencing variants are shared, and cross-disorder analyses place ADHD in a neurodevelopmental cluster. How to interpret this is contested. Genomic SEM argues against one general factor and for several correlated ones, and psychometric work cautions against over-interpreting a p factor and its unique specific factors. ADHD polygenic scores explain only about 1% of a general psychopathology factor. Not shown: that shared variants act through shared mechanisms rather than through separate paths to similar symptoms; the educational-attainment genetic correlation was documented only indirectly here (polygenic score association) and the specific rg values were not in abstracts read.",
+   "open_questions": [
+    "Do shared variants converge on shared cognitive or neural processes, or only on shared symptoms?",
+    "How much ADHD-specific variance remains after general and neurodevelopmental factors are modelled?",
+    "Is HiTOP's placement of ADHD stable across measurement approaches and ages?"
+   ]
+  },
+  {
+   "strand": "3. Heterogeneity in cognition",
+   "question": "Are there multiple separable neuropsychological profiles within ADHD, and how many people with ADHD show no measurable deficit on a given process?",
+   "findings": [
+    {
+     "pmid": "15950006",
+     "first_author": "Willcutt",
+     "year": 2005,
+     "title": "Validity of the executive function theory of attention-deficit/hyperactivity disorder: a meta-analytic review.",
+     "journal": "Biol Psychiatry",
+     "design": "meta-analysis of 83 studies, 3,734 ADHD and 2,969 comparison participants",
+     "finding": "Effect sizes on executive function tasks were medium (.46-.69); the authors concluded executive weaknesses are neither necessary nor sufficient to cause all cases of ADHD.",
+     "supports": "Executive deficit is one component, not the common core.",
+     "already_cited": true
+    },
+    {
+     "pmid": "15949992",
+     "first_author": "Nigg",
+     "year": 2005,
+     "title": "Causal heterogeneity in attention-deficit/hyperactivity disorder: do we need neuropsychologically impaired subtypes?",
+     "journal": "Biol Psychiatry",
+     "design": "conceptual review",
+     "finding": "Documents substantial overlap in group performance data and argues only a subgroup may have executive deficits; proposes a provisional 'executive deficit type' for research.",
+     "supports": "Argues for causal heterogeneity.",
+     "already_cited": true
+    },
+    {
+     "pmid": "14624804",
+     "first_author": "Sonuga-Barke",
+     "year": 2003,
+     "title": "The dual pathway model of AD/HD: an elaboration of neuro-developmental characteristics.",
+     "journal": "Neurosci Biobehav Rev",
+     "design": "theoretical review",
+     "finding": "Presents dual pathway model: executive dysfunction (fronto-dorsal striatal) and delay aversion (reward circuits) as complementary accounts of two subtypes with different developmental pathways.",
+     "supports": "Model of multiple pathways.",
+     "already_cited": true
+    },
+    {
+     "pmid": "20410727",
+     "first_author": "Sonuga-Barke",
+     "year": 2010,
+     "title": "Beyond the dual pathway model: evidence for the dissociation of timing, inhibitory, and delay-related impairments in attention-deficit/hyperactivity disorder.",
+     "journal": "J Am Acad Child Adolesc Psychiatry",
+     "design": "71 ADHD probands, 71 siblings, 50 controls, nine tasks",
+     "finding": "Temporal processing, inhibitory control and delay-related deficits were independent components; their co-occurrence in ADHD was no greater than chance, with substantial groups showing only one problem. Authors say replication in larger samples is needed.",
+     "supports": "Initial support for a triple pathway model; small sample.",
+     "already_cited": true
+    },
+    {
+     "pmid": "18295151",
+     "first_author": "Sonuga-Barke",
+     "year": 2008,
+     "title": "Executive dysfunction and delay aversion in attention deficit hyperactivity disorder: nosologic and diagnostic implications.",
+     "journal": "Child Adolesc Psychiatr Clin N Am",
+     "design": "narrative review",
+     "finding": "EF deficits and delay aversion are implicated in ADHD though neither is necessary nor specific; they are somewhat dissociable and may mark different subsamples; authors say neither adds much to diagnosis but may help partition heterogeneity.",
+     "supports": "Pathway constructs partition heterogeneity but do not define ADHD.",
+     "already_cited": false
+    },
+    {
+     "pmid": "22023275",
+     "first_author": "Karalunas",
+     "year": 2011,
+     "title": "Examining relationships between executive functioning and delay aversion in attention deficit hyperactivity disorder.",
+     "journal": "J Clin Child Adolesc Psychol",
+     "design": "45 ADHD and 46 control children aged 8-12",
+     "finding": "Response inhibition was unrelated to delay aversion, but delay aversion predicted working memory in children with and without ADHD.",
+     "supports": "Qualifies independence of the dual pathways.",
+     "already_cited": false
+    },
+    {
+     "pmid": "22474392",
+     "first_author": "Fair",
+     "year": 2012,
+     "title": "Distinct neuropsychological subgroups in typically developing youth inform heterogeneity in children with ADHD.",
+     "journal": "Proc Natl Acad Sci U S A",
+     "design": "community detection plus SVM, children with and without ADHD",
+     "finding": "Similar neuropsychological subgroups emerged in typically developing children and in ADHD; the authors propose that some ADHD heterogeneity is nested in normal variation.",
+     "supports": "Subgroups are not ADHD-specific.",
+     "already_cited": true
+    },
+    {
+     "pmid": "26374770",
+     "first_author": "Mostert",
+     "year": 2018,
+     "title": "Similar Subgroups Based on Cognitive Performance Parse Heterogeneity in Adults With ADHD and Healthy Controls.",
+     "journal": "J Atten Disord",
+     "design": "133 adults with ADHD and 132 controls, community detection on six cognitive factors",
+     "finding": "Both groups split into three profiles (attention/inhibition, delay discounting, working memory/verbal fluency).",
+     "supports": "Replicates nested-subgroup finding in adults.",
+     "already_cited": false
+    },
+    {
+     "pmid": "29705926",
+     "first_author": "Kofler",
+     "year": 2019,
+     "title": "Executive Functioning Heterogeneity in Pediatric ADHD.",
+     "journal": "J Abnorm Child Psychol",
+     "design": "136 children aged 8-13 (ADHD and control), criterion battery with multiple tests per executive function",
+     "finding": "Earlier estimates put executive dysfunction at about 33-50% of children with ADHD; with a multi-task battery, 89% were impaired on at least one executive function (62% working memory, 27% inhibition, 38% set shifting).",
+     "supports": "Key counter-evidence: proportion with no executive deficit depends heavily on measurement.",
+     "already_cited": true
+    },
+    {
+     "pmid": "29536801",
+     "first_author": "Sjöwall",
+     "year": 2019,
+     "title": "A critical appraisal of the role of neuropsychological deficits in preschool ADHD.",
+     "journal": "Child Neuropsychol",
+     "design": "52 preschool ADHD and 72 controls",
+     "finding": "23% of children with ADHD had no neuropsychological deficit in any domain; there were subgroups with executive-only or delay-only deficits, and deficits did not explain individual differences in daily functioning.",
+     "supports": "Direct estimate of a no-deficit subgroup (preschool).",
+     "already_cited": false
+    },
+    {
+     "pmid": "39946638",
+     "first_author": "Cerny",
+     "year": 2025,
+     "title": "Neurocognitive phenotypes among adults with attention-deficit hyperactivity disorder: A latent profile analysis.",
+     "journal": "Neuropsychology",
+     "design": "latent profile analysis, 386 adults with confirmed ADHD",
+     "finding": "Three classes: learning/memory deficits, intact performance across domains, and attention/response-variability deficits; the classes did not differ in ADHD presentation.",
+     "supports": "Adult profiles include an intact-cognition group.",
+     "already_cited": false
+    },
+    {
+     "pmid": "32666315",
+     "first_author": "Goh",
+     "year": 2020,
+     "title": "Subgroups of Childhood ADHD Based on Temperament Traits and Cognition: Concurrent and Predictive Validity.",
+     "journal": "J Abnorm Child Psychol",
+     "design": "828 children aged 7-11, 62% with ADHD",
+     "finding": "Temperament-based three-subgroup solution (Mild, Irritable, Surgent) and a five-subgroup solution; cognitive measures differentiated subgroups only partly, and prediction of later comorbidity was limited.",
+     "supports": "Profiles exist but are only partly stable or predictive.",
+     "already_cited": false
+    }
+   ],
+   "verdict": "well_supported",
+   "summary": "Cognitive heterogeneity within ADHD is well supported: executive weaknesses are medium-sized on average but not universal, multiple studies find separable executive, delay-related and timing components, and community-detection studies find profiles in ADHD that mirror profiles in non-ADHD samples. The share with no measurable deficit is contested and depends on method: about 23% in one preschool sample, 11% (89% impaired on at least one function) with a multi-task battery in one 136-child sample, and an intact-performance class in adults. Not settled: whether the profiles are stable over time, replicate across samples, or predict outcome; the triple-pathway result rests on 71 probands.",
+   "open_questions": [
+    "Do profiles replicate in independent large samples and remain stable over development?",
+    "Do profiles predict treatment response or course better than symptom counts?",
+    "How much of the no-deficit group reflects measurement error rather than a true absence?"
+   ]
+  },
+  {
+   "strand": "4. Heterogeneity in the brain",
+   "question": "Do individuals with ADHD share a common brain signature, or do they deviate in different ways, and can imaging classify individuals?",
+   "findings": [
+    {
+     "pmid": "30790635",
+     "first_author": "Samea",
+     "year": 2019,
+     "title": "Brain alterations in children/adolescents with ADHD revisited: A neuroimaging meta-analysis of 96 structural and functional studies.",
+     "journal": "Neurosci Biobehav Rev",
+     "design": "meta-analysis of 96 structural and functional studies, 1,914 participants",
+     "finding": "Pooled analyses found no significant convergence; authors suggest heterogeneity of populations and methods, or that pathophysiology lies in network interactions.",
+     "supports": "No consistent regional signature.",
+     "already_cited": true
+    },
+    {
+     "pmid": "28219628",
+     "first_author": "Hoogman",
+     "year": 2017,
+     "title": "Subcortical brain volume differences in participants with attention deficit hyperactivity disorder in children and adults: a cross-sectional mega-analysis.",
+     "journal": "Lancet Psychiatry",
+     "design": "ENIGMA mega-analysis, 1,713 ADHD and 1,529 controls",
+     "finding": "Subcortical volumes (accumbens d=-0.15, amygdala -0.19, caudate -0.11, hippocampus -0.11, putamen -0.14) and intracranial volume (-0.10) were smaller in ADHD; effects were small.",
+     "supports": "Reliable but small group differences.",
+     "already_cited": true
+    },
+    {
+     "pmid": "31014101",
+     "first_author": "Hoogman",
+     "year": 2019,
+     "title": "Brain Imaging of the Cortex in ADHD: A Coordinated Analysis of Large-Scale Clinical and Population-Based Samples.",
+     "journal": "Am J Psychiatry",
+     "design": "ENIGMA-ADHD, 2,246 cases and 1,934 controls",
+     "finding": "Lower surface area in children (largest effect total surface area d=-0.21) but no differences in adolescents or adults.",
+     "supports": "Small effects, age-dependent.",
+     "already_cited": true
+    },
+    {
+     "pmid": "30782224",
+     "first_author": "Wolfers",
+     "year": 2020,
+     "title": "Individual differences v. the average patient: mapping the heterogeneity in ADHD using normative models.",
+     "journal": "Psychol Med",
+     "design": "normative modelling, adults with persistent ADHD vs controls (153 vs 146 per the site's page)",
+     "finding": "Individual deviations were frequent but overlap of more than 2% between participants was seen only in few brain loci; individuals only marginally reflected group differences.",
+     "supports": "Individual deviations rarely overlap.",
+     "already_cited": true
+    },
+    {
+     "pmid": "37580620",
+     "first_author": "Segal",
+     "year": 2023,
+     "title": "Regional, circuit and network heterogeneity of brain abnormalities in psychiatric disorders.",
+     "journal": "Nat Neurosci",
+     "design": "normative modelling, 1,294 cases across six conditions incl. ADHD, 1,465 controls",
+     "finding": "Regional deviations were highly heterogeneous, affecting the same area in under 7% of people with the same diagnosis, but converged on common circuits and networks in up to 56% of cases.",
+     "supports": "Heterogeneity at region level, convergence at network level.",
+     "already_cited": true
+    },
+    {
+     "pmid": "42563876",
+     "first_author": "Wall",
+     "year": 2025,
+     "title": "Coordinate Network Mapping of Focal Brain Volume Differences in ADHD Reveals Common Patterns That Lack Specificity: A Systematic Review.",
+     "journal": "Ann Child Neurol Soc",
+     "design": "systematic review of 38 volumetric studies",
+     "finding": "No significant spatial convergence by standard analysis; a network-mapping method found a consistent network, but it could not be differentiated from control disorders' networks.",
+     "supports": "Network convergence may exist but lacks specificity.",
+     "already_cited": false
+    },
+    {
+     "pmid": "30064848",
+     "first_author": "Pulini",
+     "year": 2019,
+     "title": "Classification Accuracy of Neuroimaging Biomarkers in Attention-Deficit/Hyperactivity Disorder: Effects of Sample Size and Circular Analysis.",
+     "journal": "Biol Psychiatry Cogn Neurosci Neuroimaging",
+     "design": "review of 69 ADHD neuroimaging classification studies",
+     "finding": "Circular analysis in 15.9%; accuracy 60-80% in studies with independent test sets; accuracy fell as sample size rose.",
+     "supports": "Biomarker classification inflated and modest.",
+     "already_cited": true
+    },
+    {
+     "pmid": "23060754",
+     "first_author": "Brown",
+     "year": 2012,
+     "title": "ADHD-200 Global Competition: diagnosing ADHD using personal characteristic data can outperform resting state fMRI measurements.",
+     "journal": "Front Syst Neurosci",
+     "design": "ADHD-200 competition entry, 973 participants",
+     "finding": "A classifier using only age, sex, handedness, IQ and site achieved 62.52% accuracy, the best of 21 teams, beating imaging-based methods.",
+     "supports": "Imaging added nothing in this competition.",
+     "already_cited": true
+    },
+    {
+     "pmid": "35296861",
+     "first_author": "Marek",
+     "year": 2022,
+     "title": "Reproducible brain-wide association studies require thousands of individuals.",
+     "journal": "Nature",
+     "design": "brain-wide association studies, about 50,000 individuals across three datasets",
+     "finding": "Brain-phenotype associations were smaller than thought, causing underpowered studies and replication failures at typical sample sizes; reproducibility needed thousands of individuals.",
+     "supports": "Explains why small ADHD imaging samples gave unstable findings.",
+     "already_cited": false
+    },
+    {
+     "pmid": "41739459",
+     "first_author": "Pan",
+     "year": 2026,
+     "title": "Mapping ADHD Heterogeneity and Biotypes by Topological Deviations in Morphometric Similarity Networks.",
+     "journal": "JAMA Psychiatry",
+     "design": "normative modelling of morphometric similarity networks, 446 ADHD and 708 controls; validation cohort 554 ADHD",
+     "finding": "Three biotypes were delineated with distinct clinical profiles (severe-combined with emotional dysregulation, predominantly hyperactive/impulsive, predominantly inattentive).",
+     "supports": "Counter-direction: biotypes proposed; independent replication and clinical utility not yet shown.",
+     "already_cited": true
+    },
+    {
+     "pmid": "32305325",
+     "first_author": "Nigg",
+     "year": 2020,
+     "title": "Toward a Revised Nosology for Attention-Deficit/Hyperactivity Disorder Heterogeneity.",
+     "journal": "Biol Psychiatry Cogn Neurosci Neuroimaging",
+     "design": "narrative review",
+     "finding": "Concludes the field is on the cusp of justifying an emotionally dysregulated subprofile; cognitive profiles more nascent; subtypes likely multifactorial.",
+     "supports": "Heterogeneity-reduction programme.",
+     "already_cited": true
+    }
+   ],
+   "verdict": "well_supported",
+   "summary": "Group differences in ADHD brain structure are real but small (d about 0.1-0.2 in the largest mega-analyses) and age-dependent. Normative-modelling studies show that individuals' deviations rarely overlap at the region level, while sharing circuits and networks, and imaging classifiers perform at modest accuracy once circular analysis is excluded. Meta-analytic convergence is weak, and general brain-wide association work explains why small studies gave unstable results. Contested: whether network-level convergence or newly proposed biotypes will prove replicable and clinically useful. Untested: whether brain-defined groups map onto the cognitive profiles in strand 3.",
+   "open_questions": [
+    "Do network-level convergence findings replicate and are they specific to ADHD?",
+    "Do brain biotypes predict outcome or treatment in independent, preregistered samples?",
+    "Do brain subgroups line up with cognitive subgroups?"
+   ]
+  },
+  {
+   "strand": "5. Instability over time",
+   "question": "Does ADHD behave like a stable trait-defined entity over time, or do symptoms and diagnosis fluctuate, remit, appear late and depend on state?",
+   "findings": [
+    {
+     "pmid": "34384227",
+     "first_author": "Sibley",
+     "year": 2022,
+     "title": "Variable Patterns of Remission From ADHD in the Multimodal Treatment Study of ADHD.",
+     "journal": "Am J Psychiatry",
+     "design": "MTA, 558 children followed up to mean age 25.12 over eight assessments",
+     "finding": "About 30% experienced full remission at some point, 60% of them recurred; only 9.1% showed sustained recovery and 10.8% stable persistence; 63.8% fluctuated; 90% had residual symptoms.",
+     "supports": "Course is typically fluctuating, not binary.",
+     "already_cited": true
+    },
+    {
+     "pmid": "39431909",
+     "first_author": "Sibley",
+     "year": 2024,
+     "title": "Characteristics and Predictors of Fluctuating Attention-Deficit/Hyperactivity Disorder in the Multimodal Treatment of ADHD (MTA) Study.",
+     "journal": "J Clin Psychiatry",
+     "design": "MTA, 483 children with combined type, nine assessments to 16-year follow-up",
+     "finding": "Fluctuating subgroup (63.8%) had about 3.58 fluctuations and a 6-7-symptom within-person swing between peaks and troughs; remission periods were associated with higher environmental demands.",
+     "supports": "Within-person variation and context dependence.",
+     "already_cited": false
+    },
+    {
+     "pmid": "25998281",
+     "first_author": "Moffitt",
+     "year": 2015,
+     "title": "Is Adult ADHD a Childhood-Onset Neurodevelopmental Disorder? Evidence From a Four-Decade Longitudinal Cohort Study.",
+     "journal": "Am J Psychiatry",
+     "design": "Dunedin birth cohort, 1,037 individuals to age 38",
+     "finding": "Childhood and adult ADHD groups were virtually non-overlapping (90% of adult cases lacked childhood ADHD); adult cases showed no childhood neuropsychological deficits or elevated polygenic risk.",
+     "supports": "Challenges unity of child and adult ADHD.",
+     "already_cited": true
+    },
+    {
+     "pmid": "27192050",
+     "first_author": "Caye",
+     "year": 2016,
+     "title": "Attention-Deficit/Hyperactivity Disorder Trajectories From Childhood to Young Adulthood: Evidence From a Birth Cohort Supporting a Late-Onset Syndrome.",
+     "journal": "JAMA Psychiatry",
+     "design": "Pelotas 1993 birth cohort, 5,249 individuals",
+     "finding": "Only 17.2% of children with ADHD continued to have it at 18-19, and only 12.6% of young adults with ADHD had it in childhood.",
+     "supports": "Replicates low overlap between childhood and adult ADHD.",
+     "already_cited": true
+    },
+    {
+     "pmid": "27192174",
+     "first_author": "Agnew-Blais",
+     "year": 2016,
+     "title": "Evaluation of the Persistence, Remission, and Emergence of Attention-Deficit/Hyperactivity Disorder in Young Adulthood.",
+     "journal": "JAMA Psychiatry",
+     "design": "E-Risk twin cohort, 2,232 twins",
+     "finding": "Of 247 childhood cases, 21.9% met criteria at 18; of 166 adult cases, 67.5% did not meet criteria at any childhood assessment.",
+     "supports": "Replicates, with childhood subthreshold signs.",
+     "already_cited": true
+    },
+    {
+     "pmid": "29050505",
+     "first_author": "Sibley",
+     "year": 2018,
+     "title": "Late-Onset ADHD Reconsidered With Comprehensive Repeated Assessments Between Ages 10 and 25.",
+     "journal": "Am J Psychiatry",
+     "design": "MTA local normative comparison group, 239 without childhood ADHD, eight assessments to age 24",
+     "finding": "About 95% of initial screen-positives were excluded from late-onset diagnosis; no evidence for adult-onset ADHD independent of complex psychiatric history; most were adolescence-limited.",
+     "supports": "Critique: late-onset claims inflated by false positives.",
+     "already_cited": true
+    },
+    {
+     "pmid": "30843223",
+     "first_author": "Asherson",
+     "year": 2019,
+     "title": "Annual Research Review: Does late-onset attention-deficit/hyperactivity disorder exist?",
+     "journal": "J Child Psychol Psychiatry",
+     "design": "narrative review",
+     "finding": "Concludes a significant proportion of young adults meeting criteria would not have met full criteria as children, though many had some childhood symptoms or externalizing disorder; insufficient data on adult-onset.",
+     "supports": "Balanced position on the late-onset debate.",
+     "already_cited": true
+    },
+    {
+     "pmid": "33440202",
+     "first_author": "Agnew-Blais",
+     "year": 2021,
+     "title": "Polygenic Risk and the Course of Attention-Deficit/Hyperactivity Disorder From Childhood to Young Adulthood: Findings From a Nationally Representative Cohort.",
+     "journal": "J Am Acad Child Adolesc Psychiatry",
+     "design": "E-Risk twin cohort, 2,232 twins",
+     "finding": "Persistent and remitted ADHD both had elevated ADHD polygenic scores, not significantly different from each other; late-onset ADHD did not show elevated polygenic scores.",
+     "supports": "Genetic risk does not separate persistence from remission; late-onset differs genetically.",
+     "already_cited": false
+    },
+    {
+     "pmid": "35034501",
+     "first_author": "Riglin",
+     "year": 2022,
+     "title": "\"Late-onset\" ADHD symptoms in young adulthood: Is this ADHD?",
+     "journal": "J Atten Disord",
+     "design": "population cohort followed to age 25, N=4,224-9,764",
+     "finding": "Parent-rated late-onset ADHD resembled child-onset persistent ADHD in polygenic risk and cognitive task performance, but self-rated late-onset ADHD did not.",
+     "supports": "Mixed: late-onset similarity depends on informant.",
+     "already_cited": true
+    },
+    {
+     "pmid": "33769236",
+     "first_author": "Murray",
+     "year": 2022,
+     "title": "Developmental trajectories of ADHD symptoms in a large population-representative longitudinal study.",
+     "journal": "Psychol Med",
+     "design": "Millennium Cohort Study, N=11,316, ages 3-14",
+     "finding": "Six trajectory groups: unaffected 34.9%, mildly affected 24.1%, subclinical remitting 12.8%, pre-school onset partially remitting 14.1%, developmentally increasing 7.6%, pre-school onset persistent 6.4%.",
+     "supports": "Multiple developmental courses in a population.",
+     "already_cited": false
+    },
+    {
+     "pmid": "35403686",
+     "first_author": "Wootton",
+     "year": 2022,
+     "title": "Decline in attention-deficit hyperactivity disorder traits over the life course in the general population: trajectories across five population birth cohorts spanning ages 3 to 45 years.",
+     "journal": "Int J Epidemiol",
+     "design": "five population cohorts, ages 3 to 45, up to 29,519 individuals",
+     "finding": "ADHD trait scores declined with age, most rapidly before age 8 on SDQ and between 14 and 17 on DSM scales, with substantial variation by cohort and measure.",
+     "supports": "Population-level trait change, not fixed.",
+     "already_cited": false
+    },
+    {
+     "pmid": "23062355",
+     "first_author": "Metin",
+     "year": 2012,
+     "title": "A meta-analytic study of event rate effects on Go/No-Go performance in attention-deficit/hyperactivity disorder.",
+     "journal": "Biol Psychiatry",
+     "design": "meta-analysis of Go/No-Go studies, 2000-2011",
+     "finding": "Slow event rate produced disproportionate slowing of reaction time in ADHD and fast event rate larger commission-error differences; no event-rate effect on RT variability.",
+     "supports": "Task-state dependence of performance (limited evidence base).",
+     "already_cited": false
+    }
+   ],
+   "verdict": "well_supported",
+   "summary": "Instability of course is well supported: in the MTA most participants fluctuated between remission and recurrence, with only about 10% stable and 9% recovered, and population cohorts find multiple trajectories and a decline of traits with age. The late-onset question is contested: three birth cohorts found low overlap between childhood and adult ADHD, a careful MTA comparison-group study attributed most late-onset cases to false positives or substance use, and the genetic data point both ways. State dependence is the least developed here: the evidence found is task-level (event rate) and context-level (remission with higher environmental demands), with no large direct test of within-person state effects on symptoms found in the searches.",
+   "open_questions": [
+    "How much of fluctuation reflects measurement and informant differences versus true change?",
+    "Does late-onset ADHD share mechanisms with childhood-onset ADHD or reflect other conditions?",
+    "Which within-person states (sleep, demand, motivation, substances) drive symptom change, tested with repeated measures?"
+   ]
+  }
+ ]
+}

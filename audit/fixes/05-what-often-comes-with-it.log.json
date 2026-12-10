@@ -1,0 +1,359 @@
+[
+ {
+  "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "alcohol-drugs-and-addiction-008",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as our reasoning, not a source finding"
+ },
+ {
+  "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "alcohol-drugs-and-addiction-016",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as general design point, not a finding of the cited study"
+ },
+ {
+  "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "alcohol-drugs-and-addiction-023",
+  "action": "cited_existing",
+  "detail": "Cited Treur MR paper (pleiotropy assumption)"
+ },
+ {
+  "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "alcohol-drugs-and-addiction-026",
+  "action": "reworded_hypothesis",
+  "detail": "Framed as untested possibility"
+ },
+ {
+  "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "alcohol-drugs-and-addiction-027",
+  "action": "reworded_hypothesis",
+  "detail": "Framed as unchecked; we did not verify trial exclusions"
+ },
+ {
+  "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "alcohol-drugs-and-addiction-028",
+  "action": "cited_new",
+  "detail": "Replaced with Froude 2024 cannabis use disorder meta-analysis"
+ },
+ {
+  "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "alcohol-drugs-and-addiction-029",
+  "action": "cited_existing",
+  "detail": "Cited Charach and Hartman"
+ },
+ {
+  "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "alcohol-drugs-and-addiction-030",
+  "action": "cited_existing",
+  "detail": "Cited Humphreys and Molina"
+ },
+ {
+  "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "anxiety-and-depression-007",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as our interpretation"
+ },
+ {
+  "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "anxiety-and-depression-016",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as reported, not checked on this page"
+ },
+ {
+  "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "anxiety-and-depression-017",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as widely described, not checked against one source"
+ },
+ {
+  "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "anxiety-and-depression-019",
+  "action": "reworded_hypothesis",
+  "detail": "Framed as untested possibility"
+ },
+ {
+  "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "anxiety-and-depression-020",
+  "action": "cited_new",
+  "detail": "Cited Zhang 2025 meta-analysis and Zhang BMJ 2025 target-trial emulation"
+ },
+ {
+  "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "anxiety-and-depression-022",
+  "action": "cited_existing",
+  "detail": "Cited Hartman and Chen for commonness; rest marked as our reading"
+ },
+ {
+  "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "autism-and-adhd-002",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as likely but unchecked"
+ },
+ {
+  "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "autism-and-adhd-016",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as reported, not checked on this page"
+ },
+ {
+  "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "autism-and-adhd-017",
+  "action": "reworded_hypothesis",
+  "detail": "Described as unverified hypothesis"
+ },
+ {
+  "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "autism-and-adhd-020",
+  "action": "reworded_hypothesis",
+  "detail": "Softened to what we found; no systematic search of adult studies"
+ },
+ {
+  "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "autism-and-adhd-021",
+  "action": "cited_new",
+  "detail": "Added Martins 2024 meta-analysis; individual variation marked as unchecked"
+ },
+ {
+  "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "autism-and-adhd-022",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as unchecked"
+ },
+ {
+  "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "is-it-adhd-or-something-else-008",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as our reasoning"
+ },
+ {
+  "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "is-it-adhd-or-something-else-014",
+  "action": "cited_new",
+  "detail": "Added Hollingdale 2020 (21%, 22 studies)"
+ },
+ {
+  "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "is-it-adhd-or-something-else-015",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as general clinical knowledge"
+ },
+ {
+  "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "is-it-adhd-or-something-else-018",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as not checked against a source"
+ },
+ {
+  "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "is-it-adhd-or-something-else-019",
+  "action": "reworded_hypothesis",
+  "detail": "Qualified: as far as we found"
+ },
+ {
+  "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "is-it-adhd-or-something-else-020",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as our expectation"
+ },
+ {
+  "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "is-it-adhd-or-something-else-021",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as untested interpretation"
+ },
+ {
+  "page": "05-what-often-comes-with-it/physical-health.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "physical-health-020",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as unsystematic impression"
+ },
+ {
+  "page": "05-what-often-comes-with-it/physical-health.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "physical-health-021",
+  "action": "reworded_hypothesis",
+  "detail": "Reframed as possible explanations not tested"
+ },
+ {
+  "page": "05-what-often-comes-with-it/physical-health.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "physical-health-022",
+  "action": "cited_existing",
+  "detail": "Cited Du Rietz [1]; also marked sleep/habit pathway as hypothesis"
+ },
+ {
+  "page": "05-what-often-comes-with-it/physical-health.md",
+  "issue_type": "consistency",
+  "issue_ref": "K010",
+  "action": "fixed_number",
+  "detail": "Added Swedish target-trial figures (first injuries IRR 0.98, repeat 0.96, transport 0.88) beside the 12% meta-analytic figure and warned against over-reading it"
+ },
+ {
+  "page": "05-what-often-comes-with-it/physical-health.md",
+  "issue_type": "consistency",
+  "issue_ref": "K012",
+  "action": "fixed_number",
+  "detail": "Clarified that HR 2.05 compares people with vs without ADHD; medication-heart question is separate and linked"
+ },
+ {
+  "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "37149075",
+  "action": "added_pmid",
+  "detail": "Hartman; esummary title matched"
+ },
+ {
+  "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "23754458",
+  "action": "added_pmid",
+  "detail": "Humphreys; esummary title matched"
+ },
+ {
+  "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "40803836",
+  "action": "added_pmid",
+  "detail": "Zhang BMJ; esummary title matched"
+ },
+ {
+  "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "37149075",
+  "action": "added_pmid",
+  "detail": "Hartman; esummary title matched"
+ },
+ {
+  "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "38002482",
+  "action": "added_pmid",
+  "detail": "Sadek; esummary title matched"
+ },
+ {
+  "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+  "issue_type": "one_sided_conflicts",
+  "issue_ref": "C05-008",
+  "action": "added_side",
+  "detail": "Added Wendt 2023 MR and sibling evidence, with caveat that trauma can still produce ADHD-like symptoms"
+ },
+ {
+  "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 1",
+  "action": "relabelled",
+  "detail": "Consensus definition -> Guideline"
+ },
+ {
+  "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+  "issue_type": "candidates",
+  "issue_ref": "36674031",
+  "action": "integrated_candidate",
+  "detail": "Rohner 2023, 21% ADHD in SUD (newer than 23%)"
+ },
+ {
+  "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+  "issue_type": "candidates",
+  "issue_ref": "42152537",
+  "action": "integrated_candidate",
+  "detail": "Shanbhag 2026, earlier onset of substance use"
+ },
+ {
+  "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
+  "issue_type": "candidates",
+  "issue_ref": "38452637",
+  "action": "integrated_candidate",
+  "detail": "Froude 2024, cannabis use disorder (one adds_missing_topic)"
+ },
+ {
+  "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+  "issue_type": "candidates",
+  "issue_ref": "39740618",
+  "action": "integrated_candidate",
+  "detail": "Zhang 2025 meta-analysis, stimulants and depression"
+ },
+ {
+  "page": "05-what-often-comes-with-it/anxiety-and-depression.md",
+  "issue_type": "candidates",
+  "issue_ref": "40534226",
+  "action": "integrated_candidate",
+  "detail": "Garas 2025 suicidality (one adds_missing_topic)"
+ },
+ {
+  "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+  "issue_type": "candidates",
+  "issue_ref": "39004333",
+  "action": "integrated_candidate",
+  "detail": "Martins 2024 medication in autistic people (one adds_missing_topic)"
+ },
+ {
+  "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+  "issue_type": "candidates",
+  "issue_ref": "36657649",
+  "action": "integrated_candidate",
+  "detail": "Khoury 2023 bipolar, newer update"
+ },
+ {
+  "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+  "issue_type": "candidates",
+  "issue_ref": "41910119",
+  "action": "integrated_candidate",
+  "detail": "Leow 2026 sleep apnoea, newer update"
+ },
+ {
+  "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
+  "issue_type": "candidates",
+  "issue_ref": "40401353",
+  "action": "integrated_candidate",
+  "detail": "Suetani 2025 editorial on adult-onset ADHD (contradicts_page), labelled Limited"
+ },
+ {
+  "page": "05-what-often-comes-with-it/physical-health.md",
+  "issue_type": "candidates",
+  "issue_ref": "36952326",
+  "action": "integrated_candidate",
+  "detail": "Zhu 2024 childhood overweight, newer update"
+ },
+ {
+  "page": "05-what-often-comes-with-it/physical-health.md",
+  "issue_type": "candidates",
+  "issue_ref": "40801611",
+  "action": "integrated_candidate",
+  "detail": "Ryszkiewicz 2025 MR heart disease, newer update"
+ },
+ {
+  "page": "05-what-often-comes-with-it/autism-and-adhd.md",
+  "issue_type": "candidates",
+  "issue_ref": "37287320",
+  "action": "skipped",
+  "detail": "stronger_design candidate not required by prompt; not integrated"
+ }
+]

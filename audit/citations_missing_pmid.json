@@ -1,56 +1,21 @@
 [
  {
   "page": "01-is-this-real/after-the-diagnosis.md",
-  "line": "3. Hansson Halleröd SL, et al. Experienced consequences of being diagnosed with ADHD as an adult – a qualitative study. *BMC Psychiatry*. 2015;15:31. DOI 10.1186/s12888-015-0410-4. — **Evidence: Limited**, 21 interviews, Sweden.",
-  "doi": "10.1186/s12888-015-0410-4",
-  "pmid_from_doi": "25884685",
-  "kind": "pmid_available"
- },
- {
-  "page": "01-is-this-real/after-the-diagnosis.md",
-  "line": "7. Sedgwick JA, et al. The positive aspects of attention deficit hyperactivity disorder: a qualitative investigation of successful adults with ADHD. *ADHD Attention Deficit and Hyperactivity Disorders*. 2019;11(3). DOI 10.1007/s12402-018-0277-6. — **Evidence: Limited**, 6 men from one London clinic.",
-  "doi": "10.1007/s12402-018-0277-6",
-  "pmid_from_doi": "30374709",
-  "kind": "pmid_available"
- },
- {
-  "page": "01-is-this-real/after-the-diagnosis.md",
-  "line": "8. Sonuga-Barke E, et al. The neurodiversity concept: is it helpful for clinicians and scientists? *Lancet Psychiatry*. 2021;8(7). DOI 10.1016/S2215-0366(21)00167-X. — **Evidence: Limited, expert commentary**.",
-  "doi": "10.1016/s2215-0366(21)00167-x",
-  "pmid_from_doi": "33984295",
-  "kind": "pmid_available"
- },
- {
-  "page": "01-is-this-real/after-the-diagnosis.md",
   "line": "9. Urquhart, et al. \"The refusal to fit into boxes\": interview findings on ADHD and neurodiversity. *Canadian Journal of Disability Studies*. 2025;14(4). DOI 10.15353/cjds.v14i4.1300. — **Evidence: Limited**, single interview study; sample size and country not captured.",
   "doi": "10.15353/cjds.v14i4.1300",
   "pmid_from_doi": null,
   "kind": "doi_not_in_pubmed"
  },
  {
-  "page": "01-is-this-real/after-the-diagnosis.md",
-  "line": "10. Dew RE, et al. ADHD, religiosity, and psychiatric comorbidity in adolescence and adulthood. *Journal of Attention Disorders*. 2022;26(2):307–18. DOI 10.1177/1087054720972803. — **Evidence: Moderate**, >8,000 people across four waves of the US Add Health study; observational.",
-  "doi": "10.1177/1087054720972803",
-  "pmid_from_doi": "33334235",
-  "kind": "pmid_available"
- },
- {
-  "page": "01-is-this-real/after-the-diagnosis.md",
-  "line": "11. Novis-Deutsch N, et al. Religiosity as a moderator of ADHD-related antisocial behaviour and emotional distress among secular, religious and Ultra-Orthodox Jews in Israel. *International Journal of Social Psychiatry*. 2022;68(4):773–82. DOI 10.1177/00207640211005501. — **Evidence: Limited**, cros",
-  "doi": "10.1177/00207640211005501",
-  "pmid_from_doi": "33855872",
-  "kind": "pmid_available"
- },
- {
   "page": "01-is-this-real/diagnosed-as-an-adult.md",
-  "line": "2. Kooij JJS, et al. [Updated European expert consensus statement on adult ADHD]. *European Psychiatry*. 2019. DOI 10.1016/j.eurpsy.2018.11.001. — **Evidence: Expert consensus.**",
-  "doi": "10.1016/j.eurpsy.2018.11.001",
-  "pmid_from_doi": "30453134",
-  "kind": "pmid_available"
+  "line": "14. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders*, 5th edition, text revision (DSM-5-TR). 2022. — **Evidence: Guideline**, consensus diagnostic definition; the age-12 requirement is as summarised on the [how diagnosis works](how-diagnosis-works.md) page, n",
+  "doi": null,
+  "pmid_from_doi": null,
+  "kind": "non_pubmed_source"
  },
  {
   "page": "01-is-this-real/how-diagnosis-works.md",
-  "line": "1. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders*, 5th edition, text revision (DSM-5-TR). 2022. — **Evidence: Consensus definition.** Thresholds (six symptoms, five from age 17; six months; several before 12; two or more settings) confirmed against reproduc",
+  "line": "1. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders*, 5th edition, text revision (DSM-5-TR). 2022. — **Evidence: Guideline**, consensus diagnostic definition. Thresholds (six symptoms, five from age 17; six months; several before 12; two or more settings) conf",
   "doi": null,
   "pmid_from_doi": null,
   "kind": "non_pubmed_source"
@@ -64,129 +29,87 @@
  },
  {
   "page": "01-is-this-real/what-adhd-is.md",
-  "line": "5. Thapar A, et al. Attention deficit hyperactivity disorder. *The Lancet*. 2016. DOI 10.1016/S0140-6736(15)00238-X. — **Evidence: Strong**, authoritative clinical review.",
-  "doi": "10.1016/s0140-6736(15)00238-x",
-  "pmid_from_doi": "26386541",
-  "kind": "pmid_available"
- },
- {
-  "page": "01-is-this-real/what-adhd-is.md",
-  "line": "6. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders*, 5th edition, text revision (DSM-5-TR). 2022. — **Evidence: Consensus definition**, not an evidence summary. The reason for the \"presentation\" wording was confirmed from published summaries of the DSM-5 chan",
-  "doi": null,
-  "pmid_from_doi": null,
-  "kind": "non_pubmed_source"
- },
- {
-  "page": "01-is-this-real/what-adhd-is.md",
-  "line": "8. Sonuga-Barke E, et al. The neurodiversity concept: is it helpful for clinicians and scientists? *Lancet Psychiatry*. 2021. DOI 10.1016/S2215-0366(21)00167-X. — **Evidence: Limited, expert commentary**.",
-  "doi": "10.1016/s2215-0366(21)00167-x",
-  "pmid_from_doi": "33984295",
-  "kind": "pmid_available"
- },
- {
-  "page": "01-is-this-real/women-and-girls.md",
-  "line": "2. Moffitt TE, et al. Is adult ADHD a childhood-onset neurodevelopmental disorder? Evidence from a four-decade longitudinal cohort study. *American Journal of Psychiatry*. 2015. DOI 10.1176/appi.ajp.2015.14101266. — **Evidence: Moderate**, one birth cohort of 1,037.",
-  "doi": "10.1176/appi.ajp.2015.14101266",
-  "pmid_from_doi": "25998281",
-  "kind": "pmid_available"
- },
- {
-  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
-  "line": "11. National Institute of Mental Health. Brain matures a few years late in ADHD, but follows normal pattern. Press release, 12 November 2007. nimh.nih.gov. — **Evidence: Expert commentary**, institutional summary of source 10; the lead author's caution was confirmed from search excerpts, not the ful",
+  "line": "7. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders*, 5th edition, text revision (DSM-5-TR). 2022. — **Evidence: Guideline**, consensus diagnostic definition, not an evidence summary. The reason for the \"presentation\" wording was confirmed from published summa",
   "doi": null,
   "pmid_from_doi": null,
   "kind": "non_pubmed_source"
  },
  {
   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
-  "line": "26. National Institute for Health and Care Excellence. Attention deficit hyperactivity disorder: diagnosis and management (NG87). Published March 2018; last substantive update September 2019; minor change May 2025 (link to HealthTech guidance added); last reviewed July 2026. nice.org.uk/guidance/ng8",
+  "line": "13. National Institute of Mental Health. Brain matures a few years late in ADHD, but follows normal pattern. Press release, 12 November 2007. nimh.nih.gov. — **Evidence: Limited**, expert commentary (institutional summary of source 12; the lead author's caution was confirmed from search excerpts, no",
   "doi": null,
   "pmid_from_doi": null,
   "kind": "non_pubmed_source"
  },
  {
   "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
-  "line": "27. American Psychiatric Association, Work Group on Neuroimaging Markers of Psychiatric Disorders (chair: First M). Consensus report of the APA Work Group on Neuroimaging Markers of Psychiatric Disorders. Resource document, approved by the APA Board of Trustees, July 2012. psychiatry.org. — **Eviden",
+  "line": "30. National Institute for Health and Care Excellence. Attention deficit hyperactivity disorder: diagnosis and management (NG87). Published March 2018; last substantive update September 2019; minor change May 2025 (link to HealthTech guidance added); last reviewed July 2026. nice.org.uk/guidance/ng8",
+  "doi": null,
+  "pmid_from_doi": null,
+  "kind": "non_pubmed_source"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "line": "31. American Psychiatric Association, Work Group on Neuroimaging Markers of Psychiatric Disorders (chair: First M). Consensus report of the APA Work Group on Neuroimaging Markers of Psychiatric Disorders. Resource document, approved by the APA Board of Trustees, July 2012. psychiatry.org. — **Eviden",
   "doi": null,
   "pmid_from_doi": null,
   "kind": "non_pubmed_source"
  },
  {
   "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
-  "line": "15. US Food and Drug Administration. De novo classification of the Neuropsychiatric EEG-Based ADHD Assessment Aid (NEBA) System, DEN110019. 2013. accessdata.fda.gov. — **Regulatory decision**, not an evidence summary. Confirmed from search-result summaries of the FDA record; the FDA site could not b",
+  "line": "18. US Food and Drug Administration. De novo classification of the Neuropsychiatric EEG-Based ADHD Assessment Aid (NEBA) System, DEN110019. 2013. accessdata.fda.gov. — **Evidence: Guideline**, regulatory decision, not an evidence summary. Confirmed from search-result summaries of the FDA record; the",
   "doi": null,
   "pmid_from_doi": null,
   "kind": "non_pubmed_source"
  },
  {
   "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
-  "line": "1. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders*, 5th edition, text revision (DSM-5-TR). 2022. — **Evidence: Consensus definition**, not an evidence summary. The presentation names follow DSM-5-TR as cited elsewhere in these pages; the reason for the \"pres",
+  "line": "1. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders*, 5th edition, text revision (DSM-5-TR). 2022. — **Evidence: Guideline**, consensus definition, not an evidence summary. The presentation names follow DSM-5-TR as cited elsewhere in these pages; the reason fo",
   "doi": null,
   "pmid_from_doi": null,
   "kind": "non_pubmed_source"
  },
  {
   "page": "03-why-i-think-and-feel-this-way/emotions-and-rejection.md",
-  "line": "6. Müller V, Pikó B. From ADHD to well-being: the role of rejection sensitivity in college life. *European Psychiatry*. 2024;67(S1):S284–S285 (conference abstract). DOI 10.1192/j.eurpsy.2024.594. PMC11859226. — **Evidence: Limited**: single cross-sectional study.",
+  "line": "8. Müller V, Pikó B. From ADHD to well-being: the role of rejection sensitivity in college life. *European Psychiatry*. 2024;67(S1):S284–S285 (conference abstract). DOI 10.1192/j.eurpsy.2024.594. PMC11859226. — **Evidence: Limited**: single cross-sectional study.",
   "doi": "10.1192/j.eurpsy.2024.594",
   "pmid_from_doi": null,
   "kind": "doi_not_in_pubmed"
  },
  {
   "page": "03-why-i-think-and-feel-this-way/emotions-and-rejection.md",
-  "line": "9. van Asselt A, et al. Rejection sensitivity dysphoria in autistic adults: a scoping review. 2026. DOI 10.1177/27546330261441753. — **Evidence: Limited**: scoping review of a small, recent literature, autism not ADHD.",
+  "line": "11. van Asselt A, et al. Rejection sensitivity dysphoria in autistic adults: a scoping review. 2026. DOI 10.1177/27546330261441753. — **Evidence: Limited**: scoping review of a small, recent literature, autism not ADHD.",
   "doi": "10.1177/27546330261441753",
   "pmid_from_doi": null,
   "kind": "doi_not_in_pubmed"
  },
  {
   "page": "03-why-i-think-and-feel-this-way/emotions-and-rejection.md",
-  "line": "10. Sandland B. Neurodivergent experiences of rejection sensitive dysphoria expose the environmental factors too often overlooked. *Neurodiversity*. 2025. DOI 10.1177/27546330251394516. — **Evidence: Limited**: qualitative thematic analysis.",
+  "line": "12. Sandland B. Neurodivergent experiences of rejection sensitive dysphoria expose the environmental factors too often overlooked. *Neurodiversity*. 2025. DOI 10.1177/27546330251394516. — **Evidence: Limited**: qualitative thematic analysis.",
   "doi": "10.1177/27546330251394516",
   "pmid_from_doi": null,
   "kind": "doi_not_in_pubmed"
  },
  {
   "page": "03-why-i-think-and-feel-this-way/sleep-and-the-body-clock.md",
-  "line": "8. National Institute for Health and Care Excellence. 2021 exceptional surveillance of attention deficit hyperactivity disorder: diagnosis and management (NICE guideline NG87). 2021. nice.org.uk/guidance/ng87. — **Evidence: Guideline surveillance**; decided not to update the guideline on melatonin.",
+  "line": "12. National Institute for Health and Care Excellence. 2021 exceptional surveillance of attention deficit hyperactivity disorder: diagnosis and management (NICE guideline NG87). 2021. nice.org.uk/guidance/ng87. — **Evidence: Guideline**, surveillance review that decided not to update the guideline o",
   "doi": null,
   "pmid_from_doi": null,
   "kind": "non_pubmed_source"
  },
  {
   "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
-  "line": "9. D'Antonio F, et al. Prenatal paracetamol exposure and child neurodevelopment: a systematic review and meta-analysis. *Lancet Obstetrics, Gynaecology, & Women's Health*. 2026;2(3):e190–8. DOI 10.1016/S3050-5038(25)00211-0. — **Evidence: Strong**, meta-analysis restricted to sibling-comparison stud",
+  "line": "9. D'Antonio F, et al. Prenatal paracetamol exposure and child neurodevelopment: a systematic review and meta-analysis. *Lancet Obstetrics, Gynaecology, & Women's Health*. 2026;2(3):e190–8. DOI 10.1016/S3050-5038(25)00211-0. — **Evidence: Moderate**, meta-analysis restricted to sibling-comparison st",
   "doi": "10.1016/s3050-5038(25)00211-0",
   "pmid_from_doi": null,
   "kind": "doi_not_in_pubmed"
  },
  {
   "page": "04-did-i-cause-this-and-where-is-it-going/what-does-and-doesnt-cause-adhd.md",
-  "line": "11. US Food and Drug Administration. FDA responds to evidence of possible association between autism and acetaminophen use during pregnancy. FDA notice and letter to physicians, 22 September 2025. — **Evidence: Regulatory notice**, not a study; states that a causal relationship has not been establis",
+  "line": "14. US Food and Drug Administration. FDA responds to evidence of possible association between autism and acetaminophen use during pregnancy. FDA notice and letter to physicians, 22 September 2025. — **Evidence: Guideline**, regulatory notice, not a study; states that a causal relationship has not be",
   "doi": null,
   "pmid_from_doi": null,
   "kind": "non_pubmed_source"
- },
- {
-  "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
-  "line": "2. Hartman CA, et al. Anxiety, mood, and substance use disorders in adult men and women with and without attention-deficit/hyperactivity disorder: a substantive and methodological overview. *Neurosci Biobehav Rev*. 2023;151:105209. DOI 10.1016/j.neubiorev.2023.105209. — **Evidence: Strong**, meta-an",
-  "doi": "10.1016/j.neubiorev.2023.105209",
-  "pmid_from_doi": "37149075",
-  "kind": "pmid_available"
- },
- {
-  "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
-  "line": "4. Humphreys KL, et al. Stimulant medication and substance use outcomes: a meta-analysis. *JAMA Psychiatry*. 2013. DOI 10.1001/jamapsychiatry.2013.1273. — **Evidence: Moderate**, meta-analysis of 15 observational studies; could not control for baseline severity.",
-  "doi": "10.1001/jamapsychiatry.2013.1273",
-  "pmid_from_doi": "23754458",
-  "kind": "pmid_available"
- },
- {
-  "page": "05-what-often-comes-with-it/alcohol-drugs-and-addiction.md",
-  "line": "8. Zhang L, et al. ADHD drug treatment and risk of suicidal behaviours, substance misuse, accidental injuries, transport accidents, and criminality: emulation of target trials. *BMJ*. 2025;390:e083658. DOI 10.1136/bmj-2024-083658. — **Evidence: Moderate**, target-trial emulation in 148,581 people.",
-  "doi": "10.1136/bmj-2024-083658",
-  "pmid_from_doi": "40803836",
-  "kind": "pmid_available"
  },
  {
   "page": "05-what-often-comes-with-it/autism-and-adhd.md",
@@ -204,339 +127,136 @@
  },
  {
   "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
-  "line": "1. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders*, 5th edition, text revision (DSM-5-TR). 2022. — **Evidence: Consensus definition**, the diagnostic standard (consensus criteria, not an evidence review).",
+  "line": "1. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders*, 5th edition, text revision (DSM-5-TR). 2022. — **Evidence: Guideline**, the diagnostic standard (consensus criteria, not an evidence review).",
   "doi": null,
   "pmid_from_doi": null,
   "kind": "non_pubmed_source"
  },
  {
-  "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
-  "line": "2. Hartman CA, et al. Anxiety, mood, and substance use disorders in adult men and women with and without attention-deficit/hyperactivity disorder: a substantive and methodological overview. *Neurosci Biobehav Rev*. 2023;151:105209. DOI 10.1016/j.neubiorev.2023.105209. — **Evidence: Strong**, meta-an",
-  "doi": "10.1016/j.neubiorev.2023.105209",
-  "pmid_from_doi": "37149075",
-  "kind": "pmid_available"
- },
- {
-  "page": "05-what-often-comes-with-it/is-it-adhd-or-something-else.md",
-  "line": "8. Sadek J. Attention deficit hyperactivity disorder misdiagnosis: why medical evaluation should be a part of ADHD assessment. *Brain Sci*. 2023. DOI 10.3390/brainsci13111522. PMC10669410. — **Evidence: Limited**, single-author selective (not systematic) review.",
-  "doi": "10.3390/brainsci13111522",
-  "pmid_from_doi": "38002482",
-  "kind": "pmid_available"
- },
- {
-  "page": "06-treatment-what-works/how-well-medication-works.md",
-  "line": "2. Ostinelli EG, et al. Comparative efficacy and acceptability of pharmacological, psychological, and neurostimulatory interventions for ADHD in adults: a systematic review and component network meta-analysis. *Lancet Psychiatry*. 2025;12(1):32–43. DOI 10.1016/S2215-0366(24)00360-2. — **Evidence: St",
-  "doi": "10.1016/s2215-0366(24)00360-2",
-  "pmid_from_doi": "39701638",
-  "kind": "pmid_available"
- },
- {
   "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
-  "line": "3. Cortese S, et al. Neurofeedback for attention-deficit/hyperactivity disorder: meta-analysis of clinical and neuropsychological outcomes from randomized controlled trials. *J Am Acad Child Adolesc Psychiatry*. 2016;55(6):444–55. DOI 10.1016/j.jaac.2016.03.007. — **Evidence: Strong**, earlier meta-",
-  "doi": "10.1016/j.jaac.2016.03.007",
-  "pmid_from_doi": "27238063",
-  "kind": "pmid_available"
- },
- {
-  "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
-  "line": "10. Hanbury-Brown C, et al. Exercise in adults with attention-deficit/hyperactivity disorder: a systematic review. *J Clin Exerc Physiol*. 2024 (conference abstract supplement). DOI 10.31189/2165-7629-13-s2.387. — **Evidence: Limited**, low certainty; conference abstract.",
+  "line": "12. Hanbury-Brown C, et al. Exercise in adults with attention-deficit/hyperactivity disorder: a systematic review. *J Clin Exerc Physiol*. 2024 (conference abstract supplement). DOI 10.31189/2165-7629-13-s2.387. — **Evidence: Limited**, low certainty; conference abstract.",
   "doi": "10.31189/2165-7629-13-s2.387",
   "pmid_from_doi": null,
   "kind": "doi_not_in_pubmed"
  },
  {
-  "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
-  "line": "11. Cairncross M, et al. The effectiveness of mindfulness-based therapies for ADHD: a meta-analytic review. *J Atten Disord*. 2020;24(5):627–43 (online 2016). DOI 10.1177/1087054715625301. — **Evidence: Limited**, 10 small studies.",
-  "doi": "10.1177/1087054715625301",
-  "pmid_from_doi": "26838555",
-  "kind": "pmid_available"
- },
- {
   "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
-  "line": "2. di Giacomo E, et al. Methylphenidate and atomoxetine in pregnancy and possible adverse fetal outcomes: a systematic review and meta-analysis. *JAMA Netw Open*. 2024;7(11):e2443648. DOI 10.1001/jamanetworkopen.2024.43648. PMC11541644. Correction: Error in abstract, results, and figure, April 2025,",
-  "doi": "10.1001/jamanetworkopen.2024.43648",
-  "pmid_from_doi": "39504019",
-  "kind": "pmid_available"
- },
- {
-  "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
-  "line": "10. Drugs and Lactation Database (LactMed). Methylphenidate. National Library of Medicine (US). NCBI Bookshelf NBK501310. — **Evidence: Limited**, curated summary of case reports and small studies.",
+  "line": "11. Drugs and Lactation Database (LactMed). Methylphenidate. National Library of Medicine (US). NCBI Bookshelf NBK501310. — **Evidence: Limited**, curated summary of case reports and small studies.",
   "doi": null,
   "pmid_from_doi": null,
   "kind": "non_pubmed_source"
  },
  {
   "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
-  "line": "11. Drugs and Lactation Database (LactMed). Dextroamphetamine; Amphetamine. National Library of Medicine (US). NCBI Bookshelf. — **Evidence: Limited**, case reports and small studies.",
+  "line": "12. Drugs and Lactation Database (LactMed). Dextroamphetamine; Amphetamine. National Library of Medicine (US). NCBI Bookshelf. — **Evidence: Limited**, case reports and small studies.",
   "doi": null,
   "pmid_from_doi": null,
   "kind": "non_pubmed_source"
  },
  {
   "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
-  "line": "3. Coghill DR, et al. Maintenance of efficacy of lisdexamfetamine dimesylate in children and adolescents with attention-deficit/hyperactivity disorder: randomized-withdrawal study design. *J Am Acad Child Adolesc Psychiatry*. 2014;53(6):647–57. DOI 10.1016/j.jaac.2014.01.017. — **Evidence: Moderate*",
-  "doi": "10.1016/j.jaac.2014.01.017",
-  "pmid_from_doi": "24839883",
-  "kind": "pmid_available"
- },
- {
-  "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
-  "line": "4. Tsujii N, et al. Effect of continuing and discontinuing medications on quality of life after symptomatic remission in attention-deficit/hyperactivity disorder: a systematic review and meta-analysis. *J Clin Psychiatry*. 2020;81(3):19r13015. DOI 10.4088/JCP.19r13015. — **Evidence: Moderate**, 5 tr",
-  "doi": "10.4088/jcp.19r13015",
-  "pmid_from_doi": "32237294",
-  "kind": "pmid_available"
- },
- {
-  "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
-  "line": "5. Molina BSG, et al. The MTA at 8 years: prospective follow-up of children treated for combined-type ADHD in a multisite study. *J Am Acad Child Adolesc Psychiatry*. 2009;48(5):484–500. DOI 10.1097/CHI.0b013e31819c23d0. — **Evidence: Moderate**, observational follow-up of a trial cohort.",
-  "doi": "10.1097/chi.0b013e31819c23d0",
-  "pmid_from_doi": "19318991",
-  "kind": "pmid_available"
- },
- {
-  "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
-  "line": "7. National Institute for Health and Care Excellence. Attention deficit hyperactivity disorder: diagnosis and management (NG87), and quality standard QS39, statement 7: annual review of drug treatment. nice.org.uk/guidance/ng87; nice.org.uk/guidance/qs39. — **Evidence: Guideline**.",
+  "line": "8. National Institute for Health and Care Excellence. Attention deficit hyperactivity disorder: diagnosis and management (NG87), and quality standard QS39, statement 7: annual review of drug treatment. nice.org.uk/guidance/ng87; nice.org.uk/guidance/qs39. — **Evidence: Guideline**.",
   "doi": null,
   "pmid_from_doi": null,
   "kind": "non_pubmed_source"
- },
- {
-  "page": "06-treatment-what-works/therapy-and-skills.md",
-  "line": "3. Ostinelli EG, et al. Comparative efficacy and acceptability of pharmacological, psychological, and neurostimulatory interventions for ADHD in adults: a systematic review and component network meta-analysis. *Lancet Psychiatry*. 2025;12(1):32–43. DOI 10.1016/S2215-0366(24)00360-2. — **Evidence: St",
-  "doi": "10.1016/s2215-0366(24)00360-2",
-  "pmid_from_doi": "39701638",
-  "kind": "pmid_available"
- },
- {
-  "page": "06-treatment-what-works/therapy-and-skills.md",
-  "line": "7. Westwood SJ, et al. Computerized cognitive training in attention-deficit/hyperactivity disorder (ADHD): a meta-analysis of randomized controlled trials with blinded and objective outcomes. *Mol Psychiatry*. 2023. DOI 10.1038/s41380-023-02000-7. — **Evidence: Moderate**, 36 trials, separating blin",
-  "doi": "10.1038/s41380-023-02000-7",
-  "pmid_from_doi": "36977764",
-  "kind": "pmid_available"
- },
- {
-  "page": "06-treatment-what-works/what-registries-show.md",
-  "line": "1. Lichtenstein P, et al. Medication for attention deficit–hyperactivity disorder and criminality. *N Engl J Med*. 2012;367:2006–14. DOI 10.1056/NEJMoa1203241. — **Evidence: Strong** design, observational, national registers.",
-  "doi": "10.1056/nejmoa1203241",
-  "pmid_from_doi": "23171097",
-  "kind": "pmid_available"
- },
- {
-  "page": "06-treatment-what-works/what-registries-show.md",
-  "line": "5. Ruiz-Goikoetxea M, et al. Risk of unintentional injuries in children and adolescents with ADHD and the impact of ADHD medications: a systematic review and meta-analysis. *Neurosci Biobehav Rev*. 2018;84:63–71. DOI 10.1016/j.neubiorev.2017.11.007. — **Evidence: Moderate**, meta-analysis of 28 obse",
-  "doi": "10.1016/j.neubiorev.2017.11.007",
-  "pmid_from_doi": "29162520",
-  "kind": "pmid_available"
  },
  {
   "page": "06-treatment-what-works/will-medication-change-me.md",
-  "line": "6. Bolt I, et al. Psychopharmaceutical enhancers: enhancing identity? *Neuroethics*. 2009;2:103–11. DOI 10.1007/s12152-008-9031-7. — **Evidence: Limited**, qualitative interviews with adults, small sample (about a dozen or more; exact number not captured).",
+  "line": "8. Bolt I, et al. Psychopharmaceutical enhancers: enhancing identity? *Neuroethics*. 2009;2:103–11. DOI 10.1007/s12152-008-9031-7. — **Evidence: Limited**, qualitative interviews with adults, small sample (about a dozen or more; exact number not captured).",
   "doi": "10.1007/s12152-008-9031-7",
   "pmid_from_doi": null,
   "kind": "doi_not_in_pubmed"
  },
  {
   "page": "07-family-work-and-other-people/adhd-in-children-and-teenagers.md",
-  "line": "1. Salari N, et al. The global prevalence of ADHD in children and adolescents: a systematic review and meta-analysis. *Italian Journal of Pediatrics*. 2023;49:48. DOI 10.1186/s13052-023-01456-1. — **Evidence: Moderate**, 61 cross-sectional studies, mixed methods.",
-  "doi": "10.1186/s13052-023-01456-1",
-  "pmid_from_doi": "37081447",
-  "kind": "pmid_available"
- },
- {
-  "page": "07-family-work-and-other-people/adhd-in-children-and-teenagers.md",
-  "line": "3. Polanczyk GV, et al. ADHD prevalence estimates across three decades: an updated systematic review and meta-regression analysis. *International Journal of Epidemiology*. 2014. DOI 10.1093/ije/dyt261. — **Evidence: Strong**, worldwide meta-regression.",
-  "doi": "10.1093/ije/dyt261",
-  "pmid_from_doi": "24464188",
-  "kind": "pmid_available"
- },
- {
-  "page": "07-family-work-and-other-people/adhd-in-children-and-teenagers.md",
-  "line": "5. Theule J, et al. Parenting stress in families of children with ADHD: a meta-analysis. *Journal of Emotional and Behavioral Disorders*. 2013;21(1):3–17. DOI 10.1177/1063426610387433. — **Evidence: Moderate**, 44 published and unpublished studies; effect sizes not captured.",
+  "line": "12. Theule J, et al. Parenting stress in families of children with ADHD: a meta-analysis. *Journal of Emotional and Behavioral Disorders*. 2013;21(1):3–17. DOI 10.1177/1063426610387433. — **Evidence: Moderate**, 44 published and unpublished studies; effect sizes not captured.",
   "doi": "10.1177/1063426610387433",
   "pmid_from_doi": null,
   "kind": "doi_not_in_pubmed"
  },
  {
   "page": "07-family-work-and-other-people/adhd-in-children-and-teenagers.md",
-  "line": "9. Skoglund C, et al. Time after time: failure to identify and support females with ADHD – a Swedish population register study. *Journal of Child Psychology and Psychiatry*. 2024. DOI 10.1111/jcpp.13920. — **Evidence: Strong** for the diagnostic delay, regional register of 85,330 people; misses peop",
-  "doi": "10.1111/jcpp.13920",
-  "pmid_from_doi": "38016697",
-  "kind": "pmid_available"
- },
- {
-  "page": "07-family-work-and-other-people/adhd-in-children-and-teenagers.md",
-  "line": "10. Molina BSG, et al. The MTA at 8 years: prospective follow-up of children treated for combined-type ADHD in a multisite study. *Journal of the American Academy of Child and Adolescent Psychiatry*. 2009;48(5):484–500. DOI 10.1097/CHI.0b013e31819c23d0. — **Evidence: Moderate**, follow-up of an RCT ",
-  "doi": "10.1097/chi.0b013e31819c23d0",
-  "pmid_from_doi": "19318991",
-  "kind": "pmid_available"
+  "line": "24. National Institute for Health and Care Excellence. Attention deficit hyperactivity disorder: diagnosis and management. NICE guideline NG87. [nice.org.uk/guidance/ng87](https://www.nice.org.uk/guidance/ng87). — **Evidence: Guideline**, national guideline; its under-5 advice is on the children's m",
+  "doi": null,
+  "pmid_from_doi": null,
+  "kind": "non_pubmed_source"
  },
  {
   "page": "07-family-work-and-other-people/children-and-medication.md",
-  "line": "4. Molina BSG, et al. The MTA at 8 years: prospective follow-up of children treated for combined-type ADHD in a multisite study. *Journal of the American Academy of Child and Adolescent Psychiatry*. 2009;48(5):484–500. DOI 10.1097/CHI.0b013e31819c23d0. — **Evidence: Moderate**, non-randomised follow",
-  "doi": "10.1097/chi.0b013e31819c23d0",
-  "pmid_from_doi": "19318991",
-  "kind": "pmid_available"
- },
- {
-  "page": "07-family-work-and-other-people/children-and-medication.md",
-  "line": "7. Carucci S, et al. Long term methylphenidate exposure and growth in children and adolescents with ADHD: a systematic review and meta-analysis. *Neuroscience & Biobehavioral Reviews*. 2021. DOI 10.1016/j.neubiorev.2020.09.031. — **Evidence: Moderate**, 18 studies (4,868 children), mostly observatio",
-  "doi": "10.1016/j.neubiorev.2020.09.031",
-  "pmid_from_doi": "33080250",
-  "kind": "pmid_available"
- },
- {
-  "page": "07-family-work-and-other-people/children-and-medication.md",
-  "line": "8. Greenhill L, et al. Efficacy and safety of immediate-release methylphenidate treatment for preschoolers with ADHD. *Journal of the American Academy of Child and Adolescent Psychiatry*. 2006. DOI 10.1097/01.chi.0000235077.32661.61. — **Evidence: Moderate**, single RCT (PATS) in children aged 3 to ",
-  "doi": "10.1097/01.chi.0000235077.32661.61",
-  "pmid_from_doi": "17023867",
-  "kind": "pmid_available"
- },
- {
-  "page": "07-family-work-and-other-people/children-and-medication.md",
-  "line": "10. National Institute for Health and Care Excellence. Attention deficit hyperactivity disorder: diagnosis and management. NICE guideline NG87 (recommendations and rationale). Published March 2018; last substantive update September 2019; minor change May 2025 (link to HealthTech guidance added); las",
+  "line": "16. National Institute for Health and Care Excellence. Attention deficit hyperactivity disorder: diagnosis and management. NICE guideline NG87 (recommendations and rationale). Published March 2018; last substantive update September 2019; minor change May 2025 (link to HealthTech guidance added); las",
   "doi": null,
   "pmid_from_doi": null,
   "kind": "non_pubmed_source"
  },
  {
   "page": "07-family-work-and-other-people/parenting-and-what-helps.md",
-  "line": "3. Rimestad ML, et al. Short- and long-term effects of parent training for preschool children with or at risk of ADHD: a systematic review and meta-analysis. *Journal of Attention Disorders*. 2019 (online 2016). DOI 10.1177/1087054716648775. — **Evidence: Moderate**, 16 studies, 1,003 children.",
-  "doi": "10.1177/1087054716648775",
-  "pmid_from_doi": "27179355",
-  "kind": "pmid_available"
+  "line": "4. National Institute for Health and Care Excellence. Attention deficit hyperactivity disorder: diagnosis and management. NICE guideline NG87. [nice.org.uk/guidance/ng87](https://www.nice.org.uk/guidance/ng87). — **Evidence: Guideline**, national guideline; the under-5 wording was confirmed from cli",
+  "doi": null,
+  "pmid_from_doi": null,
+  "kind": "non_pubmed_source"
  },
  {
   "page": "07-family-work-and-other-people/parenting-and-what-helps.md",
-  "line": "7. Veenman B, et al. Efficacy of behavioral classroom programs in primary school. A meta-analysis focusing on randomized controlled trials. *PLoS One*. 2018;13(10). DOI 10.1371/journal.pone.0201779. — **Evidence: Moderate**, 19 RCTs; universal programmes, not only children with ADHD.",
-  "doi": "10.1371/journal.pone.0201779",
-  "pmid_from_doi": "30303966",
-  "kind": "pmid_available"
- },
- {
-  "page": "07-family-work-and-other-people/parenting-and-what-helps.md",
-  "line": "8. Moore DA, et al. School-based interventions for attention-deficit/hyperactivity disorder: a systematic review with multiple synthesis methods. *Review of Education*. 2018;6(3):209–63. DOI 10.1002/rev3.3149. — **Evidence: Moderate**, 28 studies, 1,807 participants, heterogeneous.",
+  "line": "10. Moore DA, et al. School-based interventions for attention-deficit/hyperactivity disorder: a systematic review with multiple synthesis methods. *Review of Education*. 2018;6(3):209–63. DOI 10.1002/rev3.3149. — **Evidence: Moderate**, 28 studies, 1,807 participants, heterogeneous.",
   "doi": "10.1002/rev3.3149",
   "pmid_from_doi": null,
   "kind": "doi_not_in_pubmed"
  },
  {
   "page": "07-family-work-and-other-people/parenting-and-what-helps.md",
-  "line": "9. Theule J, et al. Children's ADHD interventions and parenting stress: a meta-analysis. *Journal of Child and Family Studies*. 2018;27:2744–56. DOI 10.1007/s10826-018-1137-x. — **Evidence: Moderate**, 43 published and unpublished studies; mostly before–after comparisons.",
+  "line": "11. Theule J, et al. Children's ADHD interventions and parenting stress: a meta-analysis. *Journal of Child and Family Studies*. 2018;27:2744–56. DOI 10.1007/s10826-018-1137-x. — **Evidence: Moderate**, 43 published and unpublished studies; mostly before–after comparisons.",
   "doi": "10.1007/s10826-018-1137-x",
   "pmid_from_doi": null,
   "kind": "doi_not_in_pubmed"
  },
  {
   "page": "07-family-work-and-other-people/stigma-and-telling-people.md",
-  "line": "1. Mueller AK, et al. Stigma in attention deficit hyperactivity disorder. *ADHD Attention Deficit and Hyperactivity Disorders*. 2012;4(3):101–14. DOI 10.1007/s12402-012-0085-3. PMC3430836. — **Evidence: Moderate**, comprehensive review across age groups.",
-  "doi": "10.1007/s12402-012-0085-3",
-  "pmid_from_doi": "22773377",
-  "kind": "pmid_available"
- },
- {
-  "page": "07-family-work-and-other-people/stigma-and-telling-people.md",
-  "line": "2. Bisset M, et al. Recent attitudes toward ADHD in the broader community: a systematic review. *Journal of Attention Disorders*. 2022;26(4):537–48. DOI 10.1177/10870547211003671. — **Evidence: Moderate**, systematic review of 10 studies.",
-  "doi": "10.1177/10870547211003671",
-  "pmid_from_doi": "33769111",
-  "kind": "pmid_available"
- },
- {
-  "page": "07-family-work-and-other-people/stigma-and-telling-people.md",
-  "line": "3. McLeod JD, et al. Public knowledge, beliefs, and treatment preferences concerning attention-deficit hyperactivity disorder. *Psychiatric Services*. 2007;58(5):626–31. DOI 10.1176/ps.2007.58.5.626. — **Evidence: Moderate**, US national face-to-face interview survey (National Stigma Study–Children)",
-  "doi": "10.1176/ps.2007.58.5.626",
-  "pmid_from_doi": "17463342",
-  "kind": "pmid_available"
- },
- {
-  "page": "07-family-work-and-other-people/stigma-and-telling-people.md",
-  "line": "4. Godfrey E, et al. Public perceptions of adult ADHD: indications of stigma? *Journal of Neural Transmission*. 2021;128(7):993–1008. DOI 10.1007/s00702-020-02279-8. — **Evidence: Limited**, simulation design, 105 people without ADHD and 98 adults with ADHD, in one country.",
-  "doi": "10.1007/s00702-020-02279-8",
-  "pmid_from_doi": "33241459",
-  "kind": "pmid_available"
- },
- {
-  "page": "07-family-work-and-other-people/stigma-and-telling-people.md",
-  "line": "6. McIntosh CK, et al. Thriving at work with ADHD: antecedents and outcomes of proactive disclosure. *Equality, Diversity and Inclusion*. 2023;42(2):228–47. DOI 10.1108/EDI-02-2022-0033. — **Evidence: Limited**, online survey of 166 working adults.",
+  "line": "7. McIntosh CK, et al. Thriving at work with ADHD: antecedents and outcomes of proactive disclosure. *Equality, Diversity and Inclusion*. 2023;42(2):228–47. DOI 10.1108/EDI-02-2022-0033. — **Evidence: Limited**, online survey of 166 working adults.",
   "doi": "10.1108/edi-02-2022-0033",
   "pmid_from_doi": null,
   "kind": "doi_not_in_pubmed"
  },
  {
   "page": "07-family-work-and-other-people/stigma-and-telling-people.md",
-  "line": "7. Mazur E. Emerging adults' identity and disclosure of ADHD in social relationships. *New Ideas in Psychology*. 2026;80:101213. DOI 10.1016/j.newideapsych.2025.101213. — **Evidence: Limited**, small exploratory online survey of people aged 18–29; abstract not reached.",
+  "line": "8. Mazur E. Emerging adults' identity and disclosure of ADHD in social relationships. *New Ideas in Psychology*. 2026;80:101213. DOI 10.1016/j.newideapsych.2025.101213. — **Evidence: Limited**, small exploratory online survey of people aged 18–29; abstract not reached.",
   "doi": "10.1016/j.newideapsych.2025.101213",
   "pmid_from_doi": null,
   "kind": "doi_not_in_pubmed"
  },
  {
-  "page": "07-family-work-and-other-people/stigma-and-telling-people.md",
-  "line": "8. Jastrowski, et al. Disclosure of attention-deficit/hyperactivity disorder may minimize risk of social rejection. *Psychiatry*. 2007;70(3):274–82. DOI 10.1521/psyc.2007.70.3.274. — **Evidence: Limited**, single vignette experiment, 306 young adults.",
-  "doi": "10.1521/psyc.2007.70.3.274",
-  "pmid_from_doi": "17937532",
-  "kind": "pmid_available"
- },
- {
   "page": "07-family-work-and-other-people/work-and-study.md",
-  "line": "1. Jangmo A, et al. Attention-deficit/hyperactivity disorder and occupational outcomes: the role of educational attainment, comorbid developmental disorders, and intellectual disability. *PLoS ONE*. 2021;16(3):e0247724. DOI 10.1371/journal.pone.0247724. — **Evidence: Moderate**, national registry co",
-  "doi": "10.1371/journal.pone.0247724",
-  "pmid_from_doi": "33730071",
-  "kind": "pmid_available"
- },
- {
-  "page": "07-family-work-and-other-people/work-and-study.md",
-  "line": "2. Kuriyan AB, et al. Young adult educational and vocational outcomes of children diagnosed with ADHD. *Journal of Abnormal Child Psychology*. 2013;41(1):27–41. DOI 10.1007/s10802-012-9658-z. — **Evidence: Moderate**, prospective cohort of children referred to one clinic.",
-  "doi": "10.1007/s10802-012-9658-z",
-  "pmid_from_doi": "22752720",
-  "kind": "pmid_available"
- },
- {
-  "page": "07-family-work-and-other-people/work-and-study.md",
-  "line": "3. DuPaul GJ, et al. Academic trajectories of college students with and without ADHD: predictors of four-year outcomes. *Journal of Clinical Child and Adolescent Psychology*. 2021. DOI 10.1080/15374416.2020.1867990. — **Evidence: Moderate**, 4-year cohort, 201 students with ADHD and 205 without.",
-  "doi": "10.1080/15374416.2020.1867990",
-  "pmid_from_doi": "33529049",
-  "kind": "pmid_available"
- },
- {
-  "page": "07-family-work-and-other-people/work-and-study.md",
-  "line": "6. Lu Y, et al. Association between medication use and performance on higher education entrance tests in individuals with attention-deficit/hyperactivity disorder. *JAMA Psychiatry*. 2017;74(8):815–22. DOI 10.1001/jamapsychiatry.2017.1472. — **Evidence: Limited**, within-person registry study of 930",
-  "doi": "10.1001/jamapsychiatry.2017.1472",
-  "pmid_from_doi": "28658471",
-  "kind": "pmid_available"
- },
- {
-  "page": "07-family-work-and-other-people/work-and-study.md",
-  "line": "8. Harrison JR, et al. Educational accommodations for students with behavioral challenges: a systematic review of the literature. *Review of Educational Research*. 2013;83(4):551–97. DOI 10.3102/0034654313497517. — **Evidence: Limited**, systematic review; the extra-time finding is described by its ",
+  "line": "9. Harrison JR, et al. Educational accommodations for students with behavioral challenges: a systematic review of the literature. *Review of Educational Research*. 2013;83(4):551–97. DOI 10.3102/0034654313497517. — **Evidence: Limited**, systematic review; the extra-time finding is described by its ",
   "doi": "10.3102/0034654313497517",
   "pmid_from_doi": null,
   "kind": "doi_not_in_pubmed"
  },
  {
   "page": "07-family-work-and-other-people/work-and-study.md",
-  "line": "10. Lauder, et al. A systematic review of interventions to support adults with ADHD at work—implications from the paucity of context-specific research for theory and practice. *Frontiers in Psychology*. 2022. DOI 10.3389/fpsyg.2022.893469. — **Evidence: Limited**, realist systematic review finding l",
-  "doi": "10.3389/fpsyg.2022.893469",
-  "pmid_from_doi": "36072032",
-  "kind": "pmid_available"
- },
- {
-  "page": "07-family-work-and-other-people/work-and-study.md",
-  "line": "11. Hotte-Meunier, et al. Strengths and challenges to embrace attention-deficit/hyperactivity disorder in employment: a systematic review. *Neurodiversity*. 2024. DOI 10.1177/27546330241287655. — **Evidence: Moderate** for outcomes, none for interventions. First author and the exclusion of intervent",
+  "line": "13. Hotte-Meunier, et al. Strengths and challenges to embrace attention-deficit/hyperactivity disorder in employment: a systematic review. *Neurodiversity*. 2024. DOI 10.1177/27546330241287655. — **Evidence: Moderate** for outcomes, none for interventions. First author and the exclusion of intervent",
   "doi": "10.1177/27546330241287655",
   "pmid_from_doi": null,
   "kind": "doi_not_in_pubmed"
  },
  {
-  "page": "08-reading-this-well/how-to-read-the-evidence.md",
-  "line": "10. Lichtenstein P, et al. Medication for attention deficit–hyperactivity disorder and criminality. *N Engl J Med*. 2012;367:2006–14. DOI 10.1056/NEJMoa1203241. — **Evidence: Strong** design, observational; 32% and 41% reductions confirmed from abstract.",
-  "doi": "10.1056/nejmoa1203241",
-  "pmid_from_doi": "23171097",
-  "kind": "pmid_available"
+  "page": "08-reading-this-well/glossary.md",
+  "line": "9. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders*, 5th edition, text revision (DSM-5-TR). 2022. — **Evidence: Guideline**, diagnostic manual; used here for its title, year and for what it does not list.",
+  "doi": null,
+  "pmid_from_doi": null,
+  "kind": "non_pubmed_source"
  },
  {
-  "page": "08-reading-this-well/how-to-read-the-evidence.md",
-  "line": "12. Westwood SJ, et al. Neurofeedback for attention-deficit/hyperactivity disorder: a systematic review and meta-analysis. *JAMA Psychiatry*. 2025;82(2):118–29. DOI 10.1001/jamapsychiatry.2024.3702. — **Evidence: Strong**, 38 RCTs, 2,472 participants.",
-  "doi": "10.1001/jamapsychiatry.2024.3702",
-  "pmid_from_doi": "39661381",
-  "kind": "pmid_available"
+  "page": "08-reading-this-well/glossary.md",
+  "line": "17. American Psychiatric Association, Work Group on Neuroimaging Markers of Psychiatric Disorders. Consensus report of the APA Work Group on Neuroimaging Markers of Psychiatric Disorders. Resource document approved by the APA Board of Trustees, July 2012. psychiatry.org. — **Evidence: Guideline**, e",
+  "doi": null,
+  "pmid_from_doi": null,
+  "kind": "non_pubmed_source"
+ },
+ {
+  "page": "08-reading-this-well/myths-and-corrections.md",
+  "line": "15. US Food and Drug Administration. FDA responds to evidence of possible association between autism and acetaminophen use during pregnancy. FDA notice and letter to physicians, 22 September 2025. — **Evidence: Limited**, regulatory notice, not a study.",
+  "doi": null,
+  "pmid_from_doi": null,
+  "kind": "non_pubmed_source"
  },
  {
   "page": "08-reading-this-well/sources-and-guidelines.md",
@@ -547,7 +267,7 @@
  },
  {
   "page": "08-reading-this-well/sources-and-guidelines.md",
-  "line": "2. **Prefer recent where it matters.** Treatment evidence moves faster than genetics, so treatment pages favour 2018–2025 reviews.",
+  "line": "2. **Prefer recent where it matters.** Our working assumption, which we have not tested, is that treatment evidence moves faster than genetics, so treatment pages favour 2018–2025 reviews.",
   "doi": null,
   "pmid_from_doi": null,
   "kind": "non_pubmed_source"
@@ -575,35 +295,21 @@
  },
  {
   "page": "08-reading-this-well/sources-and-guidelines.md",
-  "line": "1. Faraone SV, et al. The World Federation of ADHD International Consensus Statement: 208 evidence-based conclusions about the disorder. *Neurosci Biobehav Rev*. 2021;128:789–818. DOI 10.1016/j.neubiorev.2021.01.022. — **Evidence: Strong**, consensus limited to meta-analyses or studies with N > 2,00",
-  "doi": "10.1016/j.neubiorev.2021.01.022",
-  "pmid_from_doi": "33549739",
-  "kind": "pmid_available"
- },
- {
-  "page": "08-reading-this-well/sources-and-guidelines.md",
-  "line": "5. National Institute for Health and Care Excellence. Attention deficit hyperactivity disorder: diagnosis and management (NG87). Published March 2018; last substantive update September 2019; minor change May 2025 (link to HealthTech guidance added); last reviewed July 2026. nice.org.uk/guidance/ng87",
+  "line": "6. National Institute for Health and Care Excellence. Attention deficit hyperactivity disorder: diagnosis and management (NG87). Published March 2018; last substantive update September 2019; minor change May 2025 (link to HealthTech guidance added); last reviewed July 2026. nice.org.uk/guidance/ng87",
   "doi": null,
   "pmid_from_doi": null,
   "kind": "non_pubmed_source"
  },
  {
   "page": "08-reading-this-well/sources-and-guidelines.md",
-  "line": "6. Australian ADHD Professionals Association. Australian Evidence-Based Clinical Practice Guideline for Attention Deficit Hyperactivity Disorder. 2022. adhdguideline.aadpa.com.au. Journal summary: May T, et al. The Australian evidence-based clinical practice guideline for attention deficit hyperacti",
-  "doi": "10.1177/00048674231166329",
-  "pmid_from_doi": "37254562",
-  "kind": "pmid_available"
- },
- {
-  "page": "08-reading-this-well/sources-and-guidelines.md",
-  "line": "7. Canadian ADHD Resource Alliance (CADDRA). Canadian ADHD Practice Guidelines, 4.1 edition. 2020. caddra.ca. — **Evidence: Guideline**, national guideline, now six years old.",
+  "line": "8. Canadian ADHD Resource Alliance (CADDRA). Canadian ADHD Practice Guidelines, 4.1 edition. 2020. caddra.ca. — **Evidence: Guideline**, national guideline, now six years old.",
   "doi": null,
   "pmid_from_doi": null,
   "kind": "non_pubmed_source"
  },
  {
   "page": "08-reading-this-well/sources-and-guidelines.md",
-  "line": "8. American Professional Society of ADHD and Related Disorders. US Adult ADHD Guidelines (in development). apsard.org/Web/Guidelines; status reported in *Psychiatric Times*, 2026. — **Not yet published**, guideline in development; status confirmed by search on 24 November 2026.",
+  "line": "9. American Professional Society of ADHD and Related Disorders. US Adult ADHD Guidelines (in development). apsard.org/Web/Guidelines; status reported in *Psychiatric Times*, 2026. — **Evidence: Guideline**, but not yet published (in development); status confirmed by search on 24 November 2026.",
   "doi": null,
   "pmid_from_doi": null,
   "kind": "non_pubmed_source"

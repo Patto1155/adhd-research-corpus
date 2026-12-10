@@ -1,0 +1,682 @@
+{
+ "uncited_claims": [
+  {
+   "id": "after-the-diagnosis-014",
+   "page": "01-is-this-real/after-the-diagnosis.md",
+   "text": "Samples in the qualitative studies are small (6 to 21 people in the single studies that report a size).",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "after-the-diagnosis-015",
+   "page": "01-is-this-real/after-the-diagnosis.md",
+   "text": "Nothing found followed newly diagnosed adults over years to see whether grief fades or identity settles.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "after-the-diagnosis-016",
+   "page": "01-is-this-real/after-the-diagnosis.md",
+   "text": "Doubt about whether ADHD is 'real' is the attitude adults with ADHD most often notice in others.",
+   "section_heading": "## What this means for you"
+  },
+  {
+   "id": "diagnosed-as-an-adult-021",
+   "page": "01-is-this-real/diagnosed-as-an-adult.md",
+   "text": "DSM-5-TR still requires several symptoms before age 12.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "how-diagnosis-works-005",
+   "page": "01-is-this-real/how-diagnosis-works.md",
+   "text": "The six-question Adult ADHD Self-Report Scale is built to flag people for assessment.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "how-diagnosis-works-006",
+   "page": "01-is-this-real/how-diagnosis-works.md",
+   "text": "Short screeners produce false positives because anxiety, depression, poor sleep and stress all raise scores.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "how-diagnosis-works-020",
+   "page": "01-is-this-real/how-diagnosis-works.md",
+   "text": "Adult diagnosis relies on memory of symptoms before age 12, which is imperfect.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "what-adhd-is-001",
+   "page": "01-is-this-real/what-adhd-is.md",
+   "text": "Pooled studies put ADHD in roughly 5–8% of children and adolescents.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "what-adhd-is-011",
+   "page": "01-is-this-real/what-adhd-is.md",
+   "text": "Hundreds or thousands of common genetic variants each add a tiny amount of risk; there is no 'ADHD gene'.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "what-adhd-is-019",
+   "page": "01-is-this-real/what-adhd-is.md",
+   "text": "Pooled surveys often rely on screening questionnaires that can overestimate ADHD.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "women-and-girls-016",
+   "page": "01-is-this-real/women-and-girls.md",
+   "text": "Boys are diagnosed more often in childhood, and some of the childhood gap probably reflects a real difference in how often hyperactivity occurs.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "women-and-girls-018",
+   "page": "01-is-this-real/women-and-girls.md",
+   "text": "Two 2025 comparison studies on perimenopause and menopause reached different answers.",
+   "section_heading": "## What is uncertain or debated"
+  }
+ ],
+ "consistency": [
+  {
+   "id": "K016",
+   "type": "number_conflict",
+   "topic": "Child ADHD prevalence: 5-8% vs 2.7% vs 5.4%",
+   "severity": "medium",
+   "claims": [
+    {
+     "claim_id": "adhd-in-children-and-teenagers-001",
+     "page": "07-family-work-and-other-people/adhd-in-children-and-teenagers.md",
+     "text": "ADHD affects roughly 5-8% of children worldwide, one or two in a typical class."
+    },
+    {
+     "claim_id": "what-adhd-is-015",
+     "page": "01-is-this-real/what-adhd-is.md",
+     "text": "The Global Burden of Disease study modelled ADHD in about 2.7% of children and adolescents in 2019."
+    },
+    {
+     "claim_id": "what-adhd-is-017",
+     "page": "01-is-this-real/what-adhd-is.md",
+     "text": "A re-analysis of the Global Burden of Disease study's own pre-2013 survey data gave about 5.4% for children and adolescents."
+    }
+   ],
+   "note": "5-8% (5.9%, 7.6%, 5.6%) versus 2.7% modelled in the Global Burden of Disease and 5.4% in its raw-data re-analysis; what-adhd-is explains it, but the children page gives 5-8% with no source or caveat.",
+   "suggested_canonical": "5.9% (World Federation consensus, PMID 33549739) with 5.6-7.6% by age band"
+  },
+  {
+   "id": "K017",
+   "type": "population_drift",
+   "topic": "Diagnosed share versus prevalence in children",
+   "severity": "low",
+   "claims": [
+    {
+     "claim_id": "how-diagnosis-works-014",
+     "page": "01-is-this-real/how-diagnosis-works.md",
+     "text": "The estimated share of children diagnosed with ADHD by age 12 was about 13%, while 4.8% of the cohort had a diagnosis during follow-up."
+    },
+    {
+     "claim_id": "more-diagnoses-than-ever-006",
+     "page": "01-is-this-real/more-diagnoses-than-ever.md",
+     "text": "In a nationally representative US survey of 186,457 children and teenagers, the share with parent-reported ADHD diagnosis rose from 6.1% in 1997–98 to 10.2% in 2015–16."
+    },
+    {
+     "claim_id": "adhd-in-children-and-teenagers-001",
+     "page": "07-family-work-and-other-people/adhd-in-children-and-teenagers.md",
+     "text": "ADHD affects roughly 5-8% of children worldwide, one or two in a typical class."
+    }
+   ],
+   "note": "About 13% diagnosed by age 12 (US insurance cumulative incidence) and 10.2% parent-reported diagnosis (US survey) exceed the 5-8% prevalence quoted elsewhere; they measure diagnosis, not prevalence, and are not labelled as such beside the prevalence figure.",
+   "suggested_canonical": null
+  },
+  {
+   "id": "K018",
+   "type": "number_conflict",
+   "topic": "Adult prevalence: 2.5% vs 2.6% vs 6.8%",
+   "severity": "low",
+   "claims": [
+    {
+     "claim_id": "what-adhd-is-005",
+     "page": "01-is-this-real/what-adhd-is.md",
+     "text": "Adult prevalence is close to the consensus figure of 2.5%."
+    },
+    {
+     "claim_id": "how-adhd-changes-over-life-013",
+     "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+     "text": "A global analysis estimated that 2.58% of adults have ADHD that began in childhood, and 6.76% have adult ADHD symptoms whatever their history."
+    },
+    {
+     "claim_id": "diagnosed-as-an-adult-001",
+     "page": "01-is-this-real/diagnosed-as-an-adult.md",
+     "text": "About 2.6% of adults have ADHD that began in childhood and persists, per a global meta-analysis."
+    },
+    {
+     "claim_id": "how-adhd-changes-over-life-014",
+     "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+     "text": "For childhood-onset ADHD, the estimated prevalence fell from 5.1% at ages 18-24 to 0.8% at 60 and over."
+    }
+   ],
+   "note": "Adults: 2.5% (consensus) and 2.58-2.6% (persistent childhood-onset) versus 6.76% (symptoms regardless of history), and 5.1% at 18-24 falling to 0.8% at 60+. Pages label each correctly; only a reader skimming sees three numbers.",
+   "suggested_canonical": "2.5-2.6% persistent; 6.8% symptomatic"
+  },
+  {
+   "id": "K019",
+   "type": "number_conflict",
+   "topic": "Persistence of ADHD: 15% vs 65% vs 21.9% vs 10.8%",
+   "severity": "low",
+   "claims": [
+    {
+     "claim_id": "how-adhd-changes-over-life-002",
+     "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+     "text": "When people in partial remission were also counted as persistent, the figure rose to about 65%."
+    },
+    {
+     "claim_id": "diagnosed-as-an-adult-005",
+     "page": "01-is-this-real/diagnosed-as-an-adult.md",
+     "text": "About 65% of children with ADHD met criteria at age 25 if people with persisting impairing symptoms below the full threshold were counted."
+    },
+    {
+     "claim_id": "diagnosed-as-an-adult-007",
+     "page": "01-is-this-real/diagnosed-as-an-adult.md",
+     "text": "In the MTA cohort (558 participants), 63.8% had a fluctuating course, 9.1% recovered, and 10.8% were stably persistent."
+    },
+    {
+     "claim_id": "how-adhd-changes-over-life-011",
+     "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+     "text": "The idea that half of children simply outgrow ADHD does not fit these data."
+    },
+    {
+     "claim_id": "diagnosed-as-an-adult-016",
+     "page": "01-is-this-real/diagnosed-as-an-adult.md",
+     "text": "When the Pelotas team traced symptoms over time to age 22, 78% of adults with ADHD had a trajectory of persistent symptoms from childhood."
+    }
+   ],
+   "note": "About 15% meet full criteria at 25 versus 65% counting partial remission, 21.9% (E-Risk), 17.2% (Pelotas) and 10.8% stably persistent (MTA); Pelotas appears as only 12.6% of young adult cases having had childhood ADHD and also as 78% persistent trajectory. Definitions are stated, but the 'half outgrow' line sits beside strict figures near 15-22%.",
+   "suggested_canonical": "15% strict / 65% with partial remission (meta-analysis PMID 16420712)"
+  },
+  {
+   "id": "K020",
+   "type": "direction_conflict",
+   "topic": "Late-onset ADHD: exists vs explained away",
+   "severity": "medium",
+   "claims": [
+    {
+     "claim_id": "diagnosed-as-an-adult-012",
+     "page": "01-is-this-real/diagnosed-as-an-adult.md",
+     "text": "In the E-Risk study of 2,040 twins, 112 of 166 young people with ADHD at age 18 (67.5%) had not met criteria at any of four childhood assessments."
+    },
+    {
+     "claim_id": "diagnosed-as-an-adult-016",
+     "page": "01-is-this-real/diagnosed-as-an-adult.md",
+     "text": "When the Pelotas team traced symptoms over time to age 22, 78% of adults with ADHD had a trajectory of persistent symptoms from childhood."
+    },
+    {
+     "claim_id": "how-adhd-changes-over-life-023",
+     "page": "04-did-i-cause-this-and-where-is-it-going/how-adhd-changes-over-life.md",
+     "text": "When the MTA team reassessed people who screened positive for late-onset ADHD, about 95% were excluded on careful assessment, most often because symptoms occurred only during heavy substance use."
+    }
+   ],
+   "note": "E-Risk (67.5% of cases at 18 lacked childhood ADHD), Dunedin (90%) and Pelotas (87%) support late onset; MTA re-examination (95% screen-positives excluded) and Pelotas trajectories (78% persistent) argue against. Both pages present it as contested.",
+   "suggested_canonical": null
+  },
+  {
+   "id": "K021",
+   "type": "number_conflict",
+   "topic": "Mortality: rate ratio 2.07 vs 1.50 vs sex-specific 2.85/1.27",
+   "severity": "low",
+   "claims": [
+    {
+     "claim_id": "the-hard-statistics-in-context-002",
+     "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+     "text": "That is about 6 deaths against about 2 among 10,000 people in a year, a rate ratio of 2.07 after adjustment."
+    },
+    {
+     "claim_id": "the-hard-statistics-in-context-005",
+     "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+     "text": "When people with co-occurring oppositional defiant, conduct or substance use disorders were removed, the rate ratio fell from 2.07 to 1.50."
+    },
+    {
+     "claim_id": "women-and-girls-012",
+     "page": "01-is-this-real/women-and-girls.md",
+     "text": "The mortality rate ratio for girls and women with ADHD was 2.85 (95% CI 1.56 to 4.71)."
+    },
+    {
+     "claim_id": "women-and-girls-013",
+     "page": "01-is-this-real/women-and-girls.md",
+     "text": "The mortality rate ratio for boys and men with ADHD was 1.27 (95% CI 0.89 to 1.76), a range that includes no difference."
+    },
+    {
+     "claim_id": "how-to-read-the-evidence-014",
+     "page": "08-reading-this-well/how-to-read-the-evidence.md",
+     "text": "The fully adjusted rate was about twice as high (a mortality rate ratio of 2.07)."
+    }
+   ],
+   "note": "2.07 adjusted overall, 1.50 after removing conduct and substance disorders, 2.85 for women and 1.27 for men after those exclusions. Consistent, but how-to-read-the-evidence quotes 2.07 without noting that most of the excess fell after exclusions.",
+   "suggested_canonical": null
+  }
+ ],
+ "missing_pmids": [
+  {
+   "page": "01-is-this-real/after-the-diagnosis.md",
+   "line": "3. Hansson Halleröd SL, et al. Experienced consequences of being diagnosed with ADHD as an adult – a qualitative study. *BMC Psychiatry*. 2015;15:31. DOI 10.1186/s12888-015-0410-4. — **Evidence: Limited**, 21 interviews, Sweden.",
+   "doi": "10.1186/s12888-015-0410-4",
+   "pmid_from_doi": "25884685",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "01-is-this-real/after-the-diagnosis.md",
+   "line": "7. Sedgwick JA, et al. The positive aspects of attention deficit hyperactivity disorder: a qualitative investigation of successful adults with ADHD. *ADHD Attention Deficit and Hyperactivity Disorders*. 2019;11(3). DOI 10.1007/s12402-018-0277-6. — **Evidence: Limited**, 6 men from one London clinic.",
+   "doi": "10.1007/s12402-018-0277-6",
+   "pmid_from_doi": "30374709",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "01-is-this-real/after-the-diagnosis.md",
+   "line": "8. Sonuga-Barke E, et al. The neurodiversity concept: is it helpful for clinicians and scientists? *Lancet Psychiatry*. 2021;8(7). DOI 10.1016/S2215-0366(21)00167-X. — **Evidence: Limited, expert commentary**.",
+   "doi": "10.1016/s2215-0366(21)00167-x",
+   "pmid_from_doi": "33984295",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "01-is-this-real/after-the-diagnosis.md",
+   "line": "9. Urquhart, et al. \"The refusal to fit into boxes\": interview findings on ADHD and neurodiversity. *Canadian Journal of Disability Studies*. 2025;14(4). DOI 10.15353/cjds.v14i4.1300. — **Evidence: Limited**, single interview study; sample size and country not captured.",
+   "doi": "10.15353/cjds.v14i4.1300",
+   "pmid_from_doi": null,
+   "kind": "doi_not_in_pubmed"
+  },
+  {
+   "page": "01-is-this-real/after-the-diagnosis.md",
+   "line": "10. Dew RE, et al. ADHD, religiosity, and psychiatric comorbidity in adolescence and adulthood. *Journal of Attention Disorders*. 2022;26(2):307–18. DOI 10.1177/1087054720972803. — **Evidence: Moderate**, >8,000 people across four waves of the US Add Health study; observational.",
+   "doi": "10.1177/1087054720972803",
+   "pmid_from_doi": "33334235",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "01-is-this-real/after-the-diagnosis.md",
+   "line": "11. Novis-Deutsch N, et al. Religiosity as a moderator of ADHD-related antisocial behaviour and emotional distress among secular, religious and Ultra-Orthodox Jews in Israel. *International Journal of Social Psychiatry*. 2022;68(4):773–82. DOI 10.1177/00207640211005501. — **Evidence: Limited**, cros",
+   "doi": "10.1177/00207640211005501",
+   "pmid_from_doi": "33855872",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "01-is-this-real/diagnosed-as-an-adult.md",
+   "line": "2. Kooij JJS, et al. [Updated European expert consensus statement on adult ADHD]. *European Psychiatry*. 2019. DOI 10.1016/j.eurpsy.2018.11.001. — **Evidence: Expert consensus.**",
+   "doi": "10.1016/j.eurpsy.2018.11.001",
+   "pmid_from_doi": "30453134",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "01-is-this-real/how-diagnosis-works.md",
+   "line": "1. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders*, 5th edition, text revision (DSM-5-TR). 2022. — **Evidence: Consensus definition.** Thresholds (six symptoms, five from age 17; six months; several before 12; two or more settings) confirmed against reproduc",
+   "doi": null,
+   "pmid_from_doi": null,
+   "kind": "non_pubmed_source"
+  },
+  {
+   "page": "01-is-this-real/how-diagnosis-works.md",
+   "line": "3. National Institute for Health and Care Excellence. Attention deficit hyperactivity disorder: diagnosis and management. NICE guideline NG87. Published March 2018; last substantive update September 2019; minor change May 2025 (link to HealthTech guidance added); last reviewed July 2026. nice.org.uk",
+   "doi": null,
+   "pmid_from_doi": null,
+   "kind": "non_pubmed_source"
+  },
+  {
+   "page": "01-is-this-real/what-adhd-is.md",
+   "line": "5. Thapar A, et al. Attention deficit hyperactivity disorder. *The Lancet*. 2016. DOI 10.1016/S0140-6736(15)00238-X. — **Evidence: Strong**, authoritative clinical review.",
+   "doi": "10.1016/s0140-6736(15)00238-x",
+   "pmid_from_doi": "26386541",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "01-is-this-real/what-adhd-is.md",
+   "line": "6. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders*, 5th edition, text revision (DSM-5-TR). 2022. — **Evidence: Consensus definition**, not an evidence summary. The reason for the \"presentation\" wording was confirmed from published summaries of the DSM-5 chan",
+   "doi": null,
+   "pmid_from_doi": null,
+   "kind": "non_pubmed_source"
+  },
+  {
+   "page": "01-is-this-real/what-adhd-is.md",
+   "line": "8. Sonuga-Barke E, et al. The neurodiversity concept: is it helpful for clinicians and scientists? *Lancet Psychiatry*. 2021. DOI 10.1016/S2215-0366(21)00167-X. — **Evidence: Limited, expert commentary**.",
+   "doi": "10.1016/s2215-0366(21)00167-x",
+   "pmid_from_doi": "33984295",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "01-is-this-real/women-and-girls.md",
+   "line": "2. Moffitt TE, et al. Is adult ADHD a childhood-onset neurodevelopmental disorder? Evidence from a four-decade longitudinal cohort study. *American Journal of Psychiatry*. 2015. DOI 10.1176/appi.ajp.2015.14101266. — **Evidence: Moderate**, one birth cohort of 1,037.",
+   "doi": "10.1176/appi.ajp.2015.14101266",
+   "pmid_from_doi": "25998281",
+   "kind": "pmid_available"
+  }
+ ],
+ "citation_issues": [
+  {
+   "page": "01-is-this-real/women-and-girls.md",
+   "pmid": "32787804",
+   "line": "7. Young S, et al. [Expert consensus statement on identifying and treating ADHD in girls and women across the lifespan]. *BMC Psychiatry*. 2020;20(1):404. DOI 10.1186/s12888-020-02707-9. PMID 32787804. — **Evidence: Expert consensus**, not a systematic review.",
+   "year": "2020",
+   "dois": [
+    "10.1186/s12888-020-02707-9"
+   ],
+   "title": "[Expert consensus statement on identifying and treating ADHD in girls and women across the lifespan].",
+   "pubmed_title": "Females with ADHD: An expert consensus statement taking a lifespan approach providing guidance for the identification and treatment of attention-deficit/ hyperactivity disorder in girls and women.",
+   "pubmed_year": "2020",
+   "pubmed_doi": "10.1186/s12888-020-02707-9",
+   "pubmed_journal": "BMC Psychiatry",
+   "pubtypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Consensus Statement"
+   ],
+   "title_similarity": 0.39,
+   "issues": [
+    "title_mismatch"
+   ]
+  }
+ ],
+ "one_sided_conflicts": [
+  {
+   "id": "C01-007",
+   "topic": "Sex ratio in adulthood and adult-onset cases",
+   "page": "01-is-this-real/women-and-girls.md",
+   "claim": "In adulthood the sex difference is smaller; the Dunedin cohort found adult ADHD roughly balanced between men and women.",
+   "positions": [
+    {
+     "label": "A",
+     "summary": "Boys outnumber girls in childhood studies; the gap narrows in adults (Dunedin roughly balanced).",
+     "sources": [
+      {
+       "citation": "Willcutt EG. The prevalence of DSM-IV attention-deficit/hyperactivity disorder: a meta-analytic review. Neurotherapeutics. 2012.",
+       "doi": "10.1007/s13311-012-0135-8",
+       "pmid": "22976615",
+       "year": 2012,
+       "design": "meta-analysis",
+       "n": "86 child studies; 11 adult studies",
+       "cited_on_page": true,
+       "verified": "PubMed record + abstract"
+      },
+      {
+       "citation": "Moffitt TE, et al. Is adult ADHD a childhood-onset neurodevelopmental disorder? Evidence from a four-decade longitudinal cohort study. Am J Psychiatry. 2015.",
+       "doi": "10.1176/appi.ajp.2015.14101266",
+       "pmid": "25998281",
+       "year": 2015,
+       "design": "birth cohort",
+       "n": "1,037",
+       "cited_on_page": true,
+       "verified": "PubMed record + abstract"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "summary": "In the Pelotas birth cohort, childhood ADHD was male-predominant but young-adult ADHD (mostly without childhood ADHD) was female-predominant (39% male versus 50% in those without ADHD).",
+     "sources": [
+      {
+       "citation": "Caye A, et al. Attention-deficit/hyperactivity disorder trajectories from childhood to young adulthood: evidence from a birth cohort supporting a late-onset syndrome. JAMA Psychiatry. 2016.",
+       "doi": "10.1001/jamapsychiatry.2016.0383",
+       "pmid": "27192050",
+       "year": 2016,
+       "design": "birth cohort",
+       "n": "5,249",
+       "cited_on_page": false,
+       "verified": "PubMed record + abstract"
+      }
+     ]
+    }
+   ],
+   "conflict_type": "population/age",
+   "why_they_may_differ": "Whether the adult sex ratio balances or reverses depends on whether adult cases are counted without requiring childhood onset; adult self-report, higher help-seeking by women and late-emerging cases (C01-003) all push female representation up. This is tangled with the late-onset question, so the adult ratio cannot be read simply as 'girls finally recognised'.",
+   "page_handling": "reports one side",
+   "severity": "minor",
+   "next_step": "Note that the adult sex balance depends on case definition and cross-reference the late-onset record; look for adult registry incidence by sex after 2020 (e.g., John 2026 full text) to see whether recorded new adult diagnoses now favour women.",
+   "new_research": true
+  }
+ ],
+ "nonstandard_labels": [
+  {
+   "page": "01-is-this-real/diagnosed-as-an-adult.md",
+   "ref": 2,
+   "label": "Expert consensus"
+  },
+  {
+   "page": "01-is-this-real/women-and-girls.md",
+   "ref": 7,
+   "label": "Expert consensus"
+  },
+  {
+   "page": "01-is-this-real/what-adhd-is.md",
+   "ref": 6,
+   "label": "Consensus definition"
+  },
+  {
+   "page": "01-is-this-real/how-diagnosis-works.md",
+   "ref": 1,
+   "label": "Consensus definition"
+  },
+  {
+   "page": "01-is-this-real/how-diagnosis-works.md",
+   "ref": 2,
+   "label": "Expert commentary"
+  }
+ ],
+ "candidates": [
+  {
+   "page": "01-is-this-real/diagnosed-as-an-adult.md",
+   "topic": "Adult prevalence",
+   "pmid": "37708807",
+   "doi": "10.1016/j.psychres.2023.115449",
+   "first_author": "Ayano",
+   "year": 2023,
+   "title": "Prevalence of attention deficit hyperactivity disorder in adults: Umbrella review of evidence generated across the globe.",
+   "journal": "Psychiatry Res",
+   "design": "umbrella review of 5 meta-analyses (57 primary studies, 21,142,129 adults)",
+   "key_finding": "Pooled adult ADHD prevalence was 3.10% (95% CI 2.60-3.60%), with inattentive presentation most common.",
+   "relation": "stronger_design",
+   "why": "Umbrella-level adult prevalence estimate bearing on the 2.6% vs 6.8% disagreement.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "01-is-this-real/diagnosed-as-an-adult.md",
+   "topic": "Persistence into adulthood and outcomes",
+   "pmid": "40287009",
+   "doi": "10.1016/j.jaac.2025.04.012",
+   "first_author": "van der Plas",
+   "year": 2026,
+   "title": "Systematic Review and Meta-Analysis: Predictors of Adult Psychiatric Outcomes of Childhood Attention-Deficit/Hyperactivity Disorder.",
+   "journal": "J Am Acad Child Adolesc Psychiatry",
+   "design": "systematic review and meta-analysis of 36 studies",
+   "key_finding": "History of stimulant treatment (OR 1.88, 95% CI 1.28-2.75) and lower childhood IQ predicted ADHD persistence; persistence raised risk of SUD (OR 2.12) and MDD (OR 3.19).",
+   "relation": "newer_update",
+   "why": "Recent meta-analysis of what predicts childhood ADHD continuing into adulthood.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "01-is-this-real/diagnosed-as-an-adult.md",
+   "topic": "Persistence and relative age (misdiagnosis in younger children)",
+   "pmid": "37898142",
+   "doi": "10.1016/S2215-0366(23)00272-9",
+   "first_author": "SIMBA",
+   "year": 2023,
+   "title": "Association between relative age at school and persistence of ADHD in prospective studies: an individual participant data meta-analysis.",
+   "journal": "Lancet Psychiatry",
+   "design": "individual participant data meta-analysis, 41 studies, 4,708 children followed 4-33 years",
+   "key_finding": "Younger relative age in class was not significantly associated with ADHD persistence at follow-up (OR 1.02, 95% CI 0.99-1.06).",
+   "relation": "adds_missing_topic",
+   "why": "Tests whether early diagnoses are artefacts of relative immaturity; large IPD design.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "01-is-this-real/more-diagnoses-than-ever.md",
+   "topic": "Is the rise filling a gap or overdiagnosis?",
+   "pmid": "42268594",
+   "doi": "10.1001/jamapsychiatry.2026.1450",
+   "first_author": "LaBianca",
+   "year": 2026,
+   "title": "Changes in Genetic Contributions to ASD and ADHD by Year of Diagnosis.",
+   "journal": "JAMA Psychiatry",
+   "design": "Danish iPSYCH registry-genetic study, 20,111 ADHD and 17,071 ASD incident diagnoses",
+   "key_finding": "More recent ADHD diagnosis year was associated with lower ADHD polygenic score (beta -0.06 SD per 10 years, 95% CI -0.09 to -0.03).",
+   "relation": "adds_missing_topic",
+   "why": "Genetic evidence that later-diagnosed cases carry less genetic liability, bearing on whether rising diagnoses reflect broadened thresholds.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "01-is-this-real/more-diagnoses-than-ever.md",
+   "topic": "How common is ADHD in children",
+   "pmid": "39381949",
+   "doi": "10.1192/j.eurpsy.2024.1786",
+   "first_author": "Popit",
+   "year": 2024,
+   "title": "Prevalence of attention-deficit hyperactivity disorder (ADHD): systematic review and meta-analysis.",
+   "journal": "Eur Psychiatry",
+   "design": "systematic review and meta-analysis, 103 studies (159 datapoints)",
+   "key_finding": "Prevalence was 1.6% in register studies, 5.0% in surveys, 4.2% in one-stage and 4.8% in two-stage clinical studies.",
+   "relation": "newer_update",
+   "why": "Shows how method drives prevalence estimates, relevant to rising-diagnosis and prevalence-range claims.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "01-is-this-real/more-diagnoses-than-ever.md",
+   "topic": "How common is ADHD in children",
+   "pmid": "37495084",
+   "doi": "10.1016/j.jad.2023.07.071",
+   "first_author": "Ayano",
+   "year": 2023,
+   "title": "The global prevalence of attention deficit hyperactivity disorder in children and adolescents: An umbrella review of meta-analyses.",
+   "journal": "J Affect Disord",
+   "design": "umbrella review of 13 meta-analyses (588 primary studies, 3,277,590 participants)",
+   "key_finding": "Pooled global prevalence in children and adolescents was 8.0% (95% CI 6.0-10%), twice as high in boys (10%) as girls (5%).",
+   "relation": "stronger_design",
+   "why": "Umbrella synthesis giving a higher range than the 2.7% figure discussed.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "01-is-this-real/how-diagnosis-works.md",
+   "topic": "Diagnostic tools and the role of clinical judgement",
+   "pmid": "38523599",
+   "doi": "10.1542/peds.2024-065854",
+   "first_author": "Peterson",
+   "year": 2024,
+   "title": "Tools for the Diagnosis of ADHD in Children and Adolescents: A Systematic Review.",
+   "journal": "Pediatrics",
+   "design": "systematic review of 231 diagnostic accuracy studies",
+   "key_finding": "Tools showed promising but highly variable accuracy with generally low strength of evidence; diagnosis needs an experienced clinician plus multi-informant standardized rating scales.",
+   "relation": "stronger_design",
+   "why": "Large evidence review (AAP-linked) directly on how ADHD is diagnosed and why no single test exists.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "01-is-this-real/how-diagnosis-works.md",
+   "topic": "Screening questionnaires",
+   "pmid": "34958872",
+   "doi": "10.1016/j.jaac.2021.11.031",
+   "first_author": "Mulraney",
+   "year": 2022,
+   "title": "Systematic Review and Meta-analysis: Screening Tools for Attention-Deficit/Hyperactivity Disorder in Children and Adolescents.",
+   "journal": "J Am Acad Child Adolesc Psychiatry",
+   "design": "systematic review and meta-analysis, 75 studies, 41 screening tools",
+   "key_finding": "Pooled AUC for combined ADHD symptom scores was 0.82 (95% CI 0.78-0.86) but no measure met sensitivity and specificity of 0.8.",
+   "relation": "adds_missing_topic",
+   "why": "Quantifies why a single questionnaire cannot diagnose ADHD.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "01-is-this-real/how-diagnosis-works.md",
+   "topic": "Clinical guideline",
+   "pmid": "37254562",
+   "doi": "10.1177/00048674231166329",
+   "first_author": "May",
+   "year": 2023,
+   "title": "The Australian evidence-based clinical practice guideline for attention deficit hyperactivity disorder.",
+   "journal": "Aust N Z J Psychiatry",
+   "design": "evidence-based clinical practice guideline (NHMRC-approved)",
+   "key_finding": "113 recommendations on identification, screening, diagnosis and multimodal treatment across ages from 5 and under to adults.",
+   "relation": "adds_missing_topic",
+   "why": "National guideline giving a current diagnostic standard.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "01-is-this-real/how-diagnosis-works.md",
+   "topic": "Ethnic differences in diagnosis",
+   "pmid": "41385457",
+   "doi": "10.1080/15374416.2025.2592952",
+   "first_author": "Glenn",
+   "year": 2026,
+   "title": "A Meta-Analysis of the Prevalence of ADHD in Youth Across Racial and Ethnic Groups.",
+   "journal": "J Clin Child Adolesc Psychol",
+   "design": "meta-analysis of ADHD prevalence across racial/ethnic groups",
+   "key_finding": "Caregiver-reported diagnosis prevalence was lower in Latino (6.1%) and Asian (2.6%) youth than White youth (10.5%); Black youth 9.4% did not differ significantly.",
+   "relation": "newer_update",
+   "why": "Directly addresses logged ethnic-difference question (C01-008).",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "01-is-this-real/women-and-girls.md",
+   "topic": "Female symptom presentation",
+   "pmid": "39952337",
+   "doi": "10.1016/j.neubiorev.2025.106064",
+   "first_author": "Williams",
+   "year": 2025,
+   "title": "An item-level systematic review of the presentation of ADHD in females.",
+   "journal": "Neurosci Biobehav Rev",
+   "design": "systematic review of 13 studies (item-level)",
+   "key_finding": "In childhood females more often showed inattentive items while males showed more hyperactive-impulsive items; adult females more often endorsed distractibility, disorganisation and mind wandering.",
+   "relation": "newer_update",
+   "why": "Item-level evidence on how female presentation differs.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "01-is-this-real/women-and-girls.md",
+   "topic": "Why females are diagnosed later",
+   "pmid": "38864317",
+   "doi": "10.1111/jcpp.13987",
+   "first_author": "Martin",
+   "year": 2024,
+   "title": "Sex differences in attention-deficit hyperactivity disorder diagnosis and clinical care: a national study of population healthcare records in Wales.",
+   "journal": "J Child Psychol Psychiatry",
+   "design": "national population healthcare-records study, 16,458 diagnosed individuals in Wales",
+   "key_finding": "Male-to-female ratio was 3.9:1 overall, 4.8:1 if diagnosed under 12 and 1.9:1 if diagnosed as adults; females more often had anxiety or depression diagnoses before ADHD.",
+   "relation": "stronger_design",
+   "why": "Large records study supporting diagnostic overshadowing as an explanation.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "01-is-this-real/women-and-girls.md",
+   "topic": "Why females are diagnosed later",
+   "pmid": "38340761",
+   "doi": "10.1016/S2215-0366(24)00010-5",
+   "first_author": "Martin",
+   "year": 2024,
+   "title": "Why are females less likely to be diagnosed with ADHD in childhood than males?",
+   "journal": "Lancet Psychiatry",
+   "design": "conceptual review (Personal View)",
+   "key_finding": "Females are diagnosed later than males and less often prescribed medication; explanations include diagnostic criteria, overshadowing and compensatory behaviours.",
+   "relation": "newer_update",
+   "why": "Authoritative recent synthesis of reasons for sex gap in diagnosis.",
+   "group": "g01-02",
+   "verified": true
+  },
+  {
+   "page": "01-is-this-real/women-and-girls.md",
+   "topic": "Women diagnosed in adulthood",
+   "pmid": "36995125",
+   "doi": "10.1177/10870547231161533",
+   "first_author": "Attoe",
+   "year": 2023,
+   "title": "Miss. Diagnosis: A Systematic Review of ADHD in Adult Women.",
+   "journal": "J Atten Disord",
+   "design": "systematic review (qualitative) of adult women with ADHD",
+   "key_finding": "Four themes emerged: social-emotional wellbeing impacts, difficult relationships, lack of control and self-acceptance after diagnosis.",
+   "relation": "adds_missing_topic",
+   "why": "Evidence on lived consequences of late diagnosis in women.",
+   "group": "g01-02",
+   "verified": true
+  }
+ ]
+}

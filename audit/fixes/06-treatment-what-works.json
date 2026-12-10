@@ -1,0 +1,1441 @@
+{
+ "uncited_claims": [
+  {
+   "id": "how-adhd-medicines-work-001",
+   "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+   "text": "Stimulants raise dopamine and noradrenaline between nerve cells.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "how-adhd-medicines-work-010",
+   "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+   "text": "On teachers' ratings, only methylphenidate and modafinil clearly outperformed placebo.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "how-adhd-medicines-work-013",
+   "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+   "text": "Most of this mechanism comes from animal studies.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "how-adhd-medicines-work-017",
+   "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+   "text": "Stimulants work on the day they are taken and wear off over hours, depending on the formulation.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "how-adhd-medicines-work-018",
+   "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+   "text": "Atomoxetine and the alpha-2A drugs usually take weeks rather than hours to reach their full effect.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "how-adhd-medicines-work-021",
+   "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+   "text": "Most of the detailed mechanism comes from rodents and monkeys, and from single doses given in laboratories.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "how-well-medication-works-011",
+   "page": "06-treatment-what-works/how-well-medication-works.md",
+   "text": "Smaller gains in quality of life than in symptoms may mean that the scales miss what changes, that trials are too short, or that symptom relief alone does not fix the practical and social consequences of ADHD.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "how-well-medication-works-021",
+   "page": "06-treatment-what-works/how-well-medication-works.md",
+   "text": "Trials rarely last more than a few months.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "how-well-medication-works-023",
+   "page": "06-treatment-what-works/how-well-medication-works.md",
+   "text": "Adult trials are fewer, shorter and show smaller effects than child trials.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "how-well-medication-works-024",
+   "page": "06-treatment-what-works/how-well-medication-works.md",
+   "text": "Trials mostly count symptoms; school results, work, relationships and wellbeing are measured less often and less consistently.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "how-well-medication-works-025",
+   "page": "06-treatment-what-works/how-well-medication-works.md",
+   "text": "By convention, an SMD of 0.2 is small, 0.5 medium and 0.8 large.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "how-well-medication-works-026",
+   "page": "06-treatment-what-works/how-well-medication-works.md",
+   "text": "An SMD of 0.8 means that the average person on medication ends up with fewer symptoms than about 79% of people on placebo, with the two groups overlapping by roughly 69%; an SMD of 0.6 means the groups overlap by about 76%.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "lifestyle-and-other-approaches-026",
+   "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+   "text": "For most approaches on this page, reported effects largely disappear when rater blinding is controlled.",
+   "section_heading": "## What this means for you"
+  },
+  {
+   "id": "medication-safety-041",
+   "page": "06-treatment-what-works/medication-safety.md",
+   "text": "Long-term safety evidence for ADHD medication is mostly observational; trials last weeks or months.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "medication-safety-042",
+   "page": "06-treatment-what-works/medication-safety.md",
+   "text": "The cardiovascular link may be partly explained by things registries cannot measure, such as smoking, weight or stress.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "medication-safety-043",
+   "page": "06-treatment-what-works/medication-safety.md",
+   "text": "Most psychosis data come from young people in the US and Sweden.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "medication-safety-044",
+   "page": "06-treatment-what-works/medication-safety.md",
+   "text": "There are few safety data for adults starting ADHD medication after age 60.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "pregnancy-and-breastfeeding-006",
+   "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+   "text": "The figure of heart defects rising from about 10 to about 13 per 1,000 came from the lead author in press coverage, and applies the adjusted relative risk to a general-population rate of about 10 per 1,000.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "pregnancy-and-breastfeeding-007",
+   "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+   "text": "On that calculation, methylphenidate in early pregnancy implies about 3 extra babies with a heart defect per 1,000 women taking it; this is an illustration, not a rate measured in the study.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "pregnancy-and-breastfeeding-015",
+   "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+   "text": "Applied to the 3.7% rate, the pre-eclampsia increase is roughly 1 extra case per 100 pregnancies (about 4.8% against 3.7%); this is the page's own calculation, not a number from the paper.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "pregnancy-and-breastfeeding-041",
+   "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+   "text": "Most pregnancy studies focus on first-trimester exposure and on methylphenidate and amphetamines.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "staying-on-or-stopping-medication-017",
+   "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+   "text": "Adult withdrawal data are limited to a few drugs and usually run for weeks, not years.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "staying-on-or-stopping-medication-018",
+   "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+   "text": "Planned medication breaks, such as over school holidays, are common practice, but robust evidence on their benefits and harms was not found.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "staying-on-or-stopping-medication-019",
+   "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+   "text": "Withdrawal trials may overstate relapse, because people who have already responded are enrolled and short-term rebound after stopping can be mistaken for the condition returning.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "staying-on-or-stopping-medication-020",
+   "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+   "text": "ADHD symptoms fluctuate naturally over time, which makes it hard to know whether someone would have improved anyway.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "staying-on-or-stopping-medication-021",
+   "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+   "text": "The evidence suggests ADHD medication keeps working for many people who take it long term, and that some people may not need it indefinitely.",
+   "section_heading": "## What this means for you"
+  },
+  {
+   "id": "therapy-and-skills-008",
+   "page": "06-treatment-what-works/therapy-and-skills.md",
+   "text": "Clinicians in these adult trials usually knew who had received therapy.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "therapy-and-skills-011",
+   "page": "06-treatment-what-works/therapy-and-skills.md",
+   "text": "A meta-analysis of 16 trials (759 children) found cognitive training improved working-memory test scores.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "therapy-and-skills-017",
+   "page": "06-treatment-what-works/therapy-and-skills.md",
+   "text": "Controlled trials of ADHD coaching are few and small.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "therapy-and-skills-019",
+   "page": "06-treatment-what-works/therapy-and-skills.md",
+   "text": "Trials often enrol people already on stable medication, so results describe CBT added to medication more than CBT alone.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "therapy-and-skills-020",
+   "page": "06-treatment-what-works/therapy-and-skills.md",
+   "text": "Waiting-list comparisons are especially generous, because people on a waiting list may do worse simply from being told to wait.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "therapy-and-skills-021",
+   "page": "06-treatment-what-works/therapy-and-skills.md",
+   "text": "Very little is known about which person benefits from which therapy or skills approach.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "what-registries-show-022",
+   "page": "06-treatment-what-works/what-registries-show.md",
+   "text": "Pharmacy records show that a prescription was collected, not that it was taken.",
+   "section_heading": "## Why the same-person design matters"
+  },
+  {
+   "id": "what-registries-show-035",
+   "page": "06-treatment-what-works/what-registries-show.md",
+   "text": "Absolute rates were not reported in the abstracts of the within-person studies checked for this page.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "what-registries-show-036",
+   "page": "06-treatment-what-works/what-registries-show.md",
+   "text": "Most findings come from Sweden and from US commercially insured people.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "what-registries-show-037",
+   "page": "06-treatment-what-works/what-registries-show.md",
+   "text": "The atomoxetine trials counted rare, mostly thought-level suicide-related events over a few weeks.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "will-medication-change-me-009",
+   "page": "06-treatment-what-works/will-medication-change-me.md",
+   "text": "Apathy and reduced talking are the closest trial measures to what people call the zombie effect.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "will-medication-change-me-012",
+   "page": "06-treatment-what-works/will-medication-change-me.md",
+   "text": "No systematic review or large study of how often adults on ADHD medication experience emotional blunting was found.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "will-medication-change-me-013",
+   "page": "06-treatment-what-works/will-medication-change-me.md",
+   "text": "A figure of up to 60% for emotional blunting circulates online, but its source could not be traced to any peer-reviewed study.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "will-medication-change-me-014",
+   "page": "06-treatment-what-works/will-medication-change-me.md",
+   "text": "Figures for blunting on antidepressants should not be borrowed for ADHD medicines, which work differently.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "will-medication-change-me-019",
+   "page": "06-treatment-what-works/will-medication-change-me.md",
+   "text": "Dose and drug may matter for flatness, because the inverted-U relationship between brain signalling and function means too much can impair as well as help.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "will-medication-change-me-020",
+   "page": "06-treatment-what-works/will-medication-change-me.md",
+   "text": "No trial found for this page tested what relieves emotional blunting.",
+   "section_heading": "## What the evidence shows"
+  },
+  {
+   "id": "will-medication-change-me-021",
+   "page": "06-treatment-what-works/will-medication-change-me.md",
+   "text": "Depression, anxiety and burnout are common in ADHD and can themselves feel like flatness.",
+   "section_heading": "## What is uncertain or debated"
+  },
+  {
+   "id": "will-medication-change-me-023",
+   "page": "06-treatment-what-works/will-medication-change-me.md",
+   "text": "Nobody knows how many people are affected by blunting on ADHD medication.",
+   "section_heading": "## What this means for you"
+  }
+ ],
+ "consistency": [
+  {
+   "id": "K003",
+   "type": "number_conflict",
+   "topic": "Omega-3 / fatty acids effect on ADHD symptoms",
+   "severity": "medium",
+   "claims": [
+    {
+     "claim_id": "lifestyle-and-other-approaches-003",
+     "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+     "text": "With probably blinded ratings, only free fatty acid supplements (SMD 0.16) and removal of artificial food colours (SMD 0.42, in children selected for suspected food sensitivity) remained statistically significant."
+    },
+    {
+     "claim_id": "how-to-read-the-evidence-025",
+     "page": "08-reading-this-well/how-to-read-the-evidence.md",
+     "text": "With probably-blinded raters, only fatty acid supplements (SMD 0.16, a very small effect) and food-colour exclusion in selected children stayed significant."
+    },
+    {
+     "claim_id": "lifestyle-and-other-approaches-011",
+     "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+     "text": "An older meta-analysis of 10 trials (699 children) found omega-3 supplements had a small effect on children's ADHD symptoms (SMD 0.31)."
+    },
+    {
+     "claim_id": "lifestyle-and-other-approaches-013",
+     "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+     "text": "A 2023 Cochrane review of 37 trials found high-certainty evidence that fatty-acid supplements made no difference to parent-rated total symptoms compared with placebo over the medium term (SMD -0.08, 16 trials)."
+    }
+   ],
+   "note": "Blinded-rater analysis (Sonuga-Barke 2013) gives SMD 0.16 as significant and how-to-read-the-evidence says fatty acids 'stayed significant'; the 2023 Cochrane review gives SMD -0.08 (high certainty, no difference) and an older meta-analysis gives 0.31. Different vintages; how-to-read-the-evidence does not mention the newer null.",
+   "suggested_canonical": "2023 Cochrane (SMD -0.08, high certainty)"
+  },
+  {
+   "id": "K004",
+   "type": "certainty_drift",
+   "topic": "Neurofeedback: no effect vs small effect",
+   "severity": "low",
+   "claims": [
+    {
+     "claim_id": "how-to-read-the-evidence-026",
+     "page": "08-reading-this-well/how-to-read-the-evidence.md",
+     "text": "Neurofeedback showed essentially no effect on blinded ratings (SMD 0.04)."
+    },
+    {
+     "claim_id": "myths-and-corrections-020",
+     "page": "08-reading-this-well/myths-and-corrections.md",
+     "text": "Neurofeedback, when symptom ratings are made by people who do not know who got the treatment, shows no meaningful benefit."
+    },
+    {
+     "claim_id": "glossary-019",
+     "page": "08-reading-this-well/glossary.md",
+     "text": "Blinded neurofeedback trials have not shown that it reduces ADHD symptoms."
+    },
+    {
+     "claim_id": "lifestyle-and-other-approaches-005",
+     "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+     "text": "A small neurofeedback effect (SMD 0.21) appeared only in nine trials using well-established standard protocols."
+    },
+    {
+     "claim_id": "lifestyle-and-other-approaches-009",
+     "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+     "text": "Neurofeedback beat inactive comparison groups at follow-up (SMD 0.57)."
+    }
+   ],
+   "note": "Summary pages say blinded trials show no benefit (SMD 0.04); lifestyle page also reports a small 0.21 effect with standard protocols and parent-rated follow-up gains (0.57-0.80) against inactive controls. Hedging differs, numbers are for different ratings.",
+   "suggested_canonical": "SMD 0.04 for probably blinded ratings (2025, 38 trials)"
+  },
+  {
+   "id": "K005",
+   "type": "within_page_tension",
+   "topic": "Medication and quality of life (Ostinelli 2025 vs Bellato 2025)",
+   "severity": "medium",
+   "claims": [
+    {
+     "claim_id": "how-well-medication-works-008",
+     "page": "06-treatment-what-works/how-well-medication-works.md",
+     "text": "A 2025 meta-analysis of 17 placebo-controlled trials (5,388 people aged 6 and over) found quality-of-life gains, with SMDs of 0.51 for amphetamines, 0.38 for methylphenidate and 0.30 for atomoxetine."
+    },
+    {
+     "claim_id": "how-well-medication-works-009",
+     "page": "06-treatment-what-works/how-well-medication-works.md",
+     "text": "For atomoxetine the quality-of-life gain did not differ between children and adults."
+    },
+    {
+     "claim_id": "how-well-medication-works-006",
+     "page": "06-treatment-what-works/how-well-medication-works.md",
+     "text": "A 2025 analysis of 113 trials in 14,887 adults found that only stimulants and atomoxetine reduced core symptoms on both clinician and self-ratings, at around 12 weeks."
+    }
+   ],
+   "note": "Verified: the page says the 2025 adult network analysis (Ostinelli, 113 trials) found medicines not efficacious on quality of life, then cites Bellato 2025 (17 trials, SMD 0.30-0.51) finding gains. The page labels the evidence 'mixed' and explains different trial sets and models, so the tension is acknowledged; Ostinelli is graded Strong while its certainty is very low to moderate, and Bellato's adult-only effect is not separated.",
+   "suggested_canonical": "Keep the 'mixed' framing; give adult-only estimate if available"
+  },
+  {
+   "id": "K006",
+   "type": "certainty_drift",
+   "topic": "Medication and quality of life (cross-page)",
+   "severity": "low",
+   "claims": [
+    {
+     "claim_id": "how-well-medication-works-008",
+     "page": "06-treatment-what-works/how-well-medication-works.md",
+     "text": "A 2025 meta-analysis of 17 placebo-controlled trials (5,388 people aged 6 and over) found quality-of-life gains, with SMDs of 0.51 for amphetamines, 0.38 for methylphenidate and 0.30 for atomoxetine."
+    },
+    {
+     "claim_id": "when-your-partner-has-adhd-031",
+     "page": "07-family-work-and-other-people/when-your-partner-has-adhd.md",
+     "text": "Trials find that medication reduces ADHD symptoms, while evidence on whether it improves quality of life is mixed."
+    },
+    {
+     "claim_id": "staying-on-or-stopping-medication-010",
+     "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+     "text": "A meta-analysis of five withdrawal trials (1,463 people) found that switching to placebo was associated with a small drop in quality of life in children and adolescents (SMD 0.19), but not in adults."
+    }
+   ],
+   "note": "Bellato reports clear quality-of-life gains, the partner page says 'mixed', and Tsujii reports a quality-of-life dip on stopping only in children; wording is compatible but the strength of the claim varies by page.",
+   "suggested_canonical": null
+  },
+  {
+   "id": "K007",
+   "type": "number_conflict",
+   "topic": "Adult effect size for core symptoms: 0.6 vs 0.8",
+   "severity": "medium",
+   "claims": [
+    {
+     "claim_id": "how-well-medication-works-007",
+     "page": "06-treatment-what-works/how-well-medication-works.md",
+     "text": "Clinician-rated SMDs were roughly 0.6 for stimulants and 0.5 for atomoxetine, and self-rated SMDs about 0.4 for both."
+    },
+    {
+     "claim_id": "how-well-medication-works-020",
+     "page": "06-treatment-what-works/how-well-medication-works.md",
+     "text": "In adults, stimulants and atomoxetine reduced emotional lability with an SMD of about 0.41, about half the effect on core symptoms in the same trials (0.8)."
+    },
+    {
+     "claim_id": "emotions-and-rejection-014",
+     "page": "03-why-i-think-and-feel-this-way/emotions-and-rejection.md",
+     "text": "The reduction in emotional lability was about half the effect on core ADHD symptoms (SMD 0.8)."
+    }
+   ],
+   "note": "Adult clinician-rated SMD for stimulants is about 0.6 (Ostinelli 2025), but the emotional-lability review is quoted as comparing against a 0.8 effect on core symptoms in the same adult trials. Different reviews; a reader sees two adult core-symptom effects.",
+   "suggested_canonical": "0.6 (Ostinelli 2025); label 0.8 as the older review's figure"
+  },
+  {
+   "id": "K008",
+   "type": "certainty_drift",
+   "topic": "Certainty of methylphenidate benefit (Cochrane vs BMJ umbrella)",
+   "severity": "low",
+   "claims": [
+    {
+     "claim_id": "how-well-medication-works-018",
+     "page": "06-treatment-what-works/how-well-medication-works.md",
+     "text": "Cochrane's authors treated almost all trials as high risk of bias, partly because side effects such as appetite loss can let children, parents and teachers guess who is on the real drug, and partly because many trials were industry-funded."
+    },
+    {
+     "claim_id": "how-well-medication-works-017",
+     "page": "06-treatment-what-works/how-well-medication-works.md",
+     "text": "The BMJ umbrella review found a similar effect for methylphenidate in children (SMD above 0.75, consistent across raters) and rated it moderate or high certainty."
+    },
+    {
+     "claim_id": "children-and-medication-043",
+     "page": "07-family-work-and-other-people/children-and-medication.md",
+     "text": "Other groups rate similar data as moderate or high certainty."
+    }
+   ],
+   "note": "Cochrane treats almost all trials as high risk of bias; the BMJ umbrella review rates the effect moderate or high certainty. The disagreement is stated openly on both pages, so this is a flagged known dispute.",
+   "suggested_canonical": null
+  },
+  {
+   "id": "K009",
+   "type": "same_source_different_number",
+   "topic": "MTA adult height gap: 2.5 cm vs 4.1 cm",
+   "severity": "medium",
+   "claims": [
+    {
+     "claim_id": "children-and-medication-021",
+     "page": "07-family-work-and-other-people/children-and-medication.md",
+     "text": "At about age 25, MTA participants who took medication consistently or inconsistently through childhood were about 2.5 cm shorter than those who took little or none."
+    },
+    {
+     "claim_id": "children-and-medication-004",
+     "page": "07-family-work-and-other-people/children-and-medication.md",
+     "text": "One follow-up linked longer childhood use with about 2.5 cm less adult height."
+    },
+    {
+     "claim_id": "medication-safety-024",
+     "page": "06-treatment-what-works/medication-safety.md",
+     "text": "A later analysis of growth curves in the same MTA cohort put the height gap at about 4.1 cm against the 25% who took little or no medication, and 3.3 cm against classmates without ADHD."
+    }
+   ],
+   "note": "Children-and-medication headlines about 2.5 cm (MTA, age 25 subgroup comparison) and says another cohort found no difference; medication-safety adds a later MTA growth-curve analysis giving 4.1 cm (3.3 cm vs classmates). The larger later figure is missing from the children page.",
+   "suggested_canonical": "Quote both with source years on both pages"
+  },
+  {
+   "id": "K010",
+   "type": "direction_conflict",
+   "topic": "Medication and accidental injury",
+   "severity": "medium",
+   "claims": [
+    {
+     "claim_id": "what-registries-show-018",
+     "page": "06-treatment-what-works/what-registries-show.md",
+     "text": "First accidental injuries were not clearly reduced by starting medication (88.5 against 90.1; incidence rate ratio 0.98)."
+    },
+    {
+     "claim_id": "what-registries-show-019",
+     "page": "06-treatment-what-works/what-registries-show.md",
+     "text": "Repeat accidental injuries fell slightly after starting medication (incidence rate ratio 0.96), and all repeat events fell more than first events."
+    },
+    {
+     "claim_id": "what-registries-show-016",
+     "page": "06-treatment-what-works/what-registries-show.md",
+     "text": "Starting medication was linked to 12% lower rates of transport accidents (24.0 against 27.5 per 1,000 person-years)."
+    },
+    {
+     "claim_id": "physical-health-017",
+     "page": "05-what-often-comes-with-it/physical-health.md",
+     "text": "Studies comparing the same children on and off ADHD medication found about 12% lower injury risk during medicated periods, at least in the short term."
+    },
+    {
+     "claim_id": "children-and-medication-039",
+     "page": "07-family-work-and-other-people/children-and-medication.md",
+     "text": "Registry studies comparing the same person on and off medication suggest lower rates of injuries and other harms during medicated periods."
+    }
+   ],
+   "note": "Generic statements say injury risk is lower on medication (about 12% lower, 'lower rates of injuries'), whereas the 2025 Swedish target-trial found no clear reduction in first accidental injuries (IRR 0.98), a small drop in repeats and 12% fewer transport accidents. Different designs and outcomes.",
+   "suggested_canonical": "what-registries-show 016-019 (most specific)"
+  },
+  {
+   "id": "K011",
+   "type": "number_conflict",
+   "topic": "Psychosis rate with stimulants",
+   "severity": "medium",
+   "claims": [
+    {
+     "claim_id": "medication-safety-028",
+     "page": "06-treatment-what-works/medication-safety.md",
+     "text": "Among 13- to 25-year-olds in US insurance data starting a stimulant, new psychosis treated with an antipsychotic occurred in about 1 in 660 people overall."
+    },
+    {
+     "claim_id": "medication-safety-029",
+     "page": "06-treatment-what-works/medication-safety.md",
+     "text": "New psychosis treated with an antipsychotic occurred in 0.10% of 13- to 25-year-olds starting methylphenidate and 0.21% of those starting amphetamine."
+    },
+    {
+     "claim_id": "medication-safety-034",
+     "page": "06-treatment-what-works/medication-safety.md",
+     "text": "In a 2025 meta-analysis of 16 studies (391,043 people with ADHD treated with stimulants), 2.3% developed a psychotic disorder, 2.8% had psychotic symptoms and 3.7% developed bipolar disorder."
+    }
+   ],
+   "note": "About 0.10-0.21% (1 in 660) for new psychosis needing antipsychotic in 13-25-year-olds versus 2.3% psychotic disorder, 2.8% psychotic symptoms and 3.7% bipolar in a 2025 meta-analysis of treated people: an order-of-magnitude gap from different outcome definitions and populations, not reconciled on the page.",
+   "suggested_canonical": null
+  },
+  {
+   "id": "K012",
+   "type": "certainty_drift",
+   "topic": "Medication and cardiovascular disease",
+   "severity": "medium",
+   "claims": [
+    {
+     "claim_id": "medication-safety-011",
+     "page": "06-treatment-what-works/medication-safety.md",
+     "text": "Each additional year of ADHD medication was associated with about 4% higher odds of cardiovascular disease (adjusted odds ratio 1.04)."
+    },
+    {
+     "claim_id": "medication-safety-012",
+     "page": "06-treatment-what-works/medication-safety.md",
+     "text": "The rise in cardiovascular risk was steeper, about 8% per year, during the first three years of medication use (adjusted odds ratio 1.08)."
+    },
+    {
+     "claim_id": "medication-safety-018",
+     "page": "06-treatment-what-works/medication-safety.md",
+     "text": "A 2022 meta-analysis of 19 observational studies (3.9 million people, median follow-up 1.5 years) found no statistically significant link between ADHD medication and cardiovascular disease in children (relative risk 1.18), younger and middle-aged adults (1.04) or older adults (1.59)."
+    },
+    {
+     "claim_id": "physical-health-015",
+     "page": "05-what-often-comes-with-it/physical-health.md",
+     "text": "For cardiovascular disease, the rate among adults with ADHD was about twice the rate without (hazard ratio 2.05), falling to 1.65 after adjusting for other factors."
+    }
+   ],
+   "note": "Swedish study: about 4% higher odds per year of medication (8% in the first 3 years); 2022 meta-analysis: no statistically significant link; physical-health: ADHD itself has HR 2.05 (1.65 adjusted). Short answer holds both 'modestly higher odds' and 'no clear link', with different hedging on each.",
+   "suggested_canonical": null
+  },
+  {
+   "id": "K013",
+   "type": "certainty_drift",
+   "topic": "Methylphenidate sleep problems (Cochrane wording)",
+   "severity": "low",
+   "claims": [
+    {
+     "claim_id": "medication-safety-001",
+     "page": "06-treatment-what-works/medication-safety.md",
+     "text": "The Cochrane review of methylphenidate in children found higher rates of sleep problems and reduced appetite than placebo."
+    },
+    {
+     "claim_id": "medication-safety-002",
+     "page": "06-treatment-what-works/medication-safety.md",
+     "text": "Later Cochrane versions report that methylphenidate may increase non-serious adverse events such as sleep problems and decreased appetite."
+    },
+    {
+     "claim_id": "sleep-and-the-body-clock-012",
+     "page": "03-why-i-think-and-feel-this-way/sleep-and-the-body-clock.md",
+     "text": "In children, methylphenidate was associated with a higher risk of sleep problems than placebo."
+    }
+   ],
+   "note": "Older Cochrane finding stated flatly ('higher rates of sleep problems') on one line, 'may increase' on the later-version line, and as a plain association on the sleep page.",
+   "suggested_canonical": "'may increase' / RR 1.23 (2025 update)"
+  },
+  {
+   "id": "K014",
+   "type": "within_page_tension",
+   "topic": "Stimulants in pregnancy and child ADHD/autism",
+   "severity": "medium",
+   "claims": [
+    {
+     "claim_id": "pregnancy-and-breastfeeding-010",
+     "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+     "text": "The 2026 meta-analysis found no higher risk of autism or ADHD in children after prenatal stimulant or atomoxetine exposure."
+    },
+    {
+     "claim_id": "pregnancy-and-breastfeeding-020",
+     "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+     "text": "In US claims data, children exposed to stimulants in the second half of pregnancy initially looked 2 to 3 times more likely to be diagnosed with ADHD or autism, but this largely disappeared after accounting for the mother's own conditions and circumstances."
+    },
+    {
+     "claim_id": "pregnancy-and-breastfeeding-021",
+     "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+     "text": "After adjustment, one association remained: methylphenidate in pregnancy and a later ADHD diagnosis in the child (hazard ratio 1.43), which did not hold up when the mother's own ADHD was accounted for more strictly."
+    }
+   ],
+   "note": "2026 meta-analysis found no higher risk of autism or ADHD; US claims study left a methylphenidate-ADHD hazard ratio of 1.43 after adjustment (lost with stricter control of maternal ADHD). The page explains this, but no-link and residual-link statements sit close together.",
+   "suggested_canonical": null
+  },
+  {
+   "id": "K015",
+   "type": "within_page_tension",
+   "topic": "Continuing vs stopping medication in pregnancy",
+   "severity": "low",
+   "claims": [
+    {
+     "claim_id": "pregnancy-and-breastfeeding-025",
+     "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+     "text": "A Western Australian cohort found no worse maternal or newborn outcomes among 547 women who continued dexamphetamine through pregnancy than among 297 who stopped by the end of the second trimester."
+    },
+    {
+     "claim_id": "pregnancy-and-breastfeeding-026",
+     "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+     "text": "Women who stopped dexamphetamine had about twice the odds of threatened miscarriage (odds ratio 2.28), an estimate with a wide range."
+    },
+    {
+     "claim_id": "pregnancy-and-breastfeeding-027",
+     "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+     "text": "Among 844 women prescribed ADHD medication before pregnancy but not during it, lower odds of pre-eclampsia, heavy bleeding after birth and newborn special-care admission were seen compared with women who continued."
+    },
+    {
+     "claim_id": "pregnancy-and-breastfeeding-043",
+     "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+     "text": "One cohort found better outcomes in some areas for women who stopped ADHD medication before pregnancy."
+    }
+   ],
+   "note": "Continuing was no worse than stopping, but women who stopped had twice the odds of threatened miscarriage while women not on medication in pregnancy had lower odds of pre-eclampsia and NICU admission. The page says neither is free of trade-offs; directions differ by outcome.",
+   "suggested_canonical": null
+  },
+  {
+   "id": "K022",
+   "type": "number_conflict",
+   "topic": "Medication and suicide: 17% vs 14.5/16.9 per 1,000",
+   "severity": "low",
+   "claims": [
+    {
+     "claim_id": "what-registries-show-014",
+     "page": "06-treatment-what-works/what-registries-show.md",
+     "text": "Starting medication was linked to a 17% lower rate of first suicidal behaviour (14.5 against 16.9 per 1,000 person-years)."
+    },
+    {
+     "claim_id": "the-hard-statistics-in-context-053",
+     "page": "04-did-i-cause-this-and-where-is-it-going/the-hard-statistics-in-context.md",
+     "text": "Suicidal behaviour was less frequent after starting medication (14.5 against 16.9 events per 1,000 person-years)."
+    }
+   ],
+   "note": "17% lower is stated beside 14.5 vs 16.9 per 1,000 person-years, which computes to about 14% lower (likely adjusted vs crude); other claims on the same PMID 40803836 give 12% and 13% for transport and criminality.",
+   "suggested_canonical": "Quote adjusted ratio with source"
+  }
+ ],
+ "missing_pmids": [
+  {
+   "page": "06-treatment-what-works/how-well-medication-works.md",
+   "line": "2. Ostinelli EG, et al. Comparative efficacy and acceptability of pharmacological, psychological, and neurostimulatory interventions for ADHD in adults: a systematic review and component network meta-analysis. *Lancet Psychiatry*. 2025;12(1):32–43. DOI 10.1016/S2215-0366(24)00360-2. — **Evidence: St",
+   "doi": "10.1016/s2215-0366(24)00360-2",
+   "pmid_from_doi": "39701638",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+   "line": "3. Cortese S, et al. Neurofeedback for attention-deficit/hyperactivity disorder: meta-analysis of clinical and neuropsychological outcomes from randomized controlled trials. *J Am Acad Child Adolesc Psychiatry*. 2016;55(6):444–55. DOI 10.1016/j.jaac.2016.03.007. — **Evidence: Strong**, earlier meta-",
+   "doi": "10.1016/j.jaac.2016.03.007",
+   "pmid_from_doi": "27238063",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+   "line": "10. Hanbury-Brown C, et al. Exercise in adults with attention-deficit/hyperactivity disorder: a systematic review. *J Clin Exerc Physiol*. 2024 (conference abstract supplement). DOI 10.31189/2165-7629-13-s2.387. — **Evidence: Limited**, low certainty; conference abstract.",
+   "doi": "10.31189/2165-7629-13-s2.387",
+   "pmid_from_doi": null,
+   "kind": "doi_not_in_pubmed"
+  },
+  {
+   "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+   "line": "11. Cairncross M, et al. The effectiveness of mindfulness-based therapies for ADHD: a meta-analytic review. *J Atten Disord*. 2020;24(5):627–43 (online 2016). DOI 10.1177/1087054715625301. — **Evidence: Limited**, 10 small studies.",
+   "doi": "10.1177/1087054715625301",
+   "pmid_from_doi": "26838555",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+   "line": "2. di Giacomo E, et al. Methylphenidate and atomoxetine in pregnancy and possible adverse fetal outcomes: a systematic review and meta-analysis. *JAMA Netw Open*. 2024;7(11):e2443648. DOI 10.1001/jamanetworkopen.2024.43648. PMC11541644. Correction: Error in abstract, results, and figure, April 2025,",
+   "doi": "10.1001/jamanetworkopen.2024.43648",
+   "pmid_from_doi": "39504019",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+   "line": "10. Drugs and Lactation Database (LactMed). Methylphenidate. National Library of Medicine (US). NCBI Bookshelf NBK501310. — **Evidence: Limited**, curated summary of case reports and small studies.",
+   "doi": null,
+   "pmid_from_doi": null,
+   "kind": "non_pubmed_source"
+  },
+  {
+   "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+   "line": "11. Drugs and Lactation Database (LactMed). Dextroamphetamine; Amphetamine. National Library of Medicine (US). NCBI Bookshelf. — **Evidence: Limited**, case reports and small studies.",
+   "doi": null,
+   "pmid_from_doi": null,
+   "kind": "non_pubmed_source"
+  },
+  {
+   "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+   "line": "3. Coghill DR, et al. Maintenance of efficacy of lisdexamfetamine dimesylate in children and adolescents with attention-deficit/hyperactivity disorder: randomized-withdrawal study design. *J Am Acad Child Adolesc Psychiatry*. 2014;53(6):647–57. DOI 10.1016/j.jaac.2014.01.017. — **Evidence: Moderate*",
+   "doi": "10.1016/j.jaac.2014.01.017",
+   "pmid_from_doi": "24839883",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+   "line": "4. Tsujii N, et al. Effect of continuing and discontinuing medications on quality of life after symptomatic remission in attention-deficit/hyperactivity disorder: a systematic review and meta-analysis. *J Clin Psychiatry*. 2020;81(3):19r13015. DOI 10.4088/JCP.19r13015. — **Evidence: Moderate**, 5 tr",
+   "doi": "10.4088/jcp.19r13015",
+   "pmid_from_doi": "32237294",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+   "line": "5. Molina BSG, et al. The MTA at 8 years: prospective follow-up of children treated for combined-type ADHD in a multisite study. *J Am Acad Child Adolesc Psychiatry*. 2009;48(5):484–500. DOI 10.1097/CHI.0b013e31819c23d0. — **Evidence: Moderate**, observational follow-up of a trial cohort.",
+   "doi": "10.1097/chi.0b013e31819c23d0",
+   "pmid_from_doi": "19318991",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+   "line": "7. National Institute for Health and Care Excellence. Attention deficit hyperactivity disorder: diagnosis and management (NG87), and quality standard QS39, statement 7: annual review of drug treatment. nice.org.uk/guidance/ng87; nice.org.uk/guidance/qs39. — **Evidence: Guideline**.",
+   "doi": null,
+   "pmid_from_doi": null,
+   "kind": "non_pubmed_source"
+  },
+  {
+   "page": "06-treatment-what-works/therapy-and-skills.md",
+   "line": "3. Ostinelli EG, et al. Comparative efficacy and acceptability of pharmacological, psychological, and neurostimulatory interventions for ADHD in adults: a systematic review and component network meta-analysis. *Lancet Psychiatry*. 2025;12(1):32–43. DOI 10.1016/S2215-0366(24)00360-2. — **Evidence: St",
+   "doi": "10.1016/s2215-0366(24)00360-2",
+   "pmid_from_doi": "39701638",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "06-treatment-what-works/therapy-and-skills.md",
+   "line": "7. Westwood SJ, et al. Computerized cognitive training in attention-deficit/hyperactivity disorder (ADHD): a meta-analysis of randomized controlled trials with blinded and objective outcomes. *Mol Psychiatry*. 2023. DOI 10.1038/s41380-023-02000-7. — **Evidence: Moderate**, 36 trials, separating blin",
+   "doi": "10.1038/s41380-023-02000-7",
+   "pmid_from_doi": "36977764",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "06-treatment-what-works/what-registries-show.md",
+   "line": "1. Lichtenstein P, et al. Medication for attention deficit–hyperactivity disorder and criminality. *N Engl J Med*. 2012;367:2006–14. DOI 10.1056/NEJMoa1203241. — **Evidence: Strong** design, observational, national registers.",
+   "doi": "10.1056/nejmoa1203241",
+   "pmid_from_doi": "23171097",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "06-treatment-what-works/what-registries-show.md",
+   "line": "5. Ruiz-Goikoetxea M, et al. Risk of unintentional injuries in children and adolescents with ADHD and the impact of ADHD medications: a systematic review and meta-analysis. *Neurosci Biobehav Rev*. 2018;84:63–71. DOI 10.1016/j.neubiorev.2017.11.007. — **Evidence: Moderate**, meta-analysis of 28 obse",
+   "doi": "10.1016/j.neubiorev.2017.11.007",
+   "pmid_from_doi": "29162520",
+   "kind": "pmid_available"
+  },
+  {
+   "page": "06-treatment-what-works/will-medication-change-me.md",
+   "line": "6. Bolt I, et al. Psychopharmaceutical enhancers: enhancing identity? *Neuroethics*. 2009;2:103–11. DOI 10.1007/s12152-008-9031-7. — **Evidence: Limited**, qualitative interviews with adults, small sample (about a dozen or more; exact number not captured).",
+   "doi": "10.1007/s12152-008-9031-7",
+   "pmid_from_doi": null,
+   "kind": "doi_not_in_pubmed"
+  }
+ ],
+ "citation_issues": [],
+ "one_sided_conflicts": [],
+ "nonstandard_labels": [],
+ "candidates": [
+  {
+   "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+   "topic": "Brain mechanisms of stimulants vs nonstimulants",
+   "pmid": "39806554",
+   "doi": "10.1017/S003329172400285X",
+   "first_author": "Pan",
+   "year": 2024,
+   "title": "Overlapping and differential neuropharmacological mechanisms of stimulants and nonstimulants for attention-deficit/hyperactivity disorder: a comparative neuroimaging analysis.",
+   "journal": "Psychol Med",
+   "design": "meta-analysis of 28 fMRI studies (855 participants)",
+   "key_finding": "Stimulants vs nonstimulants differed in activation of ventral attention network regions, with shared normalisation of supplementary motor area.",
+   "relation": "newer_update",
+   "why": "Direct imaging evidence of mechanism.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+   "topic": "Nonstimulant drugs in adults",
+   "pmid": "37166701",
+   "doi": "10.1007/s40263-023-01005-8",
+   "first_author": "Radonjić",
+   "year": 2023,
+   "title": "Nonstimulant Medications for Attention-Deficit/Hyperactivity Disorder (ADHD) in Adults: Systematic Review and Meta-analysis.",
+   "journal": "CNS Drugs",
+   "design": "meta-analysis, 18 studies, 4308 participants",
+   "key_finding": "Atomoxetine (g -0.48), guanfacine (g -0.66) and viloxazine ER beat placebo in adults.",
+   "relation": "newer_update",
+   "why": "Updates evidence for non-stimulant mechanisms.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+   "topic": "Monoamine reuptake inhibitors network meta-analysis",
+   "pmid": "38950507",
+   "doi": "10.1016/j.jpsychires.2024.06.048",
+   "first_author": "Maji",
+   "year": 2024,
+   "title": "Efficacy and safety of monoamine reuptake inhibitors in attention deficit hyperactivity disorder: A Bayesian network meta-analysis.",
+   "journal": "J Psychiatr Res",
+   "design": "Bayesian network meta-analysis",
+   "key_finding": "Venlafaxine, viloxazine and bupropion were most efficacious reuptake inhibitors vs placebo; none differed from methylphenidate.",
+   "relation": "newer_update",
+   "why": "Compares drug classes with different mechanisms.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+   "topic": "Centanafadine as a new drug",
+   "pmid": "42267239",
+   "doi": "10.64719/pb.18516",
+   "first_author": "Muneer",
+   "year": 2026,
+   "title": "Efficacy and Safety of Centanafadine in Attention-Deficit/Hyperactivity Disorder: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "journal": "Psychopharmacol Bull",
+   "design": "meta-analysis of 5 RCTs, n=1,968",
+   "key_finding": "Centanafadine reduced ADHD symptom severity vs placebo (Hedges g -0.37).",
+   "relation": "adds_missing_topic",
+   "why": "New triple reuptake inhibitor not mentioned.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/how-adhd-medicines-work.md",
+   "topic": "Viloxazine evidence",
+   "pmid": "40386549",
+   "doi": "10.2147/NDT.S494229",
+   "first_author": "Maneeton",
+   "year": 2025,
+   "title": "Efficacy and Tolerability of Viloxazine Compared to Placebo on Emotional, Behavioral, and Executive Functioning in Children and Adolescents with ADHD: A Systematic Review and Meta-Analysis.",
+   "journal": "Neuropsychiatr Dis Treat",
+   "design": "systematic review of RCTs",
+   "key_finding": "Viloxazine improved emotional, behavioural and executive function in children; somnolence and appetite loss common.",
+   "relation": "newer_update",
+   "why": "Newer than page viloxazine review.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/how-well-medication-works.md",
+   "topic": "Dose-effect relationships",
+   "pmid": "42134365",
+   "doi": "10.1016/S2215-0366(26)00091-X",
+   "first_author": "Nourredine",
+   "year": 2026,
+   "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis.",
+   "journal": "Lancet Psychiatry",
+   "design": "dose-effect network meta-analysis, 113 RCTs (45 adult, 68 child)",
+   "key_finding": "Benefit plateaued near 45 mg/day methylphenidate and 25 mg/day amphetamine in children; adverse-event dropouts rose with dose.",
+   "relation": "newer_update",
+   "why": "Newest large update to the Cortese NMA the page relies on.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/how-well-medication-works.md",
+   "topic": "Higher-than-licensed stimulant doses in adults",
+   "pmid": "37878348",
+   "doi": "10.1001/jamapsychiatry.2023.3985",
+   "first_author": "Farhat",
+   "year": 2024,
+   "title": "Treatment Outcomes With Licensed and Unlicensed Stimulant Doses for Adults With Attention-Deficit/Hyperactivity Disorder: A Systematic Review and Meta-Analysis.",
+   "journal": "JAMA Psychiatry",
+   "design": "systematic review and dose-response meta-analysis, 47 RCTs, 7714 adults",
+   "key_finding": "Unlicensed doses gave only small extra symptom reduction (SMD -0.23) with doubled adverse-event dropouts.",
+   "relation": "adds_missing_topic",
+   "why": "Addresses whether more medication means more benefit.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/how-well-medication-works.md",
+   "topic": "Systematic review of treatments for young people",
+   "pmid": "38523592",
+   "doi": "10.1542/peds.2024-065787",
+   "first_author": "Peterson",
+   "year": 2024,
+   "title": "Treatments for ADHD in Children and Adolescents: A Systematic Review.",
+   "journal": "Pediatrics",
+   "design": "systematic review of 312 studies",
+   "key_finding": "Medications had the strongest evidence base but were associated with adverse events.",
+   "relation": "stronger_design",
+   "why": "Large evidence synthesis from a major paediatric journal.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/how-well-medication-works.md",
+   "topic": "Umbrella review of child interventions",
+   "pmid": "37030086",
+   "doi": "10.1016/j.cpr.2023.102271",
+   "first_author": "Türk",
+   "year": 2023,
+   "title": "Interventions for ADHD in childhood and adolescence: A systematic umbrella review and meta-meta-analysis.",
+   "journal": "Clin Psychol Rev",
+   "design": "umbrella review / meta-meta-analysis",
+   "key_finding": "Pharmacological effects SMD 0.67 (parent) and 0.68 (teacher) vs psychological 0.42 and 0.25.",
+   "relation": "stronger_design",
+   "why": "Direct drug-vs-psychological comparison at umbrella level.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/how-well-medication-works.md",
+   "topic": "Preschool children",
+   "pmid": "37720577",
+   "doi": "10.1002/jcv2.12146",
+   "first_author": "Sugaya",
+   "year": 2023,
+   "title": "Efficacy of stimulants for preschool attention-deficit/hyperactivity disorder: A systematic review and meta-analysis.",
+   "journal": "JCPP Adv",
+   "design": "meta-analysis of 5 RCTs, n=489",
+   "key_finding": "Stimulants beat placebo in preschoolers (SMD -0.59).",
+   "relation": "adds_missing_topic",
+   "why": "Age group not covered.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/how-well-medication-works.md",
+   "topic": "Adolescent treatments",
+   "pmid": "39370392",
+   "doi": "10.1111/jcpp.14056",
+   "first_author": "Sibley",
+   "year": 2025,
+   "title": "Research Review: Pharmacological and non-pharmacological treatments for adolescents with attention deficit/hyperactivity disorder - a systematic review of the literature.",
+   "journal": "J Child Psychol Psychiatry",
+   "design": "systematic review of 63 RCTs",
+   "key_finding": "Medication strongly improved symptoms; cognitive-behavioural treatments improved impairment and executive function.",
+   "relation": "adds_missing_topic",
+   "why": "Fills the adolescent evidence gap.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+   "topic": "Neurofeedback and executive function",
+   "pmid": "40750997",
+   "doi": "10.1038/s41598-025-94242-4",
+   "first_author": "Zhong",
+   "year": 2025,
+   "title": "Neurofeedback training for executive function in ADHD children: a systematic review and meta-analysis.",
+   "journal": "Sci Rep",
+   "design": "systematic review and meta-analysis",
+   "key_finding": "Neurofeedback improved inhibitory control and working memory in children with ADHD, with durable effects.",
+   "relation": "contradicts_page",
+   "why": "More favourable than the blinded-trial scepticism in the page.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+   "topic": "Omega-3",
+   "pmid": "37656283",
+   "doi": "10.4088/JCP.22r14772",
+   "first_author": "Liu",
+   "year": 2023,
+   "title": "Omega-3 Polyunsaturated Fatty Acids for Core Symptoms of Attention-Deficit/Hyperactivity Disorder: A Meta-Analysis of Randomized Controlled Trials.",
+   "journal": "J Clin Psychiatry",
+   "design": "meta-analysis of 22 studies, 1,789 participants",
+   "key_finding": "Omega-3 did not significantly improve core symptoms overall (SMD -0.16) but did in trials of 4+ months (SMD -0.35).",
+   "relation": "newer_update",
+   "why": "Newer omega-3 meta-analysis.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+   "topic": "Game-based digital therapeutics",
+   "pmid": "36862162",
+   "doi": "10.1007/s00787-023-02174-z",
+   "first_author": "Oh",
+   "year": 2024,
+   "title": "Effects of game-based digital therapeutics on attention deficit hyperactivity disorder in children and adolescents as assessed by parents or teachers: a systematic review and meta-analysis.",
+   "journal": "Eur Child Adolesc Psychiatry",
+   "design": "meta-analysis",
+   "key_finding": "Game-based digital therapeutics beat control on parent-rated symptoms but medication was more effective.",
+   "relation": "adds_missing_topic",
+   "why": "Digital therapeutics not covered.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+   "topic": "Exercise in adults",
+   "pmid": "40084538",
+   "doi": "10.7189/jogh.15.04025",
+   "first_author": "Yang",
+   "year": 2025,
+   "title": "The impact of physical activity on inhibitory control of adult ADHD: a systematic review and meta-analysis.",
+   "journal": "J Glob Health",
+   "design": "meta-analysis of 14 studies, 373 subjects",
+   "key_finding": "Acute and chronic exercise improved inhibitory control in adults with ADHD.",
+   "relation": "newer_update",
+   "why": "Adult exercise evidence updated.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/lifestyle-and-other-approaches.md",
+   "topic": "Diet and supplements",
+   "pmid": "39429382",
+   "doi": "10.7759/cureus.69804",
+   "first_author": "Abhishek",
+   "year": 2024,
+   "title": "Dietary Interventions and Supplements for Managing Attention-Deficit/Hyperactivity Disorder (ADHD): A Systematic Review of Efficacy and Recommendations.",
+   "journal": "Cureus",
+   "design": "systematic review",
+   "key_finding": "Dietary changes and supplements showed mixed results; short-term outcomes only.",
+   "relation": "newer_update",
+   "why": "Recent diet review.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/medication-safety.md",
+   "topic": "Growth and height",
+   "pmid": "37589730",
+   "doi": "10.1007/s00787-023-02273-x",
+   "first_author": "Duong",
+   "year": 2024,
+   "title": "Effect of methylphenidate on height in pediatric attention-deficit hyperactivity disorder patients: a systematic review and meta-analysis.",
+   "journal": "Eur Child Adolesc Psychiatry",
+   "design": "systematic review and meta-analysis",
+   "key_finding": "Height z-score fell after methylphenidate use (SMD -0.40, 95% CI -0.54 to -0.27).",
+   "relation": "newer_update",
+   "why": "Newer growth meta-analysis.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/medication-safety.md",
+   "topic": "Two-year safety of methylphenidate",
+   "pmid": "36958362",
+   "doi": "10.1016/S2215-0366(23)00042-1",
+   "first_author": "Man",
+   "year": 2023,
+   "title": "Long-term safety of methylphenidate in children and adolescents with ADHD: 2-year outcomes of the Attention Deficit Hyperactivity Disorder Drugs Use Chronic Effects (ADDUCE) study.",
+   "journal": "Lancet Psychiatry",
+   "design": "prospective cohort, 1,410 participants (ADDUCE)",
+   "key_finding": "After propensity adjustment, little evidence of an effect on growth at 24 months (height velocity SD score difference -0.07).",
+   "relation": "stronger_design",
+   "why": "Large prospective safety cohort.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/medication-safety.md",
+   "topic": "Height before and after stimulants",
+   "pmid": "37084883",
+   "doi": "10.1016/j.jaac.2023.03.015",
+   "first_author": "Ahlberg",
+   "year": 2023,
+   "title": "Associations Between Attention-Deficit/Hyperactivity Disorder (ADHD), ADHD Medication, and Shorter Height: A Quasi-Experimental and Family-Based Study.",
+   "journal": "J Am Acad Child Adolesc Psychiatry",
+   "design": "Swedish register and family-based study",
+   "key_finding": "ADHD associated with shorter height both before and after stimulants were introduced; association attenuated after adjustment for confounders.",
+   "relation": "contradicts_page",
+   "why": "Suggests part of the height gap is not due to medication.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/medication-safety.md",
+   "topic": "Cardiovascular risk of methylphenidate",
+   "pmid": "39231572",
+   "doi": "10.1136/bmjpo-2024-002753",
+   "first_author": "Liao",
+   "year": 2024,
+   "title": "Association between methylphenidate use and long-term cardiovascular risk in paediatric patients with attention deficit and hyperactivity disorder.",
+   "journal": "BMJ Paediatr Open",
+   "design": "cohort of 224,732 patients",
+   "key_finding": "Methylphenidate users had similar or lower major cardiovascular event risk than non-users (HR 0.85).",
+   "relation": "newer_update",
+   "why": "Large recent cohort.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/medication-safety.md",
+   "topic": "Arrhythmia after atomoxetine",
+   "pmid": "38084080",
+   "doi": "10.1177/10870547231214993",
+   "first_author": "Zheng",
+   "year": 2024,
+   "title": "Cardiovascular Safety of Atomoxetine and Methylphenidate in Patients With Attention-Deficit/Hyperactivity Disorder in Japan: A Self-Controlled Case Series Study.",
+   "journal": "J Atten Disord",
+   "design": "self-controlled case series",
+   "key_finding": "Arrhythmia risk rose after starting atomoxetine (aIRR 6.22); not for methylphenidate.",
+   "relation": "adds_missing_topic",
+   "why": "Drug-specific cardiac signal.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/medication-safety.md",
+   "topic": "Safety meta-analysis across populations",
+   "pmid": "40343695",
+   "doi": "10.1001/jamanetworkopen.2025.9492",
+   "first_author": "Oliva",
+   "year": 2025,
+   "title": "Safety of Stimulants Across Patient Populations: A Meta-Analysis.",
+   "journal": "JAMA Netw Open",
+   "design": "meta-analysis of 93 RCTs",
+   "key_finding": "Stimulants raised the risk of any adverse event vs placebo (RR 1.34, 90% CI 1.27-1.41).",
+   "relation": "stronger_design",
+   "why": "Large trial-level safety synthesis.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+   "topic": "Miscarriage",
+   "pmid": "41199455",
+   "doi": "10.1192/bjp.2025.10467",
+   "first_author": "Srinivas",
+   "year": 2026,
+   "title": "Attention-deficit hyperactivity disorder medication use in pregnancy and risk of miscarriage.",
+   "journal": "Br J Psychiatry",
+   "design": "cohort of 13,298 pregnancies",
+   "key_finding": "ADHD medication exposure was associated with higher miscarriage odds (aOR 1.60, 1.41-1.83).",
+   "relation": "adds_missing_topic",
+   "why": "Outcome not in page.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+   "topic": "Pregnancy cardiometabolic outcomes",
+   "pmid": "41772326",
+   "doi": "10.1007/s00737-025-01664-0",
+   "first_author": "Sit",
+   "year": 2026,
+   "title": "Attention-deficit/hyperactivity disorder medication use and cardiometabolic conditions in pregnancy: a population-based cohort study.",
+   "journal": "Arch Womens Ment Health",
+   "design": "population-based cohort",
+   "key_finding": "ADHD medication in pregnancy associated with gestational hypertension (aRR 1.76) and gestational diabetes (aRR 1.41).",
+   "relation": "adds_missing_topic",
+   "why": "Maternal outcomes.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+   "topic": "Amphetamine and breastfeeding",
+   "pmid": "38908263",
+   "doi": "10.1016/j.psychres.2024.116047",
+   "first_author": "Benassayag",
+   "year": 2024,
+   "title": "Amphetamine use for attention deficit hyperactive disorder during breastfeeding and children's neurodevelopmental outcomes: A pilot study.",
+   "journal": "Psychiatry Res",
+   "design": "pilot study",
+   "key_finding": "Findings suggest amphetamines are likely compatible with breastfeeding; larger studies needed.",
+   "relation": "adds_missing_topic",
+   "why": "Direct infant data beyond LactMed.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/pregnancy-and-breastfeeding.md",
+   "topic": "Maternal ADHD in pregnancy and postpartum",
+   "pmid": "33516734",
+   "doi": "10.1016/j.neubiorev.2021.01.002",
+   "first_author": "Kittel-Schneider",
+   "year": 2021,
+   "title": "Parental ADHD in pregnancy and the postpartum period - A systematic review.",
+   "journal": "Neurosci Biobehav Rev",
+   "design": "systematic review",
+   "key_finding": "Reviews maternal ADHD, pregnancy and birth outcomes, and risks of stimulant and non-stimulant treatment in pregnancy and lactation.",
+   "relation": "adds_missing_topic",
+   "why": "Broader perinatal context.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+   "topic": "How long people stay on medication",
+   "pmid": "38035876",
+   "doi": "10.1016/S2215-0366(23)00332-2",
+   "first_author": "Brikell",
+   "year": 2024,
+   "title": "ADHD medication discontinuation and persistence across the lifespan: a retrospective observational study using population-based databases.",
+   "journal": "Lancet Psychiatry",
+   "design": "population-based cohort of 1,229,972 people",
+   "key_finding": "At 1 year, 65% of children, 47% of adolescents, 39% of young adults and 48% of adults remained on treatment; discontinuation peaked at 18-19 years.",
+   "relation": "adds_missing_topic",
+   "why": "Real-world persistence across the lifespan.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+   "topic": "Adherence and persistence in youth",
+   "pmid": "39105823",
+   "doi": "10.1007/s00787-024-02538-z",
+   "first_author": "Ferrin",
+   "year": 2025,
+   "title": "Medication adherence and persistence in children and adolescents with attention deficit hyperactivity disorder (ADHD): a systematic review and qualitative update.",
+   "journal": "Eur Child Adolesc Psychiatry",
+   "design": "systematic review and meta-analysis",
+   "key_finding": "Persistence averaged about 170 days over 12 months; adherence is generally poor.",
+   "relation": "adds_missing_topic",
+   "why": "Why people stop.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+   "topic": "Consequences of suboptimal adherence",
+   "pmid": "38700276",
+   "doi": "10.1089/cap.2024.0018",
+   "first_author": "Abdallah",
+   "year": 2024,
+   "title": "Short- and Long-Term Outcomes of Suboptimal Medication Adherence in Adolescents with Attention-Deficit/Hyperactivity Disorder: A Systematic Literature Review.",
+   "journal": "J Child Adolesc Psychopharmacol",
+   "design": "systematic review of 6 studies",
+   "key_finding": "Non-adherence linked to poorer academic performance and higher likelihood of substance use, pregnancy, obesity and injury.",
+   "relation": "adds_missing_topic",
+   "why": "Outcomes of stopping.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/staying-on-or-stopping-medication.md",
+   "topic": "Long-term course",
+   "pmid": "39431909",
+   "doi": "10.4088/JCP.24m15395",
+   "first_author": "Sibley",
+   "year": 2024,
+   "title": "Characteristics and Predictors of Fluctuating Attention-Deficit/Hyperactivity Disorder in the Multimodal Treatment of ADHD (MTA) Study.",
+   "journal": "J Clin Psychiatry",
+   "design": "MTA longitudinal analysis, 16 years",
+   "key_finding": "Fluctuating subgroup showed repeated remission periods; stable persistent group (10.8%) had low medication use and worse outcomes.",
+   "relation": "newer_update",
+   "why": "Informs whether stopping is realistic.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/therapy-and-skills.md",
+   "topic": "CBT components",
+   "pmid": "39732478",
+   "doi": "10.1136/bmjment-2024-301303",
+   "first_author": "Matsumoto",
+   "year": 2024,
+   "title": "Components of cognitive-behavioural therapy for mitigating core symptoms in attention-deficit hyperactivity disorder: a systematic review and network meta-analys.",
+   "journal": "BMJ Ment Health",
+   "design": "network meta-analysis of 43 trials, 3,817 participants",
+   "key_finding": "Third-wave (OR 4.80), behaviour (OR 3.50) and CBT (OR 3.10) outperformed placebo; organisational strategies helped most.",
+   "relation": "newer_update",
+   "why": "Identifies active components.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/therapy-and-skills.md",
+   "topic": "CBT in adults",
+   "pmid": "36794797",
+   "doi": "10.1111/papt.12455",
+   "first_author": "Liu",
+   "year": 2023,
+   "title": "Effectiveness of cognitive behavioural-based interventions for adults with attention-deficit/hyperactivity disorder extends beyond core symptoms: A meta-analysis of randomized controlled trials.",
+   "journal": "Psychol Psychother",
+   "design": "meta-analysis of 28 studies",
+   "key_finding": "CBT reduced core ADHD and emotional symptoms and improved self-esteem and quality of life in adults.",
+   "relation": "newer_update",
+   "why": "Newer than Cochrane review.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/therapy-and-skills.md",
+   "topic": "Mindfulness in adults",
+   "pmid": "40958241",
+   "doi": "10.1097/MD.0000000000044308",
+   "first_author": "Kim",
+   "year": 2025,
+   "title": "Mindfulness-based interventions for adults with ADHD: A systematic review and meta-analysis.",
+   "journal": "Medicine (Baltimore)",
+   "design": "systematic review and meta-analysis",
+   "key_finding": "Mindfulness improved self-reported symptoms (SMD 0.48) and function (SMD 0.56).",
+   "relation": "newer_update",
+   "why": "Newer mindfulness evidence.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/therapy-and-skills.md",
+   "topic": "Mindfulness in children",
+   "pmid": "36429915",
+   "doi": "10.3390/ijerph192215198",
+   "first_author": "Lee",
+   "year": 2022,
+   "title": "Effects of Mindfulness-Based Interventions in Children and Adolescents with ADHD: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "journal": "Int J Environ Res Public Health",
+   "design": "systematic review and meta-analysis of 11 studies",
+   "key_finding": "Mindfulness had g=0.77 on ADHD symptoms in children.",
+   "relation": "adds_missing_topic",
+   "why": "Child evidence.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/therapy-and-skills.md",
+   "topic": "Treatments for adolescents",
+   "pmid": "39370392",
+   "doi": "10.1111/jcpp.14056",
+   "first_author": "Sibley",
+   "year": 2025,
+   "title": "Research Review: Pharmacological and non-pharmacological treatments for adolescents with attention deficit/hyperactivity disorder - a systematic review of the literature.",
+   "journal": "J Child Psychol Psychiatry",
+   "design": "systematic review of 63 RCTs",
+   "key_finding": "Cognitive/behavioural treatments showed strong effects on impairment and executive function with maintenance up to 3 years.",
+   "relation": "adds_missing_topic",
+   "why": "Therapy benefit durability.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/what-registries-show.md",
+   "topic": "Time trends in real-world outcomes",
+   "pmid": "40560574",
+   "doi": "10.1001/jamapsychiatry.2025.1281",
+   "first_author": "Li",
+   "year": 2025,
+   "title": "Increased Prescribing of Attention-Deficit/Hyperactivity Disorder Medication and Real-World Outcomes Over Time.",
+   "journal": "JAMA Psychiatry",
+   "design": "Swedish cohort of 247,420 medication users",
+   "key_finding": "ADHD medication associated with lower self-harm, injury, traffic crash and crime rates over time.",
+   "relation": "newer_update",
+   "why": "Adds 2025 trend data.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/what-registries-show.md",
+   "topic": "Suicide mortality in veterans",
+   "pmid": "38251676",
+   "doi": "10.1192/bjo.2023.643",
+   "first_author": "Rice",
+   "year": 2024,
+   "title": "Stimulant medication and suicide mortality in attention-deficit hyperactivity disorder.",
+   "journal": "BJPsych Open",
+   "design": "retrospective VA cohort",
+   "key_finding": "Months on stimulants had lower suicide mortality odds (OR 0.57, 0.36-0.88).",
+   "relation": "adds_missing_topic",
+   "why": "Adds suicide death outcome.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/what-registries-show.md",
+   "topic": "Natural experiment on crime",
+   "pmid": "37385582",
+   "doi": "10.1016/j.jaac.2023.05.025",
+   "first_author": "Widding-Havneraas",
+   "year": 2024,
+   "title": "Effect of Pharmacological Treatment of Attention-Deficit/Hyperactivity Disorder on Criminality.",
+   "journal": "J Am Acad Child Adolesc Psychiatry",
+   "design": "Norwegian instrumental-variable study",
+   "key_finding": "Medication reduced violence- and public-order-related charges (NNT 14 and 8).",
+   "relation": "stronger_design",
+   "why": "Instrumental-variable design.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/what-registries-show.md",
+   "topic": "Brain injury and ADHD medicine",
+   "pmid": "39093719",
+   "doi": "10.1136/bmjment-2024-301083",
+   "first_author": "Laaksonen",
+   "year": 2024,
+   "title": "Paediatric traumatic brain injury and attention-deficit/hyperactivity disorder medication in Finland: a nationwide register-based cohort study.",
+   "journal": "BMJ Ment Health",
+   "design": "nationwide Finnish register cohort",
+   "key_finding": "Paediatric TBI patients had higher ADHD medication use (HR 1.89 at 4 years).",
+   "relation": "adds_missing_topic",
+   "why": "Injury-related.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/will-medication-change-me.md",
+   "topic": "Adverse effects across trials",
+   "pmid": "40343695",
+   "doi": "10.1001/jamanetworkopen.2025.9492",
+   "first_author": "Oliva",
+   "year": 2025,
+   "title": "Safety of Stimulants Across Patient Populations: A Meta-Analysis.",
+   "journal": "JAMA Netw Open",
+   "design": "meta-analysis of 93 RCTs",
+   "key_finding": "Stimulants raised risk of any adverse event vs placebo (RR 1.34).",
+   "relation": "newer_update",
+   "why": "Quantifies side effects.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/will-medication-change-me.md",
+   "topic": "Mood effects in young people",
+   "pmid": "39740618",
+   "doi": "10.1016/j.jpsychires.2024.12.022",
+   "first_author": "Zhang",
+   "year": 2025,
+   "title": "Effects of ADHD and ADHD medications on depression and anxiety in children and adolescents: A systematic review and meta-analysis.",
+   "journal": "J Psychiatr Res",
+   "design": "systematic review and meta-analysis",
+   "key_finding": "Stimulants were associated with lower depression risk (RR 0.80).",
+   "relation": "newer_update",
+   "why": "Addresses mood changes.",
+   "group": "g05-06",
+   "verified": true
+  },
+  {
+   "page": "06-treatment-what-works/will-medication-change-me.md",
+   "topic": "Self-esteem and identity",
+   "pmid": "38491855",
+   "doi": "10.1177/10870547241237245",
+   "first_author": "Pedersen",
+   "year": 2024,
+   "title": "Self-Esteem in Adults With ADHD Using the Rosenberg Self-Esteem Scale: A Systematic Review.",
+   "journal": "J Atten Disord",
+   "design": "systematic review of 11 studies",
+   "key_finding": "Adults with ADHD show low self-esteem; association with symptoms robust.",
+   "relation": "adds_missing_topic",
+   "why": "Self-concept context.",
+   "group": "g05-06",
+   "verified": true
+  }
+ ]
+}

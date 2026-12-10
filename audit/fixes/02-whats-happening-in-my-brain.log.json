@@ -1,0 +1,394 @@
+[
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "brain-structure-and-development-001",
+  "action": "cited_existing",
+  "detail": "Short answer left uncited by format rule (max 60 words); wording tightened, support is in body [1],[9],[12]"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "brain-structure-and-development-078",
+  "action": "skipped",
+  "detail": "Definitional (AUROC scale)"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "brain-structure-and-development-079",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as inference from overlap; points to classifier results"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "brain-structure-and-development-084",
+  "action": "reworded_hypothesis",
+  "detail": "Barkley 30% marked unverified; no peer-reviewed source, not relied on"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "brain-structure-and-development-085",
+  "action": "cited_existing",
+  "detail": "cited [1],[9],[12]"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "brain-structure-and-development-086",
+  "action": "cited_existing",
+  "detail": "cited [1],[9]"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "brain-structure-and-development-087",
+  "action": "cited_existing",
+  "detail": "cited pooled WM analyses and reworded 'inconsistent' to 'mixed' with supporting refs"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "dopamine-noradrenaline-and-myths-047",
+  "action": "cited_new",
+  "detail": "Added Gizer 2009 (PMID 19506906); abstract has no effect sizes so 'small' not asserted for old genes; stated unchecked"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "dopamine-noradrenaline-and-myths-052",
+  "action": "reworded_hypothesis",
+  "detail": "Reworded as 'we found no...' with citations to FDA aid-only and Boxum/Saad"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "dopamine-noradrenaline-and-myths-054",
+  "action": "cited_existing",
+  "detail": "Cited adult PET and child fMRI/EEG sources; added age-split meta-analysis"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "dopamine-noradrenaline-and-myths-055",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as interpretation from drug response, cited Arnsten; no study of relative contribution"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "dopamine-noradrenaline-and-myths-056",
+  "action": "reworded_hypothesis",
+  "detail": "Reworded: activity differences cited; dopamine/noradrenaline link marked as interpretation"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "genes-and-inheritance-002",
+  "action": "reworded_hypothesis",
+  "detail": "Kept hedge; sibling-data inference stated in body; short answer limited to 60 words"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "genes-and-inheritance-005",
+  "action": "reworded_hypothesis",
+  "detail": "Short answer softened; evidence cited in body"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "genes-and-inheritance-033",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as this page's reading; cited heritability definition and MoBa study"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "genes-and-inheritance-034",
+  "action": "cited_new",
+  "detail": "Cited SNP heritability and Green 2022 PMID 35988304; individual-prediction limit marked as our reading"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "genes-and-inheritance-036",
+  "action": "cited_existing",
+  "detail": "Cited sibling study [3]; parent-child chance marked as inference"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "genes-and-inheritance-037",
+  "action": "cited_existing",
+  "detail": "Cited GWAS refs"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "genes-and-inheritance-038",
+  "action": "cited_new",
+  "detail": "Reworded 'we found no test'; cited Green and heritability review"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "why-no-two-adhd-brains-are-alike-028",
+  "action": "skipped",
+  "detail": "Definitional (coin toss baseline)"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "why-no-two-adhd-brains-are-alike-037",
+  "action": "cited_existing",
+  "detail": "Cited child-sample sources"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "why-no-two-adhd-brains-are-alike-038",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as our inference; cited heterogeneity sources"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+  "issue_type": "uncited_claims",
+  "issue_ref": "why-no-two-adhd-brains-are-alike-039",
+  "action": "reworded_hypothesis",
+  "detail": "Marked as interpretation"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "consistency",
+  "issue_ref": "K025",
+  "action": "fixed_number",
+  "detail": "Added 'How big is small' note: deep structures <0.2, cortical area -0.21, tract -0.3; overlap range 88-96%; short answer now 'roughly 90% or more'"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "ref 11",
+  "action": "skipped",
+  "detail": "non_pubmed_source"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "ref 27",
+  "action": "skipped",
+  "detail": "non_pubmed_source"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "ref 15",
+  "action": "skipped",
+  "detail": "non_pubmed_source"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+  "issue_type": "missing_pmids",
+  "issue_ref": "ref 1",
+  "action": "skipped",
+  "detail": "non_pubmed_source"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 1 (original numbering)",
+  "action": "relabelled",
+  "detail": "Now Guideline, specific type kept in note"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 3 (original numbering)",
+  "action": "relabelled",
+  "detail": "Now Limited, specific type kept in note"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 4 (original numbering)",
+  "action": "relabelled",
+  "detail": "Now Limited, specific type kept in note"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 15 (original numbering)",
+  "action": "relabelled",
+  "detail": "Now Guideline, specific type kept in note"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 6 (original numbering)",
+  "action": "relabelled",
+  "detail": "Now Limited, specific type kept in note"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 11 (original numbering)",
+  "action": "relabelled",
+  "detail": "Now Limited, specific type kept in note"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 14 (original numbering)",
+  "action": "relabelled",
+  "detail": "Now Limited, specific type kept in note"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 17 (original numbering)",
+  "action": "relabelled",
+  "detail": "Now Moderate, specific type kept in note"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 27 (original numbering)",
+  "action": "relabelled",
+  "detail": "Now Guideline, specific type kept in note"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 28 (original numbering)",
+  "action": "relabelled",
+  "detail": "Now Limited, specific type kept in note"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "nonstandard_labels",
+  "issue_ref": "ref 29 (original numbering)",
+  "action": "relabelled",
+  "detail": "Now Limited, specific type kept in note"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+  "issue_type": "check_comment",
+  "issue_ref": "SNP heritability source 4",
+  "action": "resolved_check",
+  "detail": "Not in abstract; text now says 2023 figure unconfirmed and 2019 figure used; comment removed"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "candidates",
+  "issue_ref": "38409281",
+  "action": "integrated_candidate",
+  "detail": "Wu 2024 ABCD: unmedicated high-symptom vs controls/medicated; cross-sectional caveat; stronger_design, relates to medication dispute"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "candidates",
+  "issue_ref": "42503306",
+  "action": "integrated_candidate",
+  "detail": "Ishii-Takahashi 2026 systematic review of longitudinal MRI (newer_update)"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "candidates",
+  "issue_ref": "37070806",
+  "action": "integrated_candidate",
+  "detail": "Cui 2023 TBSS meta-analysis (newer_update)"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "candidates",
+  "issue_ref": "38433204",
+  "action": "integrated_candidate",
+  "detail": "You 2024 cortical thickness (adds_missing_topic, the one for this page)"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/brain-structure-and-development.md",
+  "issue_type": "candidates",
+  "issue_ref": "40527386",
+  "action": "skipped",
+  "detail": "Chang 2025 not integrated: one adds_missing_topic per page; abstract not fetched"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+  "issue_type": "candidates",
+  "issue_ref": "38858282",
+  "action": "integrated_candidate",
+  "detail": "Boxum 2025 EEG subtypes (newer_update)"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+  "issue_type": "candidates",
+  "issue_ref": "42412230",
+  "action": "integrated_candidate",
+  "detail": "Shi 2026 connectivity meta-analysis (newer_update)"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+  "issue_type": "candidates",
+  "issue_ref": "36468409",
+  "action": "integrated_candidate",
+  "detail": "Liu 2023 resting-state by age (adds_missing_topic)"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/dopamine-noradrenaline-and-myths.md",
+  "issue_type": "candidates",
+  "issue_ref": "39098738",
+  "action": "skipped",
+  "detail": "Parlatini 2024 not integrated: one adds_missing_topic per page"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+  "issue_type": "candidates",
+  "issue_ref": "40962958",
+  "action": "integrated_candidate",
+  "detail": "van der Laan 2025 GWAS (newer_update); first author corrected from 'van'"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+  "issue_type": "candidates",
+  "issue_ref": "35988304",
+  "action": "integrated_candidate",
+  "detail": "Green 2022 polygenic scores (adds_missing_topic)"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/genes-and-inheritance.md",
+  "issue_type": "candidates",
+  "issue_ref": "42268594",
+  "action": "skipped",
+  "detail": "LaBianca 2026 not integrated: one adds_missing_topic per page"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+  "issue_type": "candidates",
+  "issue_ref": "42563876",
+  "action": "integrated_candidate",
+  "detail": "Wall 2025 coordinate network mapping (adds_missing_topic)"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+  "issue_type": "candidates",
+  "issue_ref": "41249125",
+  "action": "skipped",
+  "detail": "one adds_missing_topic per page"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+  "issue_type": "candidates",
+  "issue_ref": "39839588",
+  "action": "skipped",
+  "detail": "one adds_missing_topic per page"
+ },
+ {
+  "page": "02-whats-happening-in-my-brain/why-no-two-adhd-brains-are-alike.md",
+  "issue_type": "candidates",
+  "issue_ref": "35760387",
+  "action": "skipped",
+  "detail": "one adds_missing_topic per page"
+ }
+]

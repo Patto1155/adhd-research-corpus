@@ -9,7 +9,7 @@ Which other conditions often occur alongside ADHD, why, and how they are told ap
 - [Is it ADHD, or could it be something else?](is-it-adhd-or-something-else.md): lookalike conditions, and why assessment beats a checklist.
 
 <!-- corpus:folder-stats -->
-**In this folder:** 5 pages · 37 sources · 89% labelled Strong or Moderate · 8% Limited. [Compare the folders](../08-reading-this-well/the-evidence-at-a-glance.md#how-strong-is-the-evidence-folder-by-folder)
+**In this folder:** 5 pages · 52 sources · 87% labelled Strong or Moderate · 12% Limited. [Compare the folders](../08-reading-this-well/the-evidence-at-a-glance.md#how-strong-is-the-evidence-folder-by-folder)
 <!-- /corpus:folder-stats -->
 
 Previous: [04 Did I cause this, and where is it going?](../04-did-i-cause-this-and-where-is-it-going/README.md) · [Back to all worries](../README.md#find-your-worry) · Next: [06 Which ADHD treatments work, and are they safe?](../06-treatment-what-works/README.md)

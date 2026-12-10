@@ -1,32 +1,32 @@
 {
  "site-map": {
-  "title": "8 folders, 45 pages, 467 cited sources",
+  "title": "8 folders, 45 pages, 641 cited sources",
   "subtitle": "Each bar shows how many sources a page lists",
-  "alt": "Map of the site. 8 folders hold 45 pages with 467 source entries in total. 01 Is ADHD real?: 6 pages, 57 sources; 02 My brain: 4 pages, 74 sources; 03 How I think and feel: 5 pages, 47 sources; 04 Causes and outlook: 4 pages, 62 sources; 05 What comes with it: 5 pages, 37 sources; 06 Treatment: 9 pages, 93 sources; 07 Other people: 6 pages, 55 sources; 08 Reading this well: 6 pages, 42 sources. The page with the most sources is Brain structure with 29.",
+  "alt": "Map of the site. 8 folders hold 45 pages with 641 source entries in total. 01 Is ADHD real?: 6 pages, 74 sources; 02 My brain: 4 pages, 85 sources; 03 How I think and feel: 5 pages, 63 sources; 04 Causes and outlook: 4 pages, 82 sources; 05 What comes with it: 5 pages, 52 sources; 06 Treatment: 9 pages, 117 sources; 07 Other people: 6 pages, 88 sources; 08 Reading this well: 6 pages, 80 sources. The page with the most sources is Brain structure with 33.",
   "caption": "*The 8 folders and their pages. Longer bars mean more sources listed, not more reliable answers.*"
  },
  "evidence-by-folder": {
-  "title": "69% of cited sources are labelled Strong or Moderate",
+  "title": "70% of cited sources are labelled Strong or Moderate",
   "subtitle": "Sources cited in each folder, by the evidence label given on the page",
-  "alt": "Stacked bar chart of 467 source entries by folder and evidence label. Overall: 114 strong, 206 moderate, 90 limited, 15 contested, 20 guideline or consensus, 22 commentary or not graded. By folder: 01 Is ADHD real?: 57 sources (14 strong, 27 moderate, 10 limited, 5 guideline or consensus, 1 commentary or not graded); 02 My brain: 74 sources (16 strong, 29 moderate, 15 limited, 5 contested, 4 guideline or consensus, 5 commentary or not graded); 03 How I think and feel: 47 sources (10 strong, 19 moderate, 13 limited, 1 contested, 1 guideline or consensus, 3 commentary or not graded); 04 Causes and outlook: 62 sources (11 strong, 33 moderate, 11 limited, 4 contested, 1 guideline or consensus, 2 commentary or not graded); 05 What comes with it: 37 sources (11 strong, 22 moderate, 3 limited, 1 guideline or consensus); 06 Treatment: 93 sources (22 strong, 43 moderate, 21 limited, 3 contested, 2 guideline or consensus, 2 commentary or not graded); 07 Other people: 55 sources (12 strong, 28 moderate, 13 limited, 1 contested, 1 guideline or consensus); 08 Reading this well: 42 sources (18 strong, 5 moderate, 4 limited, 1 contested, 5 guideline or consensus, 9 commentary or not graded). How I think and feel has the largest share labelled Limited (28%).",
+  "alt": "Stacked bar chart of 641 source entries by folder and evidence label. Overall: 146 strong, 301 moderate, 142 limited, 20 contested, 24 guideline or consensus, 8 commentary or not graded. By folder: 01 Is ADHD real?: 74 sources (17 strong, 36 moderate, 17 limited, 4 guideline or consensus); 02 My brain: 85 sources (17 strong, 39 moderate, 20 limited, 5 contested, 4 guideline or consensus); 03 How I think and feel: 63 sources (13 strong, 28 moderate, 19 limited, 2 contested, 1 guideline or consensus); 04 Causes and outlook: 82 sources (12 strong, 43 moderate, 22 limited, 4 contested, 1 guideline or consensus); 05 What comes with it: 52 sources (11 strong, 34 moderate, 6 limited, 1 guideline or consensus); 06 Treatment: 117 sources (21 strong, 62 moderate, 29 limited, 3 contested, 2 guideline or consensus); 07 Other people: 88 sources (19 strong, 47 moderate, 16 limited, 3 contested, 3 guideline or consensus); 08 Reading this well: 80 sources (36 strong, 12 moderate, 13 limited, 3 contested, 8 guideline or consensus, 8 commentary or not graded). How I think and feel has the largest share labelled Limited (30%).",
   "caption": "*Evidence labels as written on each page. In-between grades such as \"Limited to moderate\" count toward the lower grade. How I think and feel leans most on Limited evidence; What comes with it has the highest share of Strong or Moderate.*"
  },
  "study-types": {
   "title": "Over half are meta-analyses or registry and cohort studies",
-  "subtitle": "The 368 different sources, each counted once, by kind of study",
-  "alt": "Bar chart of 368 unique sources by study type: meta-analysis 107 (29%), registry, cohort or large dataset 102 (28%), other 86 (23%), systematic or umbrella review 36 (10%), trial 21 (6%), guideline or consensus 16 (4%). Study types were guessed from words in each citation.",
+  "subtitle": "The 468 different sources, each counted once, by kind of study",
+  "alt": "Bar chart of 468 unique sources by study type: meta-analysis 154 (33%), registry, cohort or large dataset 122 (26%), other 102 (22%), systematic or umbrella review 47 (10%), trial 27 (6%), guideline or consensus 16 (3%). Study types were guessed from words in each citation.",
   "caption": "*Kinds of study, guessed from each citation's title and notes, so some will be misfiled. \"Other\" includes narrative reviews, commentaries, single surveys and service pages.*"
  },
  "publication-years": {
-  "title": "Half the sources were published in 2019 or later",
-  "subtitle": "Publication year of the 360 sources with a year, each counted once",
-  "alt": "Column chart of publication years from 1978 to 2026. The median year is 2019. 180 of 360 sources (50%) are from 2020 or later, and 29 (8%) are from before 2010.",
-  "caption": "*50% of sources are from 2020 or later. Older papers mostly appear where they are the original study behind an idea.*"
+  "title": "Half the sources were published in 2021 or later",
+  "subtitle": "Publication year of the 460 sources with a year, each counted once",
+  "alt": "Column chart of publication years from 1978 to 2026. The median year is 2021. 268 of 460 sources (58%) are from 2020 or later, and 33 (7%) are from before 2010.",
+  "caption": "*58% of sources are from 2020 or later. Older papers mostly appear where they are the original study behind an idea.*"
  },
  "most-reused": {
-  "title": "Gosling CJ 2025 (BMJ) is cited on the most pages: 6",
+  "title": "Gosling CJ 2025 (BMJ) is cited on the most pages: 7",
   "subtitle": "Sources cited on more than one page (top 10)",
-  "alt": "Bar chart of the ten sources cited on the most pages: Gosling CJ 2025 (BMJ), 6 pages; Demontis D 2023 (Nature Genetics), 4 pages; APA 2022 (no journal), 4 pages; NICE 2018 (no journal), 4 pages; Polanczyk GV 2014 (International Journal of Epidemiology), 4 pages; Sonuga-Barke EJS 2013 (Am J Psychiatry), 4 pages; Zhang L 2025 (BMJ), 3 pages; Ahlqvist VH 2024 (JAMA), 3 pages; Norman LJ 2023 (EClinicalMedicine), 3 pages; Hartman CA 2023 (Neurosci Biobehav Rev), 3 pages. 68 sources in all appear on two or more pages.",
-  "caption": "*68 sources appear on two or more pages. Being cited often makes a source central to these pages, not more likely to be right.*"
+  "alt": "Bar chart of the ten sources cited on the most pages: Gosling CJ 2025 (BMJ), 7 pages; Zhang L 2025 (BMJ), 6 pages; APA 2022 (no journal), 6 pages; NICE 2018 (no journal), 6 pages; Cortese S 2018 (Lancet Psychiatry), 6 pages; Storebø OJ 2025 (Cochrane Database of Systematic Reviews), 5 pages; Demontis D 2023 (Nature Genetics), 5 pages; Hoogman M 2017 (Lancet Psychiatry), 5 pages; Polanczyk GV 2014 (International Journal of Epidemiology), 5 pages; Jakobsdóttir Smári U 2025 (European Psychiatry), 4 pages. 103 sources in all appear on two or more pages.",
+  "caption": "*103 sources appear on two or more pages. Being cited often makes a source central to these pages, not more likely to be right.*"
  }
 }
