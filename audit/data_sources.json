@@ -1,0 +1,171 @@
+{
+ "checked": "2026-12-10",
+ "abcd": {
+  "route": "NBDC Data Hub",
+  "institution_required": true,
+  "signing_official": true,
+  "fees": "not stated",
+  "time": "not published",
+  "non_nist_workflow": "pending Fall 2026"
+ },
+ "hbn": {
+  "route": "HBN DUA then LORIS account",
+  "institution_required": "unverified (page 503)",
+  "open_parts": [
+   "actigraphy S3",
+   "HBN-EEG OpenNeuro"
+  ]
+ },
+ "sources": [
+  {
+   "name": "HYPERAKTIV",
+   "url": "https://datasets.simula.no/hyperaktiv",
+   "access": "open (download zip; also https://osf.io/3agwr)",
+   "n_adhd": "51 adult ADHD + 52 clinical controls",
+   "ages": "adults",
+   "measures": "diagnosis, wrist actigraphy motor activity, heart rate, CPT-II, patient attributes",
+   "fit": "cross-sectional; arousal/activity + attention, no sleep-specific labels verified; no treatment response verified",
+   "verification": "verified"
+  },
+  {
+   "name": "HBN actigraphy + HBN-EEG (open parts)",
+   "url": "https://fcp-indi.s3.amazonaws.com/?prefix=data/Projects/HBN/Actigraphy/ ; https://eeg2025.github.io/data",
+   "access": "open (S3 listing; EEG on OpenNeuro/NEMAR)",
+   "n_adhd": "HBN >3,000 (ADHD N needs phenotype DUA)",
+   "ages": "5-21",
+   "measures": "actigraphy (sleep/circadian), 128-ch EEG 6 tasks, CBCL psychopathology factors",
+   "fit": "sleep+arousal+EF-task EEG in same children; diagnosis needs LORIS DUA",
+   "verification": "S3 verified; EEG search-only"
+  },
+  {
+   "name": "PGC ADHD GWAS 2023 (adhd2022)",
+   "url": "https://pgc.unc.edu/for-researchers/download-results/",
+   "access": "open summary stats (non-commercial)",
+   "n_adhd": "38,691 cases / 186,843 controls",
+   "ages": "child+adult",
+   "measures": "genetics",
+   "fit": "genetic correlation with sleep/chronotype/EF traits via LDSC; no individual data",
+   "verification": "search-verified"
+  },
+  {
+   "name": "NSCH (US, Census)",
+   "url": "https://www.census.gov/programs-surveys/nsch/data.html",
+   "access": "open download 2016-2025 SAS/Stata",
+   "n_adhd": "thousands per year (ADHD item parent-reported)",
+   "ages": "0-17",
+   "measures": "parent-report ADHD dx/medication, sleep, environment, family; annual cross-sections",
+   "fit": "environment routes and medication at population level; no repeat measures",
+   "verification": "verified"
+  },
+  {
+   "name": "OpenNeuro Booth-lab ADHD fMRI sets",
+   "url": "https://openneuro.org (search ADHD)",
+   "access": "open CC0",
+   "n_adhd": "35 ADHD/79 kids (WM+reward); 12 ADHD kids +adults (inhibition)",
+   "ages": "8-12 + adults",
+   "measures": "fMRI n-back reward, response inhibition",
+   "fit": "EF + reward imaging; small N",
+   "verification": "search-verified; accession IDs not retrieved"
+  },
+  {
+   "name": "ADHD-200",
+   "url": "https://fcp-indi.s3.amazonaws.com/?prefix=data/Projects/ADHD200/",
+   "access": "open (already in inventory)",
+   "n_adhd": "258 ADHD / 426 ctrl (inventory)",
+   "ages": "7-21",
+   "measures": "rs-fMRI, FreeSurfer, symptoms",
+   "fit": "imaging only",
+   "verification": "from inventory"
+  },
+  {
+   "name": "IEEE DataPort EEG ADHD (Nasrabadi; BALLADEER; FOCUS)",
+   "url": "https://ieee-dataport.org/open-access/eeg-data-adhd-control-children",
+   "access": "open with free account; BALLADEER on Zenodo CC BY 4.0",
+   "n_adhd": "61 ADHD/60 ctrl (Nasrabadi)",
+   "ages": "7-12",
+   "measures": "EEG during attention task; BALLADEER adds eye tracking and EDA",
+   "fit": "arousal/attention; small",
+   "verification": "search-verified"
+  },
+  {
+   "name": "NHANES 2011-14 accelerometer",
+   "url": "https://physionet.org/content/minute-level-step-count-nhanes/",
+   "access": "open",
+   "n_adhd": "population sample (ADHD item not confirmed)",
+   "ages": "all ages (NNYFS 3-15)",
+   "measures": "wrist ActiGraph 80 Hz, sleep wear predictions, medication file",
+   "fit": "population sleep/activity; ADHD variable not verified",
+   "verification": "search-only"
+  },
+  {
+   "name": "UK Data Service MCS",
+   "url": "https://doc.ukdataservice.ac.uk/doc/9030/read9030.htm",
+   "access": "registration (EUL), UK-based",
+   "n_adhd": "cohort ~19,000",
+   "ages": "0-23",
+   "measures": "longitudinal waves; SDQ etc",
+   "fit": "age-14 sleep/accelerometer not verified",
+   "verification": "search-only"
+  },
+  {
+   "name": "UK Biobank",
+   "url": "https://www.ukbiobank.ac.uk/use-our-data/fees/",
+   "access": "institution/bona fide researcher; GBP 500+VAT RAP",
+   "n_adhd": "500k (ADHD dx subset)",
+   "ages": "40-69",
+   "measures": "ADHD dx via records, accelerometry, chronotype, genetics",
+   "fit": "strong fit, access barrier unverified for independents",
+   "verification": "fees search-verified; ADHD N not verified"
+  },
+  {
+   "name": "ABCD",
+   "url": "https://www.nbdc-datahub.org/data-access-process",
+   "access": "institutional (FWA + signing official)",
+   "n_adhd": "~11,800 (ADHD N not extracted)",
+   "ages": "9-17 so far",
+   "measures": "longitudinal, Fitbit sleep substudy, cognition, imaging, genetics, KSADS",
+   "fit": "best fit overall; blocked without institution",
+   "verification": "verified"
+  },
+  {
+   "name": "HBN phenotype (LORIS)",
+   "url": "https://fcon_1000.projects.nitrc.org/indi/cmi_healthy_brain_network/Phenotypic.html",
+   "access": "DUA",
+   "n_adhd": "HBN ~10k enrolled target (ADHD N not verified)",
+   "ages": "5-21",
+   "measures": "diagnosis, questionnaires, cognition",
+   "fit": "institution requirement unverified (503)",
+   "verification": "search-only"
+  },
+  {
+   "name": "NDA (MTA, Oregon ADHD-1000 etc.)",
+   "url": "https://nda.nih.gov/study.html?id=2089",
+   "access": "institutional (NIH-recognised institution + FWA)",
+   "n_adhd": "varies",
+   "ages": "varies",
+   "measures": "treatment trials, EEG/MRI",
+   "fit": "MTA specifics not verified",
+   "verification": "partially verified"
+  },
+  {
+   "name": "Vivli / YODA IPD",
+   "url": "https://vivli.org/about/data-request-review-process/ ; https://yoda.yale.edu/request/",
+   "access": "institution-signed DUA (Vivli); YODA unclear",
+   "n_adhd": "trial-specific",
+   "ages": "varies",
+   "measures": "treatment response",
+   "fit": "specific ADHD trials not verified",
+   "verification": "search-only"
+  },
+  {
+   "name": "All of Us",
+   "url": "https://www.researchallofus.org/register/",
+   "access": "institutional DURA (conflicting pages)",
+   "n_adhd": "not verified",
+   "ages": "adults",
+   "measures": "EHR, Fitbit, genetics",
+   "fit": "adult only",
+   "verification": "verified (registration page)"
+  }
+ ]
+}
