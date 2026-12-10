@@ -1,0 +1,241 @@
+[
+ {
+  "kind": "own_analysis",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "10.1145/3458305.3478454",
+   "first_author": "Hicks",
+   "year": 2021,
+   "journal": "Proc. 12th ACM Multimedia Systems Conference",
+   "paper_title": "HYPERAKTIV: An Activity Dataset from Patients with Attention-Deficit/Hyperactivity Disorder (ADHD)",
+   "dataset": "HYPERAKTIV",
+   "url": "https://osf.io/3agwr/"
+  },
+  "design": "own_analysis",
+  "design_detail": "preregistered secondary analysis of trial-level CPT-II; ADHD n=50 vs psychiatric controls n=47",
+  "population": {
+   "group": "ADHD vs clinical control",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 97,
+   "setting": "Norwegian psychiatric outpatients; CPT-II 360 trials"
+  },
+  "domain": [
+   "attention",
+   "cognition"
+  ],
+  "grade": "Limited",
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": false,
+   "title_matches": false,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "origin_file": "audit/hyperaktiv/psych/results.json",
+  "id": "OWN-HYPERAKTIV-PSY-01",
+  "title": "ADHD reaction-time variability is driven by occasional lapses (ex-Gaussian tau), not wider normal spread",
+  "finding": "tau g = 0.65, sigma g = -0.09; difference 0.74 (CI 0.32 to 1.21). Holds unmedicated and adjusted for depression.",
+  "measure": "ex-Gaussian tau of hit RTs",
+  "comparison": "ADHD minus clinical control",
+  "effect": {
+   "metric": "g",
+   "value": 0.652,
+   "ci": [
+    0.316,
+    0.994
+   ],
+   "p": 0.0005095574655411304,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": 74.4,
+  "hypotheses": {
+   "supports": [
+    "H07"
+   ],
+   "undercuts": []
+  },
+  "notes": "Preregistered P1/P2 supported."
+ },
+ {
+  "kind": "own_analysis",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "10.1145/3458305.3478454",
+   "first_author": "Hicks",
+   "year": 2021,
+   "journal": "Proc. 12th ACM Multimedia Systems Conference",
+   "paper_title": "HYPERAKTIV: An Activity Dataset from Patients with Attention-Deficit/Hyperactivity Disorder (ADHD)",
+   "dataset": "HYPERAKTIV",
+   "url": "https://osf.io/3agwr/"
+  },
+  "design": "own_analysis",
+  "design_detail": "preregistered secondary analysis of trial-level CPT-II; ADHD n=50 vs psychiatric controls n=47",
+  "population": {
+   "group": "ADHD vs clinical control",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 97,
+   "setting": "Norwegian psychiatric outpatients; CPT-II 360 trials"
+  },
+  "domain": [
+   "attention",
+   "cognition"
+  ],
+  "grade": "Limited",
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": false,
+   "title_matches": false,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "origin_file": "audit/hyperaktiv/psych/results.json",
+  "id": "OWN-HYPERAKTIV-PSY-02",
+  "title": "Lapses and impulsive errors are independent across adults with ADHD",
+  "finding": "Within ADHD, rho(tau, commission %) = -0.07 (CI -0.35 to 0.20); both elevated in 10% vs 12% expected by chance; 16% lapses only, 36% impulsive only, 38% neither.",
+  "measure": "co-occurrence of elevated tau and commission errors",
+  "comparison": "ADHD minus clinical control",
+  "effect": {
+   "metric": "rho",
+   "value": -0.074,
+   "ci": [
+    -0.347,
+    0.203
+   ],
+   "p": 0.6110582281112629,
+   "direction": "none"
+  },
+  "overlap_pct": null,
+  "hypotheses": {
+   "supports": [
+    "H01"
+   ],
+   "undercuts": []
+  },
+  "notes": "Preregistered P3 supported: separate-routes reading."
+ },
+ {
+  "kind": "own_analysis",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "10.1145/3458305.3478454",
+   "first_author": "Hicks",
+   "year": 2021,
+   "journal": "Proc. 12th ACM Multimedia Systems Conference",
+   "paper_title": "HYPERAKTIV: An Activity Dataset from Patients with Attention-Deficit/Hyperactivity Disorder (ADHD)",
+   "dataset": "HYPERAKTIV",
+   "url": "https://osf.io/3agwr/"
+  },
+  "design": "own_analysis",
+  "design_detail": "preregistered secondary analysis of trial-level CPT-II; ADHD n=50 vs psychiatric controls n=47",
+  "population": {
+   "group": "ADHD vs clinical control",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 97,
+   "setting": "Norwegian psychiatric outpatients; CPT-II 360 trials"
+  },
+  "domain": [
+   "attention",
+   "cognition"
+  ],
+  "grade": "Limited",
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": false,
+   "title_matches": false,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "origin_file": "audit/hyperaktiv/psych/results.json",
+  "id": "OWN-HYPERAKTIV-PSY-03",
+  "title": "Lapses did not increase over the session more in ADHD",
+  "finding": "Change in tau from first to second half: g = 0.23 (CI -0.17 to 0.61).",
+  "measure": "tau change, second minus first half",
+  "comparison": "ADHD minus clinical control",
+  "effect": {
+   "metric": "g",
+   "value": 0.229,
+   "ci": [
+    -0.17,
+    0.613
+   ],
+   "p": 0.3388479803932405,
+   "direction": "none"
+  },
+  "overlap_pct": 90.9,
+  "hypotheses": {
+   "supports": [],
+   "undercuts": [
+    "H07"
+   ]
+  },
+  "notes": "Preregistered P4 not supported; 14-minute task."
+ },
+ {
+  "kind": "own_analysis",
+  "source": {
+   "type": "dataset",
+   "pmid": "",
+   "doi": "10.1145/3458305.3478454",
+   "first_author": "Hicks",
+   "year": 2021,
+   "journal": "Proc. 12th ACM Multimedia Systems Conference",
+   "paper_title": "HYPERAKTIV: An Activity Dataset from Patients with Attention-Deficit/Hyperactivity Disorder (ADHD)",
+   "dataset": "HYPERAKTIV",
+   "url": "https://osf.io/3agwr/"
+  },
+  "design": "own_analysis",
+  "design_detail": "preregistered secondary analysis of trial-level CPT-II; ADHD n=50 vs psychiatric controls n=47",
+  "population": {
+   "group": "ADHD vs clinical control",
+   "age_bands": [
+    "young_adult_18_25",
+    "adult_26_64"
+   ],
+   "n": 97,
+   "setting": "Norwegian psychiatric outpatients; CPT-II 360 trials"
+  },
+  "domain": [
+   "attention",
+   "cognition"
+  ],
+  "grade": "Limited",
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": false,
+   "title_matches": false,
+   "abstract_read": false,
+   "by": "script"
+  },
+  "origin_file": "audit/hyperaktiv/psych/results.json",
+  "id": "OWN-HYPERAKTIV-PSY-04",
+  "title": "Self-rated ADHD symptoms track impulsive errors, not lapses",
+  "finding": "Within ADHD: ASRS vs commission % rho = 0.49; vs tau rho = 0.12; vs mu rho = -0.40.",
+  "measure": "Spearman with ASRS",
+  "comparison": "ADHD minus clinical control",
+  "effect": {
+   "metric": "rho",
+   "value": 0.493,
+   "ci": null,
+   "p": 0.0003751269483116602,
+   "direction": "positive"
+  },
+  "overlap_pct": null,
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "notes": "Exploratory, not preregistered as a test."
+ }
+]
