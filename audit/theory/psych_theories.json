@@ -1,0 +1,2336 @@
+[
+ {
+  "id": "PSY-001",
+  "kind": "published_finding",
+  "title": "EF weaknesses are moderate and not universal in ADHD",
+  "finding": "Meta-analysis of 83 studies (ADHD N=3,734; controls N=2,969): significant impairment on all EF tasks, effect sizes .46-.69 (strongest for response inhibition, vigilance, working memory, planning). Authors conclude EF weakness is neither necessary nor sufficient for ADHD.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "15950006",
+   "doi": "10.1016/j.biopsych.2005.02.006",
+   "first_author": "Willcutt EG",
+   "year": 2005,
+   "journal": "Biol Psychiatry",
+   "paper_title": "Validity of the executive function theory of attention-deficit/hyperactivity disorder: a meta-analytic review.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15950006/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "83 studies, ADHD N=3734 vs 2969",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": 6703,
+   "setting": ""
+  },
+  "domain": [
+   "inhibition",
+   "working_memory",
+   "attention"
+  ],
+  "measure": "EF task performance",
+  "comparison": "ADHD vs non-ADHD groups",
+  "effect": {
+   "metric": "d",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Strong",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Group-level effects only; range .46-.69 across measures, so no single d stored. Medium effects imply heavy overlap with controls; the paper itself says EF deficits are not universal among individuals. Cited by Nigg 2005 for heterogeneity.",
+  "already_in_corpus": true,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-002",
+  "kind": "published_finding",
+  "title": "Only a subset of children with ADHD may have an executive deficit",
+  "finding": "Narrative argument from overlapping group performance distributions: only a subgroup may show executive deficits; proposes a provisional 'executive deficit type' in DSM-V.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "15949992",
+   "doi": "10.1016/j.biopsych.2004.08.025",
+   "first_author": "Nigg JT",
+   "year": 2005,
+   "journal": "Biol Psychiatry",
+   "paper_title": "Causal heterogeneity in attention-deficit/hyperactivity disorder: do we need neuropsychologically impaired subtypes?",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15949992/"
+  },
+  "design": "narrative_review",
+  "design_detail": "Conceptual review of overlap in group data",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": null,
+   "setting": ""
+  },
+  "domain": [
+   "inhibition",
+   "classification"
+  ],
+  "measure": "Overlap of ADHD and control EF distributions",
+  "comparison": "Group distributions",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "The 'about half' figure is not in this abstract; it appears in later work (e.g. Kofler 2019 cites 33-50%). Argument, not new data.",
+  "already_in_corpus": true,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-003",
+  "kind": "published_finding",
+  "title": "Delay aversion and response inhibition show medium-to-large associations with ADHD in preschoolers",
+  "finding": "Meta-analysis of 25 articles (n=3,005): effect sizes medium to large for response inhibition and delay aversion, small for working memory; delay aversion effects shrank with age while interference control and CPT effects grew.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "21482321",
+   "doi": "10.1016/j.cpr.2011.02.005",
+   "first_author": "Pauli-Pott U",
+   "year": 2011,
+   "journal": "Clin Psychol Rev",
+   "paper_title": "Neuropsychological basic deficits in preschoolers at risk for ADHD: a meta-analysis.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21482321/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "25 articles, n=3005 preschoolers",
+  "population": {
+   "group": "at-risk for ADHD / ADHD symptoms",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": 3005,
+   "setting": ""
+  },
+  "domain": [
+   "inhibition",
+   "reward",
+   "working_memory"
+  ],
+  "measure": "basic deficits vs ADHD symptoms",
+  "comparison": "preschool tasks vs concurrent/later ADHD",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Preschool age (below the 5-12 band; tagged nearest). Developmental window matters: which deficit is detectable depends on age.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-004",
+  "kind": "published_finding",
+  "title": "About 89% of ADHD children are impaired on at least one executive function; 35% on two or more",
+  "finding": "N=136 (ADHD and controls), 8-13 y, multiple tests per construct: 89% of ADHD impaired on at least one EF (62% working memory, 27% inhibitory control, 38% set shifting); 54% impaired on exactly one, 35% on two or three. So about 11% impaired on none.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "29705926",
+   "doi": "10.1007/s10802-018-0438-2",
+   "first_author": "Kofler MJ",
+   "year": 2019,
+   "journal": "J Abnorm Child Psychol",
+   "paper_title": "Executive Functioning Heterogeneity in Pediatric ADHD.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29705926/"
+  },
+  "design": "cross_sectional",
+  "design_detail": "N=136 children, battery with several tests per EF construct",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": 136,
+   "setting": ""
+  },
+  "domain": [
+   "working_memory",
+   "inhibition"
+  ],
+  "measure": "Number of EF domains impaired",
+  "comparison": "criterion battery, task-reliability corrected",
+  "effect": {
+   "metric": "percent",
+   "value": 89,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Best direct 0/1/2+ numbers for EF. Corrected-for-unreliability estimate is much higher than the 33-50% quoted from single-task studies; small single-site sample and criterion cut-offs matter. Domains: only EF, not delay or timing.",
+  "already_in_corpus": true,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-005",
+  "kind": "published_finding",
+  "title": "Stop-signal studies: slower and more variable RT in ADHD, with SSRT deficit that may reflect general processing",
+  "finding": "Meta-analytic review of stop-signal task: ADHD children had slower mean RT, greater RT variability (SDRT) and slower SSRT; null difference in stop-signal delay suggests SSRT gap reflects generalized attention/processing deficit rather than inhibition per se.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "17668315",
+   "doi": "10.1007/s10802-007-9131-6",
+   "first_author": "Alderson RM",
+   "year": 2007,
+   "journal": "J Abnorm Child Psychol",
+   "paper_title": "Attention-deficit/hyperactivity disorder and behavioral inhibition: a meta-analytic review of the stop-signal paradigm.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17668315/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "stop-signal meta-analysis, children",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": null,
+   "setting": ""
+  },
+  "domain": [
+   "inhibition",
+   "attention"
+  ],
+  "measure": "MRT, SDRT, SSRT, SSD",
+  "comparison": "ADHD vs typically developing",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Effect sizes not in abstract. Challenges the specificity of the inhibition account.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-006",
+  "kind": "published_finding",
+  "title": "Inhibitory and executive deficits are not primary; increased intra-individual variability favoured",
+  "finding": "Review argues empirical and methodological issues challenge the etiologic primacy of inhibitory/executive deficits, and proposes an integrative model emphasising intra-individual variability and hot vs cool EF.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "16460990",
+   "doi": "10.1016/j.tics.2006.01.011",
+   "first_author": "Castellanos FX",
+   "year": 2006,
+   "journal": "Trends Cogn Sci",
+   "paper_title": "Characterizing cognition in ADHD: beyond executive dysfunction.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16460990/"
+  },
+  "design": "narrative_review",
+  "design_detail": "Theoretical review",
+  "population": {
+   "group": "ADHD",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": null,
+   "setting": ""
+  },
+  "domain": [
+   "inhibition",
+   "reward",
+   "classification"
+  ],
+  "measure": "Model of cognition in ADHD",
+  "comparison": "n/a",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Theory paper, no new numbers.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-007",
+  "kind": "published_finding",
+  "title": "Delay aversion and stop-signal inhibition tasks discriminate ADHD only modestly alone, well in combination",
+  "finding": "Choice-Delay Task and Stop Signal Task had modest discriminant validity individually and excellent in combination; delay aversion correlated with broad ADHD ratings, inhibitory failure with a more discrete dimension. (Solanto 2001.)",
+  "source": {
+   "type": "pubmed",
+   "pmid": "11411784",
+   "doi": "10.1023/a:1010329714819",
+   "first_author": "Solanto MV",
+   "year": 2001,
+   "journal": "J Abnorm Child Psychol",
+   "paper_title": "The ecological validity of delay aversion and response inhibition as measures of impulsivity in AD/HD: a supplement to the NIMH multimodal treatment study of AD/HD.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11411784/"
+  },
+  "design": "cross_sectional",
+  "design_detail": "ADHD vs controls, MTA supplement",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": null,
+   "setting": ""
+  },
+  "domain": [
+   "inhibition",
+   "reward"
+  ],
+  "measure": "SST and Choice-Delay Task",
+  "comparison": "tasks vs ratings and observation",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "mixed"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Combined discrimination being better than either alone is consistent with partly independent deficits, but this paper reports no overlap rates. Sample N not in abstract.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-008",
+  "kind": "published_finding",
+  "title": "Timing, inhibition and delay deficits are independent; co-occurrence no greater than chance",
+  "finding": "71 ADHD probands, 71 siblings, 50 controls, nine tasks: temporal processing, inhibitory control and delay-related deficits were independent components; in ADHD co-occurrence of the three was no greater than chance, with substantial groups showing only one problem.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "20410727",
+   "doi": "10.1016/j.jaac.2009.12.018",
+   "first_author": "Sonuga-Barke E",
+   "year": 2010,
+   "journal": "J Am Acad Child Adolesc Psychiatry",
+   "paper_title": "Beyond the dual pathway model: evidence for the dissociation of timing, inhibitory, and delay-related impairments in attention-deficit/hyperactivity disorder.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20410727/"
+  },
+  "design": "cross_sectional",
+  "design_detail": "ADHD n=71, siblings n=71, controls n=50",
+  "population": {
+   "group": "ADHD vs sibling vs control",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": 192,
+   "setting": ""
+  },
+  "domain": [
+   "inhibition",
+   "reward",
+   "attention"
+  ],
+  "measure": "factor structure and co-occurrence of three deficit domains",
+  "comparison": "ADHD vs controls",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "mixed"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Key direct test of overlap (triple pathway). Small sample; authors say replication needed. Specific percentages not in abstract. Already in corpus.",
+  "already_in_corpus": true,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-009",
+  "kind": "published_finding",
+  "title": "ADHD choose small immediate rewards more often than controls; real rewards matter",
+  "finding": "Random-effects meta-analysis of 37 comparisons (22 simple choice, 15 temporal discounting), 3,763 participants: small-to-medium effects; real rewards in the simple choice paradigm almost doubled the odds ratio.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "29806533",
+   "doi": "10.1177/1087054718772138",
+   "first_author": "Marx I",
+   "year": 2021,
+   "journal": "J Atten Disord",
+   "paper_title": "ADHD and the Choice of Small Immediate Over Larger Delayed Rewards: A Comparative Meta-Analysis of Performance on Simple Choice-Delay and Temporal Discounting Paradigms.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29806533/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "37 comparisons, N=3763",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "adult_26_64"
+   ],
+   "n": 3763,
+   "setting": ""
+  },
+  "domain": [
+   "reward"
+  ],
+  "measure": "choice of small immediate vs larger delayed reward",
+  "comparison": "ADHD vs controls",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Pooled effect not given in abstract. Already in corpus.",
+  "already_in_corpus": true,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-010",
+  "kind": "published_finding",
+  "title": "Choice impulsivity is moderately elevated in children with ADHD (g=.47)",
+  "finding": "Meta-analysis of 28 tasks from 26 studies (4,320 children): g=.47 for choice impulsivity, similar across delay discounting and delay of gratification; single-informant diagnoses gave larger effects.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "26602954",
+   "doi": "10.1016/j.cpr.2015.11.001",
+   "first_author": "Patros CH",
+   "year": 2016,
+   "journal": "Clin Psychol Rev",
+   "paper_title": "Choice-impulsivity in children and adolescents with attention-deficit/hyperactivity disorder (ADHD): A meta-analytic review.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26602954/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "26 studies, N=4320",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": 4320,
+   "setting": ""
+  },
+  "domain": [
+   "reward"
+  ],
+  "measure": "choice impulsivity",
+  "comparison": "ADHD vs typically developing",
+  "effect": {
+   "metric": "g",
+   "value": 0.47,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": 81.4,
+  "grade": "Strong",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Medium effect, so large overlap with controls. Already in corpus.",
+  "already_in_corpus": true,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-011",
+  "kind": "published_finding",
+  "title": "Monetary delay discounting is higher in ADHD (d=.43)",
+  "finding": "21 investigations, 25 comparisons (N=3,913): d=.43, minimal heterogeneity, evidence of publication bias; no moderation by age, real vs hypothetical reward, or comorbid status.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "27722208",
+   "doi": "10.1016/j.bpsc.2016.01.007",
+   "first_author": "Jackson JN",
+   "year": 2016,
+   "journal": "Biol Psychiatry Cogn Neurosci Neuroimaging",
+   "paper_title": "Attention-Deficit/Hyperactivity Disorder and Monetary Delay Discounting: A Meta-Analysis of Case-Control Studies.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27722208/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "25 comparisons, N=3913",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "adult_26_64"
+   ],
+   "n": 3913,
+   "setting": ""
+  },
+  "domain": [
+   "reward"
+  ],
+  "measure": "monetary delay discounting",
+  "comparison": "ADHD vs controls",
+  "effect": {
+   "metric": "d",
+   "value": 0.43,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": 83.0,
+  "grade": "Strong",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Publication bias flagged. Already in corpus.",
+  "already_in_corpus": true,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-012",
+  "kind": "published_finding",
+  "title": "Time reproduction deficits are familial and strongest in younger children with ADHD",
+  "finding": "226 ADHD, 188 unaffected siblings, 162 controls, 5-19 y: ADHD and siblings less precise than controls; deficits larger in younger children; proposed as candidate endophenotype.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "17450049",
+   "doi": "10.1097/CHI.0b013e3180335af7",
+   "first_author": "Rommelse NNJ",
+   "year": 2007,
+   "journal": "J Am Acad Child Adolesc Psychiatry",
+   "paper_title": "Time reproduction in children with ADHD and their nonaffected siblings.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17450049/"
+  },
+  "design": "cross_sectional",
+  "design_detail": "226 ADHD, 188 siblings, 162 controls",
+  "population": {
+   "group": "ADHD vs sibling vs control",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": 576,
+   "setting": ""
+  },
+  "domain": [
+   "attention",
+   "genetics"
+  ],
+  "measure": "time reproduction precision",
+  "comparison": "ADHD vs siblings vs controls",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Supports a timing deficit that runs in families; no overlap with EF or delay aversion tested here.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-013",
+  "kind": "published_finding",
+  "title": "RT variability is increased in ADHD (g=0.76 children, 0.46 adults) but is not specific",
+  "finding": "Meta-analysis of 319 studies: g=0.76 children/adolescents and g=0.46 adults versus controls; reduced by stimulants (g=-0.74); no slowing in mean RT after accounting for variability; children only minimally more variable than clinical controls (g=0.25).",
+  "source": {
+   "type": "pubmed",
+   "pmid": "23872284",
+   "doi": "10.1016/j.cpr.2013.06.001",
+   "first_author": "Kofler MJ",
+   "year": 2013,
+   "journal": "Clin Psychol Rev",
+   "paper_title": "Reaction time variability in ADHD: a meta-analytic review of 319 studies.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23872284/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "319 studies",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "adult_26_64"
+   ],
+   "n": null,
+   "setting": ""
+  },
+  "domain": [
+   "attention",
+   "arousal"
+  ],
+  "measure": "reaction time variability",
+  "comparison": "ADHD vs typically developing and clinical controls",
+  "effect": {
+   "metric": "g",
+   "value": 0.76,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": 70.4,
+  "grade": "Strong",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Indistinguishable from clinical controls in adolescents and adults, so the signal is not ADHD-specific. Already in corpus.",
+  "already_in_corpus": true,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-014",
+  "kind": "published_finding",
+  "title": "Larger ex-Gaussian tail (tau) in boys with ADHD; tau is highly diagnostic",
+  "finding": "17 boys with ADHD combined type vs 18 age-matched and 10 younger controls on a warned four-choice RT task: ADHD distributions differed in tail size (larger); ROC showed the exponential component was highly diagnostic of ADHD.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "10900704",
+   "doi": "10.1016/s0001-6918(00)00019-6",
+   "first_author": "Leth-Steensen C",
+   "year": 2000,
+   "journal": "Acta Psychol (Amst)",
+   "paper_title": "Mean response times, variability, and skew in the responding of ADHD children: a response time distributional approach.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10900704/"
+  },
+  "design": "experimental",
+  "design_detail": "ADHD n=17, controls n=28",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": 45,
+   "setting": ""
+  },
+  "domain": [
+   "attention",
+   "arousal"
+  ],
+  "measure": "ex-Gaussian mu, sigma, tau",
+  "comparison": "ADHD vs age-matched and younger controls",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Very small, boys only, one task; the 'highly diagnostic' ROC claim is from a tiny sample and should not be generalised. Originating paper for tau in ADHD.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-015",
+  "kind": "published_finding",
+  "title": "Stimulants reduce RT variability; effects of incentives and event rate are mixed",
+  "finding": "Review: strong evidence that stimulants reduce RT variability; literature mixed on motivational incentives and event-rate manipulations; the dominant interpretation links variability to lapses and default-mode intrusion.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "22930417",
+   "doi": "10.1007/s13311-012-0138-5",
+   "first_author": "Tamm L",
+   "year": 2012,
+   "journal": "Neurotherapeutics",
+   "paper_title": "Reaction time variability in ADHD: a review.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22930417/"
+  },
+  "design": "narrative_review",
+  "design_detail": "Narrative review",
+  "population": {
+   "group": "ADHD",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "adult_26_64"
+   ],
+   "n": null,
+   "setting": ""
+  },
+  "domain": [
+   "attention",
+   "arousal",
+   "neuropharmacology"
+  ],
+  "measure": "RT variability and its moderators",
+  "comparison": "n/a",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Highlights lack of cognitive/motivational context in measures. Tamm 2012; no pooled numbers.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-016",
+  "kind": "published_finding",
+  "title": "RT variability in ADHD is driven by tau (d=.63-.99) and drift rate, with smaller non-decision time difference",
+  "finding": "Meta-analyses: increased RT variability in ASD only when comorbid ADHD included; in ADHD, ex-Gaussian tau and diffusion drift rate showed moderate-to-large increases (d=0.63-0.99), non-decision time d=0.32.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "24628425",
+   "doi": "10.1111/jcpp.12217",
+   "first_author": "Karalunas SL",
+   "year": 2014,
+   "journal": "J Child Psychol Psychiatry",
+   "paper_title": "Annual research review: Reaction time variability in ADHD and autism spectrum disorders: measurement and mechanisms of a proposed trans-diagnostic phenotype.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24628425/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "two meta-analyses (ASD RT variability; ADHD diffusion parameters)",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": null,
+   "setting": ""
+  },
+  "domain": [
+   "attention",
+   "arousal"
+  ],
+  "measure": "ex-Gaussian tau, drift rate, non-decision time",
+  "comparison": "ADHD vs non-ADHD children",
+  "effect": {
+   "metric": "d",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Range 0.63-0.99, no single value stored. Interprets tau as state regulation / signal-to-noise problem.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-017",
+  "kind": "published_finding",
+  "title": "Drift rate and tau mediate ADHD-related deficits in inhibition and working memory",
+  "finding": "91 ADHD and 62 control children: ADHD had slower drift rate and larger tau but no group difference in mu or sigma; drift rate (and less well tau) mediated ADHD-EF impairment associations.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "23334775",
+   "doi": "10.1007/s10802-013-9715-2",
+   "first_author": "Karalunas SL",
+   "year": 2013,
+   "journal": "J Abnorm Child Psychol",
+   "paper_title": "Integrating impairments in reaction time and executive function using a diffusion model framework.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23334775/"
+  },
+  "design": "cross_sectional",
+  "design_detail": "ADHD n=91, controls n=62",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": 153,
+   "setting": ""
+  },
+  "domain": [
+   "attention",
+   "inhibition",
+   "working_memory"
+  ],
+  "measure": "diffusion and ex-Gaussian parameters; SSRT; working memory",
+  "comparison": "ADHD vs controls",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Shows EF and state-regulation measures are not independent: RT-distribution parameters account for part of the EF gap. Tau models fit poorer.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-018",
+  "kind": "published_finding",
+  "title": "Tau is intermediate in unaffected siblings, a candidate endophenotype",
+  "finding": "411 ADHD adolescents, 138 siblings, 138 controls on Conners CPT: ADHD had higher sigma, omissions, commissions and mean RT; no group difference in mu; siblings intermediate for tau and RTSD.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "25612058",
+   "doi": "10.1111/acps.12393",
+   "first_author": "Lin HY",
+   "year": 2015,
+   "journal": "Acta Psychiatr Scand",
+   "paper_title": "Intra-individual reaction time variability based on ex-Gaussian distribution as a potential endophenotype for attention-deficit/hyperactivity disorder.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25612058/"
+  },
+  "design": "cross_sectional",
+  "design_detail": "ADHD n=411, siblings n=138, controls n=138",
+  "population": {
+   "group": "ADHD vs sibling vs control",
+   "age_bands": [
+    "adolescent_13_17"
+   ],
+   "n": 687,
+   "setting": ""
+  },
+  "domain": [
+   "attention",
+   "genetics"
+  ],
+  "measure": "ex-Gaussian parameters on CPT",
+  "comparison": "probands vs siblings vs controls",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Same CPT gives omissions, commissions and ex-Gaussian parameters, so directly relevant to predictions. Abstract does not report that tau differed from controls in probands vs siblings in numbers.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-019",
+  "kind": "published_finding",
+  "title": "CPT shows large ADHD deficits overall but only small-to-moderate deficits over time",
+  "finding": "Meta-analysis of 47 CPT studies in children: large overall effects, small-to-moderate for performance over time; deficits reflect lower perceptual sensitivity (d') and slower drift rates.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "22428793",
+   "doi": "10.1037/a0027205",
+   "first_author": "Huang-Pollock CL",
+   "year": 2012,
+   "journal": "J Abnorm Psychol",
+   "paper_title": "Evaluating vigilance deficits in ADHD: a meta-analysis of CPT performance.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22428793/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "47 between-group studies",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": null,
+   "setting": ""
+  },
+  "domain": [
+   "attention"
+  ],
+  "measure": "CPT overall and time-on-task performance",
+  "comparison": "ADHD vs controls, corrected for artifacts",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Strong",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Time-on-task data were available in only a handful of studies. Argues against a pure vigilance-decrement account. Already in corpus.",
+  "already_in_corpus": true,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-020",
+  "kind": "published_finding",
+  "title": "ADHD children make more omission and commission errors; stimulants reduce both",
+  "finding": "Meta-analysis of 26 studies: more omissions and commissions in ADHD; methylphenidate reduced both; ADHD showed lower sensitivity (d') with comparable response bias.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "9119944",
+   "doi": "10.1111/j.1469-7610.1996.tb01494.x",
+   "first_author": "Losier BJ",
+   "year": 1996,
+   "journal": "J Child Psychol Psychiatry",
+   "paper_title": "Error patterns on the continuous performance test in non-medicated and medicated samples of children with and without ADHD: a meta-analytic review.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9119944/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "26 studies",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": null,
+   "setting": ""
+  },
+  "domain": [
+   "attention",
+   "inhibition",
+   "neuropharmacology"
+  ],
+  "measure": "CPT omission and commission errors",
+  "comparison": "ADHD vs normal; drug vs placebo",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "1996 paper; effect sizes not in abstract. Both error types elevated, so commissions do not isolate inhibition.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-021",
+  "kind": "published_finding",
+  "title": "Emotion dysregulation is prevalent in ADHD across the lifespan; three models of its overlap with ADHD",
+  "finding": "Review (quantitative and qualitative): emotion dysregulation is prevalent and a major contributor to impairment; considers three models: correlated but distinct dimensions, core feature, or a distinct combined entity.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "24480998",
+   "doi": "10.1176/appi.ajp.2013.13070966",
+   "first_author": "Shaw P",
+   "year": 2014,
+   "journal": "Am J Psychiatry",
+   "paper_title": "Emotion dysregulation in attention deficit hyperactivity disorder.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24480998/"
+  },
+  "design": "systematic_review",
+  "design_detail": "narrative plus quantitative review",
+  "population": {
+   "group": "ADHD",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "adult_26_64"
+   ],
+   "n": null,
+   "setting": ""
+  },
+  "domain": [
+   "comorbidity",
+   "outcomes"
+  ],
+  "measure": "emotion dysregulation in ADHD",
+  "comparison": "n/a",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "No prevalence number in abstract. Already in corpus. Does not resolve which of the three models holds.",
+  "already_in_corpus": true,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-022",
+  "kind": "published_finding",
+  "title": "Emotional impulsivity and deficient emotional self-regulation may be specific enough to be core",
+  "finding": "Practitioner review: emotional symptoms are common and persistent in youth and adults with ADHD, cause impairment; emotional impulsivity and deficient emotional self-regulation may be specific enough for diagnostic criteria, but no consensus on definition.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "29624671",
+   "doi": "10.1111/jcpp.12899",
+   "first_author": "Faraone SV",
+   "year": 2019,
+   "journal": "J Child Psychol Psychiatry",
+   "paper_title": "Practitioner Review: Emotional dysregulation in attention-deficit/hyperactivity disorder - implications for clinical recognition and intervention.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29624671/"
+  },
+  "design": "narrative_review",
+  "design_detail": "Practitioner review",
+  "population": {
+   "group": "ADHD",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "adult_26_64"
+   ],
+   "n": null,
+   "setting": ""
+  },
+  "domain": [
+   "comorbidity",
+   "classification"
+  ],
+  "measure": "emotional symptoms in ADHD",
+  "comparison": "n/a",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "No prevalence figure in abstract. Faraone 2019. Authors call for an instrument that separates these from irritability.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-023",
+  "kind": "published_finding",
+  "title": "Emotion dysregulation in youth with ADHD: open questions on prevalence and malleability",
+  "finding": "Review notes emotion dysregulation is linked to social impairment and risky behaviour and may moderate treatment response; the proportion of ADHD with dysregulation is flagged as unresolved.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "26243645",
+   "doi": "10.1007/s10567-015-0187-5",
+   "first_author": "Bunford N",
+   "year": 2015,
+   "journal": "Clin Child Fam Psychol Rev",
+   "paper_title": "ADHD and Emotion Dysregulation Among Children and Adolescents.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26243645/"
+  },
+  "design": "narrative_review",
+  "design_detail": "narrative review",
+  "population": {
+   "group": "ADHD",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": null,
+   "setting": ""
+  },
+  "domain": [
+   "comorbidity",
+   "outcomes"
+  ],
+  "measure": "emotion dysregulation",
+  "comparison": "n/a",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Explicitly says the proportion affected is unaddressed; no numbers.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-024",
+  "kind": "published_finding",
+  "title": "Adults with ADHD show much higher emotion dysregulation than controls (g=1.17)",
+  "finding": "Meta-analysis of 13 studies (N=2,535): general emotion dysregulation g=1.17; emotional lability g=1.20 (CI 0.57-1.83); correlation of ED with ADHD symptom severity r=0.54.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "32164655",
+   "doi": "10.1186/s12888-020-2442-7",
+   "first_author": "Beheshti A",
+   "year": 2020,
+   "journal": "BMC Psychiatry",
+   "paper_title": "Emotion dysregulation in adults with attention deficit hyperactivity disorder: a meta-analysis.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32164655/"
+  },
+  "design": "meta_analysis",
+  "design_detail": "13 studies, N=2535",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "adult_26_64"
+   ],
+   "n": 2535,
+   "setting": ""
+  },
+  "domain": [
+   "comorbidity"
+  ],
+  "measure": "emotion dysregulation",
+  "comparison": "adult ADHD vs healthy controls",
+  "effect": {
+   "metric": "g",
+   "value": 1.17,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": 55.9,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Healthy (not clinical) controls inflate the effect; ED-severity r=0.54 means roughly 29% shared variance, so ED is related but not the same as core symptoms. Only 13 studies, no moderators. Already in corpus.",
+  "already_in_corpus": true,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-025",
+  "kind": "published_finding",
+  "title": "In adult ADHD, emotion dysregulation correlates with impulsivity but the three Shaw models could not be separated",
+  "finding": "CFA in 213 newly diagnosed adults: seven-factor model fit well (RMSEA .07); emotional dysregulation associated mostly with self-concept problems and partly impulsivity/emotional lability; the three Shaw models could not be disentangled.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "29477097",
+   "doi": "10.1016/j.jad.2018.02.007",
+   "first_author": "Hirsch O",
+   "year": 2018,
+   "journal": "J Affect Disord",
+   "paper_title": "Emotional dysregulation is a primary symptom in adult Attention-Deficit/Hyperactivity Disorder (ADHD).",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29477097/"
+  },
+  "design": "cross_sectional",
+  "design_detail": "N=213 adults, CFA",
+  "population": {
+   "group": "ADHD only",
+   "age_bands": [
+    "adult_26_64"
+   ],
+   "n": 213,
+   "setting": ""
+  },
+  "domain": [
+   "comorbidity"
+  ],
+  "measure": "factor structure of emotion and ADHD symptoms",
+  "comparison": "latent factor correlations",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "mixed"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Self-report, no control group, 47.9% comorbid; speaks to separability only weakly.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-026",
+  "kind": "published_finding",
+  "title": "Reinforcement improves performance in ADHD and controls, somewhat more in ADHD",
+  "finding": "Review of 22 studies (N=1,181 children): reinforcement raised task performance and motivation in both groups, somewhat more in ADHD; ADHD prefer immediate over delayed reward; psychophysiology suggests lower sensitivity. Behavioural findings do not match theory well.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "15642646",
+   "doi": "10.1016/j.cpr.2004.11.001",
+   "first_author": "Luman M",
+   "year": 2005,
+   "journal": "Clin Psychol Rev",
+   "paper_title": "The impact of reinforcement contingencies on AD/HD: a review and theoretical appraisal.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15642646/"
+  },
+  "design": "systematic_review",
+  "design_detail": "22 studies, N=1181",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": 1181,
+   "setting": ""
+  },
+  "domain": [
+   "reward",
+   "attention"
+  ],
+  "measure": "effect of reinforcement on task performance",
+  "comparison": "reinforcement vs none, ADHD vs control",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "improves"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Key point for the 'motivation' account: incentives help everyone, ADHD only somewhat more, and do not normalise performance in the abstract. Many studies did not control for ODD/CD. Already in corpus.",
+  "already_in_corpus": true,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-027",
+  "kind": "published_finding",
+  "title": "Altered reinforcement sensitivity in ADHD is poorly tested; subgroup question open",
+  "finding": "Review of seven neurobiological models yields 15 predictions; most evidence is on reward/response cost vs no reward and delay discounting; few studies address mechanisms or which ADHD subgroup has altered sensitivity.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "19944715",
+   "doi": "10.1016/j.neubiorev.2009.11.021",
+   "first_author": "Luman M",
+   "year": 2010,
+   "journal": "Neurosci Biobehav Rev",
+   "paper_title": "Identifying the neurobiology of altered reinforcement sensitivity in ADHD: a review and research agenda.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19944715/"
+  },
+  "design": "narrative_review",
+  "design_detail": "review of 7 models",
+  "population": {
+   "group": "ADHD",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": null,
+   "setting": ""
+  },
+  "domain": [
+   "reward",
+   "neuropharmacology"
+  ],
+  "measure": "reinforcement sensitivity",
+  "comparison": "n/a",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Agenda paper, no pooled effect. Notes missing work on which subgroup has the reward problem.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-028",
+  "kind": "published_finding",
+  "title": "Data-driven neuropsychological subgroups exist in typically developing youth and ADHD alike",
+  "finding": "Community detection in a large sample of controls and ADHD youth yielded several similar subtypes in both groups; ADHD heterogeneity appears 'nested' in normal variation; diagnostic accuracy improved when classifying within subgroups.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "22474392",
+   "doi": "10.1073/pnas.1115365109",
+   "first_author": "Fair DA",
+   "year": 2012,
+   "journal": "Proc Natl Acad Sci U S A",
+   "paper_title": "Distinct neuropsychological subgroups in typically developing youth inform heterogeneity in children with ADHD.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22474392/"
+  },
+  "design": "cross_sectional",
+  "design_detail": "graph-theory community detection plus SVM",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": null,
+   "setting": ""
+  },
+  "domain": [
+   "classification",
+   "attention"
+  ],
+  "measure": "neuropsychological subgroups",
+  "comparison": "ADHD vs TD within subtype",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "mixed"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Sample size and proportions not in abstract. Key implication: neuropsychological variation is dimensional and shared with controls. Already in corpus.",
+  "already_in_corpus": true,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-029",
+  "kind": "published_finding",
+  "title": "Temperament-based subtypes (mild, surgent, irritable) of ADHD independent of DSM presentation",
+  "finding": "N=437 children: community detection on parent-rated temperament gave three ADHD types (mild, surgent, irritable), independent of DSM presentation or severity, stable over time, differing in cardiac, resting-state connectivity and 1-year outcomes.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "25006969",
+   "doi": "10.1001/jamapsychiatry.2014.763",
+   "first_author": "Karalunas SL",
+   "year": 2014,
+   "journal": "JAMA Psychiatry",
+   "paper_title": "Subtyping attention-deficit/hyperactivity disorder using temperament dimensions: toward biologically based nosologic criteria.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25006969/"
+  },
+  "design": "cohort",
+  "design_detail": "N=437 community-recruited children, 1-year follow-up",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": 437,
+   "setting": ""
+  },
+  "domain": [
+   "classification",
+   "comorbidity"
+  ],
+  "measure": "temperament subtypes",
+  "comparison": "subtypes vs external validators",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "mixed"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "PMID 29516086 is a 2018 Notice of Retraction and Replacement for this paper (abstract empty on PubMed), so cite the replacement figures. Replicated in 30359050 (2019). Temperament, not neuropsychology.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-030",
+  "kind": "published_finding",
+  "title": "Three temperament profiles replicated; irritable group predicts outcomes beyond ADHD+ODD",
+  "finding": "New sample of 186 children pooled with the earlier sample: three profiles (mild, surgent, irritable) confirmed; irritable group moderately stable and predicted outcomes 2 years later; not reducible to ADHD plus ODD.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "30359050",
+   "doi": "10.1037/pas0000664",
+   "first_author": "Karalunas SL",
+   "year": 2019,
+   "journal": "Psychol Assess",
+   "paper_title": "Do we need an irritable subtype of ADHD? Replication and extension of a promising temperament profile approach to ADHD subtyping.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30359050/"
+  },
+  "design": "cohort",
+  "design_detail": "186 new ADHD children plus pooled prior sample",
+  "population": {
+   "group": "ADHD only",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": 186,
+   "setting": ""
+  },
+  "domain": [
+   "classification",
+   "comorbidity"
+  ],
+  "measure": "temperament profiles and 2-year prediction",
+  "comparison": "community detection vs other clustering",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "mixed"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Supports an emotion-based subgroup that is separable from core severity, but moderate stability only.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-031",
+  "kind": "published_finding",
+  "title": "Cognition adds little beyond temperament for ADHD subgrouping; Surgent vs Mild may be severity",
+  "finding": "828 children 7-11 y (62% ADHD): primarily temperament-based three-subgroup solution; Surgent vs Mild better explained as severity; five-subgroup solution split Surgent by cognitive impairment.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "32666315",
+   "doi": "10.1007/s10802-020-00668-x",
+   "first_author": "Goh PK",
+   "year": 2020,
+   "journal": "J Abnorm Child Psychol",
+   "paper_title": "Subgroups of Childhood ADHD Based on Temperament Traits and Cognition: Concurrent and Predictive Validity.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32666315/"
+  },
+  "design": "cohort",
+  "design_detail": "N=828 children",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": 828,
+   "setting": ""
+  },
+  "domain": [
+   "classification"
+  ],
+  "measure": "latent profile on temperament plus cognition",
+  "comparison": "LPA vs community detection",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "mixed"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Cognitive impairment appears as a within-subgroup feature, consistent with partial overlap of emotional and cognitive routes.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-032",
+  "kind": "published_finding",
+  "title": "Only a minority of ADHD boys is impaired in any single neuropsychological domain (18-36%)",
+  "finding": "83 medication-naive boys vs 66 controls, six domains: ADHD worse on all six; effect size (% with deficit) working memory 0.95 (30.1%), inhibition 0.61 (22.9), delay aversion 0.82 (36.1), decision making 0.55 (20.5), timing 0.71 (31.3), response variability 0.37 (18.1).",
+  "source": {
+   "type": "pubmed",
+   "pmid": "24176104",
+   "doi": "10.1017/S0033291713002547",
+   "first_author": "Coghill DR",
+   "year": 2014,
+   "journal": "Psychol Med",
+   "paper_title": "A comprehensive assessment of memory, delay aversion, timing, inhibition, decision making and variability in attention deficit hyperactivity disorder: advancing beyond the three-pathway models.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24176104/"
+  },
+  "design": "cross_sectional",
+  "design_detail": "ADHD n=83, TD n=66, medication-naive boys",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": 149,
+   "setting": ""
+  },
+  "domain": [
+   "working_memory",
+   "inhibition",
+   "reward",
+   "attention"
+  ],
+  "measure": "six neuropsychological domains and % deficit",
+  "comparison": "ADHD vs TYP boys",
+  "effect": {
+   "metric": "d",
+   "value": 0.95,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "higher_in_adhd"
+  },
+  "overlap_pct": 63.5,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Strongest single-sample multi-domain test: group effects across all domains but individual impairment in only 18-36% per domain. Abstract does not give 0/1/2+ counts or a co-occurrence test, so those cannot be stated here. Boys only, N small.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-033",
+  "kind": "published_finding",
+  "title": "ADHD with and without an executive deficit differ in IQ, variability and delay aversion",
+  "finding": "Children with ADHD without EFD (n=22) were more delay averse than ADHD with EFD (n=26); those with EFD had lower IQ and more response variability; symptoms and school functioning did not differ.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "20406332",
+   "doi": "10.1111/j.1469-7610.2010.02248.x",
+   "first_author": "Lambek R",
+   "year": 2010,
+   "journal": "J Child Psychol Psychiatry",
+   "paper_title": "Validating neuropsychological subtypes of ADHD: how do children with and without an executive function deficit differ?",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20406332/"
+  },
+  "design": "case_control",
+  "design_detail": "n=22 vs n=26 ADHD",
+  "population": {
+   "group": "ADHD only",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": 48,
+   "setting": ""
+  },
+  "domain": [
+   "inhibition",
+   "reward",
+   "attention"
+  ],
+  "measure": "EFD vs no EFD profile",
+  "comparison": "ADHD+EFD vs ADHD-EFD",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "mixed"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Small and exploratory (authors request replication). Supports a rough tradeoff between EF/variability and delay-aversion routes. Published 2010.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-034",
+  "kind": "published_finding",
+  "title": "Latent class analysis finds ADHD subgroups with poor cognitive control and timing",
+  "finding": "96 ADHD, 121 controls: three subgroups covered 87% of ADHD; two hypothesised groups found (cognitive control, timing), reward sensitivity group not found; one subgroup had no control equivalent.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "25099923",
+   "doi": "10.1017/S0033291714001792",
+   "first_author": "van Hulst BM",
+   "year": 2015,
+   "journal": "Psychol Med",
+   "paper_title": "Distinct neuropsychological profiles within ADHD: a latent class analysis of cognitive control, reward sensitivity and timing.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25099923/"
+  },
+  "design": "cross_sectional",
+  "design_detail": "ADHD n=96, controls n=121",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": 217,
+   "setting": ""
+  },
+  "domain": [
+   "classification",
+   "inhibition",
+   "reward"
+  ],
+  "measure": "latent classes from cognitive control, timing, reward tasks",
+  "comparison": "LCA ADHD vs controls",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "mixed"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Abstract says the three classes account for 87% of ADHD, not that 87% are impaired. Mixed quantitative and qualitative differences from controls.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-035",
+  "kind": "published_finding",
+  "title": "EF, RT variability and emotional functioning contribute independently to ADHD status",
+  "finding": "102 ADHD children vs matched controls: ADHD differed on all measures except delay aversion and disgust recognition; executive functioning, RT variability and emotional functioning each contributed independently to group discrimination.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "23061803",
+   "doi": "10.1111/jcpp.12006",
+   "first_author": "Sjöwall D",
+   "year": 2013,
+   "journal": "J Child Psychol Psychiatry",
+   "paper_title": "Multiple deficits in ADHD: executive dysfunction, delay aversion, reaction time variability, and emotional deficits.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23061803/"
+  },
+  "design": "case_control",
+  "design_detail": "ADHD n=102 with matched controls",
+  "population": {
+   "group": "ADHD vs control",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": 204,
+   "setting": ""
+  },
+  "domain": [
+   "inhibition",
+   "attention",
+   "comorbidity",
+   "reward"
+  ],
+  "measure": "EF, delay aversion, RT variability, emotion",
+  "comparison": "independent contributions to group status",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "mixed"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Independent contribution means partial, not zero, overlap; does not report within-ADHD co-occurrence. Delay aversion did not separate groups here, unlike Coghill.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-036",
+  "kind": "published_finding",
+  "title": "EF and state regulation are independent pathways, mainly to inattention",
+  "finding": "182 community children (high-symptom oversampled): EF and state regulation constituted independent pathways to ADHD, primarily to inattention; delay aversion tested too.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "19016322",
+   "doi": "10.1007/s10802-008-9286-9",
+   "first_author": "Wåhlstedt C",
+   "year": 2009,
+   "journal": "J Abnorm Child Psychol",
+   "paper_title": "Heterogeneity in ADHD: neuropsychological pathways, comorbidity and symptom domains.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19016322/"
+  },
+  "design": "cross_sectional",
+  "design_detail": "N=182 children",
+  "population": {
+   "group": "general population",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": 182,
+   "setting": ""
+  },
+  "domain": [
+   "inhibition",
+   "arousal",
+   "attention"
+  ],
+  "measure": "EF, state regulation, delay aversion vs symptoms",
+  "comparison": "independent effects regression",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "mixed"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Community oversampled sample not a clinic sample; abstract does not say whether delay aversion mattered.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-037",
+  "kind": "published_finding",
+  "title": "Heterogeneity reviews: emotionally dysregulated subprofile nearing justification; cognitive profiles more nascent",
+  "finding": "Review of data-driven approaches: field close to justifying an emotionally dysregulated subprofile for prediction; cognitive profiles less developed and developmentally dependent.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "32305325",
+   "doi": "10.1016/j.bpsc.2020.02.005",
+   "first_author": "Nigg JT",
+   "year": 2020,
+   "journal": "Biol Psychiatry Cogn Neurosci Neuroimaging",
+   "paper_title": "Toward a Revised Nosology for Attention-Deficit/Hyperactivity Disorder Heterogeneity.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32305325/"
+  },
+  "design": "narrative_review",
+  "design_detail": "review",
+  "population": {
+   "group": "ADHD",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17",
+    "adult_26_64"
+   ],
+   "n": null,
+   "setting": ""
+  },
+  "domain": [
+   "classification"
+  ],
+  "measure": "subtyping approaches",
+  "comparison": "n/a",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Already in corpus. No numbers.",
+  "already_in_corpus": true,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-038",
+  "kind": "published_finding",
+  "title": "Three EF profiles in 357 ADHD children: poor inhibition, poor shifting/speed, intact",
+  "finding": "Cluster analysis of EF profiles in 357 children 6-13 y with ADHD: three clusters (poor inhibitory control, poor set-shifting/speed, intact task performance) differing in IQ, achievement and comorbid symptoms.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "24214969",
+   "doi": "10.1177/1087054713510349",
+   "first_author": "Roberts BA",
+   "year": 2017,
+   "journal": "J Atten Disord",
+   "paper_title": "Are There Executive Dysfunction Subtypes Within ADHD?",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24214969/"
+  },
+  "design": "cross_sectional",
+  "design_detail": "N=357 ADHD children",
+  "population": {
+   "group": "ADHD only",
+   "age_bands": [
+    "child_5_12",
+    "adolescent_13_17"
+   ],
+   "n": 357,
+   "setting": ""
+  },
+  "domain": [
+   "inhibition",
+   "classification"
+  ],
+  "measure": "EF cluster solution",
+  "comparison": "cluster analysis within ADHD",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "mixed"
+  },
+  "overlap_pct": null,
+  "grade": "Moderate",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "One cluster with intact performance supports the idea that EF is not universal. Cluster sizes not in abstract. Journal record is Roberts 2017.",
+  "already_in_corpus": false,
+  "origin_file": "audit/theory/psych_theories.json"
+ },
+ {
+  "id": "PSY-039",
+  "kind": "published_finding",
+  "title": "Dual pathway model: executive dysfunction and delay aversion as two subtypes",
+  "finding": "Describes the model in which executive dysfunction and delay aversion are complementary accounts of two pathophysiological subtypes with different circuits and dopamine branches.",
+  "source": {
+   "type": "pubmed",
+   "pmid": "14624804",
+   "doi": "10.1016/j.neubiorev.2003.08.005",
+   "first_author": "Sonuga-Barke EJ",
+   "year": 2003,
+   "journal": "Neurosci Biobehav Rev",
+   "paper_title": "The dual pathway model of AD/HD: an elaboration of neuro-developmental characteristics.",
+   "dataset": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14624804/"
+  },
+  "design": "narrative_review",
+  "design_detail": "theoretical elaboration",
+  "population": {
+   "group": "ADHD",
+   "age_bands": [
+    "child_5_12"
+   ],
+   "n": null,
+   "setting": ""
+  },
+  "domain": [
+   "reward",
+   "inhibition",
+   "brain_structure"
+  ],
+  "measure": "dual pathway model",
+  "comparison": "n/a",
+  "effect": {
+   "metric": "other",
+   "value": null,
+   "ci": [
+    null,
+    null
+   ],
+   "p": null,
+   "direction": "n/a"
+  },
+  "overlap_pct": null,
+  "grade": "Limited",
+  "hypotheses": {
+   "supports": [],
+   "undercuts": []
+  },
+  "cited_on_pages": [],
+  "verification": {
+   "pmid_resolved": true,
+   "title_matches": true,
+   "abstract_read": true,
+   "by": "agent"
+  },
+  "notes": "Theory. Already in corpus; included as the origin of the independence prediction tested by 20410727, 20406332, 25099923.",
+  "already_in_corpus": true,
+  "origin_file": "audit/theory/psych_theories.json"
+ }
+]
